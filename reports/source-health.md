@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-11-28 14:09 UTC_
+_Updated 2026-11-28 21:43 UTC_
 
 Rolling health is inferred from **28** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -20,7 +20,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | arXiv Quantum Computing | arxiv | 61% | 5 | 0 | 2026-11-10 | 2026-10-29 | standby | ⚪ standby |
 | arXiv Quantum Networking and Sensing | arxiv | 62% | 5 | 0 | 2026-11-10 | 2026-10-29 | standby | ⚪ standby |
 | Department of War Strategic Technology News | watch | 87% | 4 | 0 | 2026-11-28 | 2026-11-20 | fresh | 🟢 healthy |
-| arXiv RSS cs.CR | arxiv_rss | 94% | 1 | 7 | 2026-11-28 | 2026-11-26 | fresh | 🟢 healthy |
+| arXiv RSS cs.CR | arxiv_rss | 95% | 1 | 7 | 2026-11-28 | 2026-11-26 | fresh | 🟢 healthy |
 | arXiv RSS quant-ph | arxiv_rss | 94% | 1 | 7 | 2026-11-28 | 2026-11-26 | fresh | 🟢 healthy |
 | DOE Office of Science Updates | watch | 97% | 1 | 0 | 2026-11-28 | 2026-11-10 | stale | 🟢 healthy |
 | ETSI Quantum Standards News | watch | 96% | 1 | 0 | 2026-11-28 | 2026-09-24 | stale | 🔴 failing |
@@ -30,7 +30,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | AWS Security Blog | rss | 100% | 0 | 0 | 2026-11-28 | 2026-11-26 | fresh | 🟢 healthy |
 | Accenture Federal Services Quantum Readiness | watch | 100% | 0 | 0 | 2026-11-28 | 2026-08-04 | reference | 🟢 healthy |
 | Accenture Quantum and PQC News | watch | 100% | 0 | 0 | 2026-11-28 | 2025-10-20 | stale | 🟢 healthy |
-| Atom Computing News and Research | watch | 100% | 0 | 0 | 2026-11-28 | 2026-11-13 | fresh | 🟢 healthy |
+| Atom Computing News and Research | watch | 100% | 0 | 0 | 2026-11-28 | 2026-11-13 | stale | 🟢 healthy |
 | BSI Germany Quantum-Safe Guidance | watch | 100% | 0 | 0 | 2026-11-28 | 2026-10-21 | reference | 🟢 healthy |
 | Booz Allen Quantum and PQC | watch | 100% | 0 | 0 | 2026-11-28 | 2026-09-29 | stale | 🟢 healthy |
 | CISA Cybersecurity Advisories | rss | 97% | 0 | 0 | 2026-11-28 | 2026-11-27 | fresh | 🟢 healthy |
