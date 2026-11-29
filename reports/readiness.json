@@ -40,7 +40,7 @@
       "confidence": "high",
       "evidence_count": 7,
       "historical_evidence_count": 5,
-      "latest_evidence_at": "2026-10-29",
+      "latest_evidence_at": "2026-11-23",
       "name": "IonQ",
       "priority": "high",
       "source_count": 2,
@@ -62,6 +62,22 @@
           "source": "IonQ Technical Blog",
           "title": "IonQ | Innovating, Manufacturing, and Scaling: Highlights from IonQ Investor Day 2026",
           "url": "https://ionq.com/blog/innovating-manufacturing-and-scaling-highlights-from-ionq-investor-day-2026"
+        },
+        {
+          "date": "2026-11-23",
+          "date_confidence": "high",
+          "date_kind": "unknown",
+          "historical": true,
+          "matched_patterns": [
+            "post-quantum",
+            "pqc"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "IonQ Technical Blog",
+          "title": "IonQ | PQC and QKD: What Mission Owners Need to Know About Quantum-Era Security",
+          "url": "https://ionq.com/blog/pqc-and-qkd-what-mission-owners-need-to-know-about-quantum-era-security"
         },
         {
           "date": "2026-10-29",
@@ -128,21 +144,6 @@
         },
         {
           "date": "2026-08-04",
-          "date_confidence": "high",
-          "date_kind": "unknown",
-          "historical": true,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "IonQ Technical Blog",
-          "title": "IonQ | Executive Orders Move Quantum from Research to Real Life\u2014and It\u2019s Truly a Watershed Moment",
-          "url": "https://ionq.com/blog/executive-orders-move-quantum-from-research-to-real-life--and-its-truly-a-watershed-moment"
-        },
-        {
-          "date": "2026-08-04",
           "date_confidence": "unknown",
           "date_kind": "unknown",
           "historical": false,
@@ -161,8 +162,8 @@
     },
     {
       "confidence": "high",
-      "evidence_count": 21,
-      "historical_evidence_count": 17,
+      "evidence_count": 20,
+      "historical_evidence_count": 16,
       "latest_evidence_at": "2026-09-22",
       "name": "QuSecure",
       "priority": "high",
@@ -217,21 +218,6 @@
           "source": "QuSecure Press Releases",
           "title": "QuSecure Recognized as a Sample Vendor for Crypto-Agility in Three Separate Gartner\u00ae Hype Cycle\u2122 Reports",
           "url": "https://www.qusecure.com/qusecure-gartner-hype-cycle-crypto-agility/"
-        },
-        {
-          "date": "2026-07-14",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "historical": true,
-          "matched_patterns": [
-            "crypto-agility"
-          ],
-          "observed_stage": "planning",
-          "observed_stage_label": "Planning",
-          "rank": 3,
-          "source": "QuSecure Press Releases",
-          "title": "QuSecure QuProtect R3 Listed in AWS \"ICMP\" for the U.S. Federal Government",
-          "url": "https://www.qusecure.com/quprotect-r3-aws-icmp-us-federal-government/"
         },
         {
           "date": null,
@@ -292,6 +278,21 @@
           "source": "QuSecure Press Releases",
           "title": "OMB M-23-02: The Memo That Made Federal Cryptographic Inventory a Requirement",
           "url": "https://www.qusecure.com/omb-m-23-02-federal-cryptographic-inventory/"
+        },
+        {
+          "date": "2026-09-22",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "historical": true,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "QuSecure Press Releases",
+          "title": "QuSecure Recognized in the Gartner\u00ae Coolest Vendor Innovations in Data Security Report for its Post-Quantum Cryptography Solution",
+          "url": "https://www.qusecure.com/qusecure-gartner-cool-vendor-data-security/"
         }
       ],
       "type": "company"
@@ -656,81 +657,6 @@
     {
       "confidence": "high",
       "evidence_count": 4,
-      "historical_evidence_count": 2,
-      "latest_evidence_at": "2026-11-25",
-      "name": "AWS",
-      "priority": "medium",
-      "source_count": 3,
-      "stage": "planning",
-      "stage_label": "Planning",
-      "stage_rank": 3,
-      "supporting_evidence": [
-        {
-          "date": "2026-07-14",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "historical": true,
-          "matched_patterns": [
-            "crypto-agility"
-          ],
-          "observed_stage": "planning",
-          "observed_stage_label": "Planning",
-          "rank": 3,
-          "source": "QuSecure Press Releases",
-          "title": "QuSecure QuProtect R3 Listed in AWS \"ICMP\" for the U.S. Federal Government",
-          "url": "https://www.qusecure.com/quprotect-r3-aws-icmp-us-federal-government/"
-        },
-        {
-          "date": "2026-11-25",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "AWS Security Blog",
-          "title": "Make post-quantum cryptography updates routine with AWS-LC",
-          "url": "https://aws.amazon.com/blogs/security/make-post-quantum-cryptography-updates-routine-with-aws-lc"
-        },
-        {
-          "date": "2026-07-14",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "historical": true,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "QuSecure Press Releases",
-          "title": "QuSecure Featured in Quantum Computing Report: QuProtect R3 Listed in AWS ICMP Post-Quantum Cryptography",
-          "url": "https://www.qusecure.com/quantum-computing-report-aws-icmp-quprotect-r3/"
-        },
-        {
-          "date": "2026-07-01",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "Quantum Zeitgeist",
-          "title": "AWS Builds for Quantum Computing & Post-Quantum Security Mandates",
-          "url": "https://quantumzeitgeist.com/quantum-computing-security-aws-post"
-        }
-      ],
-      "type": "company"
-    },
-    {
-      "confidence": "high",
-      "evidence_count": 4,
       "historical_evidence_count": 4,
       "latest_evidence_at": "2026-08-27",
       "name": "Accenture / Accenture Federal Services",
@@ -1048,8 +974,8 @@
     },
     {
       "confidence": "high",
-      "evidence_count": 14,
-      "historical_evidence_count": 6,
+      "evidence_count": 13,
+      "historical_evidence_count": 5,
       "latest_evidence_at": "2026-10-29",
       "name": "Keyfactor",
       "priority": "high",
@@ -1058,22 +984,6 @@
       "stage_label": "Planning",
       "stage_rank": 3,
       "supporting_evidence": [
-        {
-          "date": "2026-10-27",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "historical": true,
-          "matched_patterns": [
-            "readiness",
-            "crypto-agility"
-          ],
-          "observed_stage": "planning",
-          "observed_stage_label": "Planning",
-          "rank": 3,
-          "source": "Keyfactor Quantum and Crypto-Agility",
-          "title": "The 5 Stages of PQC Readiness: A Practical Framework for Enterprise Migration",
-          "url": "https://www.keyfactor.com/blog/the-5-stages-of-pqc-readiness-a-practical-framework-for-enterprise-migration/"
-        },
         {
           "date": "2026-10-27",
           "date_confidence": "high",
@@ -1180,6 +1090,21 @@
           "source": "Keyfactor Quantum and Crypto-Agility",
           "title": "Building Crypto-Agility for Financial Services",
           "url": "https://www.keyfactor.com/events/building-crypto-agility-for-financial-services"
+        },
+        {
+          "date": "2026-07-27",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "readiness"
+          ],
+          "observed_stage": "planning",
+          "observed_stage_label": "Planning",
+          "rank": 3,
+          "source": "Keyfactor Quantum and Crypto-Agility",
+          "title": "Post-Quantum PKI: A Practical Readiness Guide for Enterprise Security Teams",
+          "url": "https://www.keyfactor.com/blog/quantum-pki-readiness-a-5-step-guide-for-security-teams"
         }
       ],
       "type": "company"
@@ -1849,6 +1774,66 @@
     },
     {
       "confidence": "medium",
+      "evidence_count": 3,
+      "historical_evidence_count": 1,
+      "latest_evidence_at": "2026-11-25",
+      "name": "AWS",
+      "priority": "medium",
+      "source_count": 3,
+      "stage": "awareness",
+      "stage_label": "Awareness",
+      "stage_rank": 1,
+      "supporting_evidence": [
+        {
+          "date": "2026-11-25",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "AWS Security Blog",
+          "title": "Make post-quantum cryptography updates routine with AWS-LC",
+          "url": "https://aws.amazon.com/blogs/security/make-post-quantum-cryptography-updates-routine-with-aws-lc"
+        },
+        {
+          "date": "2026-07-14",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "historical": true,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "QuSecure Press Releases",
+          "title": "QuSecure Featured in Quantum Computing Report: QuProtect R3 Listed in AWS ICMP Post-Quantum Cryptography",
+          "url": "https://www.qusecure.com/quantum-computing-report-aws-icmp-quprotect-r3/"
+        },
+        {
+          "date": "2026-07-01",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "Quantum Zeitgeist",
+          "title": "AWS Builds for Quantum Computing & Post-Quantum Security Mandates",
+          "url": "https://quantumzeitgeist.com/quantum-computing-security-aws-post"
+        }
+      ],
+      "type": "company"
+    },
+    {
+      "confidence": "medium",
       "evidence_count": 2,
       "historical_evidence_count": 0,
       "latest_evidence_at": "2026-07-15",
@@ -2266,15 +2251,15 @@
   "summary": {
     "assessed": 23,
     "by_stage": {
-      "awareness": 8,
+      "awareness": 9,
       "inventory": 2,
       "not_assessed": 20,
       "pilot": 5,
-      "planning": 8
+      "planning": 7
     },
     "not_assessed": 20,
     "organizations": 43
   },
-  "updated_at": "2026-11-29T05:02:35.235730+00:00",
+  "updated_at": "2026-11-29T11:19:45.251384+00:00",
   "version": 1
 }
