@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Federal Funding](federal-funding.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-11-28T05:49:28.633052+00:00_
+_Updated 2026-11-29T04:57:24.864756+00:00_
 
 Patent publications are early intelligence indicators, not proof of implementation, validity, deployment, commercial readiness, infringement, or freedom to operate.
 
@@ -13,9 +13,9 @@ Patent publications are early intelligence indicators, not proof of implementati
 - Tracked publications: **250**
 - Curated notable patents: **2**
 - Automated recent discoveries: **248**
-- Published in the last 30 days: **45**
+- Published in the last 30 days: **39**
 - Unique named assignees: **138**
-- Patent families: **301**
+- Patent families: **296**
 - Applications / grants: **241 / 9**
 - Known legal status: **221 of 250**
 - Publications with citation evidence: **0**

@@ -4,11 +4,11 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-11-28 05:52 UTC_
+_Updated 2026-11-29 05:02 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 50 | 5 | 9 | 4 | 37 |
+| 50 | 3 | 10 | 3 | 37 |
 
 ## 🔴 Critical theme: AI Security
 
@@ -66,11 +66,18 @@ _Updated 2026-11-28 05:52 UTC_
 - 🔴 Standards / Government has critical strategic importance and declining momentum.
 - [Open supporting view](signals.md)
 
-## 🔴 Source failing: ETSI Quantum Standards News 🆕
+## 🔴 Source failing: ETSI Quantum Standards News
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 96.2% reliability with 1 warning day(s).
+- 🔴 95.7% reliability with 2 warning day(s).
+- [Open supporting view](source-health.md)
+
+## 🔴 Source failing: Quantum Networking and Sensing Patents 🆕
+
+- Severity: **critical**
+- Status: **failing**
+- 🔴 97.6% reliability with 1 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🟠 Actionable signal: AI Security
@@ -78,13 +85,6 @@ _Updated 2026-11-28 05:52 UTC_
 - Severity: **high**
 - Status: **actionable**
 - 🎯 AI Security is actionable with high confidence.
-- [Open supporting view](signals.md)
-
-## 🟠 Actionable signal: Quantum Sensing
-
-- Severity: **high**
-- Status: **actionable**
-- 🎯 Quantum Sensing is actionable with high confidence.
 - [Open supporting view](signals.md)
 
 ## 🟠 Rising momentum: AI Security
@@ -106,6 +106,13 @@ _Updated 2026-11-28 05:52 UTC_
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2025-10-20; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: Atom Computing News and Research 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-11-13; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
 ## 🟡 Source stale: Booz Allen Quantum and PQC
@@ -227,6 +234,13 @@ _Updated 2026-11-28 05:52 UTC_
 - The latest dated item is from 2026-10-28; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
+## 🟡 Source stale: IonQ News 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-11-13; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
 ## 🟡 Source stale: Keyfactor Quantum and Crypto-Agility
 
 - Severity: **medium**
@@ -297,7 +311,7 @@ _Updated 2026-11-28 05:52 UTC_
 - The latest dated item is from 2026-11-04; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: PsiQuantum News 🆕
+## 🟡 Source stale: PsiQuantum News
 
 - Severity: **medium**
 - Status: **stale**
@@ -339,23 +353,9 @@ _Updated 2026-11-28 05:52 UTC_
 - The latest dated item is from 2026-09-28; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: USAspending · Artificial Intelligence 🆕
+## 🟡 Source stale: USAspending · Artificial Intelligence
 
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-10-01; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: USAspending · Genesis Mission 🆕
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-05-19; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: USAspending · Golden Dome 🆕
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-04-01; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)

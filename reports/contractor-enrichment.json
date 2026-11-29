@@ -4674,7 +4674,7 @@
         "For Profit Organization",
         "Foreign Owned"
       ],
-      "cache_status": "refreshed",
+      "cache_status": "fresh",
       "cage_code": "1ZD18",
       "checked_at": "2026-11-28T05:49:28.633052+00:00",
       "contractor_name": "ACCENTURE FEDERAL SERVICES LLC",
@@ -5021,7 +5021,7 @@
         "Other Not For Profit Organization",
         "State Controlled Institution of Higher Learning"
       ],
-      "cache_status": "refreshed",
+      "cache_status": "fresh",
       "cage_code": "6T086",
       "checked_at": "2026-11-28T05:49:28.633052+00:00",
       "contractor_name": "UNIVERSITY OF NEW MEXICO",
@@ -5349,9 +5349,9 @@
         "Other Not For Profit Organization",
         "State Controlled Institution of Higher Learning"
       ],
-      "cache_status": "fresh",
+      "cache_status": "refreshed",
       "cage_code": "3X352",
-      "checked_at": "2026-10-30T03:52:33.468921+00:00",
+      "checked_at": "2026-11-29T04:57:24.864756+00:00",
       "contractor_name": "NEW MEXICO STATE UNIVERSITY",
       "contractor_score": 31,
       "dba_name": null,
@@ -5365,6 +5365,12 @@
       "legal_business_name": "NEW MEXICO STATE UNIVERSITY",
       "naics": [
         {
+          "code": "541715",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
           "code": "531120",
           "name": null,
           "primary": null,
@@ -5377,13 +5383,13 @@
           "small_business": null
         },
         {
-          "code": "541713",
+          "code": "541715",
           "name": null,
           "primary": null,
           "small_business": null
         },
         {
-          "code": "541714",
+          "code": "541330",
           "name": null,
           "primary": null,
           "small_business": null
@@ -5395,13 +5401,49 @@
           "small_business": null
         },
         {
-          "code": "541720",
+          "code": "541715",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "541330",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "541330",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "531120",
           "name": null,
           "primary": null,
           "small_business": null
         },
         {
           "code": "611310",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "541714",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "541713",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "541720",
           "name": null,
           "primary": null,
           "small_business": null
@@ -5415,7 +5457,7 @@
         }
       ],
       "purpose_of_registration": "All Awards",
-      "registration_expiration_date": "2027-01-05",
+      "registration_expiration_date": "2027-11-10",
       "registration_status": "Active",
       "resolution_basis": "exact UEI match",
       "resolution_confidence": "high",
@@ -7173,9 +7215,9 @@
         "State Controlled Institution of Higher Learning",
         "U.S. State Government"
       ],
-      "cache_status": "fresh",
+      "cache_status": "refreshed",
       "cage_code": "9B955",
-      "checked_at": "2026-10-30T03:52:33.468921+00:00",
+      "checked_at": "2026-11-29T04:57:24.864756+00:00",
       "contractor_name": "UNIVERSITY OF HOUSTON SYSTEM",
       "contractor_score": 28,
       "dba_name": null,
@@ -7650,9 +7692,9 @@
         "U.S. State Government",
         "Veterinary College"
       ],
-      "cache_status": "fresh",
+      "cache_status": "refreshed",
       "cage_code": "5J949",
-      "checked_at": "2026-10-30T03:52:33.468921+00:00",
+      "checked_at": "2026-11-29T04:57:24.864756+00:00",
       "contractor_name": "IOWA STATE UNIVERSITY OF SCIENCE AND TECHNOLOGY",
       "contractor_score": 28,
       "dba_name": null,
@@ -12529,7 +12571,7 @@
       "aliases": [
         "V3GATE, LLC"
       ],
-      "cache_status": "refreshed",
+      "cache_status": "fresh",
       "candidates": [
         {
           "cage_code": "57D99",
@@ -14258,6 +14300,6 @@
     "tracked_contractors": 75,
     "uei_coverage_percent": 140.0
   },
-  "updated_at": "2026-11-28T05:49:28.633052+00:00",
+  "updated_at": "2026-11-29T04:57:24.864756+00:00",
   "version": 1
 }
