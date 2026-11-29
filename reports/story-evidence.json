@@ -5866,6 +5866,88 @@
         }
       ]
     },
+    "https://eprint.iacr.org/2026/3081": {
+      "captures": [
+        {
+          "excerpts": [
+            "UOV, MAYO, and QR-UOV are multivariate signature schemes in the third round of NIST's call for additional post-quantum signatures",
+            "A public key consists of a short seed, from which most of the public map is expanded, and one block $\\mathbf{P}^{(3)}$ that is computed from the secret key and stored explicitly",
+            "They have short signatures and fast signing and verification, but relatively large public keys"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-11-27",
+              "report_date": "2026-11-29",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3081"
+            }
+          ],
+          "title": "Compressing UOV/MAYO Public Keys for Free"
+        }
+      ]
+    },
+    "https://eprint.iacr.org/2026/3084": {
+      "captures": [
+        {
+          "excerpts": [
+            "ML-DSA is a NIST-standardized post-quantum digital signature scheme from lattice assumptions",
+            "A threshold protocol for ML-DSA allows a set of parties, holding secret shares of the signing key, to jointly produce a signature without revealing the key",
+            "Prior works on threshold ML-DSA either cannot scale to a large number of parties, or suffer greatly from high rounds and communication overhead, even when only counting the online phase"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-11-27",
+              "report_date": "2026-11-29",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3084"
+            }
+          ],
+          "title": "Triptych: Scalable Threshold ML-DSA with Low Online Communication"
+        }
+      ]
+    },
+    "https://eprint.iacr.org/2026/3086": {
+      "captures": [
+        {
+          "excerpts": [
+            "An embedded root of trust must serve three Keccak families: SHAKE for post-quantum standards, 12-round TurboSHAKE for speed, and the narrow MiniSHAKE, a preprint, for short messages",
+            "RUTY-ATOM is a round-per-clock Keccak core, or atom: one software write per job divides its 1600-bit register into one 1600-bit state or two 800-bit states",
+            "A Keccak register holds one state at a time, so a narrow state leaves half of it idle"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-11-27",
+              "report_date": "2026-11-29",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3086"
+            }
+          ],
+          "title": "RUTY-ATOM: A Run-Time Splittable Keccak Core for Embedded Roots of Trust"
+        }
+      ]
+    },
+    "https://eprint.iacr.org/2026/3088": {
+      "captures": [
+        {
+          "excerpts": [
+            "Falcon, standardized by NIST as FN-DSA, produces the smallest signatures of any standardized post-quantum scheme, but its signing procedure needs a precomputed tree of $\\Theta(n\\log n)$ real numbers, where $n$ is..."
+          ],
+          "observations": [
+            {
+              "published_date": "2026-11-27",
+              "report_date": "2026-11-29",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3088"
+            }
+          ],
+          "title": "Falcon’s Efficient Cousin: Optimal Trapdoor Quality with Linear Signing Memory"
+        }
+      ]
+    },
     "https://huggingface.co/blog/allenai/novelty-bench": {
       "captures": [
         {
@@ -6577,6 +6659,13 @@
             {
               "published_date": "2026-11-27",
               "report_date": "2026-11-28",
+              "sequence": 0,
+              "source": "Quantum Journal",
+              "url": "https://quantum-journal.org/papers/q-2026-11-27-2289"
+            },
+            {
+              "published_date": "2026-11-27",
+              "report_date": "2026-11-29",
               "sequence": 0,
               "source": "Quantum Journal",
               "url": "https://quantum-journal.org/papers/q-2026-11-27-2289"
@@ -7310,6 +7399,13 @@
             {
               "published_date": "2026-11-28",
               "report_date": "2026-11-28",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/duke-virginia-tech-ionq-bluequbit-and-caltech-probe-holographic-backreaction-and-wormhole-signatures-on-trapped-ion-hardware"
+            },
+            {
+              "published_date": "2026-11-28",
+              "report_date": "2026-11-29",
               "sequence": 0,
               "source": "Quantum Computing Report",
               "url": "https://quantumcomputingreport.com/duke-virginia-tech-ionq-bluequbit-and-caltech-probe-holographic-backreaction-and-wormhole-signatures-on-trapped-ion-hardware"
@@ -8388,6 +8484,27 @@
         }
       ]
     },
+    "https://quantumcomputingreport.com/iit-jodhpur-researcher-introduces-physics-based-zero-day-attack-monitor-for-quantum-key-distribution": {
+      "captures": [
+        {
+          "excerpts": [
+            "IIT Jodhpur researcher developed Q-TRACE, a physics-based monitoring framework, to detect known and zero-day attacks on quantum key distribution (QKD) links",
+            "It outperforms existing methods by analyzing receiver telemetry against expected optical link behavior, even identifying attacks missed by supervised classifiers",
+            "The system was validated on simulated links and IBM's Heron processor, demonstrating its effectiveness in real-world scenarios"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-11-28",
+              "report_date": "2026-11-29",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/iit-jodhpur-researcher-introduces-physics-based-zero-day-attack-monitor-for-quantum-key-distribution"
+            }
+          ],
+          "title": "IIT Jodhpur Researcher Introduces Physics-Based Zero-Day Attack Monitor for Quantum Key Distribution"
+        }
+      ]
+    },
     "https://quantumcomputingreport.com/international-consortium-demonstrates-8000-km-hybrid-qkd-and-post-quantum-network-linking-europe-and-the-u-s-at-sc26": {
       "captures": [
         {
@@ -9351,6 +9468,13 @@
             {
               "published_date": "2026-11-28",
               "report_date": "2026-11-28",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/qedma-ibm-riken-and-bluequbit-resolve-prethermal-floquet-dynamics-on-74-qubits-beyond-classical-convergence-limits"
+            },
+            {
+              "published_date": "2026-11-28",
+              "report_date": "2026-11-29",
               "sequence": 0,
               "source": "Quantum Computing Report",
               "url": "https://quantumcomputingreport.com/qedma-ibm-riken-and-bluequbit-resolve-prethermal-floquet-dynamics-on-74-qubits-beyond-classical-convergence-limits"
@@ -10696,6 +10820,27 @@
         }
       ]
     },
+    "https://quantumcomputingreport.com/university-of-bristol-proposes-ancilla-assisted-dispersive-readout-to-cut-transmon-measurement-times-by-40": {
+      "captures": [
+        {
+          "excerpts": [
+            "Researchers at the University of Bristol have developed a new method for measuring superconducting transmon qubits faster",
+            "Their \"ancilla-assisted dispersive readout\" uses a second transmon qubit coupled to the same resonator, effectively doubling the signal and reducing measurement time by 40% compared to standard methods",
+            "This approach helps overcome limitations in quantum error correction by preventing measurement-induced errors without requiring additional hardware"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-11-28",
+              "report_date": "2026-11-29",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/university-of-bristol-proposes-ancilla-assisted-dispersive-readout-to-cut-transmon-measurement-times-by-40"
+            }
+          ],
+          "title": "University of Bristol Proposes Ancilla-Assisted Dispersive Readout to Cut Transmon Measurement Times by 40%"
+        }
+      ]
+    },
     "https://quantumcomputingreport.com/university-of-california-quera-and-collaborators-introduce-multi-agent-llm-compiler-qubrio-for-neutral-atom-processors": {
       "captures": [
         {
@@ -10960,6 +11105,27 @@
             }
           ],
           "title": "US Department of Energy Releases National Quantum Roadmap Establishing 2028 Fault-Tolerance Milestones"
+        }
+      ]
+    },
+    "https://quantumcomputingreport.com/ustc-demonstrates-123-qubit-ultracold-atom-optical-lattice-processor-using-spin-selective-orbit-qubits": {
+      "captures": [
+        {
+          "excerpts": [
+            "Researchers at the University of Science and Technology of China (USTC) have developed a 123-qubit ultracold-atom optical lattice processor",
+            "This processor utilizes rubidium-87 atoms and encodes qubits in their spatial positions, rather than their internal spin states",
+            "The system demonstrates high-fidelity single- and two-qubit operations, and has been used to generate 1D and 2D cluster states for quantum computation"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-11-28",
+              "report_date": "2026-11-29",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/ustc-demonstrates-123-qubit-ultracold-atom-optical-lattice-processor-using-spin-selective-orbit-qubits"
+            }
+          ],
+          "title": "USTC Demonstrates 123-Qubit Ultracold-Atom Optical Lattice Processor Using Spin-Selective Orbit Qubits"
         }
       ]
     },
@@ -11789,6 +11955,13 @@
             {
               "published_date": "2026-11-28",
               "report_date": "2026-11-28",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/conditional-thermal-qubits-precision-temperature-measurements"
+            },
+            {
+              "published_date": "2026-11-28",
+              "report_date": "2026-11-29",
               "sequence": 0,
               "source": "Quantum Zeitgeist",
               "url": "https://quantumzeitgeist.com/conditional-thermal-qubits-precision-temperature-measurements"
@@ -13986,6 +14159,13 @@
               "sequence": 0,
               "source": "Quantum Zeitgeist",
               "url": "https://quantumzeitgeist.com/multimode-quantum-nodes-gaussian-steering-capability"
+            },
+            {
+              "published_date": "2026-11-28",
+              "report_date": "2026-11-29",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/multimode-quantum-nodes-gaussian-steering-capability"
             }
           ],
           "title": "Multimode quantum nodes could steer up to 2k-1 neighbours using Gaussian signals"
@@ -15107,6 +15287,13 @@
             {
               "published_date": "2026-11-28",
               "report_date": "2026-11-28",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/quantum-entanglement-complex-manifolds-renyi-mutual-information"
+            },
+            {
+              "published_date": "2026-11-28",
+              "report_date": "2026-11-29",
               "sequence": 0,
               "source": "Quantum Zeitgeist",
               "url": "https://quantumzeitgeist.com/quantum-entanglement-complex-manifolds-renyi-mutual-information"
@@ -21856,6 +22043,13 @@
             {
               "published_date": "2026-11-27",
               "report_date": "2026-11-28",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/11/27/encryption-upgrade-needs-backup-plan"
+            },
+            {
+              "published_date": "2026-11-27",
+              "report_date": "2026-11-29",
               "sequence": 0,
               "source": "The Quantum Insider",
               "url": "https://thequantuminsider.com/2026/11/27/encryption-upgrade-needs-backup-plan"
