@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Alerts](alerts.md)
 
-_Updated 2026-11-29 11:19 UTC_
+_Updated 2026-11-30 05:39 UTC_
 
 ## Organizations
 
@@ -54,12 +54,12 @@ _Updated 2026-11-29 11:19 UTC_
 
 | Watch item | Momentum | Priority | Status | First seen | Latest seen | Evidence | Historical |
 |---|---|---|---|---|---|---:|---:|
-| Quantum error correction | ↘️ declining (3 vs 11) | 🔴 critical | active | 2026-01-08 | 2026-11-25 | 64 | 2 |
+| Quantum error correction | ↘️ declining (4 vs 11) | 🔴 critical | active | 2026-01-08 | 2026-11-29 | 65 | 2 |
 | Logical qubits | ↘️ declining (1 vs 5) | 🔴 critical | active | 2026-01-08 | 2026-11-24 | 42 | 5 |
 | Crypto-agility | ➡️ stable (0 vs 0) | 🔴 critical | quiet | 2025-08-06 | 2026-11-12 | 40 | 22 |
 | ML-DSA | ➡️ stable (0 vs 0) | 🔴 critical | dormant | 2026-06-29 | 2026-10-26 | 10 | 3 |
 | ML-KEM | ➡️ stable (0 vs 0) | 🔴 critical | dormant | 2026-07-27 | 2026-10-14 | 7 | 5 |
-| Quantum key distribution | ➡️ stable (5 vs 7) | 🟠 high | active | 2026-06-29 | 2026-11-25 | 35 | 4 |
+| Quantum key distribution | ↘️ declining (4 vs 7) | 🟠 high | active | 2026-06-29 | 2026-11-25 | 35 | 4 |
 | Quantum networking | ➡️ stable (1 vs 1) | 🟠 high | active | 2026-07-16 | 2026-11-27 | 21 | 0 |
 | Hybrid TLS | ➡️ stable (0 vs 0) | 🟠 high | dormant | 2026-10-08 | 2026-10-08 | 1 | 0 |
 | SLH-DSA | ➡️ stable (0 vs 0) | 🟠 high | dormant | 2026-08-10 | 2026-08-10 | 1 | 1 |

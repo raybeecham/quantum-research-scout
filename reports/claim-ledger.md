@@ -2,14 +2,14 @@
 
 [Report Index](README.md) · [What Changed](intelligence-changes.md) · [Decision Briefs](bid-no-bid.md)
 
-_Updated 2026-11-29T11:19:45.251384+00:00_
+_Updated 2026-11-30T05:35:32.972594+00:00_
 
 Versioned public-evidence and analytical claims. Every relationship and decision claim retains its basis, confidence, source authority, and derivation inputs.
 
 - Active claims: **5218**
 - Authoritative claims: **4992**
 - Analytical claims: **220**
-- Conflicted claims: **44**
+- Conflicted claims: **50**
 - Evidence items / URLs: **5324 / 1431**
 
 | Status | Subject | Claim | Value / object | Authority | Evidence |
@@ -58,6 +58,12 @@ Versioned public-evidence and analytical claims. Every relationship and decision
 | conflicted | 16--EXCITER,CTRL SCB,AI, IN REPAIR/MODIFICATION OF | deadline | 2026-09-18T00:00:00-04:00 | authoritative / high | [16--EXCITER,CTRL SCB,AI, IN REPAIR/MODIFICATION OF](https://sam.gov/workspace/contract/opp/cbbf6b02d35b40ed8dc0086ae38b825e/view) |
 | conflicted | Pax Silica Artificial Intelligence Assistance Project | opportunity status | open | authoritative / high | [Pax Silica Artificial Intelligence Assistance Project](https://www.grants.gov/search-results-detail/363422) |
 | conflicted | Pax Silica Artificial Intelligence Assistance Project | opportunity status | open | authoritative / high | [Pax Silica Artificial Intelligence Assistance Project](https://www.grants.gov/search-results-detail/363312) |
+| conflicted | Post Quantum Cryptography (PQC) Readiness and Validation Status | qualification gate | targeted review | analytical / medium | [Post Quantum Cryptography (PQC) Readiness and Validation Status](https://sam.gov/workspace/contract/opp/92c1221a05ca49eb87cd904fc87d7d7b/view) |
+| conflicted | Post Quantum Cryptography (PQC) Readiness and Validation Status | qualification gate | hold | analytical / medium | [Post Quantum Cryptography (PQC) Readiness and Validation Status](https://sam.gov/workspace/contract/opp/0d44ad049e474ea389e3661dca75413b/view) |
+| conflicted | Post Quantum Cryptography (PQC) Readiness and Validation Status | qualification gate | hold | analytical / medium | [Post Quantum Cryptography (PQC) Readiness and Validation Status](https://sam.gov/workspace/contract/opp/4883121a70ef4cbd8b562e8d0a668497/view) |
+| conflicted | Post Quantum Cryptography (PQC) Readiness and Validation Status | qualification gate | hold | analytical / medium | [Post Quantum Cryptography (PQC) Readiness and Validation Status](https://sam.gov/workspace/contract/opp/d168c9a2ace94efabe21990c977105c7/view) |
+| conflicted | Post Quantum Cryptography (PQC) Readiness and Validation Status | qualification gate | hold | analytical / medium | [Post Quantum Cryptography (PQC) Readiness and Validation Status](https://sam.gov/workspace/contract/opp/d247265a2d5f49ef9b3c87f370016fd5/view) |
+| conflicted | Post Quantum Cryptography (PQC) Readiness and Validation Status | qualification gate | hold | analytical / medium | [Post Quantum Cryptography (PQC) Readiness and Validation Status](https://sam.gov/workspace/contract/opp/584d9822a413468ba6f859a7452c6710/view) |
 | active | QUANTUM SENSING WITH NON-GAUSSIAN STATES | opportunity status | awarded | authoritative / high | [QUANTUM SENSING WITH NON-GAUSSIAN STATES](https://www.usaspending.gov/award/ASST_NON_N000142712090_097) |
 | active | QUANTUM SENSING WITH NON-GAUSSIAN STATES | awarding agency | Department of Defense | authoritative / high | [QUANTUM SENSING WITH NON-GAUSSIAN STATES](https://www.usaspending.gov/award/ASST_NON_N000142712090_097) |
 | active | QUANTUM SENSING WITH NON-GAUSSIAN STATES | reported amount | 79750.0 | authoritative / high | [QUANTUM SENSING WITH NON-GAUSSIAN STATES](https://www.usaspending.gov/award/ASST_NON_N000142712090_097) |
@@ -258,12 +264,6 @@ Versioned public-evidence and analytical claims. Every relationship and decision
 | active | 59--SENSOR,ATMOSPHERIC | opportunity status | awarded | authoritative / high | [59--SENSOR,ATMOSPHERIC](https://sam.gov/workspace/contract/opp/a2271db838554e5f8ad1764ec444e6c6/view) |
 | active | 59--SENSOR,ATMOSPHERIC | awarding agency | DEPT OF DEFENSE.DEFENSE LOGISTICS AGENCY.DLA MARITIME.DLA MARITIME COLUMBUS.DLA LAND AND MARITIME | authoritative / high | [59--SENSOR,ATMOSPHERIC](https://sam.gov/workspace/contract/opp/a2271db838554e5f8ad1764ec444e6c6/view) |
 | active | 59--SENSOR,ATMOSPHERIC | reported amount | 350000.0 | authoritative / high | [59--SENSOR,ATMOSPHERIC](https://sam.gov/workspace/contract/opp/a2271db838554e5f8ad1764ec444e6c6/view) |
-| active | 59--SENSOR,ATMOSPHERIC | reported recipient | SEAHORSE DEFENSE SUPPLY, LLC | authoritative / high | [59--SENSOR,ATMOSPHERIC](https://sam.gov/workspace/contract/opp/a2271db838554e5f8ad1764ec444e6c6/view) |
-| active | ICF INCORPORATED, L.L.C. | legal business name | ICF INCORPORATED, L.L.C. | authoritative / high | [ICF INCORPORATED, L.L.C.](https://sam.gov/entity/QHBLBNKKV4U3/coreData) |
-| active | ICF INCORPORATED, L.L.C. | uei | QHBLBNKKV4U3 | authoritative / high | [ICF INCORPORATED, L.L.C.](https://sam.gov/entity/QHBLBNKKV4U3/coreData) |
-| active | ICF INCORPORATED, L.L.C. | cage code | 5M571 | authoritative / high | [ICF INCORPORATED, L.L.C.](https://sam.gov/entity/QHBLBNKKV4U3/coreData) |
-| active | ICF INCORPORATED, L.L.C. | registration status | Active | authoritative / high | [ICF INCORPORATED, L.L.C.](https://sam.gov/entity/QHBLBNKKV4U3/coreData) |
-| active | 70B04C26F00001201 CTO/TECHNOLOGY ROADMAP FOR ARTIFICIAL INTELLIGENCE AND NEXT-GENERATION COMPUTING (TRAIN-C) AND CSPD/TRADE IT MODERNIZATION PROJECTS. | opportunity status | awarded | authoritative / high | [70B04C26F00001201 CTO/TECHNOLOGY ROADMAP FOR ARTIFICIAL INTELLIGENCE AND NEXT-GENERATION COMPUTING (TRAIN-C) AND CSPD/TRADE IT MODERNIZATION PROJECTS.](https://www.usaspending.gov/award/CONT_AWD_70B04C26F00001201_7014_47QREA21D0001_4732) |
 
 ## Method
 

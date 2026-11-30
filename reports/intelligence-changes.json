@@ -151,6 +151,26 @@
       ]
     },
     {
+      "authority": "analytical",
+      "claim_ids": [
+        "claim-157bc01b9b50c236",
+        "claim-2819bf22431f6cc4",
+        "claim-74f330a0eab2276d",
+        "claim-78c27e89a3885b97",
+        "claim-c57e81e75dff0081",
+        "claim-f31c8113145de543"
+      ],
+      "conflict_id": "conflict-9657715f94d530d1",
+      "predicate": "qualification_gate",
+      "reason": "Equally authoritative sources assert different values; recency alone does not silently resolve cross-source disagreement",
+      "subject_label": "Post Quantum Cryptography (PQC) Readiness and Validation Status",
+      "subject_node_id": "opportunity:sam_gov:1106202612072026",
+      "values": [
+        "hold",
+        "targeted review"
+      ]
+    },
+    {
       "authority": "authoritative",
       "claim_ids": [
         "claim-58d917e1274f19c2",
@@ -300,13 +320,160 @@
   ],
   "added": [],
   "baseline_initialized": false,
-  "changed": [],
+  "changed": [
+    {
+      "authority": "analytical",
+      "change_type": "changed",
+      "claim_id": "claim-f31c8113145de543",
+      "confidence": "medium",
+      "effective_date": "2026-11-30",
+      "first_observed_at": "2026-11-21T05:05:06.630011+00:00",
+      "last_observed_at": "2026-11-30T05:35:32.972594+00:00",
+      "object": null,
+      "predicate": "qualification_gate",
+      "previous_object": null,
+      "previous_value": "hold",
+      "sources": [
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-96632c67335b9f50",
+          "locator": "qualification_gate",
+          "title": "Post Quantum Cryptography (PQC) Readiness and Validation Status",
+          "url": "https://sam.gov/workspace/contract/opp/92c1221a05ca49eb87cd904fc87d7d7b/view",
+          "verification_status": "source_reported"
+        },
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-27179ad3aaea8d8e",
+          "locator": "qualification_gate",
+          "title": "Post Quantum Cryptography (PQC) Readiness and Validation Status",
+          "url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/6cac125fe9334435bbd487895df35b21/download",
+          "verification_status": "source_reported"
+        },
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-075bdcb08b78b6b5",
+          "locator": "qualification_gate",
+          "title": "Post Quantum Cryptography (PQC) Readiness and Validation Status",
+          "url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=92c1221a05ca49eb87cd904fc87d7d7b",
+          "verification_status": "source_reported"
+        },
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-075bdcb08b78b6b5",
+          "locator": "qualification_gate",
+          "title": "Post Quantum Cryptography (PQC) Readiness and Validation Status",
+          "url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=0d44ad049e474ea389e3661dca75413b",
+          "verification_status": "source_reported"
+        },
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-075bdcb08b78b6b5",
+          "locator": "qualification_gate",
+          "title": "Post Quantum Cryptography (PQC) Readiness and Validation Status",
+          "url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=4883121a70ef4cbd8b562e8d0a668497",
+          "verification_status": "source_reported"
+        },
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-075bdcb08b78b6b5",
+          "locator": "qualification_gate",
+          "title": "Post Quantum Cryptography (PQC) Readiness and Validation Status",
+          "url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=d168c9a2ace94efabe21990c977105c7",
+          "verification_status": "source_reported"
+        },
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-075bdcb08b78b6b5",
+          "locator": "qualification_gate",
+          "title": "Post Quantum Cryptography (PQC) Readiness and Validation Status",
+          "url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=d247265a2d5f49ef9b3c87f370016fd5",
+          "verification_status": "source_reported"
+        },
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-075bdcb08b78b6b5",
+          "locator": "qualification_gate",
+          "title": "Post Quantum Cryptography (PQC) Readiness and Validation Status",
+          "url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=584d9822a413468ba6f859a7452c6710",
+          "verification_status": "source_reported"
+        }
+      ],
+      "subject": {
+        "identifier": "sam_gov:1106202612072026",
+        "label": "Post Quantum Cryptography (PQC) Readiness and Validation Status",
+        "node_id": "opportunity:sam_gov:1106202612072026",
+        "node_type": "opportunity"
+      },
+      "value": "targeted review"
+    }
+  ],
   "comparison_basis": "prior_successful_ledger_build",
-  "comparison_ended_at": "2026-11-29T11:19:45.251384+00:00",
-  "comparison_started_at": "2026-11-29T04:57:24.864756+00:00",
-  "conflict_opened": [],
+  "comparison_ended_at": "2026-11-30T05:35:32.972594+00:00",
+  "comparison_started_at": "2026-11-29T11:19:45.251384+00:00",
+  "conflict_opened": [
+    {
+      "authority": "analytical",
+      "change_type": "conflict_opened",
+      "claim_ids": [
+        "claim-157bc01b9b50c236",
+        "claim-2819bf22431f6cc4",
+        "claim-74f330a0eab2276d",
+        "claim-78c27e89a3885b97",
+        "claim-c57e81e75dff0081",
+        "claim-f31c8113145de543"
+      ],
+      "conflict_id": "conflict-9657715f94d530d1",
+      "predicate": "qualification_gate",
+      "reason": "Equally authoritative sources assert different values; recency alone does not silently resolve cross-source disagreement",
+      "subject_label": "Post Quantum Cryptography (PQC) Readiness and Validation Status",
+      "subject_node_id": "opportunity:sam_gov:1106202612072026",
+      "values": [
+        "hold",
+        "targeted review"
+      ]
+    }
+  ],
   "conflict_resolved": [],
-  "conflicts": [],
+  "conflicts": [
+    {
+      "authority": "analytical",
+      "change_type": "conflict_opened",
+      "claim_ids": [
+        "claim-157bc01b9b50c236",
+        "claim-2819bf22431f6cc4",
+        "claim-74f330a0eab2276d",
+        "claim-78c27e89a3885b97",
+        "claim-c57e81e75dff0081",
+        "claim-f31c8113145de543"
+      ],
+      "conflict_id": "conflict-9657715f94d530d1",
+      "predicate": "qualification_gate",
+      "reason": "Equally authoritative sources assert different values; recency alone does not silently resolve cross-source disagreement",
+      "subject_label": "Post Quantum Cryptography (PQC) Readiness and Validation Status",
+      "subject_node_id": "opportunity:sam_gov:1106202612072026",
+      "values": [
+        "hold",
+        "targeted review"
+      ]
+    }
+  ],
   "resolved": [
     {
       "authority": "authoritative",
@@ -1219,19 +1386,19 @@
     }
   ],
   "scope_note": "Material claim-level changes observed since the prior ledger build. The initial build establishes a baseline and does not label every existing claim as new.",
-  "since": "2026-11-29T04:57:24.864756+00:00",
+  "since": "2026-11-29T11:19:45.251384+00:00",
   "summary": {
     "active_claims": 5218,
     "added": 0,
-    "changed": 0,
-    "conflicts": 18,
-    "conflicts_opened": 0,
+    "changed": 1,
+    "conflicts": 19,
+    "conflicts_opened": 1,
     "conflicts_resolved": 0,
-    "material_changes": 27,
+    "material_changes": 29,
     "resolved": 27,
     "superseded": 0
   },
   "superseded": [],
-  "updated_at": "2026-11-29T11:19:45.251384+00:00",
+  "updated_at": "2026-11-30T05:35:32.972594+00:00",
   "version": 1
 }

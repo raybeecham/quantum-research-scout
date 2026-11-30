@@ -4,11 +4,18 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-11-29 05:02 UTC_
+_Updated 2026-11-30 05:39 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 50 | 3 | 10 | 3 | 37 |
+| 50 | 4 | 10 | 5 | 35 |
+
+## 🔴 Conflict Opened: Post Quantum Cryptography (PQC) Readiness and Validation Status 🆕
+
+- Severity: **critical**
+- Status: **conflict-opened**
+- qualification gate · authority analytical · ['hold', 'targeted review']
+- [Open supporting view](intelligence-changes.md)
 
 ## 🔴 Critical theme: AI Security
 
@@ -28,7 +35,7 @@ _Updated 2026-11-29 05:02 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 QEC / Fault Tolerance has critical strategic importance and stable momentum.
+- 🔴 QEC / Fault Tolerance has critical strategic importance and declining momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Quantum Hardware
@@ -42,7 +49,7 @@ _Updated 2026-11-29 05:02 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Quantum Networking has critical strategic importance and stable momentum.
+- 🔴 Quantum Networking has critical strategic importance and declining momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Quantum Sensing
@@ -63,21 +70,14 @@ _Updated 2026-11-29 05:02 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Standards / Government has critical strategic importance and declining momentum.
+- 🔴 Standards / Government has critical strategic importance and stable momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Source failing: ETSI Quantum Standards News
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 95.7% reliability with 2 warning day(s).
-- [Open supporting view](source-health.md)
-
-## 🔴 Source failing: Quantum Networking and Sensing Patents 🆕
-
-- Severity: **critical**
-- Status: **failing**
-- 🔴 97.6% reliability with 1 warning day(s).
+- 🔴 95.3% reliability with 3 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🟠 Actionable signal: AI Security
@@ -86,6 +86,21 @@ _Updated 2026-11-29 05:02 UTC_
 - Status: **actionable**
 - 🎯 AI Security is actionable with high confidence.
 - [Open supporting view](signals.md)
+
+## 🟠 Actionable signal: Quantum Sensing 🆕
+
+- Severity: **high**
+- Status: **actionable**
+- 🎯 Quantum Sensing is actionable with high confidence.
+- [Open supporting view](signals.md)
+
+## 🟠 Changed: Post Quantum Cryptography (PQC) Readiness and Validation Status 🆕
+
+- Severity: **high**
+- Status: **changed**
+- qualification gate · authority analytical · targeted review
+- [Open direct evidence](https://sam.gov/workspace/contract/opp/92c1221a05ca49eb87cd904fc87d7d7b/view)
+- [Open supporting view](intelligence-changes.md)
 
 ## 🟠 Rising momentum: AI Security
 
@@ -101,6 +116,14 @@ _Updated 2026-11-29 05:02 UTC_
 - ↗️ Recent evidence is 1 versus 0 in the prior period.
 - [Open supporting view](signals.md)
 
+## 🟡 Federal opportunity closing soon: Post Quantum Cryptography (PQC) Readiness and Validation Status 🆕
+
+- Severity: **medium**
+- Status: **closing-soon**
+- 7 day(s) remain · radar score 42 · Review requirements and make a bid/no-bid decision immediately.
+- [Open direct evidence](https://sam.gov/workspace/contract/opp/92c1221a05ca49eb87cd904fc87d7d7b/view)
+- [Open supporting view](federal-funding.md)
+
 ## 🟡 Source stale: Accenture Quantum and PQC News
 
 - Severity: **medium**
@@ -108,7 +131,7 @@ _Updated 2026-11-29 05:02 UTC_
 - The latest dated item is from 2025-10-20; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: Atom Computing News and Research 🆕
+## 🟡 Source stale: Atom Computing News and Research
 
 - Severity: **medium**
 - Status: **stale**
@@ -234,7 +257,7 @@ _Updated 2026-11-29 05:02 UTC_
 - The latest dated item is from 2026-10-28; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: IonQ News 🆕
+## 🟡 Source stale: IonQ News
 
 - Severity: **medium**
 - Status: **stale**
@@ -337,25 +360,4 @@ _Updated 2026-11-29 05:02 UTC_
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-11-10; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: SandboxAQ Blog
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-10-08; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: USAspending · AI Forge
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-09-28; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: USAspending · Artificial Intelligence
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-10-01; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)

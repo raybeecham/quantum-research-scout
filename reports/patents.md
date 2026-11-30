@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Federal Funding](federal-funding.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-11-29T04:57:24.864756+00:00_
+_Updated 2026-11-30T05:35:32.972594+00:00_
 
 Patent publications are early intelligence indicators, not proof of implementation, validity, deployment, commercial readiness, infringement, or freedom to operate.
 
@@ -13,9 +13,9 @@ Patent publications are early intelligence indicators, not proof of implementati
 - Tracked publications: **250**
 - Curated notable patents: **2**
 - Automated recent discoveries: **248**
-- Published in the last 30 days: **39**
-- Unique named assignees: **138**
-- Patent families: **296**
+- Published in the last 30 days: **40**
+- Unique named assignees: **139**
+- Patent families: **301**
 - Applications / grants: **241 / 9**
 - Known legal status: **221 of 250**
 - Publications with citation evidence: **0**
@@ -277,7 +277,6 @@ The rolling two-year discovery ledger is populated by the USPTO Open Data Portal
 | [DEVICE AND METHOD FOR UPDATING NETWORK INFORMATION IN QUANTUM COMMUNICATION SYSTEM](https://data.uspto.gov/patent-file-wrapper/search/details/19147505/application-data)<br><small>Publication number unavailable</small> | Application · Pending | LG ELECTRONICS INC. | 1 member(s) · 0 citation(s) | **60 · HIGH** |
 | [DEVICE AND METHOD FOR CARRYING OUT LINK SET CONFIGURATION-BASED QUANTUM RESOURCE ALLOCATION IN QUANTUM COMMUNICATION SYSTEM](https://data.uspto.gov/patent-file-wrapper/search/details/19147275/application-data)<br><small>Publication number unavailable</small> | Application · Pending | LG ELECTRONICS INC. | 1 member(s) · 0 citation(s) | **60 · HIGH** |
 | [APPARATUS AND METHOD FOR PERFORMING QUANTUM STATE MODULATION ON BASIS OF QUANTUM SECURE DIRECT COMMUNICATION IN QUANTUM COMMUNICATION SYSTEM](https://data.uspto.gov/patent-file-wrapper/search/details/19128044/application-data)<br><small>Publication number unavailable</small> | Application · Pending | LG ELECTRONICS INC. | 1 member(s) · 0 citation(s) | **60 · HIGH** |
-| [APPARATUS AND METHOD FOR PERFORMING ENTANGLEMENT DISTILLATION PROTOCOL BY USING BIDIRECTIONAL QECCS AND QPA AS ADAPTIVE MODE IN QUANTUM COMMUNICATION SYSTEM](https://data.uspto.gov/patent-file-wrapper/search/details/19501247/application-data)<br><small>Publication number unavailable</small> | Application · Pending | LG ELECTRONICS INC. | 1 member(s) · 0 citation(s) | **60 · HIGH** |
 | [JOINT MODULAR MULTIPLICATIVE INVERSE OPERATIONS FOR ACTIVE VOLUME QUANTUM COMPUTING](https://data.uspto.gov/patent-file-wrapper/search/details/19489704/application-data)<br><small>Publication number unavailable</small> | Application · Pending | PsiQuantum, Corp. | 1 member(s) · 0 citation(s) | **60 · HIGH** |
 | [LARGE LANGUAGE MODEL RESPONSE OPTIMIZATION FOR DATA PIPELINE GENERATION](https://data.uspto.gov/patent-file-wrapper/search/details/19723600/application-data)<br><small>US20260329885A1</small> | Application · Pending | Palantir Technologies Inc. | 2 member(s) · 0 citation(s) | **60 · HIGH** |
 | [LARGE LANGUAGE MODEL RESPONSE OPTIMIZATION FOR DATA PIPELINE GENERATION](https://data.uspto.gov/patent-file-wrapper/search/details/19723658/application-data)<br><small>US20260329886A1</small> | Application · Pending | Palantir Technologies Inc. | 2 member(s) · 0 citation(s) | **60 · HIGH** |
@@ -310,3 +309,4 @@ The rolling two-year discovery ledger is populated by the USPTO Open Data Portal
 | [GENERATING STRUCTURED DATA FROM UNSTRUCTURED DATA USING A LARGE LANGUAGE MODEL](https://data.uspto.gov/patent-file-wrapper/search/details/19752323/application-data)<br><small>US20260368145A1</small> | Application · Unknown | Aravo Solutions, Inc. | 5 member(s) · 0 citation(s) | **57 · NOTABLE** |
 | [SEGMENTED AND COMPRESSED CONVERSATION HISTORY FOR LARGE LANGUAGE MODEL (LLM) DRIVEN AGENTS](https://data.uspto.gov/patent-file-wrapper/search/details/19741680/application-data)<br><small>US20260350073A1</small> | Application · Pending | Salesforce, Inc. | 1 member(s) · 0 citation(s) | **57 · NOTABLE** |
 | [MULTIMODAL LARGE LANGUAGE MODEL TRAINING METHOD, RELEVANCE CALCULATION AND LABEL GENERATION METHOD](https://data.uspto.gov/patent-file-wrapper/search/details/19707207/application-data)<br><small>US20260350476A1</small> | Application · Pending | Hangzhou Alibaba International Internet Industry Co., Ltd. | 1 member(s) · 0 citation(s) | **57 · NOTABLE** |
+| [GENERATING MULTI-MODAL RESPONSE(S) THROUGH UTILIZATION OF LARGE LANGUAGE MODEL(S)](https://data.uspto.gov/patent-file-wrapper/search/details/19739614/application-data)<br><small>US20260350323A1</small> | Application · Pending | GOOGLE LLC | 1 member(s) · 0 citation(s) | **57 · NOTABLE** |
