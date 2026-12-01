@@ -2,7 +2,7 @@
 
 [Report Index](README.md) · [Document Intelligence](procurement-intelligence.md) · [Federal Funding](federal-funding.md)
 
-_Updated 2026-11-30T05:35:32.972594+00:00_
+_Updated 2026-12-01T13:32:19.941716+00:00_
 
 Provisional opportunity qualification based on collected public evidence. Organization-specific capability details remain local and are not included in this public report. Pricing, conflicts, and approval authority must be confirmed before a bid/no-bid decision.
 
@@ -113,7 +113,7 @@ Recommended actions:
 - Confirm response calendar, internal reviews, and submission lead time
 
 Risks:
-- Compressed response window: 7 day(s) remaining
+- Compressed response window: 6 day(s) remaining
 - Document evidence is incomplete; review the controlling files manually
 - A high amendment impact makes prior qualification assumptions stale
 - Response deadline extended from 2026-12-07 to 2026-12-07.

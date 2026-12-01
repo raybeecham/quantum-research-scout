@@ -1911,6 +1911,36 @@
       "confidence": "low",
       "evidence_count": 1,
       "historical_evidence_count": 0,
+      "latest_evidence_at": "2026-11-30",
+      "name": "ETSI",
+      "priority": "high",
+      "source_count": 1,
+      "stage": "awareness",
+      "stage_label": "Awareness",
+      "stage_rank": 1,
+      "supporting_evidence": [
+        {
+          "date": "2026-11-30",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "arXiv RSS cs.CR",
+          "title": "Implementation of a Hybrid Scheme Combining Post-Quantum Cryptography and Quantum Key Distribution: A Case Study of ETSI Specifications",
+          "url": "https://arxiv.org/abs/2611.38056"
+        }
+      ],
+      "type": "standards"
+    },
+    {
+      "confidence": "low",
+      "evidence_count": 1,
+      "historical_evidence_count": 0,
       "latest_evidence_at": "2026-08-31",
       "name": "Pasqal",
       "priority": "medium",
@@ -2022,20 +2052,6 @@
       "stage_rank": 0,
       "supporting_evidence": [],
       "type": "government"
-    },
-    {
-      "confidence": "none",
-      "evidence_count": 0,
-      "historical_evidence_count": 0,
-      "latest_evidence_at": null,
-      "name": "ETSI",
-      "priority": "high",
-      "source_count": 0,
-      "stage": "not_assessed",
-      "stage_label": "Not assessed",
-      "stage_rank": 0,
-      "supporting_evidence": [],
-      "type": "standards"
     },
     {
       "confidence": "none",
@@ -2249,17 +2265,17 @@
     }
   ],
   "summary": {
-    "assessed": 23,
+    "assessed": 24,
     "by_stage": {
-      "awareness": 9,
+      "awareness": 10,
       "inventory": 2,
-      "not_assessed": 20,
+      "not_assessed": 19,
       "pilot": 5,
       "planning": 7
     },
-    "not_assessed": 20,
+    "not_assessed": 19,
     "organizations": 43
   },
-  "updated_at": "2026-11-30T05:39:14.212988+00:00",
+  "updated_at": "2026-12-01T13:42:49.288190+00:00",
   "version": 1
 }

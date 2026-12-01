@@ -1,25 +1,25 @@
 # Data Trust and Evidence Admission
 
-_Updated 2026-11-30T05:35:32.972594+00:00_
+_Updated 2026-12-01T13:32:19.941716+00:00_
 
 Evidence must pass a deterministic admission gate before it can influence mission, funding, claim, relationship, or forecast intelligence.
 
 - Accepted evidence: **545**
-- Quarantined evidence or relationships: **141**
-- Acceptance rate: **79.4%**
+- Quarantined evidence or relationships: **142**
+- Acceptance rate: **79.3%**
 
 ## Admission Results
 
 | Scope | Accepted | Quarantined | Acceptance rate |
 |---|---:|---:|---:|
 | Federal missions | 45 | 100 | 31.0% |
-| Federal funding | 500 | 41 | 92.4% |
+| Federal funding | 500 | 42 | 92.3% |
 
 ## Quarantine Reasons
 
-- **Match appears only in collector query metadata**: 138
-- **No relevant term in the evidence itself**: 138
-- **Official government source**: 95
+- **Match appears only in collector query metadata**: 139
+- **No relevant term in the evidence itself**: 139
+- **Official government source**: 96
 - **Source is not an official .gov or .mil domain**: 43
 - **Agency and technology inference only**: 3
 
@@ -38,6 +38,20 @@ Evidence must pass a deterministic admission gate before it can influence missio
 - Stage: mission evidence admission
 - Reason: Source is not an official .gov or .mil domain, Match appears only in collector query metadata, No relevant term in the evidence itself
 - Admission score: 10
+
+### [FY 2027 National Infrastructure Investments](https://www.grants.gov/search-results-detail/364322)
+
+- Scope: Federal missions
+- Stage: mission evidence admission
+- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
+- Admission score: 25
+
+### [FY 2027 National Infrastructure Investments](https://www.grants.gov/search-results-detail/364322)
+
+- Scope: Federal funding
+- Stage: funding evidence admission
+- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
+- Admission score: 25
 
 ### [Celebrating the Genesis Mission's First Anniversary | IBM Quantum Computing Blog](https://www.ibm.com/quantum/blog/genesis-first-anniversary)
 
@@ -708,20 +722,6 @@ Evidence must pass a deterministic admission gate before it can influence missio
 
 - Scope: Federal funding
 - Stage: funding evidence admission
-- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
-- Admission score: 25
-
-### [AI Pathways To The Future](https://www.grants.gov/search-results-detail/363061)
-
-- Scope: Federal missions
-- Stage: mission evidence admission
-- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
-- Admission score: 25
-
-### [FAIR HOUSING INITIATIVES PROGRAM PRIVATE ENFORCEMENT INITIATIVE](https://www.grants.gov/search-results-detail/362827)
-
-- Scope: Federal missions
-- Stage: mission evidence admission
 - Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
 - Admission score: 25
 

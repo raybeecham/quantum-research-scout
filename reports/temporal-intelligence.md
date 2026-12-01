@@ -2,21 +2,17 @@
 
 [Report Index](README.md) · [What Changed](intelligence-changes.md) · [Strategic Forecasts](strategic-forecasts.md)
 
-_Updated 2026-11-30T05:35:32.972594+00:00_
+_Updated 2026-12-01T13:32:19.941716+00:00_
 
 Dates are assigned explicit roles. Event, publication, effective, and observation times are not treated as interchangeable; newly discovered historical evidence is labeled separately from a newly occurring event.
 
-- Actual or recent changes: **2**
+- Actual or recent changes: **0**
 - Newly discovered historical evidence: **0**
 - Newly observed with no reliable source date: **0**
 - Upcoming dated events: **11**
 
 ## Priority timeline
 
-- **Conflict opened since prior run** · Post Quantum Cryptography (PQC) Readiness and Validation Status — qualification gate
-  - A new unresolved disagreement appeared in the claim ledger comparison.
-- **Changed since prior run** · Post Quantum Cryptography (PQC) Readiness and Validation Status — qualification gate ([evidence](https://sam.gov/workspace/contract/opp/92c1221a05ca49eb87cd904fc87d7d7b/view))
-  - The assertion changed relative to the prior successful ledger build.
 - **Resolved since prior run** · DOW Combat Readiness – Medical Research Program Translational Research Award — awarding agency ([evidence](https://www.grants.gov/search-results-detail/362961))
   - The assertion moved out of the active set after comparison.
 - **Resolved since prior run** · F26AS00085 Aquatic Invasive Species Interjurisdictional Grants to the Great Lakes States and Tribes - Fiscal Year 2026 Great Lakes Restoration Initiative — awarding agency ([evidence](https://www.grants.gov/search-results-detail/362498))

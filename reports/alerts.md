@@ -4,38 +4,31 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-11-30 05:39 UTC_
+_Updated 2026-12-01 13:42 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 50 | 4 | 10 | 5 | 35 |
-
-## 🔴 Conflict Opened: Post Quantum Cryptography (PQC) Readiness and Validation Status 🆕
-
-- Severity: **critical**
-- Status: **conflict-opened**
-- qualification gate · authority analytical · ['hold', 'targeted review']
-- [Open supporting view](intelligence-changes.md)
+| 50 | 8 | 10 | 6 | 34 |
 
 ## 🔴 Critical theme: AI Security
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 AI Security has critical strategic importance and rising momentum.
+- 🔴 AI Security has critical strategic importance and declining momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: PQC / Crypto Agility
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 PQC / Crypto Agility has critical strategic importance and stable momentum.
+- 🔴 PQC / Crypto Agility has critical strategic importance and rising momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: QEC / Fault Tolerance
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 QEC / Fault Tolerance has critical strategic importance and declining momentum.
+- 🔴 QEC / Fault Tolerance has critical strategic importance and stable momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Quantum Hardware
@@ -70,57 +63,70 @@ _Updated 2026-11-30 05:39 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Standards / Government has critical strategic importance and stable momentum.
+- 🔴 Standards / Government has critical strategic importance and rising momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Source failing: ETSI Quantum Standards News
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 95.3% reliability with 3 warning day(s).
+- 🔴 94.9% reliability with 4 warning day(s).
 - [Open supporting view](source-health.md)
 
-## 🟠 Actionable signal: AI Security
+## 🔴 Source failing: NIST CSRC News 🆕
+
+- Severity: **critical**
+- Status: **failing**
+- 🔴 99.9% reliability with 1 warning day(s).
+- [Open supporting view](source-health.md)
+
+## 🟠 Actionable signal: PQC / Crypto Agility 🆕
 
 - Severity: **high**
 - Status: **actionable**
-- 🎯 AI Security is actionable with high confidence.
+- 🎯 PQC / Crypto Agility is actionable with high confidence.
 - [Open supporting view](signals.md)
 
-## 🟠 Actionable signal: Quantum Sensing 🆕
+## 🟠 Actionable signal: Quantum Sensing
 
 - Severity: **high**
 - Status: **actionable**
 - 🎯 Quantum Sensing is actionable with high confidence.
 - [Open supporting view](signals.md)
 
-## 🟠 Changed: Post Quantum Cryptography (PQC) Readiness and Validation Status 🆕
+## 🟠 Actionable signal: Standards / Government 🆕
 
 - Severity: **high**
-- Status: **changed**
-- qualification gate · authority analytical · targeted review
-- [Open direct evidence](https://sam.gov/workspace/contract/opp/92c1221a05ca49eb87cd904fc87d7d7b/view)
-- [Open supporting view](intelligence-changes.md)
+- Status: **actionable**
+- 🎯 Standards / Government is actionable with high confidence.
+- [Open supporting view](signals.md)
 
-## 🟠 Rising momentum: AI Security
+## 🟠 Rising momentum: PQC / Crypto Agility 🆕
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 7 versus 4 in the prior period.
+- ↗️ Recent evidence is 20 versus 13 in the prior period.
 - [Open supporting view](signals.md)
 
 ## 🟠 Rising momentum: Quantum Sensing
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 1 versus 0 in the prior period.
+- ↗️ Recent evidence is 2 versus 0 in the prior period.
 - [Open supporting view](signals.md)
 
-## 🟡 Federal opportunity closing soon: Post Quantum Cryptography (PQC) Readiness and Validation Status 🆕
+## 🟠 Rising momentum: Standards / Government 🆕
+
+- Severity: **high**
+- Status: **rising**
+- ↗️ Recent evidence is 4 versus 2 in the prior period.
+- [Open supporting view](signals.md)
+
+## 🟡 Federal opportunity closing soon: Post Quantum Cryptography (PQC) Readiness and Validation Status
 
 - Severity: **medium**
 - Status: **closing-soon**
-- 7 day(s) remain · radar score 42 · Review requirements and make a bid/no-bid decision immediately.
+- 6 day(s) remain · radar score 42 · Review requirements and make a bid/no-bid decision immediately.
 - [Open direct evidence](https://sam.gov/workspace/contract/opp/92c1221a05ca49eb87cd904fc87d7d7b/view)
 - [Open supporting view](federal-funding.md)
 
@@ -129,13 +135,6 @@ _Updated 2026-11-30 05:39 UTC_
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2025-10-20; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: Atom Computing News and Research
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-11-13; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
 ## 🟡 Source stale: Booz Allen Quantum and PQC
@@ -194,13 +193,6 @@ _Updated 2026-11-30 05:39 UTC_
 - The latest dated item is from 2026-10-16; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: Grants.gov · Artificial Intelligence
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-11-04; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
 ## 🟡 Source stale: Grants.gov · Cybersecurity
 
 - Severity: **medium**
@@ -227,13 +219,6 @@ _Updated 2026-11-30 05:39 UTC_
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-10-27; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: Grants.gov · Project Triad
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-10-28; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
 ## 🟡 Source stale: Grants.gov · Quantum Benchmarking Initiative
@@ -348,16 +333,30 @@ _Updated 2026-11-30 05:39 UTC_
 - The latest dated item is from 2026-11-10; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: QuSecure Press Releases
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-09-22; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
 ## 🟡 Source stale: Quantinuum News
 
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-11-10; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: SandboxAQ Blog 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-10-08; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: USAspending · AI Forge 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-09-28; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: USAspending · Artificial Intelligence 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-10-01; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)

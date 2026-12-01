@@ -4364,6 +4364,13 @@
           "observations": [
             {
               "published_date": "2026-11-30",
+              "report_date": "2026-11-30",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2611.38056"
+            },
+            {
+              "published_date": "2026-11-30",
               "report_date": "2026-12-01",
               "sequence": 0,
               "source": "arXiv RSS cs.CR",
@@ -4384,6 +4391,13 @@
           "observations": [
             {
               "published_date": "2026-11-30",
+              "report_date": "2026-11-30",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2611.38233"
+            },
+            {
+              "published_date": "2026-11-30",
               "report_date": "2026-12-01",
               "sequence": 0,
               "source": "arXiv RSS quant-ph",
@@ -4391,6 +4405,26 @@
             }
           ],
           "title": "Toward Universal Fault-Tolerant Quantum Computation with the Self-Correcting 6D 2-Form $\\mathbb{CP}^3$ Code"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2611.38284": {
+      "captures": [
+        {
+          "excerpts": [
+            "The Clifford hierarchy emerged through gate teleportation as a large class of gates that admit fault-tolerant implementations",
+            "While the original qubit hierarchy extends naturally to qudit and continuous variable systems, its detailed mathematical structure has only been studied in the finite-dimensional setting"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-11-30",
+              "report_date": "2026-11-30",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2611.38284"
+            }
+          ],
+          "title": "The continuous variable Clifford hierarchy"
         }
       ]
     },
@@ -4403,6 +4437,13 @@
             "It is fixed by the smallest uncorrectable pattern, offering limited guidance on larger loss geometries"
           ],
           "observations": [
+            {
+              "published_date": "2026-11-30",
+              "report_date": "2026-11-30",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2611.38642"
+            },
             {
               "published_date": "2026-11-30",
               "report_date": "2026-12-01",
@@ -4423,6 +4464,13 @@
             "The prior real-time decoder runs Relay-BP, a belief-propagation algorithm, on this matrix fully in parallel, so its hardware cost grows with every edge of the matrix"
           ],
           "observations": [
+            {
+              "published_date": "2026-11-30",
+              "report_date": "2026-11-30",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2611.38841"
+            },
             {
               "published_date": "2026-11-30",
               "report_date": "2026-12-01",
@@ -4446,6 +4494,13 @@
           "observations": [
             {
               "published_date": "2026-11-30",
+              "report_date": "2026-11-30",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2611.39364"
+            },
+            {
+              "published_date": "2026-11-30",
               "report_date": "2026-12-01",
               "sequence": 0,
               "source": "arXiv RSS quant-ph",
@@ -4464,6 +4519,13 @@
             "Encrypted mail that is captured now can be stored and decrypted later (harvest now, decrypt later), and signatures can be forged once the classical keys are broken"
           ],
           "observations": [
+            {
+              "published_date": "2026-11-30",
+              "report_date": "2026-11-30",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2611.39511"
+            },
             {
               "published_date": "2026-11-30",
               "report_date": "2026-12-01",
@@ -7212,6 +7274,13 @@
           "observations": [
             {
               "published_date": "2026-11-30",
+              "report_date": "2026-11-30",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices"
+            },
+            {
+              "published_date": "2026-11-30",
               "report_date": "2026-12-01",
               "sequence": 0,
               "source": "Quantum Computing Report",
@@ -9739,6 +9808,13 @@
             "Q-CTRL has achieved a significant technical advance in quantum computing by demonstrating record-fidelity magic state cultivation with lattice-surgery escape on an IBM Quantum Nighthawk processor"
           ],
           "observations": [
+            {
+              "published_date": "2026-11-30",
+              "report_date": "2026-11-30",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/q-ctrl-demonstrates-record-fidelity-magic-state-cultivation-with-lattice-surgery-escape-on-ibm-quantum-hardware"
+            },
             {
               "published_date": "2026-11-30",
               "report_date": "2026-12-01",
@@ -16934,6 +17010,13 @@
           "observations": [
             {
               "published_date": "2026-11-30",
+              "report_date": "2026-11-30",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/rapids-decoder-fpga-cuts-quantum-error"
+            },
+            {
+              "published_date": "2026-11-30",
               "report_date": "2026-12-01",
               "sequence": 0,
               "source": "Quantum Zeitgeist",
@@ -22837,6 +22920,13 @@
           "observations": [
             {
               "published_date": "2026-11-30",
+              "report_date": "2026-11-30",
+              "sequence": 1,
+              "source": "CISA Cybersecurity Advisories",
+              "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
+            },
+            {
+              "published_date": "2026-11-30",
               "report_date": "2026-12-01",
               "sequence": 0,
               "source": "CISA Cybersecurity Advisories",
@@ -23462,6 +23552,25 @@
             }
           ],
           "title": "Press Releases November 10, 2026 Harvard, Anthropic, and QuEra Breakthrough Research Uniquely Shows AI Can Reduce the Resources Quantum Applications Need, Significantly Accelerating the Era of Useful Quantum Computing"
+        }
+      ]
+    },
+    "https://www.qusecure.com/has-ai-broken-encryption": {
+      "captures": [
+        {
+          "excerpts": [
+            "What the rumors said, what Anthropic published, and why the real lesson is crypto-agility"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-11-30",
+              "report_date": "2026-11-30",
+              "sequence": 0,
+              "source": "QuSecure Press Releases",
+              "url": "https://www.qusecure.com/has-ai-broken-encryption"
+            }
+          ],
+          "title": "The AI encryption rumors, explained"
         }
       ]
     },

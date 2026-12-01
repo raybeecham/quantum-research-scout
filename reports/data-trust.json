@@ -7,9 +7,9 @@
       "scope": "Federal missions"
     },
     {
-      "acceptance_rate": 92.4,
+      "acceptance_rate": 92.3,
       "accepted": 500,
-      "quarantined": 41,
+      "quarantined": 42,
       "scope": "Federal funding"
     }
   ],
@@ -48,7 +48,7 @@
         "score": 10,
         "status": "quarantined"
       },
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "key": "https://www.quera.com/press-releases/quera-computing-joins-harvard-led-12-million-doe-project-to-design-ai-driven-error-correction-for-fault-tolerant-quantum-computing",
       "mission_id": "genesis-mission",
       "mission_name": "Genesis Mission",
@@ -57,6 +57,51 @@
       "stage": "mission evidence admission",
       "title": "Press Releases November 23, 2026 QuEra Computing Joins Harvard-Led, $12 Million DOE Project to Design AI-Driven Error Correction for Fault-Tolerant Quantum Computing",
       "url": "https://www.quera.com/press-releases/quera-computing-joins-harvard-led-12-million-doe-project-to-design-ai-driven-error-correction-for-fault-tolerant-quantum-computing"
+    },
+    {
+      "admission": {
+        "basis": "The collector query names the mission, but the evidence title, summary, and URL do not.",
+        "confidence": "low",
+        "matched_alias": "Project Triad",
+        "reason_codes": [
+          "official_source",
+          "query_metadata_only",
+          "no_contextual_match"
+        ],
+        "score": 25,
+        "status": "quarantined"
+      },
+      "date": "2026-11-30",
+      "key": "https://www.grants.gov/search-results-detail/364322",
+      "mission_id": "project-triad",
+      "mission_name": "Project Triad",
+      "scope": "Federal missions",
+      "source": "Grants.gov \u00b7 Project Triad",
+      "stage": "mission evidence admission",
+      "title": "FY 2027 National Infrastructure Investments",
+      "url": "https://www.grants.gov/search-results-detail/364322"
+    },
+    {
+      "admission": {
+        "basis": "The search configuration supplied context that the returned record does not contain.",
+        "confidence": "low",
+        "reason_codes": [
+          "official_source",
+          "query_metadata_only",
+          "no_contextual_match"
+        ],
+        "score": 25,
+        "status": "quarantined"
+      },
+      "date": "2026-11-30",
+      "key": "grants_gov:DOT-OST-27-A933-001",
+      "mission_id": null,
+      "mission_name": null,
+      "scope": "Federal funding",
+      "source": "Grants.gov \u00b7 Project Triad",
+      "stage": "funding evidence admission",
+      "title": "FY 2027 National Infrastructure Investments",
+      "url": "https://www.grants.gov/search-results-detail/364322"
     },
     {
       "admission": {
@@ -2240,68 +2285,22 @@
       "stage": "funding evidence admission",
       "title": "Improved Oil and Gas Recovery and Produced Water Management Technologies",
       "url": "https://www.grants.gov/search-results-detail/363065"
-    },
-    {
-      "admission": {
-        "basis": "The collector query names the mission, but the evidence title, summary, and URL do not.",
-        "confidence": "low",
-        "matched_alias": "Military AI Pace-Setting Projects",
-        "reason_codes": [
-          "official_source",
-          "query_metadata_only",
-          "no_contextual_match"
-        ],
-        "score": 25,
-        "status": "quarantined"
-      },
-      "date": "2026-07-06",
-      "key": "https://www.grants.gov/search-results-detail/363061",
-      "mission_id": "military-ai-pace-setting-projects",
-      "mission_name": "Military AI Pace-Setting Projects",
-      "scope": "Federal missions",
-      "source": "Grants.gov \u00b7 Military AI Pace-Setting Projects",
-      "stage": "mission evidence admission",
-      "title": "AI Pathways To The Future",
-      "url": "https://www.grants.gov/search-results-detail/363061"
-    },
-    {
-      "admission": {
-        "basis": "The collector query names the mission, but the evidence title, summary, and URL do not.",
-        "confidence": "low",
-        "matched_alias": "Quantum Benchmarking Initiative",
-        "reason_codes": [
-          "official_source",
-          "query_metadata_only",
-          "no_contextual_match"
-        ],
-        "score": 25,
-        "status": "quarantined"
-      },
-      "date": "2026-07-02",
-      "key": "https://www.grants.gov/search-results-detail/362827",
-      "mission_id": "darpa-qbi",
-      "mission_name": "DARPA Quantum Benchmarking Initiative",
-      "scope": "Federal missions",
-      "source": "Grants.gov \u00b7 Quantum Benchmarking Initiative",
-      "stage": "mission evidence admission",
-      "title": "FAIR HOUSING INITIATIVES PROGRAM PRIVATE ENFORCEMENT INITIATIVE",
-      "url": "https://www.grants.gov/search-results-detail/362827"
     }
   ],
   "reason_counts": [
     {
       "code": "query_metadata_only",
-      "count": 138,
+      "count": 139,
       "label": "Match appears only in collector query metadata"
     },
     {
       "code": "no_contextual_match",
-      "count": 138,
+      "count": 139,
       "label": "No relevant term in the evidence itself"
     },
     {
       "code": "official_source",
-      "count": 95,
+      "count": 96,
       "label": "Official government source"
     },
     {
@@ -2317,14 +2316,14 @@
   ],
   "scope_note": "Evidence must pass a deterministic admission gate before it can influence mission, funding, claim, relationship, or forecast intelligence.",
   "summary": {
-    "acceptance_rate": 79.4,
+    "acceptance_rate": 79.3,
     "accepted": 545,
-    "decisions": 686,
-    "funding_quarantine": 38,
+    "decisions": 687,
+    "funding_quarantine": 39,
     "mission_quarantine": 100,
-    "quarantined": 141,
+    "quarantined": 142,
     "relationship_quarantine": 3
   },
-  "updated_at": "2026-11-30T05:35:32.972594+00:00",
+  "updated_at": "2026-12-01T13:32:19.941716+00:00",
   "version": 1
 }

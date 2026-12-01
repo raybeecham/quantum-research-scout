@@ -362,13 +362,22 @@
           "source": "arXiv RSS quant-ph",
           "title": "Reducing T gates in product formulas with agent loops",
           "url": "https://arxiv.org/abs/2611.33509"
+        },
+        {
+          "date": "2026-11-30",
+          "key": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+          "report": "2026-11/2026-11-30-digest.md",
+          "score": 100,
+          "source": "CISA Cybersecurity Advisories",
+          "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
         }
       ],
       "first_seen": "2026-07-01",
       "follow_up": "Track demonstrated attack paths, mitigations, evaluations, and operational deployment guidance.",
       "importance": "critical",
-      "latest_seen": "2026-11-25",
-      "momentum": "rising",
+      "latest_seen": "2026-11-30",
+      "momentum": "declining",
       "organizations": [
         "arXiv RSS cs.CR",
         "Quantum Zeitgeist",
@@ -376,9 +385,9 @@
         "Quantum Computing Report",
         "Hugging Face Technical Blog"
       ],
-      "prior_count": 4,
-      "recent_count": 7,
-      "status": "actionable"
+      "prior_count": 7,
+      "recent_count": 3,
+      "status": "watching"
     },
     "PQC / Crypto Agility": {
       "confidence": "high",
@@ -4045,13 +4054,49 @@
           "source": "Quantum Zeitgeist",
           "title": "Falcon signature scheme\u2019s quantum safety is now fully proven, hints at resilience",
           "url": "https://quantumzeitgeist.com/falcon-signature-scheme-proven-quantum-computer-resistance"
+        },
+        {
+          "date": "2026-11-30",
+          "key": "https://www.qusecure.com/has-ai-broken-encryption",
+          "report": "2026-11/2026-11-30-digest.md",
+          "score": 68,
+          "source": "QuSecure Press Releases",
+          "title": "The AI encryption rumors, explained",
+          "url": "https://www.qusecure.com/has-ai-broken-encryption"
+        },
+        {
+          "date": "2026-11-30",
+          "key": "https://arxiv.org/abs/2611.38468",
+          "report": "2026-11/2026-11-30-digest.md",
+          "score": 77,
+          "source": "arXiv RSS cs.CR",
+          "title": "BrainPhone: A Passive Side-Channel Attack for Speech and Identity Inference Using Consumer BCI Headsets",
+          "url": "https://arxiv.org/abs/2611.38468"
+        },
+        {
+          "date": "2026-11-30",
+          "key": "https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices",
+          "report": "2026-11/2026-11-30-digest.md",
+          "score": 169,
+          "source": "Quantum Computing Report",
+          "title": "Anthropic Publishes AI-Discovered Quasi-Polynomial Quantum Algorithm for Structured Lattices",
+          "url": "https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices"
+        },
+        {
+          "date": "2026-11-30",
+          "key": "https://arxiv.org/abs/2611.39511",
+          "report": "2026-11/2026-11-30-digest.md",
+          "score": 255,
+          "source": "arXiv RSS cs.CR",
+          "title": "Securing Enterprise Email Against Quantum Threats: A Ten-Layer Hybrid Architecture and Its Operational Costs",
+          "url": "https://arxiv.org/abs/2611.39511"
         }
       ],
       "first_seen": "2026-06-21",
       "follow_up": "Validate standards alignment and look for concrete migration, inventory, and deployment evidence.",
       "importance": "critical",
-      "latest_seen": "2026-11-29",
-      "momentum": "stable",
+      "latest_seen": "2026-11-30",
+      "momentum": "rising",
       "organizations": [
         "The Quantum Insider",
         "Quantum Zeitgeist",
@@ -4059,9 +4104,9 @@
         "Quantum Computing Report",
         "IACR ePrint"
       ],
-      "prior_count": 16,
-      "recent_count": 18,
-      "status": "watching"
+      "prior_count": 13,
+      "recent_count": 20,
+      "status": "actionable"
     },
     "QEC / Fault Tolerance": {
       "confidence": "high",
@@ -5352,22 +5397,67 @@
           "source": "Quantum Computing Report",
           "title": "Two Research Teams Achieve Beyond-Break-Even Autonomous Quantum Error Correction in 3D Microwave Cavities",
           "url": "https://quantumcomputingreport.com/two-research-teams-achieve-beyond-break-even-autonomous-quantum-error-correction-in-3d-microwave-cavities"
+        },
+        {
+          "date": "2026-11-30",
+          "key": "https://arxiv.org/abs/2611.38642",
+          "report": "2026-11/2026-11-30-digest.md",
+          "score": 77,
+          "source": "arXiv RSS quant-ph",
+          "title": "Logical entanglement deviation as a geometric diagnostic for quantum error correction",
+          "url": "https://arxiv.org/abs/2611.38642"
+        },
+        {
+          "date": "2026-11-30",
+          "key": "https://quantumcomputingreport.com/q-ctrl-demonstrates-record-fidelity-magic-state-cultivation-with-lattice-surgery-escape-on-ibm-quantum-hardware",
+          "report": "2026-11/2026-11-30-digest.md",
+          "score": 87,
+          "source": "Quantum Computing Report",
+          "title": "Q-CTRL Demonstrates Record-Fidelity Magic State Cultivation with Lattice-Surgery Escape on IBM Quantum Hardware",
+          "url": "https://quantumcomputingreport.com/q-ctrl-demonstrates-record-fidelity-magic-state-cultivation-with-lattice-surgery-escape-on-ibm-quantum-hardware"
+        },
+        {
+          "date": "2026-11-30",
+          "key": "https://quantumzeitgeist.com/rapids-decoder-fpga-cuts-quantum-error",
+          "report": "2026-11/2026-11-30-digest.md",
+          "score": 94,
+          "source": "Quantum Zeitgeist",
+          "title": "Rapids decoder cuts quantum error rate by 240x on FPGAs",
+          "url": "https://quantumzeitgeist.com/rapids-decoder-fpga-cuts-quantum-error"
+        },
+        {
+          "date": "2026-11-30",
+          "key": "https://arxiv.org/abs/2611.38841",
+          "report": "2026-11/2026-11-30-digest.md",
+          "score": 101,
+          "source": "arXiv RSS quant-ph",
+          "title": "RingBP: Folding Code Automorphisms into Time for a Compact Real-Time Relay-BP Decoder",
+          "url": "https://arxiv.org/abs/2611.38841"
+        },
+        {
+          "date": "2026-11-30",
+          "key": "https://arxiv.org/abs/2611.38233",
+          "report": "2026-11/2026-11-30-digest.md",
+          "score": 111,
+          "source": "arXiv RSS quant-ph",
+          "title": "Toward Universal Fault-Tolerant Quantum Computation with the Self-Correcting 6D 2-Form $\\mathbb{CP}^3$ Code",
+          "url": "https://arxiv.org/abs/2611.38233"
         }
       ],
       "first_seen": "2026-06-23",
       "follow_up": "Track logical error rates, code overhead, decoder performance, and hardware demonstrations.",
       "importance": "critical",
-      "latest_seen": "2026-11-29",
-      "momentum": "declining",
+      "latest_seen": "2026-11-30",
+      "momentum": "stable",
       "organizations": [
         "Quantum Zeitgeist",
         "Quantum Computing Report",
-        "The Quantum Insider",
         "arXiv RSS quant-ph",
+        "The Quantum Insider",
         "QuantumNews.ai"
       ],
-      "prior_count": 19,
-      "recent_count": 12,
+      "prior_count": 18,
+      "recent_count": 16,
       "status": "watching"
     },
     "Quantum Hardware": {
@@ -9467,12 +9557,21 @@
           "source": "Quantum Zeitgeist",
           "title": "Michigan Team finds helical twist alters qubit coherence rates",
           "url": "https://quantumzeitgeist.com/qubit-coherence-rates-helical-twist-impact"
+        },
+        {
+          "date": "2026-11-30",
+          "key": "https://arxiv.org/abs/2611.38284",
+          "report": "2026-11/2026-11-30-digest.md",
+          "score": 71,
+          "source": "arXiv RSS quant-ph",
+          "title": "The continuous variable Clifford hierarchy",
+          "url": "https://arxiv.org/abs/2611.38284"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Compare scaling claims with error rates, manufacturability, integration, and delivered systems.",
       "importance": "critical",
-      "latest_seen": "2026-11-29",
+      "latest_seen": "2026-11-30",
       "momentum": "stable",
       "organizations": [
         "The Quantum Insider",
@@ -9481,8 +9580,8 @@
         "Quantum Computing Report",
         "arXiv RSS quant-ph"
       ],
-      "prior_count": 18,
-      "recent_count": 22,
+      "prior_count": 21,
+      "recent_count": 19,
       "status": "watching"
     },
     "Quantum Networking": {
@@ -11458,12 +11557,21 @@
           "source": "Quantum Zeitgeist",
           "title": "Molecular modulation identifies route To >99% signal conversion efficiency",
           "url": "https://quantumzeitgeist.com/molecular-modulation-high-efficiency-signal-conversion"
+        },
+        {
+          "date": "2026-11-30",
+          "key": "https://arxiv.org/abs/2611.38056",
+          "report": "2026-11/2026-11-30-digest.md",
+          "score": 86,
+          "source": "arXiv RSS cs.CR",
+          "title": "Implementation of a Hybrid Scheme Combining Post-Quantum Cryptography and Quantum Key Distribution: A Case Study of ETSI Specifications",
+          "url": "https://arxiv.org/abs/2611.38056"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Watch for measured entanglement distance, fidelity, repeater progress, and deployed links.",
       "importance": "critical",
-      "latest_seen": "2026-11-29",
+      "latest_seen": "2026-11-30",
       "momentum": "declining",
       "organizations": [
         "Quantum Zeitgeist",
@@ -11473,7 +11581,7 @@
         "arXiv RSS quant-ph"
       ],
       "prior_count": 22,
-      "recent_count": 14,
+      "recent_count": 13,
       "status": "watching"
     },
     "Quantum Sensing": {
@@ -11991,22 +12099,31 @@
           "source": "Quantum Zeitgeist",
           "title": "Silicon carbide defects show millisecond coherence, could aid quantum sensors",
           "url": "https://quantumzeitgeist.com/silicon-carbide-defects-millisecond-coherence-quantum-sensors"
+        },
+        {
+          "date": "2026-11-30",
+          "key": "https://www.usaspending.gov/award/ASST_NON_N000142712090_097",
+          "report": "2026-11/2026-11-30-digest.md",
+          "score": 100,
+          "source": "USAspending \u00b7 Quantum Technologies",
+          "title": "QUANTUM SENSING WITH NON-GAUSSIAN STATES",
+          "url": "https://www.usaspending.gov/award/ASST_NON_N000142712090_097"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Prioritize quantified sensitivity, field trials, integration milestones, and customer adoption.",
       "importance": "critical",
-      "latest_seen": "2026-11-29",
+      "latest_seen": "2026-11-30",
       "momentum": "rising",
       "organizations": [
         "QuantumNews.ai",
         "The Quantum Insider",
         "Quantum Zeitgeist",
         "Quantum Computing Report",
-        "Department of War Strategic Technology News"
+        "USAspending \u00b7 Quantum Technologies"
       ],
       "prior_count": 0,
-      "recent_count": 1,
+      "recent_count": 2,
       "status": "actionable"
     },
     "Quantum Software / Tooling": {
@@ -13190,12 +13307,21 @@
           "source": "Quantum Zeitgeist",
           "title": "Tsukuba Team links Berry connection to potential \u2018superconducting state",
           "url": "https://quantumzeitgeist.com/berry-connection-fluctuations-link-to-superconductivity"
+        },
+        {
+          "date": "2026-11-30",
+          "key": "https://arxiv.org/abs/2611.39364",
+          "report": "2026-11/2026-11-30-digest.md",
+          "score": 79,
+          "source": "arXiv RSS quant-ph",
+          "title": "Homological classification of logical diagonal gates in the Clifford hierarchy",
+          "url": "https://arxiv.org/abs/2611.39364"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Look for reproducible benchmarks, hardware targets, adoption, and production use.",
       "importance": "critical",
-      "latest_seen": "2026-11-28",
+      "latest_seen": "2026-11-30",
       "momentum": "stable",
       "organizations": [
         "Quantum Zeitgeist",
@@ -14047,25 +14173,34 @@
           "source": "USAspending \u00b7 Quantum Technologies",
           "title": "EXPRESS REPORT: QUANTUM OUTBACK POWER WHEELCHAIR",
           "url": "https://www.usaspending.gov/award/CONT_AWD_36C25527K0136_3600_36F79726D0122_3600"
+        },
+        {
+          "date": "2026-11-30",
+          "key": "https://www.usaspending.gov/award/ASST_NON_N000142712054_097",
+          "report": "2026-11/2026-11-30-digest.md",
+          "score": 100,
+          "source": "USAspending \u00b7 Quantum Technologies",
+          "title": "TOWARDS BRAIDING AND FUSION OF QUANTUM CONFINED NONABELIAN ANYONS",
+          "url": "https://www.usaspending.gov/award/ASST_NON_N000142712054_097"
         }
       ],
       "first_seen": "2026-07-21",
       "follow_up": "Monitor deadlines, procurement language, final standards, and implementation guidance.",
       "importance": "critical",
-      "latest_seen": "2026-11-29",
-      "momentum": "stable",
+      "latest_seen": "2026-11-30",
+      "momentum": "rising",
       "organizations": [
         "The Quantum Insider",
-        "QuantumNews.ai",
         "USAspending \u00b7 Quantum Technologies",
+        "QuantumNews.ai",
         "Quantum Zeitgeist",
         "Quantum Computing Report"
       ],
-      "prior_count": 3,
-      "recent_count": 3,
-      "status": "watching"
+      "prior_count": 2,
+      "recent_count": 4,
+      "status": "actionable"
     }
   },
-  "updated_at": "2026-11-30T05:39:13.579180+00:00",
+  "updated_at": "2026-12-01T13:42:48.203962+00:00",
   "version": 1
 }

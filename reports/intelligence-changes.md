@@ -2,19 +2,19 @@
 
 [Report Index](README.md) · [Claim Ledger](claim-ledger.md)
 
-_Updated 2026-11-30T05:35:32.972594+00:00_
+_Updated 2026-12-01T13:32:19.941716+00:00_
 
 Material claim-level changes observed since the prior ledger build. The initial build establishes a baseline and does not label every existing claim as new.
 
-- Material changes: **29**
-- Added / changed / resolved: **0 / 1 / 27**
+- Material changes: **27**
+- Added / changed / resolved: **0 / 0 / 27**
 - Newly superseded: **0**
 - Active conflicts: **19**
-- Conflicts opened / resolved: **1 / 0**
+- Conflicts opened / resolved: **0 / 0**
 
 ## Changed claims
 
-- **Post Quantum Cryptography (PQC) Readiness and Validation Status** — qualification gate: targeted review ([evidence](https://sam.gov/workspace/contract/opp/92c1221a05ca49eb87cd904fc87d7d7b/view))
+- None.
 
 ## New claims
 
@@ -56,7 +56,7 @@ Material claim-level changes observed since the prior ledger build. The initial 
 
 ## Conflicts opened
 
-- **Post Quantum Cryptography (PQC) Readiness and Validation Status** — qualification gate: ['hold', 'targeted review']
+- None.
 
 ## Conflicts resolved
 

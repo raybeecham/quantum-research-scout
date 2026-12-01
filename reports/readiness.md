@@ -4,11 +4,11 @@
 
 [Entity Watch](entity-watch.md) · [Historical Evidence](historical-evidence.md) · [Standards Timeline](standards-timeline.md)
 
-_Updated 2026-11-30 05:39 UTC_
+_Updated 2026-12-01 13:42 UTC_
 
 Public evidence indicates observed activity, not an audit of an organization's internal cryptographic posture.
 
-Assessed **23 of 43** configured organizations.
+Assessed **24 of 43** configured organizations.
 
 | Organization | Observed stage | Confidence | PQC evidence | Sources | Historical | Latest dated evidence |
 |---|---|---|---:|---:|---:|---|
@@ -33,13 +33,13 @@ Assessed **23 of 43** configured organizations.
 | AWS | Awareness | medium | 3 | 3 | 1 | 2026-11-25 |
 | ISO/IEC | Awareness | medium | 2 | 2 | 0 | 2026-07-15 |
 | Booz Allen Hamilton | Awareness | low | 1 | 1 | 1 | 2025-02-06 |
+| ETSI | Awareness | low | 1 | 1 | 0 | 2026-11-30 |
 | Pasqal | Awareness | low | 1 | 1 | 0 | 2026-08-31 |
 | Quantinuum | Awareness | low | 1 | 1 | 0 | 2026-07-29 |
 | Atom Computing | Not assessed | none | 0 | 0 | 0 | Unknown |
 | BSI Germany | Not assessed | none | 0 | 0 | 0 | Unknown |
 | D-Wave | Not assessed | none | 0 | 0 | 0 | Unknown |
 | ENISA | Not assessed | none | 0 | 0 | 0 | Unknown |
-| ETSI | Not assessed | none | 0 | 0 | 0 | Unknown |
 | Entrust | Not assessed | none | 0 | 0 | 0 | Unknown |
 | Google Quantum AI | Not assessed | none | 0 | 0 | 0 | Unknown |
 | Infleqtion | Not assessed | none | 0 | 0 | 0 | Unknown |

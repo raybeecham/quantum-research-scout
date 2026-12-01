@@ -225,8 +225,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 3,
-      "first_party_evidence_count": 2,
+      "evidence_count": 4,
+      "first_party_evidence_count": 3,
       "name": "CISA",
       "priority": "high",
       "status": "covered",
@@ -326,7 +326,7 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 2,
+      "evidence_count": 3,
       "first_party_evidence_count": 1,
       "name": "ETSI",
       "priority": "high",
@@ -384,7 +384,7 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 62,
+      "evidence_count": 63,
       "first_party_evidence_count": 5,
       "name": "IBM",
       "priority": "high",
@@ -581,8 +581,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 28,
-      "first_party_evidence_count": 17,
+      "evidence_count": 29,
+      "first_party_evidence_count": 18,
       "name": "QuSecure",
       "priority": "high",
       "status": "covered",
@@ -1108,8 +1108,20 @@
         "IBM Research"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 58,
+      "current_evidence_count": 59,
       "evidence": [
+        {
+          "date": "2026-11-30",
+          "key": "https://quantumcomputingreport.com/q-ctrl-demonstrates-record-fidelity-magic-state-cultivation-with-lattice-surgery-escape-on-ibm-quantum-hardware",
+          "report": "2026-11/2026-11-30-digest.md",
+          "score": 87,
+          "source": "Quantum Computing Report",
+          "themes": [
+            "QEC / Fault Tolerance"
+          ],
+          "title": "Q-CTRL Demonstrates Record-Fidelity Magic State Cultivation with Lattice-Surgery Escape on IBM Quantum Hardware",
+          "url": "https://quantumcomputingreport.com/q-ctrl-demonstrates-record-fidelity-magic-state-cultivation-with-lattice-surgery-escape-on-ibm-quantum-hardware"
+        },
         {
           "date": "2026-11-28",
           "key": "https://quantumcomputingreport.com/qedma-ibm-riken-and-bluequbit-resolve-prethermal-floquet-dynamics-on-74-qubits-beyond-classical-convergence-limits",
@@ -1613,29 +1625,17 @@
           ],
           "title": "IBM\u2019s Nighthawk r2 Quantum Processor Targets a 25-Fold Increase in Circuit Speed",
           "url": "https://thequantuminsider.com/2026/09/03/ibms-nighthawk-r2-quantum-processor-targets-a-25-fold-increase-in-circuit-speed"
-        },
-        {
-          "date": "2026-08-19",
-          "key": "https://quantumzeitgeist.com/quantum-processor-cooling-system-ibm",
-          "report": "2026-08/2026-08-19-digest.md",
-          "score": 39,
-          "source": "Quantum Zeitgeist",
-          "themes": [
-            "Quantum Hardware"
-          ],
-          "title": "IBM links two quantum processors with a new cooling system",
-          "url": "https://quantumzeitgeist.com/quantum-processor-cooling-system-ibm"
         }
       ],
-      "evidence_count": 62,
+      "evidence_count": 63,
       "first_seen": "2026-06-23",
       "historical_evidence_count": 4,
-      "latest_seen": "2026-11-28",
-      "momentum": "declining",
+      "latest_seen": "2026-11-30",
+      "momentum": "rising",
       "name": "IBM",
-      "prior_count": 5,
+      "prior_count": 1,
       "priority": "high",
-      "recent_count": 1,
+      "recent_count": 2,
       "status": "active",
       "themes": [
         "AI Security",
@@ -2224,9 +2224,9 @@
       "latest_seen": "2026-11-28",
       "momentum": "rising",
       "name": "IonQ",
-      "prior_count": 1,
+      "prior_count": 2,
       "priority": "high",
-      "recent_count": 4,
+      "recent_count": 3,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -2821,8 +2821,20 @@
         "QuProtect"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 9,
+      "current_evidence_count": 10,
       "evidence": [
+        {
+          "date": "2026-11-30",
+          "key": "https://www.qusecure.com/has-ai-broken-encryption",
+          "report": "2026-11/2026-11-30-digest.md",
+          "score": 68,
+          "source": "QuSecure Press Releases",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "The AI encryption rumors, explained",
+          "url": "https://www.qusecure.com/has-ai-broken-encryption"
+        },
         {
           "alert_eligible": false,
           "category": "PQC",
@@ -3388,16 +3400,16 @@
           "url": "https://newsroom.accenture.com/news/2025/accenture-invests-in-qusecure-to-protect-against-future-quantum-threats-with-crypto-agility"
         }
       ],
-      "evidence_count": 28,
+      "evidence_count": 29,
       "first_seen": "2026-07-07",
       "historical_evidence_count": 19,
-      "latest_seen": "2026-09-22",
-      "momentum": "stable",
+      "latest_seen": "2026-11-30",
+      "momentum": "rising",
       "name": "QuSecure",
       "prior_count": 0,
       "priority": "high",
-      "recent_count": 0,
-      "status": "dormant",
+      "recent_count": 1,
+      "status": "active",
       "themes": [
         "PQC / Crypto Agility",
         "Quantum Hardware",
@@ -4810,7 +4822,7 @@
       "name": "QuEra",
       "prior_count": 6,
       "priority": "high",
-      "recent_count": 2,
+      "recent_count": 1,
       "status": "active",
       "themes": [
         "AI Security",
@@ -6086,6 +6098,78 @@
     },
     {
       "aliases": [
+        "Cybersecurity and Infrastructure Security Agency"
+      ],
+      "case_sensitive_aliases": [],
+      "current_evidence_count": 4,
+      "evidence": [
+        {
+          "date": "2026-11-30",
+          "key": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+          "report": "2026-11/2026-11-30-digest.md",
+          "score": 100,
+          "source": "CISA Cybersecurity Advisories",
+          "themes": [
+            "AI Security"
+          ],
+          "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
+        },
+        {
+          "date": "2026-11-06",
+          "key": "https://quantumzeitgeist.com/quantum-proof-cryptography-vendors-problem-cisa",
+          "report": "2026-11/2026-11-06-digest.md",
+          "score": 105,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Quantum-proof cryptography is a vendor\u2019s problem, says CISA",
+          "url": "https://quantumzeitgeist.com/quantum-proof-cryptography-vendors-problem-cisa"
+        },
+        {
+          "date": "2026-11-05",
+          "key": "https://www.cisa.gov/resources-tools/resources/post-quantum-questions-ask-your-vendors",
+          "report": "2026-11/2026-11-05-digest.md",
+          "score": 109,
+          "source": "CISA Cybersecurity Advisories",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Post-Quantum Questions to Ask Your Vendors",
+          "url": "https://www.cisa.gov/resources-tools/resources/post-quantum-questions-ask-your-vendors"
+        },
+        {
+          "date": "2026-09-03",
+          "key": "https://www.cisa.gov/resources-tools/resources/preparing-post-quantum-era-call-action",
+          "report": "2026-09/2026-09-03-digest.md",
+          "score": 100,
+          "source": "CISA Cybersecurity Advisories",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Preparing for the Post-Quantum Era: A Call to Action",
+          "url": "https://www.cisa.gov/resources-tools/resources/preparing-post-quantum-era-call-action"
+        }
+      ],
+      "evidence_count": 4,
+      "first_seen": "2026-09-03",
+      "historical_evidence_count": 0,
+      "latest_seen": "2026-11-30",
+      "momentum": "rising",
+      "name": "CISA",
+      "prior_count": 0,
+      "priority": "high",
+      "recent_count": 1,
+      "status": "active",
+      "themes": [
+        "AI Security",
+        "PQC / Crypto Agility"
+      ],
+      "type": "government"
+    },
+    {
+      "aliases": [
         "Internet Engineering Task Force",
         "PQUIP"
       ],
@@ -6570,62 +6654,76 @@
     },
     {
       "aliases": [
-        "Cybersecurity and Infrastructure Security Agency"
+        "European Telecommunications Standards Institute"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 3,
+      "current_evidence_count": 2,
       "evidence": [
         {
-          "date": "2026-11-06",
-          "key": "https://quantumzeitgeist.com/quantum-proof-cryptography-vendors-problem-cisa",
-          "report": "2026-11/2026-11-06-digest.md",
-          "score": 105,
-          "source": "Quantum Zeitgeist",
+          "date": "2026-11-30",
+          "key": "https://arxiv.org/abs/2611.38056",
+          "report": "2026-11/2026-11-30-digest.md",
+          "score": 86,
+          "source": "arXiv RSS cs.CR",
           "themes": [
-            "PQC / Crypto Agility"
+            "Quantum Networking"
           ],
-          "title": "Quantum-proof cryptography is a vendor\u2019s problem, says CISA",
-          "url": "https://quantumzeitgeist.com/quantum-proof-cryptography-vendors-problem-cisa"
+          "title": "Implementation of a Hybrid Scheme Combining Post-Quantum Cryptography and Quantum Key Distribution: A Case Study of ETSI Specifications",
+          "url": "https://arxiv.org/abs/2611.38056"
         },
         {
-          "date": "2026-11-05",
-          "key": "https://www.cisa.gov/resources-tools/resources/post-quantum-questions-ask-your-vendors",
-          "report": "2026-11/2026-11-05-digest.md",
-          "score": 109,
-          "source": "CISA Cybersecurity Advisories",
+          "date": "2026-09-26",
+          "key": "https://quantumcomputingreport.com/etsi-identifies-technical-limitations-and-implementation-vulnerabilities-in-quantum-random-number-generators-etsi-tr-104-171",
+          "report": "2026-09/2026-09-26-digest.md",
+          "score": 92,
+          "source": "Quantum Computing Report",
           "themes": [
-            "PQC / Crypto Agility"
+            "Quantum Software / Tooling"
           ],
-          "title": "Post-Quantum Questions to Ask Your Vendors",
-          "url": "https://www.cisa.gov/resources-tools/resources/post-quantum-questions-ask-your-vendors"
+          "title": "ETSI Identifies Technical Limitations and Implementation Vulnerabilities in Quantum Random Number Generators (ETSI TR 104 171)",
+          "url": "https://quantumcomputingreport.com/etsi-identifies-technical-limitations-and-implementation-vulnerabilities-in-quantum-random-number-generators-etsi-tr-104-171"
         },
         {
-          "date": "2026-09-03",
-          "key": "https://www.cisa.gov/resources-tools/resources/preparing-post-quantum-era-call-action",
-          "report": "2026-09/2026-09-03-digest.md",
-          "score": 100,
-          "source": "CISA Cybersecurity Advisories",
-          "themes": [
-            "PQC / Crypto Agility"
+          "alert_eligible": false,
+          "category": "Standards / Policy",
+          "date": "2026-09-24",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "explicit_metadata:article:published_time",
+          "entities": [
+            "ETSI"
           ],
-          "title": "Preparing for the Post-Quantum Era: A Call to Action",
-          "url": "https://www.cisa.gov/resources-tools/resources/preparing-post-quantum-era-call-action"
+          "historical": true,
+          "key": "https://www.etsi.org/newsroom/press-releases/etsis-identifies-limitations-of-quantum-random-number-generators",
+          "observed_at": "2026-11-22T10:36:11.213444+00:00",
+          "published_at": "2026-09-24T08:53:38+00:00",
+          "score": 16,
+          "source": "ETSI Quantum Standards News",
+          "source_type": "watch",
+          "summary": "ETSI TR 104 171, guidance to mitigate weaknesses that could undermine quality and security of Quantum Random Number Generators (QRNG).",
+          "themes": [
+            "Standards / Government"
+          ],
+          "title": "ETSI helps manufacturers improve quantum random number generators - ETSI",
+          "url": "https://www.etsi.org/newsroom/press-releases/etsis-identifies-limitations-of-quantum-random-number-generators/"
         }
       ],
       "evidence_count": 3,
-      "first_seen": "2026-09-03",
-      "historical_evidence_count": 0,
-      "latest_seen": "2026-11-06",
-      "momentum": "stable",
-      "name": "CISA",
+      "first_seen": "2026-09-24",
+      "historical_evidence_count": 1,
+      "latest_seen": "2026-11-30",
+      "momentum": "rising",
+      "name": "ETSI",
       "prior_count": 0,
       "priority": "high",
-      "recent_count": 0,
-      "status": "quiet",
+      "recent_count": 1,
+      "status": "active",
       "themes": [
-        "PQC / Crypto Agility"
+        "Quantum Networking",
+        "Quantum Software / Tooling",
+        "Standards / Government"
       ],
-      "type": "government"
+      "type": "standards"
     },
     {
       "aliases": [
@@ -6773,66 +6871,6 @@
         "PQC / Crypto Agility"
       ],
       "type": "government"
-    },
-    {
-      "aliases": [
-        "European Telecommunications Standards Institute"
-      ],
-      "case_sensitive_aliases": [],
-      "current_evidence_count": 1,
-      "evidence": [
-        {
-          "date": "2026-09-26",
-          "key": "https://quantumcomputingreport.com/etsi-identifies-technical-limitations-and-implementation-vulnerabilities-in-quantum-random-number-generators-etsi-tr-104-171",
-          "report": "2026-09/2026-09-26-digest.md",
-          "score": 92,
-          "source": "Quantum Computing Report",
-          "themes": [
-            "Quantum Software / Tooling"
-          ],
-          "title": "ETSI Identifies Technical Limitations and Implementation Vulnerabilities in Quantum Random Number Generators (ETSI TR 104 171)",
-          "url": "https://quantumcomputingreport.com/etsi-identifies-technical-limitations-and-implementation-vulnerabilities-in-quantum-random-number-generators-etsi-tr-104-171"
-        },
-        {
-          "alert_eligible": false,
-          "category": "Standards / Policy",
-          "date": "2026-09-24",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "explicit_metadata:article:published_time",
-          "entities": [
-            "ETSI"
-          ],
-          "historical": true,
-          "key": "https://www.etsi.org/newsroom/press-releases/etsis-identifies-limitations-of-quantum-random-number-generators",
-          "observed_at": "2026-11-22T10:36:11.213444+00:00",
-          "published_at": "2026-09-24T08:53:38+00:00",
-          "score": 16,
-          "source": "ETSI Quantum Standards News",
-          "source_type": "watch",
-          "summary": "ETSI TR 104 171, guidance to mitigate weaknesses that could undermine quality and security of Quantum Random Number Generators (QRNG).",
-          "themes": [
-            "Standards / Government"
-          ],
-          "title": "ETSI helps manufacturers improve quantum random number generators - ETSI",
-          "url": "https://www.etsi.org/newsroom/press-releases/etsis-identifies-limitations-of-quantum-random-number-generators/"
-        }
-      ],
-      "evidence_count": 2,
-      "first_seen": "2026-09-24",
-      "historical_evidence_count": 1,
-      "latest_seen": "2026-09-26",
-      "momentum": "stable",
-      "name": "ETSI",
-      "prior_count": 0,
-      "priority": "high",
-      "recent_count": 0,
-      "status": "dormant",
-      "themes": [
-        "Quantum Software / Tooling",
-        "Standards / Government"
-      ],
-      "type": "standards"
     },
     {
       "aliases": [
@@ -7955,11 +7993,11 @@
       "first_seen": "2026-06-24",
       "historical_evidence_count": 2,
       "latest_seen": "2026-11-25",
-      "momentum": "rising",
+      "momentum": "stable",
       "name": "AWS",
-      "prior_count": 0,
+      "prior_count": 1,
       "priority": "medium",
-      "recent_count": 2,
+      "recent_count": 1,
       "status": "active",
       "themes": [
         "AI Security",
@@ -8205,8 +8243,20 @@
         "quantum LDPC"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 63,
+      "current_evidence_count": 64,
       "evidence": [
+        {
+          "date": "2026-11-30",
+          "key": "https://arxiv.org/abs/2611.38642",
+          "report": "2026-11/2026-11-30-digest.md",
+          "score": 77,
+          "source": "arXiv RSS quant-ph",
+          "themes": [
+            "QEC / Fault Tolerance"
+          ],
+          "title": "Logical entanglement deviation as a geometric diagnostic for quantum error correction",
+          "url": "https://arxiv.org/abs/2611.38642"
+        },
         {
           "date": "2026-11-29",
           "key": "https://quantumcomputingreport.com/two-research-teams-achieve-beyond-break-even-autonomous-quantum-error-correction-in-3d-microwave-cavities",
@@ -8686,27 +8736,15 @@
           ],
           "title": "NVIDIA\u2019s QEC-powered CUDA-Q Logical compiles for error-corrected quantum chips",
           "url": "https://quantumzeitgeist.com/cuda-q-logical-compiles-nvidias-qec"
-        },
-        {
-          "date": "2026-09-13",
-          "key": "https://quantumzeitgeist.com/helix-heterogenous-qec-codes-boost-efficiency",
-          "report": "2026-09/2026-09-13-digest.md",
-          "score": 95,
-          "source": "QuantumNews.ai",
-          "themes": [
-            "QEC / Fault Tolerance"
-          ],
-          "title": "Heterogenous QEC codes boost efficiency in Quantinuum\u2019s Helix architecture",
-          "url": "https://quantumzeitgeist.com/helix-heterogenous-qec-codes-boost-efficiency"
         }
       ],
-      "evidence_count": 65,
+      "evidence_count": 66,
       "first_seen": "2026-01-08",
       "historical_evidence_count": 2,
-      "latest_seen": "2026-11-29",
+      "latest_seen": "2026-11-30",
       "momentum": "declining",
       "name": "Quantum error correction",
-      "prior_count": 11,
+      "prior_count": 9,
       "priority": "critical",
       "recent_count": 4,
       "status": "active",
@@ -8723,8 +8761,20 @@
         "fault-tolerant quantum"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 37,
+      "current_evidence_count": 38,
       "evidence": [
+        {
+          "date": "2026-11-30",
+          "key": "https://arxiv.org/abs/2611.38233",
+          "report": "2026-11/2026-11-30-digest.md",
+          "score": 111,
+          "source": "arXiv RSS quant-ph",
+          "themes": [
+            "QEC / Fault Tolerance"
+          ],
+          "title": "Toward Universal Fault-Tolerant Quantum Computation with the Self-Correcting 6D 2-Form $\\mathbb{CP}^3$ Code",
+          "url": "https://arxiv.org/abs/2611.38233"
+        },
         {
           "date": "2026-11-24",
           "key": "https://thequantuminsider.com/2026/11/24/pasqal-leads-european-defence-fund-project-fault-tolerant-quantum-computing",
@@ -9216,41 +9266,17 @@
           ],
           "title": "Researchers Demonstrate Logical Qubit Operations with Low Error Rates of 0.03",
           "url": "https://quantumzeitgeist.com/logical-qubits-error-correction"
-        },
-        {
-          "alert_eligible": false,
-          "category": "Quantum Hardware",
-          "date": "2026-04-22",
-          "date_confidence": "high",
-          "date_kind": "unknown",
-          "date_source": "explicit_metadata:ionq_article_header",
-          "entities": [
-            "IonQ"
-          ],
-          "historical": true,
-          "key": "https://ionq.com/blog/blueprint-for-fault-tolerant-trapped-ion-quantum-computing-the-walking-cat-architecture",
-          "observed_at": "2026-11-29T11:19:45.251384+00:00",
-          "published_at": "2026-04-22T00:00:00+00:00",
-          "score": 94,
-          "source": "IonQ Technical Blog",
-          "source_type": "watch",
-          "summary": "IonQ researchers introduce the walking cat architecture, a complete fault-tolerant quantum computing blueprint built on trapped ions and modern error-correction codes.",
-          "themes": [
-            "Quantum Hardware"
-          ],
-          "title": "IonQ | Blueprint for Fault-Tolerant Trapped-Ion Quantum Computing: The Walking Cat Architecture",
-          "url": "https://ionq.com/blog/blueprint-for-fault-tolerant-trapped-ion-quantum-computing-the-walking-cat-architecture"
         }
       ],
-      "evidence_count": 42,
+      "evidence_count": 43,
       "first_seen": "2026-01-08",
       "historical_evidence_count": 5,
-      "latest_seen": "2026-11-24",
+      "latest_seen": "2026-11-30",
       "momentum": "declining",
       "name": "Logical qubits",
-      "prior_count": 5,
+      "prior_count": 4,
       "priority": "critical",
-      "recent_count": 1,
+      "recent_count": 2,
       "status": "active",
       "themes": [
         "QEC / Fault Tolerance",
@@ -10387,8 +10413,20 @@
       "case_sensitive_aliases": [
         "QKD"
       ],
-      "current_evidence_count": 31,
+      "current_evidence_count": 32,
       "evidence": [
+        {
+          "date": "2026-11-30",
+          "key": "https://arxiv.org/abs/2611.38056",
+          "report": "2026-11/2026-11-30-digest.md",
+          "score": 86,
+          "source": "arXiv RSS cs.CR",
+          "themes": [
+            "Quantum Networking"
+          ],
+          "title": "Implementation of a Hybrid Scheme Combining Post-Quantum Cryptography and Quantum Key Distribution: A Case Study of ETSI Specifications",
+          "url": "https://arxiv.org/abs/2611.38056"
+        },
         {
           "date": "2026-11-25",
           "key": "https://thequantuminsider.com/2026/11/25/guest-post-after-deepminds-rsa-results-the-case-for-qkd-on-critical-links",
@@ -10858,15 +10896,15 @@
           "url": "https://quantumcomputinginc.com/news/press-releases/2026/quantum-computing-inc.-to-showcase-quantum-secure-communications-beyond-quantum-key-distribution-at-ecoc-2026"
         }
       ],
-      "evidence_count": 35,
+      "evidence_count": 36,
       "first_seen": "2026-06-29",
       "historical_evidence_count": 4,
-      "latest_seen": "2026-11-25",
+      "latest_seen": "2026-11-30",
       "momentum": "declining",
       "name": "Quantum key distribution",
-      "prior_count": 7,
+      "prior_count": 8,
       "priority": "high",
-      "recent_count": 4,
+      "recent_count": 3,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -11241,8 +11279,20 @@
         "quantum metrology"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 17,
+      "current_evidence_count": 18,
       "evidence": [
+        {
+          "date": "2026-11-30",
+          "key": "https://www.usaspending.gov/award/ASST_NON_N000142712090_097",
+          "report": "2026-11/2026-11-30-digest.md",
+          "score": 100,
+          "source": "USAspending \u00b7 Quantum Technologies",
+          "themes": [
+            "Quantum Sensing"
+          ],
+          "title": "QUANTUM SENSING WITH NON-GAUSSIAN STATES",
+          "url": "https://www.usaspending.gov/award/ASST_NON_N000142712090_097"
+        },
         {
           "date": "2026-11-21",
           "key": "https://quantumzeitgeist.com/penn-state-quantum-sensing-work-delta",
@@ -11472,16 +11522,16 @@
           "url": "https://www.lockheedmartin.com/en-us/news/features/2026/the-quantum-opportunity-beyond-computing.html"
         }
       ],
-      "evidence_count": 18,
+      "evidence_count": 19,
       "first_seen": "2026-06-24",
       "historical_evidence_count": 1,
-      "latest_seen": "2026-11-21",
-      "momentum": "declining",
+      "latest_seen": "2026-11-30",
+      "momentum": "stable",
       "name": "Quantum sensing",
       "prior_count": 1,
       "priority": "medium",
-      "recent_count": 0,
-      "status": "quiet",
+      "recent_count": 1,
+      "status": "active",
       "themes": [
         "Quantum Hardware",
         "Quantum Networking",
@@ -11562,6 +11612,6 @@
       "type": "technology"
     }
   ],
-  "updated_at": "2026-11-30T05:39:13.591380+00:00",
+  "updated_at": "2026-12-01T13:42:48.220862+00:00",
   "version": 2
 }
