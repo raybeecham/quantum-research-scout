@@ -2,7 +2,7 @@
 
 > **Frontier Signal** · Intelligence archive and operational dashboard
 
-_Updated 2026-12-01 13:42 UTC_
+_Updated 2026-12-01 19:02 UTC_
 
 [Latest Reports](#latest-reports) · [Intelligence Tracking](#intelligence-tracking) · [Current Themes](#current-high-priority-themes) · [Archive](#archive-summary)
 
@@ -12,7 +12,7 @@ _Updated 2026-12-01 13:42 UTC_
 
 - Daily: [2026-11-30-digest](2026-11/2026-11-30-digest.md)
 - Weekly: [2026-11-23_to_2026-11-27-weekly](weekly/2026/2026-11-23_to_2026-11-27-weekly.md)
-- Monthly: [2026-10-monthly](monthly/2026/2026-10-monthly.md)
+- Monthly: [2026-11-monthly](monthly/2026/2026-11-monthly.md)
 
 ## Intelligence Tracking
 
@@ -64,6 +64,7 @@ _Updated 2026-12-01 13:42 UTC_
 
 ## Recent Monthly Reports
 
+- [2026-11-monthly](monthly/2026/2026-11-monthly.md)
 - [2026-10-monthly](monthly/2026/2026-10-monthly.md)
 - [2026-09-monthly](monthly/2026/2026-09-monthly.md)
 - [2026-08-monthly](monthly/2026/2026-08-monthly.md)
@@ -75,5 +76,5 @@ _Updated 2026-12-01 13:42 UTC_
 
 - Daily reports retained: **29**
 - Weekly syntheses retained: **27**
-- Monthly syntheses retained: **6**
+- Monthly syntheses retained: **7**
 - Daily reports use a rolling 30-day retention window; weekly and monthly syntheses are retained indefinitely.
