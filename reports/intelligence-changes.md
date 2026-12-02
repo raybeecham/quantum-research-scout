@@ -2,12 +2,12 @@
 
 [Report Index](README.md) · [Claim Ledger](claim-ledger.md)
 
-_Updated 2026-12-01T13:32:19.941716+00:00_
+_Updated 2026-12-02T19:35:56.058476+00:00_
 
 Material claim-level changes observed since the prior ledger build. The initial build establishes a baseline and does not label every existing claim as new.
 
-- Material changes: **27**
-- Added / changed / resolved: **0 / 0 / 27**
+- Material changes: **44**
+- Added / changed / resolved: **17 / 0 / 27**
 - Newly superseded: **0**
 - Active conflicts: **19**
 - Conflicts opened / resolved: **0 / 0**
@@ -18,7 +18,23 @@ Material claim-level changes observed since the prior ledger build. The initial 
 
 ## New claims
 
-- None.
+- **HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME** — opportunity status: awarded ([evidence](https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700))
+- **HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME** — awarding agency: Department of Defense ([evidence](https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700))
+- **HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME** — reported amount: 15053825.0 ([evidence](https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700))
+- **Golden Dome for America** — executes through: — ([evidence](https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700))
+- **HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME** — reported recipient: — ([evidence](https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700))
+- **HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME** — opportunity status: awarded ([evidence](https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700))
+- **HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME** — awarding agency: USAspending · Golden Dome ([evidence](https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700))
+- **HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME** — reported amount: 15.0 ([evidence](https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700))
+- **Golden Dome for America** — executes through: — ([evidence](https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700))
+- **THIS PROPOSAL REQUESTS $2.35 MILLION IN DEPARTMENT OF THE INTERIOR CAPITAL IMPROVEMENT PROJECT (CIP) FUNDS TO SUPPORT THE ARCHITECTURE AND ENGINEERING (A E) DESIGN OF A NEW…** — opportunity status: awarded ([evidence](https://www.usaspending.gov/award/ASST_NON_D27AP00100_014))
+- **THIS PROPOSAL REQUESTS $2.35 MILLION IN DEPARTMENT OF THE INTERIOR CAPITAL IMPROVEMENT PROJECT (CIP) FUNDS TO SUPPORT THE ARCHITECTURE AND ENGINEERING (A E) DESIGN OF A NEW…** — awarding agency: Department of the Interior ([evidence](https://www.usaspending.gov/award/ASST_NON_D27AP00100_014))
+- **THIS PROPOSAL REQUESTS $2.35 MILLION IN DEPARTMENT OF THE INTERIOR CAPITAL IMPROVEMENT PROJECT (CIP) FUNDS TO SUPPORT THE ARCHITECTURE AND ENGINEERING (A E) DESIGN OF A NEW…** — reported amount: 2350000.0 ([evidence](https://www.usaspending.gov/award/ASST_NON_D27AP00100_014))
+- **THIS PROPOSAL REQUESTS $2.35 MILLION IN DEPARTMENT OF THE INTERIOR CAPITAL IMPROVEMENT PROJECT (CIP) FUNDS TO SUPPORT THE ARCHITECTURE AND ENGINEERING (A E) DESIGN OF A NEW…** — reported recipient: — ([evidence](https://www.usaspending.gov/award/ASST_NON_D27AP00100_014))
+- **UNIVERSITY OF TEXAS AT AUSTIN** — legal business name: UNIVERSITY OF TEXAS AT AUSTIN ([evidence](https://sam.gov/entity/MG1PPMPNS9G3/coreData))
+- **UNIVERSITY OF TEXAS AT AUSTIN** — uei: MG1PPMPNS9G3 ([evidence](https://sam.gov/entity/MG1PPMPNS9G3/coreData))
+- **UNIVERSITY OF TEXAS AT AUSTIN** — cage code: 55354 ([evidence](https://sam.gov/entity/MG1PPMPNS9G3/coreData))
+- **UNIVERSITY OF TEXAS AT AUSTIN** — registration status: Active ([evidence](https://sam.gov/entity/MG1PPMPNS9G3/coreData))
 
 ## Superseded claims
 

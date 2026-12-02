@@ -442,9 +442,9 @@
     },
     {
       "confidence": "medium",
-      "evidence_count": 9,
+      "evidence_count": 10,
       "historical_evidence_count": 0,
-      "latest_evidence_at": "2026-10-23",
+      "latest_evidence_at": "2026-12-01",
       "name": "PQShield",
       "priority": "high",
       "source_count": 1,
@@ -496,6 +496,21 @@
           "source": "PQShield",
           "title": "EUDI wallet security and quantum-readiness Wei Yuan, Lab Manager at Applus+ Laboratories, explains the certification challenges of the 2026 European Digital Identity Wallet mandate and why secure implementation is critical for post-quantum digital identity.",
           "url": "https://pqshield.com/eudi-wallet-security-and-quantum-readiness"
+        },
+        {
+          "date": "2026-12-01",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "pqc"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "PQShield",
+          "title": "Did Anthropic break PQC? No, far from it, and here is why",
+          "url": "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why"
         },
         {
           "date": "2026-10-23",
@@ -557,22 +572,6 @@
           "source": "PQShield",
           "title": "Why the energy sector must plan for post-quantum cyber security now, WEF, Sep 2026",
           "url": "https://pqshield.com/why-the-energy-sector-must-plan-for-post-quantum-cyber-security-now-wef-sep-2026"
-        },
-        {
-          "date": "2026-09-07",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "post-quantum",
-            "pqc"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "PQShield",
-          "title": "We are presenting at GSA PQC Summit 2026 Washington DC 16 - 16 Sep, 2026 We're attending and presenting this year at the 2026 GSA Post-Quantum Cryptography Summit.",
-          "url": "https://pqshield.com/events/we-are-presenting-at-gsa-pqc-summit-2026"
         }
       ],
       "type": "company"
@@ -1577,16 +1576,31 @@
     },
     {
       "confidence": "high",
-      "evidence_count": 4,
+      "evidence_count": 5,
       "historical_evidence_count": 0,
-      "latest_evidence_at": "2026-11-17",
+      "latest_evidence_at": "2026-12-01",
       "name": "IBM",
       "priority": "high",
-      "source_count": 2,
+      "source_count": 3,
       "stage": "awareness",
       "stage_label": "Awareness",
       "stage_rank": 1,
       "supporting_evidence": [
+        {
+          "date": "2026-12-01",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "pqc"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "IBM Research Quantum and Cryptography",
+          "title": "What Anthropic\u2019s new research means for PQC",
+          "url": "https://research.ibm.com/blog/anthropic-pqc-security"
+        },
         {
           "date": "2026-11-17",
           "date_confidence": "unknown",
@@ -2276,6 +2290,6 @@
     "not_assessed": 19,
     "organizations": 43
   },
-  "updated_at": "2026-12-01T13:42:49.288190+00:00",
+  "updated_at": "2026-12-02T19:44:33.019864+00:00",
   "version": 1
 }

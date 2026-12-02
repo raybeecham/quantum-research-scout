@@ -4,53 +4,53 @@
 
 [Report Index](README.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-01 13:42 UTC_
+_Updated 2026-12-02 19:44 UTC_
 
 Signals are deduplicated across retained reports and preserved in `signals.json` as the durable evidence ledger.
 
 | Signal | Momentum | Importance | Confidence | Status | First seen | Latest seen | Evidence |
 |---|---|---|---|---|---|---|---:|
-| PQC / Crypto Agility | ↗️ rising (20 vs 13) | 🔴 critical | high | 🎯 actionable | 2026-06-21 | 2026-11-30 | 411 |
-| Quantum Sensing | ↗️ rising (2 vs 0) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-11-30 | 58 |
-| Standards / Government | ↗️ rising (4 vs 2) | 🔴 critical | high | 🎯 actionable | 2026-07-21 | 2026-11-30 | 94 |
+| Quantum Sensing | ↗️ rising (3 vs 0) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-01 | 59 |
+| Quantum Software / Tooling | ↗️ rising (9 vs 3) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-01 | 136 |
+| Standards / Government | ↗️ rising (5 vs 2) | 🔴 critical | high | 🎯 actionable | 2026-07-21 | 2026-12-01 | 95 |
 | AI Security | ↘️ declining (3 vs 7) | 🔴 critical | high | 👁️ watching | 2026-07-01 | 2026-11-30 | 41 |
-| QEC / Fault Tolerance | ➡️ stable (16 vs 18) | 🔴 critical | high | 👁️ watching | 2026-06-23 | 2026-11-30 | 148 |
+| PQC / Crypto Agility | ➡️ stable (19 vs 18) | 🔴 critical | high | 👁️ watching | 2026-06-21 | 2026-12-01 | 416 |
+| QEC / Fault Tolerance | ➡️ stable (16 vs 13) | 🔴 critical | high | 👁️ watching | 2026-06-23 | 2026-12-01 | 150 |
 | Quantum Hardware | ➡️ stable (19 vs 21) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-11-30 | 456 |
-| Quantum Networking | ↘️ declining (13 vs 22) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-11-30 | 220 |
-| Quantum Software / Tooling | ➡️ stable (5 vs 4) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-11-30 | 132 |
-
-## PQC / Crypto Agility
-
-- Organizations/sources: The Quantum Insider, Quantum Zeitgeist, QuantumNews.ai, Quantum Computing Report, IACR ePrint
-- Recommended follow-up: Validate standards alignment and look for concrete migration, inventory, and deployment evidence.
-- Recent supporting evidence:
-  - 2026-11-30 — [Securing Enterprise Email Against Quantum Threats: A Ten-Layer Hybrid Architecture and Its Operational Costs](https://arxiv.org/abs/2611.39511) (arXiv RSS cs.CR, score 255)
-  - 2026-11-30 — [Anthropic Publishes AI-Discovered Quasi-Polynomial Quantum Algorithm for Structured Lattices](https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices) (Quantum Computing Report, score 169)
-  - 2026-11-30 — [BrainPhone: A Passive Side-Channel Attack for Speech and Identity Inference Using Consumer BCI Headsets](https://arxiv.org/abs/2611.38468) (arXiv RSS cs.CR, score 77)
-  - 2026-11-30 — [The AI encryption rumors, explained](https://www.qusecure.com/has-ai-broken-encryption) (QuSecure Press Releases, score 68)
-  - 2026-11-29 — [Falcon signature scheme’s quantum safety is now fully proven, hints at resilience](https://quantumzeitgeist.com/falcon-signature-scheme-proven-quantum-computer-resistance) (Quantum Zeitgeist, score 110)
+| Quantum Networking | ↘️ declining (14 vs 21) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-01 | 222 |
 
 ## Quantum Sensing
 
 - Organizations/sources: QuantumNews.ai, The Quantum Insider, Quantum Zeitgeist, Quantum Computing Report, USAspending · Quantum Technologies
 - Recommended follow-up: Prioritize quantified sensitivity, field trials, integration milestones, and customer adoption.
 - Recent supporting evidence:
+  - 2026-12-01 — [Probing Rydberg-state energy shifts beyond the standard quantum limit using a one-step entanglement protocol](https://arxiv.org/abs/2612.00139) (arXiv RSS quant-ph, score 57)
   - 2026-11-30 — [QUANTUM SENSING WITH NON-GAUSSIAN STATES](https://www.usaspending.gov/award/ASST_NON_N000142712090_097) (USAspending · Quantum Technologies, score 100)
   - 2026-11-29 — [Silicon carbide defects show millisecond coherence, could aid quantum sensors](https://quantumzeitgeist.com/silicon-carbide-defects-millisecond-coherence-quantum-sensors) (Quantum Zeitgeist, score 27)
   - 2026-11-14 — [Silicon carbide nanopillars achieve record photon counts for quantum sensors](https://quantumzeitgeist.com/spin-magnetic-silicon-carbide-nanopillars-record) (Quantum Zeitgeist, score 37)
   - 2026-10-30 — [Infleqtion Tests Optical Atomic Clock During US Navy Exercise](https://thequantuminsider.com/2026/10/30/infleqtion-optical-atomic-clock-navy-exercise) (The Quantum Insider, score 37)
-  - 2026-10-19 — [UK Government and UKRI Unveil £78M ($103.8M USD) Quantum Commercialization, Networking, and Skills Package](https://quantumcomputingreport.com/uk-government-and-ukri-unveil-78m-103-8m-usd-quantum-commercialization-networking-and-skills-package) (Quantum Computing Report, score 100)
+
+## Quantum Software / Tooling
+
+- Organizations/sources: Quantum Zeitgeist, The Quantum Insider, QuantumNews.ai, Quantum Computing Report, Quantum Journal
+- Recommended follow-up: Look for reproducible benchmarks, hardware targets, adoption, and production use.
+- Recent supporting evidence:
+  - 2026-12-01 — [Q-CTRL Details Bottom-Up Fault-Tolerant Software Stack and Heterogeneous Q-NEXUS Architecture](https://quantumcomputingreport.com/q-ctrl-details-bottom-up-fault-tolerant-software-stack-and-heterogeneous-q-nexus-architecture) (Quantum Computing Report, score 87)
+  - 2026-12-01 — [Q-CTRL Launches Fire Opal FTQC Software Suite and Releases Open-Source Clifford+T Synthesizer for Qiskit and NVIDIA CUDA-Q](https://quantumcomputingreport.com/q-ctrl-launches-fire-opal-ftqc-software-suite-and-releases-open-source-cliffordt-synthesizer-for-qiskit-and-nvidia-cuda-q) (Quantum Computing Report, score 77)
+  - 2026-12-01 — [Classiq and Diraq Partner on Fault-Tolerant Silicon Quantum Computing](https://thequantuminsider.com/2026/12/01/classiq-diraq-fault-tolerant-silicon-quantum-computing) (The Quantum Insider, score 75)
+  - 2026-12-01 — [liboqs version 0.17.0-rc1](https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0-rc1) (Open Quantum Safe, score 68)
+  - 2026-11-30 — [Homological classification of logical diagonal gates in the Clifford hierarchy](https://arxiv.org/abs/2611.39364) (arXiv RSS quant-ph, score 79)
 
 ## Standards / Government
 
 - Organizations/sources: The Quantum Insider, USAspending · Quantum Technologies, QuantumNews.ai, Quantum Zeitgeist, Quantum Computing Report
 - Recommended follow-up: Monitor deadlines, procurement language, final standards, and implementation guidance.
 - Recent supporting evidence:
+  - 2026-12-01 — [Post-AI Cryptography: Is Cryptographic Security Ready for AI-Driven Cryptanalysis?](https://arxiv.org/abs/2612.00760) (arXiv RSS cs.CR, score 59)
   - 2026-11-30 — [TOWARDS BRAIDING AND FUSION OF QUANTUM CONFINED NONABELIAN ANYONS](https://www.usaspending.gov/award/ASST_NON_N000142712054_097) (USAspending · Quantum Technologies, score 100)
   - 2026-11-29 — [EXPRESS REPORT: QUANTUM OUTBACK POWER WHEELCHAIR](https://www.usaspending.gov/award/CONT_AWD_36C25527K0136_3600_36F79726D0122_3600) (USAspending · Quantum Technologies, score 100)
   - 2026-11-28 — [Tsinghua University team links quantum entanglement to complex manifolds](https://quantumzeitgeist.com/quantum-entanglement-complex-manifolds-renyi-mutual-information) (Quantum Zeitgeist, score 31)
   - 2026-11-27 — [Who’s News: Strategic Appointments at IonQ and Quantum Art](https://quantumcomputingreport.com/whos-news-strategic-appointments-at-ionq-and-quantum-art) (Quantum Computing Report, score 31)
-  - 2026-11-20 — [How the Department of Commerce’s Quantum Awards Work and What Companies Give in Return](https://thequantuminsider.com/2026/11/20/how-the-department-of-commerces-quantum-awards-work-and-what-companies-give-in-return) (The Quantum Insider, score 100)
 
 ## AI Security
 
@@ -63,16 +63,27 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
   - 2026-11-23 — [Introducing API and AI security on AWS, from discovery to protection](https://aws.amazon.com/blogs/security/introducing-api-and-ai-security-on-aws-from-discovery-to-protection) (AWS Security Blog, score 56)
   - 2026-11-22 — [Extracting Next Generation Access Control Policies from Natural Language Using LLMs: An Intermediate-Representation Approach with Back-Translation Verification](https://arxiv.org/abs/2611.26941) (arXiv RSS cs.CR, score 85)
 
+## PQC / Crypto Agility
+
+- Organizations/sources: The Quantum Insider, Quantum Zeitgeist, QuantumNews.ai, Quantum Computing Report, IACR ePrint
+- Recommended follow-up: Validate standards alignment and look for concrete migration, inventory, and deployment evidence.
+- Recent supporting evidence:
+  - 2026-12-01 — [Did Anthropic break PQC? No, far from it, and here is why](https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why) (PQShield, score 204)
+  - 2026-12-01 — [What Anthropic’s new research means for PQC](https://research.ibm.com/blog/anthropic-pqc-security) (IBM Research Quantum and Cryptography, score 154)
+  - 2026-12-01 — [Hybrid Physical-Layer and ML-KEM-768 Key Establishment for 5G NR: Composing Entropy-Bounded Channel Keys with a Post-Quantum KEM over RRC](https://arxiv.org/abs/2612.00403) (arXiv RSS quant-ph, score 123)
+  - 2026-12-01 — [NCSC statement on recent post-quantum cryptography research](https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research) (NCSC UK News, score 100)
+  - 2026-12-01 — [When Encryption Breaks: Why Cryptographic Agility Is the Answer](https://www.qusecure.com/when-encryption-breaks) (QuSecure Press Releases, score 54)
+
 ## QEC / Fault Tolerance
 
 - Organizations/sources: Quantum Zeitgeist, Quantum Computing Report, arXiv RSS quant-ph, The Quantum Insider, QuantumNews.ai
 - Recommended follow-up: Track logical error rates, code overhead, decoder performance, and hardware demonstrations.
 - Recent supporting evidence:
+  - 2026-12-01 — [Quantinuum Demonstrates First Fault-Tolerant Quantum Computation Enabled by Real-Time GPU Decoding](https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding) (Quantinuum News, score 93)
+  - 2026-12-01 — [Quantum Machines Releases End-to-End Latency Telemetry for OPX1000 and NVIDIA CUDA-Q QEC Decoding Over NVQLink](https://quantumcomputingreport.com/quantum-machines-releases-end-to-end-latency-telemetry-for-opx1000-and-nvidia-cuda-q-qec-decoding-over-nvqlink) (Quantum Computing Report, score 66)
   - 2026-11-30 — [Toward Universal Fault-Tolerant Quantum Computation with the Self-Correcting 6D 2-Form $\mathbb{CP}^3$ Code](https://arxiv.org/abs/2611.38233) (arXiv RSS quant-ph, score 111)
   - 2026-11-30 — [RingBP: Folding Code Automorphisms into Time for a Compact Real-Time Relay-BP Decoder](https://arxiv.org/abs/2611.38841) (arXiv RSS quant-ph, score 101)
   - 2026-11-30 — [Rapids decoder cuts quantum error rate by 240x on FPGAs](https://quantumzeitgeist.com/rapids-decoder-fpga-cuts-quantum-error) (Quantum Zeitgeist, score 94)
-  - 2026-11-30 — [Q-CTRL Demonstrates Record-Fidelity Magic State Cultivation with Lattice-Surgery Escape on IBM Quantum Hardware](https://quantumcomputingreport.com/q-ctrl-demonstrates-record-fidelity-magic-state-cultivation-with-lattice-surgery-escape-on-ibm-quantum-hardware) (Quantum Computing Report, score 87)
-  - 2026-11-30 — [Logical entanglement deviation as a geometric diagnostic for quantum error correction](https://arxiv.org/abs/2611.38642) (arXiv RSS quant-ph, score 77)
 
 ## Quantum Hardware
 
@@ -90,19 +101,8 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 - Organizations/sources: Quantum Zeitgeist, The Quantum Insider, QuantumNews.ai, Quantum Computing Report, arXiv RSS quant-ph
 - Recommended follow-up: Watch for measured entanglement distance, fidelity, repeater progress, and deployed links.
 - Recent supporting evidence:
+  - 2026-12-01 — [Guest Post: Could Anthropic's Lattice Research Be the Start of QKD's ChatGPT Moment?](https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment) (The Quantum Insider, score 130)
+  - 2026-12-01 — [Quantized Technologies Raises $5.5 Million for Quantum Networking](https://thequantuminsider.com/2026/12/01/quantized-technologies-raises-5-5-million-seed-funding) (The Quantum Insider, score 60)
   - 2026-11-30 — [Implementation of a Hybrid Scheme Combining Post-Quantum Cryptography and Quantum Key Distribution: A Case Study of ETSI Specifications](https://arxiv.org/abs/2611.38056) (arXiv RSS cs.CR, score 86)
   - 2026-11-29 — [Molecular modulation identifies route To >99% signal conversion efficiency](https://quantumzeitgeist.com/molecular-modulation-high-efficiency-signal-conversion) (Quantum Zeitgeist, score 36)
   - 2026-11-29 — [Spin chain structure factors could reveal optimal thermal entanglement criteria](https://quantumzeitgeist.com/spin-chain-structure-factors-thermal-entanglement-criteria) (Quantum Zeitgeist, score 27)
-  - 2026-11-28 — [Multimode quantum nodes could steer up to 2k-1 neighbours using Gaussian signals](https://quantumzeitgeist.com/multimode-quantum-nodes-gaussian-steering-capability) (Quantum Zeitgeist, score 57)
-  - 2026-11-28 — [Multi-entropy calculation could reveal hidden links between quantum entanglement & geometry](https://quantumzeitgeist.com/multi-entropy-calculation-links-entanglement-and-geometry) (Quantum Zeitgeist, score 27)
-
-## Quantum Software / Tooling
-
-- Organizations/sources: Quantum Zeitgeist, The Quantum Insider, QuantumNews.ai, Quantum Computing Report, Quantum Journal
-- Recommended follow-up: Look for reproducible benchmarks, hardware targets, adoption, and production use.
-- Recent supporting evidence:
-  - 2026-11-30 — [Homological classification of logical diagonal gates in the Clifford hierarchy](https://arxiv.org/abs/2611.39364) (arXiv RSS quant-ph, score 79)
-  - 2026-11-28 — [Tsukuba Team links Berry connection to potential ‘superconducting state](https://quantumzeitgeist.com/berry-connection-fluctuations-link-to-superconductivity) (Quantum Zeitgeist, score 31)
-  - 2026-11-27 — [QUTAC and VDMA Release Practical Guide on Post-Quantum Cryptography for Industrial Systems](https://quantumcomputingreport.com/qutac-and-vdma-release-practical-guide-on-post-quantum-cryptography-for-industrial-systems) (Quantum Computing Report, score 66)
-  - 2026-11-25 — [Zapata Quantum and University of Maryland Launch ForShor.ai Formal Verification Challenge for AI-Assisted Quantum Algorithm Design](https://quantumcomputingreport.com/zapata-quantum-and-university-of-maryland-launch-forshor-ai-formal-verification-challenge-for-ai-assisted-quantum-algorithm-design) (Quantum Computing Report, score 67)
-  - 2026-11-25 — [Evaluating Post-Quantum and Hybrid Signatures for Blockchains: Performance, Storage and Ledger Growth](https://arxiv.org/abs/2611.34229) (arXiv RSS cs.CR, score 57)

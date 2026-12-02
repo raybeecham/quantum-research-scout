@@ -4090,13 +4090,58 @@
           "source": "arXiv RSS cs.CR",
           "title": "Securing Enterprise Email Against Quantum Threats: A Ten-Layer Hybrid Architecture and Its Operational Costs",
           "url": "https://arxiv.org/abs/2611.39511"
+        },
+        {
+          "date": "2026-12-01",
+          "key": "https://www.qusecure.com/when-encryption-breaks",
+          "report": "2026-12/2026-12-01-digest.md",
+          "score": 54,
+          "source": "QuSecure Press Releases",
+          "title": "When Encryption Breaks: Why Cryptographic Agility Is the Answer",
+          "url": "https://www.qusecure.com/when-encryption-breaks"
+        },
+        {
+          "date": "2026-12-01",
+          "key": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+          "report": "2026-12/2026-12-01-digest.md",
+          "score": 100,
+          "source": "NCSC UK News",
+          "title": "NCSC statement on recent post-quantum cryptography research",
+          "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research"
+        },
+        {
+          "date": "2026-12-01",
+          "key": "https://arxiv.org/abs/2612.00403",
+          "report": "2026-12/2026-12-01-digest.md",
+          "score": 123,
+          "source": "arXiv RSS quant-ph",
+          "title": "Hybrid Physical-Layer and ML-KEM-768 Key Establishment for 5G NR: Composing Entropy-Bounded Channel Keys with a Post-Quantum KEM over RRC",
+          "url": "https://arxiv.org/abs/2612.00403"
+        },
+        {
+          "date": "2026-12-01",
+          "key": "https://research.ibm.com/blog/anthropic-pqc-security",
+          "report": "2026-12/2026-12-01-digest.md",
+          "score": 154,
+          "source": "IBM Research Quantum and Cryptography",
+          "title": "What Anthropic\u2019s new research means for PQC",
+          "url": "https://research.ibm.com/blog/anthropic-pqc-security"
+        },
+        {
+          "date": "2026-12-01",
+          "key": "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why",
+          "report": "2026-12/2026-12-01-digest.md",
+          "score": 204,
+          "source": "PQShield",
+          "title": "Did Anthropic break PQC? No, far from it, and here is why",
+          "url": "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why"
         }
       ],
       "first_seen": "2026-06-21",
       "follow_up": "Validate standards alignment and look for concrete migration, inventory, and deployment evidence.",
       "importance": "critical",
-      "latest_seen": "2026-11-30",
-      "momentum": "rising",
+      "latest_seen": "2026-12-01",
+      "momentum": "stable",
       "organizations": [
         "The Quantum Insider",
         "Quantum Zeitgeist",
@@ -4104,9 +4149,9 @@
         "Quantum Computing Report",
         "IACR ePrint"
       ],
-      "prior_count": 13,
-      "recent_count": 20,
-      "status": "actionable"
+      "prior_count": 18,
+      "recent_count": 19,
+      "status": "watching"
     },
     "QEC / Fault Tolerance": {
       "confidence": "high",
@@ -5442,12 +5487,30 @@
           "source": "arXiv RSS quant-ph",
           "title": "Toward Universal Fault-Tolerant Quantum Computation with the Self-Correcting 6D 2-Form $\\mathbb{CP}^3$ Code",
           "url": "https://arxiv.org/abs/2611.38233"
+        },
+        {
+          "date": "2026-12-01",
+          "key": "https://quantumcomputingreport.com/quantum-machines-releases-end-to-end-latency-telemetry-for-opx1000-and-nvidia-cuda-q-qec-decoding-over-nvqlink",
+          "report": "2026-12/2026-12-01-digest.md",
+          "score": 66,
+          "source": "Quantum Computing Report",
+          "title": "Quantum Machines Releases End-to-End Latency Telemetry for OPX1000 and NVIDIA CUDA-Q QEC Decoding Over NVQLink",
+          "url": "https://quantumcomputingreport.com/quantum-machines-releases-end-to-end-latency-telemetry-for-opx1000-and-nvidia-cuda-q-qec-decoding-over-nvqlink"
+        },
+        {
+          "date": "2026-12-01",
+          "key": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding",
+          "report": "2026-12/2026-12-01-digest.md",
+          "score": 93,
+          "source": "Quantinuum News",
+          "title": "Quantinuum Demonstrates First Fault-Tolerant Quantum Computation Enabled by Real-Time GPU Decoding",
+          "url": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding"
         }
       ],
       "first_seen": "2026-06-23",
       "follow_up": "Track logical error rates, code overhead, decoder performance, and hardware demonstrations.",
       "importance": "critical",
-      "latest_seen": "2026-11-30",
+      "latest_seen": "2026-12-01",
       "momentum": "stable",
       "organizations": [
         "Quantum Zeitgeist",
@@ -5456,7 +5519,7 @@
         "The Quantum Insider",
         "QuantumNews.ai"
       ],
-      "prior_count": 18,
+      "prior_count": 13,
       "recent_count": 16,
       "status": "watching"
     },
@@ -11566,12 +11629,30 @@
           "source": "arXiv RSS cs.CR",
           "title": "Implementation of a Hybrid Scheme Combining Post-Quantum Cryptography and Quantum Key Distribution: A Case Study of ETSI Specifications",
           "url": "https://arxiv.org/abs/2611.38056"
+        },
+        {
+          "date": "2026-12-01",
+          "key": "https://thequantuminsider.com/2026/12/01/quantized-technologies-raises-5-5-million-seed-funding",
+          "report": "2026-12/2026-12-01-digest.md",
+          "score": 60,
+          "source": "The Quantum Insider",
+          "title": "Quantized Technologies Raises $5.5 Million for Quantum Networking",
+          "url": "https://thequantuminsider.com/2026/12/01/quantized-technologies-raises-5-5-million-seed-funding"
+        },
+        {
+          "date": "2026-12-01",
+          "key": "https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment",
+          "report": "2026-12/2026-12-01-digest.md",
+          "score": 130,
+          "source": "The Quantum Insider",
+          "title": "Guest Post: Could Anthropic's Lattice Research Be the Start of QKD's ChatGPT Moment?",
+          "url": "https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Watch for measured entanglement distance, fidelity, repeater progress, and deployed links.",
       "importance": "critical",
-      "latest_seen": "2026-11-30",
+      "latest_seen": "2026-12-01",
       "momentum": "declining",
       "organizations": [
         "Quantum Zeitgeist",
@@ -11580,8 +11661,8 @@
         "Quantum Computing Report",
         "arXiv RSS quant-ph"
       ],
-      "prior_count": 22,
-      "recent_count": 13,
+      "prior_count": 21,
+      "recent_count": 14,
       "status": "watching"
     },
     "Quantum Sensing": {
@@ -12108,12 +12189,21 @@
           "source": "USAspending \u00b7 Quantum Technologies",
           "title": "QUANTUM SENSING WITH NON-GAUSSIAN STATES",
           "url": "https://www.usaspending.gov/award/ASST_NON_N000142712090_097"
+        },
+        {
+          "date": "2026-12-01",
+          "key": "https://arxiv.org/abs/2612.00139",
+          "report": "2026-12/2026-12-01-digest.md",
+          "score": 57,
+          "source": "arXiv RSS quant-ph",
+          "title": "Probing Rydberg-state energy shifts beyond the standard quantum limit using a one-step entanglement protocol",
+          "url": "https://arxiv.org/abs/2612.00139"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Prioritize quantified sensitivity, field trials, integration milestones, and customer adoption.",
       "importance": "critical",
-      "latest_seen": "2026-11-30",
+      "latest_seen": "2026-12-01",
       "momentum": "rising",
       "organizations": [
         "QuantumNews.ai",
@@ -12123,7 +12213,7 @@
         "USAspending \u00b7 Quantum Technologies"
       ],
       "prior_count": 0,
-      "recent_count": 2,
+      "recent_count": 3,
       "status": "actionable"
     },
     "Quantum Software / Tooling": {
@@ -13316,13 +13406,49 @@
           "source": "arXiv RSS quant-ph",
           "title": "Homological classification of logical diagonal gates in the Clifford hierarchy",
           "url": "https://arxiv.org/abs/2611.39364"
+        },
+        {
+          "date": "2026-12-01",
+          "key": "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0-rc1",
+          "report": "2026-12/2026-12-01-digest.md",
+          "score": 68,
+          "source": "Open Quantum Safe",
+          "title": "liboqs version 0.17.0-rc1",
+          "url": "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0-rc1"
+        },
+        {
+          "date": "2026-12-01",
+          "key": "https://thequantuminsider.com/2026/12/01/classiq-diraq-fault-tolerant-silicon-quantum-computing",
+          "report": "2026-12/2026-12-01-digest.md",
+          "score": 75,
+          "source": "The Quantum Insider",
+          "title": "Classiq and Diraq Partner on Fault-Tolerant Silicon Quantum Computing",
+          "url": "https://thequantuminsider.com/2026/12/01/classiq-diraq-fault-tolerant-silicon-quantum-computing"
+        },
+        {
+          "date": "2026-12-01",
+          "key": "https://quantumcomputingreport.com/q-ctrl-launches-fire-opal-ftqc-software-suite-and-releases-open-source-cliffordt-synthesizer-for-qiskit-and-nvidia-cuda-q",
+          "report": "2026-12/2026-12-01-digest.md",
+          "score": 77,
+          "source": "Quantum Computing Report",
+          "title": "Q-CTRL Launches Fire Opal FTQC Software Suite and Releases Open-Source Clifford+T Synthesizer for Qiskit and NVIDIA CUDA-Q",
+          "url": "https://quantumcomputingreport.com/q-ctrl-launches-fire-opal-ftqc-software-suite-and-releases-open-source-cliffordt-synthesizer-for-qiskit-and-nvidia-cuda-q"
+        },
+        {
+          "date": "2026-12-01",
+          "key": "https://quantumcomputingreport.com/q-ctrl-details-bottom-up-fault-tolerant-software-stack-and-heterogeneous-q-nexus-architecture",
+          "report": "2026-12/2026-12-01-digest.md",
+          "score": 87,
+          "source": "Quantum Computing Report",
+          "title": "Q-CTRL Details Bottom-Up Fault-Tolerant Software Stack and Heterogeneous Q-NEXUS Architecture",
+          "url": "https://quantumcomputingreport.com/q-ctrl-details-bottom-up-fault-tolerant-software-stack-and-heterogeneous-q-nexus-architecture"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Look for reproducible benchmarks, hardware targets, adoption, and production use.",
       "importance": "critical",
-      "latest_seen": "2026-11-30",
-      "momentum": "stable",
+      "latest_seen": "2026-12-01",
+      "momentum": "rising",
       "organizations": [
         "Quantum Zeitgeist",
         "The Quantum Insider",
@@ -13330,9 +13456,9 @@
         "Quantum Computing Report",
         "Quantum Journal"
       ],
-      "prior_count": 4,
-      "recent_count": 5,
-      "status": "watching"
+      "prior_count": 3,
+      "recent_count": 9,
+      "status": "actionable"
     },
     "Standards / Government": {
       "confidence": "high",
@@ -14182,12 +14308,21 @@
           "source": "USAspending \u00b7 Quantum Technologies",
           "title": "TOWARDS BRAIDING AND FUSION OF QUANTUM CONFINED NONABELIAN ANYONS",
           "url": "https://www.usaspending.gov/award/ASST_NON_N000142712054_097"
+        },
+        {
+          "date": "2026-12-01",
+          "key": "https://arxiv.org/abs/2612.00760",
+          "report": "2026-12/2026-12-01-digest.md",
+          "score": 59,
+          "source": "arXiv RSS cs.CR",
+          "title": "Post-AI Cryptography: Is Cryptographic Security Ready for AI-Driven Cryptanalysis?",
+          "url": "https://arxiv.org/abs/2612.00760"
         }
       ],
       "first_seen": "2026-07-21",
       "follow_up": "Monitor deadlines, procurement language, final standards, and implementation guidance.",
       "importance": "critical",
-      "latest_seen": "2026-11-30",
+      "latest_seen": "2026-12-01",
       "momentum": "rising",
       "organizations": [
         "The Quantum Insider",
@@ -14197,10 +14332,10 @@
         "Quantum Computing Report"
       ],
       "prior_count": 2,
-      "recent_count": 4,
+      "recent_count": 5,
       "status": "actionable"
     }
   },
-  "updated_at": "2026-12-01T13:42:48.203962+00:00",
+  "updated_at": "2026-12-02T19:44:32.288817+00:00",
   "version": 1
 }

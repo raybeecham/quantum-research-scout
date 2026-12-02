@@ -318,12 +318,543 @@
       ]
     }
   ],
-  "added": [],
+  "added": [
+    {
+      "authority": "authoritative",
+      "change_type": "added",
+      "claim_id": "claim-e5b0bac2e685a178",
+      "confidence": "high",
+      "effective_date": "2026-08-10",
+      "first_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "last_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "object": null,
+      "predicate": "opportunity_status",
+      "sources": [
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-bd9ad6a9c9130c7b",
+          "locator": "opportunity_status:awarded",
+          "title": "HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME",
+          "url": "https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700",
+          "verification_status": "source_reported"
+        }
+      ],
+      "subject": {
+        "identifier": "usaspending:N0002426F8528",
+        "label": "HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME",
+        "node_id": "award:usaspending:N0002426F8528",
+        "node_type": "award"
+      },
+      "value": "awarded"
+    },
+    {
+      "authority": "authoritative",
+      "change_type": "added",
+      "claim_id": "claim-0c286d0aae60de46",
+      "confidence": "high",
+      "effective_date": "2026-08-10",
+      "first_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "last_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "object": null,
+      "predicate": "awarding_agency",
+      "sources": [
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-c2261b52383ad3a0",
+          "locator": "awarding_agency:department of defense",
+          "title": "HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME",
+          "url": "https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700",
+          "verification_status": "source_reported"
+        }
+      ],
+      "subject": {
+        "identifier": "usaspending:N0002426F8528",
+        "label": "HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME",
+        "node_id": "award:usaspending:N0002426F8528",
+        "node_type": "award"
+      },
+      "value": "Department of Defense"
+    },
+    {
+      "authority": "authoritative",
+      "change_type": "added",
+      "claim_id": "claim-cebdf3bbaae21498",
+      "confidence": "high",
+      "effective_date": "2026-08-10",
+      "first_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "last_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "object": null,
+      "predicate": "reported_amount",
+      "sources": [
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-6c3030d6af3857b9",
+          "locator": "reported_amount:15053825.0",
+          "title": "HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME",
+          "url": "https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700",
+          "verification_status": "source_reported"
+        }
+      ],
+      "subject": {
+        "identifier": "usaspending:N0002426F8528",
+        "label": "HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME",
+        "node_id": "award:usaspending:N0002426F8528",
+        "node_type": "award"
+      },
+      "value": 15053825.0
+    },
+    {
+      "authority": "analytical",
+      "change_type": "added",
+      "claim_id": "claim-33d8e9fda6c672fd",
+      "confidence": "high",
+      "effective_date": "2026-08-10",
+      "first_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "last_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "object": {
+        "identifier": "usaspending:N0002426F8528",
+        "label": "HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME",
+        "node_id": "award:usaspending:N0002426F8528",
+        "node_type": "award"
+      },
+      "predicate": "executes_through",
+      "sources": [
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-41f6218f9af71236",
+          "locator": "executes_through:award:usaspending:N0002426F8528",
+          "title": "HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME",
+          "url": "https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700",
+          "verification_status": "source_reported"
+        }
+      ],
+      "subject": {
+        "identifier": "golden-dome",
+        "label": "Golden Dome for America",
+        "node_id": "mission:golden-dome",
+        "node_type": "mission"
+      },
+      "value": null
+    },
+    {
+      "authority": "authoritative",
+      "change_type": "added",
+      "claim_id": "claim-ff25f34d5dc0c7c3",
+      "confidence": "high",
+      "effective_date": "2026-08-10",
+      "first_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "last_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "object": {
+        "identifier": "uei:MG1PPMPNS9G3",
+        "label": "UNIVERSITY OF TEXAS AT AUSTIN",
+        "node_id": "recipient_or_contractor:uei:MG1PPMPNS9G3",
+        "node_type": "recipient_or_contractor"
+      },
+      "predicate": "reported_recipient",
+      "sources": [
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-438b3c8de1aaf184",
+          "locator": "reported_recipient:recipient_or_contractor:uei:MG1PPMPNS9G3",
+          "title": "HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME",
+          "url": "https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700",
+          "verification_status": "source_reported"
+        }
+      ],
+      "subject": {
+        "identifier": "usaspending:N0002426F8528",
+        "label": "HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME",
+        "node_id": "award:usaspending:N0002426F8528",
+        "node_type": "award"
+      },
+      "value": null
+    },
+    {
+      "authority": "authoritative",
+      "change_type": "added",
+      "claim_id": "claim-ff61262c5517b72c",
+      "confidence": "high",
+      "effective_date": "2026-08-10",
+      "first_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "last_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "object": null,
+      "predicate": "opportunity_status",
+      "sources": [
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-bd9ad6a9c9130c7b",
+          "locator": "opportunity_status:awarded",
+          "title": "HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME",
+          "url": "https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700",
+          "verification_status": "source_reported"
+        }
+      ],
+      "subject": {
+        "identifier": "mission_tracker:https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700",
+        "label": "HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME",
+        "node_id": "award_notice:mission_tracker:https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700",
+        "node_type": "award_notice"
+      },
+      "value": "awarded"
+    },
+    {
+      "authority": "authoritative",
+      "change_type": "added",
+      "claim_id": "claim-cebb738da4b924c6",
+      "confidence": "high",
+      "effective_date": "2026-08-10",
+      "first_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "last_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "object": null,
+      "predicate": "awarding_agency",
+      "sources": [
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-d61d81a9b71cd442",
+          "locator": "awarding_agency:usaspending \u00b7 golden dome",
+          "title": "HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME",
+          "url": "https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700",
+          "verification_status": "source_reported"
+        }
+      ],
+      "subject": {
+        "identifier": "mission_tracker:https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700",
+        "label": "HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME",
+        "node_id": "award_notice:mission_tracker:https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700",
+        "node_type": "award_notice"
+      },
+      "value": "USAspending \u00b7 Golden Dome"
+    },
+    {
+      "authority": "authoritative",
+      "change_type": "added",
+      "claim_id": "claim-c86fa9be461dee14",
+      "confidence": "high",
+      "effective_date": "2026-08-10",
+      "first_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "last_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "object": null,
+      "predicate": "reported_amount",
+      "sources": [
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-77866248c1bbbec5",
+          "locator": "reported_amount:15.0",
+          "title": "HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME",
+          "url": "https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700",
+          "verification_status": "source_reported"
+        }
+      ],
+      "subject": {
+        "identifier": "mission_tracker:https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700",
+        "label": "HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME",
+        "node_id": "award_notice:mission_tracker:https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700",
+        "node_type": "award_notice"
+      },
+      "value": 15.0
+    },
+    {
+      "authority": "analytical",
+      "change_type": "added",
+      "claim_id": "claim-c98c50755d15c72c",
+      "confidence": "high",
+      "effective_date": "2026-08-10",
+      "first_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "last_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "object": {
+        "identifier": "mission_tracker:https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700",
+        "label": "HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME",
+        "node_id": "award_notice:mission_tracker:https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700",
+        "node_type": "award_notice"
+      },
+      "predicate": "executes_through",
+      "sources": [
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-e8660896fed67445",
+          "locator": "executes_through:award_notice:mission_tracker:https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700",
+          "title": "HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME",
+          "url": "https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700",
+          "verification_status": "source_reported"
+        }
+      ],
+      "subject": {
+        "identifier": "golden-dome",
+        "label": "Golden Dome for America",
+        "node_id": "mission:golden-dome",
+        "node_type": "mission"
+      },
+      "value": null
+    },
+    {
+      "authority": "authoritative",
+      "change_type": "added",
+      "claim_id": "claim-b64b251e3a6e40d0",
+      "confidence": "high",
+      "effective_date": "2026-11-23",
+      "first_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "last_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "object": null,
+      "predicate": "opportunity_status",
+      "sources": [
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-9634bb9595ba6588",
+          "locator": "opportunity_status:awarded",
+          "title": "THIS PROPOSAL REQUESTS $2.35 MILLION IN DEPARTMENT OF THE INTERIOR CAPITAL IMPROVEMENT PROJECT (CIP) FUNDS TO SUPPORT THE ARCHITECTURE AND ENGINEERING (A E) DESIGN OF A NEW\u2026",
+          "url": "https://www.usaspending.gov/award/ASST_NON_D27AP00100_014",
+          "verification_status": "source_reported"
+        }
+      ],
+      "subject": {
+        "identifier": "usaspending:D27AP00100",
+        "label": "THIS PROPOSAL REQUESTS $2.35 MILLION IN DEPARTMENT OF THE INTERIOR CAPITAL IMPROVEMENT PROJECT (CIP) FUNDS TO SUPPORT THE ARCHITECTURE AND ENGINEERING (A E) DESIGN OF A NEW\u2026",
+        "node_id": "award:usaspending:D27AP00100",
+        "node_type": "award"
+      },
+      "value": "awarded"
+    },
+    {
+      "authority": "authoritative",
+      "change_type": "added",
+      "claim_id": "claim-23a8973ea53f7808",
+      "confidence": "high",
+      "effective_date": "2026-11-23",
+      "first_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "last_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "object": null,
+      "predicate": "awarding_agency",
+      "sources": [
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-63a9493b165cd769",
+          "locator": "awarding_agency:department of the interior",
+          "title": "THIS PROPOSAL REQUESTS $2.35 MILLION IN DEPARTMENT OF THE INTERIOR CAPITAL IMPROVEMENT PROJECT (CIP) FUNDS TO SUPPORT THE ARCHITECTURE AND ENGINEERING (A E) DESIGN OF A NEW\u2026",
+          "url": "https://www.usaspending.gov/award/ASST_NON_D27AP00100_014",
+          "verification_status": "source_reported"
+        }
+      ],
+      "subject": {
+        "identifier": "usaspending:D27AP00100",
+        "label": "THIS PROPOSAL REQUESTS $2.35 MILLION IN DEPARTMENT OF THE INTERIOR CAPITAL IMPROVEMENT PROJECT (CIP) FUNDS TO SUPPORT THE ARCHITECTURE AND ENGINEERING (A E) DESIGN OF A NEW\u2026",
+        "node_id": "award:usaspending:D27AP00100",
+        "node_type": "award"
+      },
+      "value": "Department of the Interior"
+    },
+    {
+      "authority": "authoritative",
+      "change_type": "added",
+      "claim_id": "claim-5ab79e00991a5521",
+      "confidence": "high",
+      "effective_date": "2026-11-23",
+      "first_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "last_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "object": null,
+      "predicate": "reported_amount",
+      "sources": [
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-8de3c33ef2783459",
+          "locator": "reported_amount:2350000.0",
+          "title": "THIS PROPOSAL REQUESTS $2.35 MILLION IN DEPARTMENT OF THE INTERIOR CAPITAL IMPROVEMENT PROJECT (CIP) FUNDS TO SUPPORT THE ARCHITECTURE AND ENGINEERING (A E) DESIGN OF A NEW\u2026",
+          "url": "https://www.usaspending.gov/award/ASST_NON_D27AP00100_014",
+          "verification_status": "source_reported"
+        }
+      ],
+      "subject": {
+        "identifier": "usaspending:D27AP00100",
+        "label": "THIS PROPOSAL REQUESTS $2.35 MILLION IN DEPARTMENT OF THE INTERIOR CAPITAL IMPROVEMENT PROJECT (CIP) FUNDS TO SUPPORT THE ARCHITECTURE AND ENGINEERING (A E) DESIGN OF A NEW\u2026",
+        "node_id": "award:usaspending:D27AP00100",
+        "node_type": "award"
+      },
+      "value": 2350000.0
+    },
+    {
+      "authority": "authoritative",
+      "change_type": "added",
+      "claim_id": "claim-cc7a00eb99243a7c",
+      "confidence": "high",
+      "effective_date": "2026-11-23",
+      "first_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "last_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "object": {
+        "identifier": "uei:J5DHQHSHTJE7",
+        "label": "GOVERNMENT OF GUAM- DEPARTMENT OF ADMINISTRATION",
+        "node_id": "recipient_or_contractor:uei:J5DHQHSHTJE7",
+        "node_type": "recipient_or_contractor"
+      },
+      "predicate": "reported_recipient",
+      "sources": [
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-123a4520418bf93c",
+          "locator": "reported_recipient:recipient_or_contractor:uei:J5DHQHSHTJE7",
+          "title": "THIS PROPOSAL REQUESTS $2.35 MILLION IN DEPARTMENT OF THE INTERIOR CAPITAL IMPROVEMENT PROJECT (CIP) FUNDS TO SUPPORT THE ARCHITECTURE AND ENGINEERING (A E) DESIGN OF A NEW\u2026",
+          "url": "https://www.usaspending.gov/award/ASST_NON_D27AP00100_014",
+          "verification_status": "source_reported"
+        }
+      ],
+      "subject": {
+        "identifier": "usaspending:D27AP00100",
+        "label": "THIS PROPOSAL REQUESTS $2.35 MILLION IN DEPARTMENT OF THE INTERIOR CAPITAL IMPROVEMENT PROJECT (CIP) FUNDS TO SUPPORT THE ARCHITECTURE AND ENGINEERING (A E) DESIGN OF A NEW\u2026",
+        "node_id": "award:usaspending:D27AP00100",
+        "node_type": "award"
+      },
+      "value": null
+    },
+    {
+      "authority": "authoritative",
+      "change_type": "added",
+      "claim_id": "claim-bbbc542780713aa5",
+      "confidence": "high",
+      "effective_date": "2026-12-02",
+      "first_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "last_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "object": null,
+      "predicate": "legal_business_name",
+      "sources": [
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-0a45f4c4bbb5ff13",
+          "locator": "legal_business_name:university of texas at austin",
+          "title": "UNIVERSITY OF TEXAS AT AUSTIN",
+          "url": "https://sam.gov/entity/MG1PPMPNS9G3/coreData",
+          "verification_status": "source_reported"
+        }
+      ],
+      "subject": {
+        "identifier": "uei:MG1PPMPNS9G3",
+        "label": "UNIVERSITY OF TEXAS AT AUSTIN",
+        "node_id": "recipient_or_contractor:uei:MG1PPMPNS9G3",
+        "node_type": "recipient_or_contractor"
+      },
+      "value": "UNIVERSITY OF TEXAS AT AUSTIN"
+    },
+    {
+      "authority": "authoritative",
+      "change_type": "added",
+      "claim_id": "claim-35bdd085218aece7",
+      "confidence": "high",
+      "effective_date": "2026-12-02",
+      "first_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "last_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "object": null,
+      "predicate": "uei",
+      "sources": [
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-3229fe811bf1594b",
+          "locator": "uei:mg1ppmpns9g3",
+          "title": "UNIVERSITY OF TEXAS AT AUSTIN",
+          "url": "https://sam.gov/entity/MG1PPMPNS9G3/coreData",
+          "verification_status": "source_reported"
+        }
+      ],
+      "subject": {
+        "identifier": "uei:MG1PPMPNS9G3",
+        "label": "UNIVERSITY OF TEXAS AT AUSTIN",
+        "node_id": "recipient_or_contractor:uei:MG1PPMPNS9G3",
+        "node_type": "recipient_or_contractor"
+      },
+      "value": "MG1PPMPNS9G3"
+    },
+    {
+      "authority": "authoritative",
+      "change_type": "added",
+      "claim_id": "claim-1bcb51e490a05359",
+      "confidence": "high",
+      "effective_date": "2026-12-02",
+      "first_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "last_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "object": null,
+      "predicate": "cage_code",
+      "sources": [
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-11297e17b6a508cc",
+          "locator": "cage_code:55354",
+          "title": "UNIVERSITY OF TEXAS AT AUSTIN",
+          "url": "https://sam.gov/entity/MG1PPMPNS9G3/coreData",
+          "verification_status": "source_reported"
+        }
+      ],
+      "subject": {
+        "identifier": "uei:MG1PPMPNS9G3",
+        "label": "UNIVERSITY OF TEXAS AT AUSTIN",
+        "node_id": "recipient_or_contractor:uei:MG1PPMPNS9G3",
+        "node_type": "recipient_or_contractor"
+      },
+      "value": "55354"
+    },
+    {
+      "authority": "authoritative",
+      "change_type": "added",
+      "claim_id": "claim-83f7809f906fcf51",
+      "confidence": "high",
+      "effective_date": "2026-12-02",
+      "first_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "last_observed_at": "2026-12-02T19:35:56.058476+00:00",
+      "object": null,
+      "predicate": "registration_status",
+      "sources": [
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-410e8402ca9843b8",
+          "locator": "registration_status:active",
+          "title": "UNIVERSITY OF TEXAS AT AUSTIN",
+          "url": "https://sam.gov/entity/MG1PPMPNS9G3/coreData",
+          "verification_status": "source_reported"
+        }
+      ],
+      "subject": {
+        "identifier": "uei:MG1PPMPNS9G3",
+        "label": "UNIVERSITY OF TEXAS AT AUSTIN",
+        "node_id": "recipient_or_contractor:uei:MG1PPMPNS9G3",
+        "node_type": "recipient_or_contractor"
+      },
+      "value": "Active"
+    }
+  ],
   "baseline_initialized": false,
   "changed": [],
   "comparison_basis": "prior_successful_ledger_build",
-  "comparison_ended_at": "2026-12-01T13:32:19.941716+00:00",
-  "comparison_started_at": "2026-11-30T05:35:32.972594+00:00",
+  "comparison_ended_at": "2026-12-02T19:35:56.058476+00:00",
+  "comparison_started_at": "2026-12-01T13:32:19.941716+00:00",
   "conflict_opened": [],
   "conflict_resolved": [],
   "conflicts": [],
@@ -1239,19 +1770,19 @@
     }
   ],
   "scope_note": "Material claim-level changes observed since the prior ledger build. The initial build establishes a baseline and does not label every existing claim as new.",
-  "since": "2026-11-30T05:35:32.972594+00:00",
+  "since": "2026-12-01T13:32:19.941716+00:00",
   "summary": {
-    "active_claims": 5218,
-    "added": 0,
+    "active_claims": 5235,
+    "added": 17,
     "changed": 0,
     "conflicts": 19,
     "conflicts_opened": 0,
     "conflicts_resolved": 0,
-    "material_changes": 27,
+    "material_changes": 44,
     "resolved": 27,
     "superseded": 0
   },
   "superseded": [],
-  "updated_at": "2026-12-01T13:32:19.941716+00:00",
+  "updated_at": "2026-12-02T19:35:56.058476+00:00",
   "version": 1
 }

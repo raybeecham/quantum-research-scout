@@ -1,5 +1,5 @@
 {
-  "as_of_date": "2026-12-01",
+  "as_of_date": "2026-12-02",
   "contractor_identities": [
     {
       "aliases": [
@@ -522,6 +522,20 @@
     },
     {
       "aliases": [
+        "UNIVERSITY OF TEXAS AT AUSTIN"
+      ],
+      "cage_codes": [],
+      "canonical_name": "UNIVERSITY OF TEXAS AT AUSTIN",
+      "identity_id": "uei:MG1PPMPNS9G3",
+      "parent_name": null,
+      "parent_uei": null,
+      "record_count": 2,
+      "resolution_basis": "authoritative UEI",
+      "resolution_confidence": "high",
+      "uei": "MG1PPMPNS9G3"
+    },
+    {
+      "aliases": [
         "UNIVERSITY OF OKLAHOMA"
       ],
       "cage_codes": [],
@@ -533,20 +547,6 @@
       "resolution_basis": "authoritative UEI",
       "resolution_confidence": "high",
       "uei": "EVTSTTLCEWS5"
-    },
-    {
-      "aliases": [
-        "UNIVERSITY OF NOTRE DAME DU LAC"
-      ],
-      "cage_codes": [],
-      "canonical_name": "UNIVERSITY OF NOTRE DAME DU LAC",
-      "identity_id": "uei:FPU6XGFXMBE9",
-      "parent_name": null,
-      "parent_uei": null,
-      "record_count": 2,
-      "resolution_basis": "authoritative UEI",
-      "resolution_confidence": "high",
-      "uei": "FPU6XGFXMBE9"
     },
     {
       "aliases": [
@@ -981,20 +981,6 @@
       "resolution_basis": "authoritative UEI",
       "resolution_confidence": "high",
       "uei": "JZ72AL5DUEW7"
-    },
-    {
-      "aliases": [
-        "GEORGE MASON UNIVERSITY"
-      ],
-      "cage_codes": [],
-      "canonical_name": "GEORGE MASON UNIVERSITY",
-      "identity_id": "uei:EADLFP7Z72E5",
-      "parent_name": null,
-      "parent_uei": null,
-      "record_count": 2,
-      "resolution_basis": "authoritative UEI",
-      "resolution_confidence": "high",
-      "uei": "EADLFP7Z72E5"
     },
     {
       "aliases": [
@@ -1461,20 +1447,6 @@
     },
     {
       "aliases": [
-        "UNIVERSITY OF TEXAS AT AUSTIN"
-      ],
-      "cage_codes": [],
-      "canonical_name": "UNIVERSITY OF TEXAS AT AUSTIN",
-      "identity_id": "uei:MG1PPMPNS9G3",
-      "parent_name": null,
-      "parent_uei": null,
-      "record_count": 1,
-      "resolution_basis": "authoritative UEI",
-      "resolution_confidence": "high",
-      "uei": "MG1PPMPNS9G3"
-    },
-    {
-      "aliases": [
         "UNIVERSITY OF TENNESSEE"
       ],
       "cage_codes": [],
@@ -1542,6 +1514,20 @@
       "resolution_basis": "authoritative UEI",
       "resolution_confidence": "high",
       "uei": "MKAGLD59JRL1"
+    },
+    {
+      "aliases": [
+        "UNIVERSITY OF NOTRE DAME DU LAC"
+      ],
+      "cage_codes": [],
+      "canonical_name": "UNIVERSITY OF NOTRE DAME DU LAC",
+      "identity_id": "uei:FPU6XGFXMBE9",
+      "parent_name": null,
+      "parent_uei": null,
+      "record_count": 1,
+      "resolution_basis": "authoritative UEI",
+      "resolution_confidence": "high",
+      "uei": "FPU6XGFXMBE9"
     },
     {
       "aliases": [
@@ -2228,20 +2214,6 @@
       "resolution_basis": "authoritative UEI",
       "resolution_confidence": "high",
       "uei": "FCZRM3WLW5M5"
-    },
-    {
-      "aliases": [
-        "SDVO SOLUTIONS, LLC"
-      ],
-      "cage_codes": [],
-      "canonical_name": "SDVO SOLUTIONS, LLC",
-      "identity_id": "uei:KL7DMG4LKFM5",
-      "parent_name": null,
-      "parent_uei": null,
-      "record_count": 1,
-      "resolution_basis": "authoritative UEI",
-      "resolution_confidence": "high",
-      "uei": "KL7DMG4LKFM5"
     },
     {
       "aliases": [
@@ -3169,6 +3141,20 @@
     },
     {
       "aliases": [
+        "GOVERNMENT OF GUAM- DEPARTMENT OF ADMINISTRATION"
+      ],
+      "cage_codes": [],
+      "canonical_name": "GOVERNMENT OF GUAM- DEPARTMENT OF ADMINISTRATION",
+      "identity_id": "uei:J5DHQHSHTJE7",
+      "parent_name": null,
+      "parent_uei": null,
+      "record_count": 1,
+      "resolution_basis": "authoritative UEI",
+      "resolution_confidence": "high",
+      "uei": "J5DHQHSHTJE7"
+    },
+    {
+      "aliases": [
         "GOLDSTONE PARTNERS LLC"
       ],
       "cage_codes": [],
@@ -3222,6 +3208,20 @@
       "resolution_basis": "authoritative UEI",
       "resolution_confidence": "high",
       "uei": "L3G5SBQ2PLK5"
+    },
+    {
+      "aliases": [
+        "GEORGE MASON UNIVERSITY"
+      ],
+      "cage_codes": [],
+      "canonical_name": "GEORGE MASON UNIVERSITY",
+      "identity_id": "uei:EADLFP7Z72E5",
+      "parent_name": null,
+      "parent_uei": null,
+      "record_count": 1,
+      "resolution_basis": "authoritative UEI",
+      "resolution_confidence": "high",
+      "uei": "EADLFP7Z72E5"
     },
     {
       "aliases": [
@@ -4979,8 +4979,8 @@
     },
     {
       "announced_funding_value": 0.0,
-      "award_count": 4,
-      "known_award_value": 5066926.7700000005,
+      "award_count": 6,
+      "known_award_value": 20120766.77,
       "mission_id": "golden-dome",
       "mission_name": "Golden Dome for America",
       "mission_url": "https://www.whitehouse.gov/presidential-actions/2025/01/the-iron-dome-for-america/",
@@ -4989,10 +4989,36 @@
       "priority": "critical",
       "recipients_and_contractors": [
         "CITY OF HUNTSVILLE",
-        "KPMG LLP"
+        "KPMG LLP",
+        "UNIVERSITY OF TEXAS AT AUSTIN"
       ],
-      "record_count": 7,
+      "record_count": 9,
       "records": [
+        {
+          "amount": 15053825.0,
+          "date": "2026-08-10",
+          "key": "usaspending:N0002426F8528",
+          "link": {
+            "admission": {
+              "basis": "named program match: Golden Dome",
+              "confidence": "high",
+              "reason_codes": [
+                "exact_mission_name"
+              ],
+              "score": 95,
+              "status": "accepted"
+            },
+            "basis": "named program match: Golden Dome",
+            "confidence": "high",
+            "mission_id": "golden-dome",
+            "mission_name": "Golden Dome for America",
+            "score": 95
+          },
+          "record_type": "award",
+          "status": "awarded",
+          "title": "HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME",
+          "url": "https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700"
+        },
         {
           "amount": 5054982.36,
           "date": "2026-04-01",
@@ -5017,6 +5043,31 @@
           "status": "awarded",
           "title": "THIS ACTION IS PROVIDING WORKFLOW AND WORKSTREAM ESTABLISHMENT FOR THE GOLDEN DOME FOR AMERICA PROGRAM OFFICE.",
           "url": "https://www.usaspending.gov/award/CONT_AWD_FA714626C0012_9700_-NONE-_-NONE-"
+        },
+        {
+          "amount": 15.0,
+          "date": "2026-08-10",
+          "key": "mission_tracker:https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700",
+          "link": {
+            "admission": {
+              "basis": "configured mission identifier",
+              "confidence": "high",
+              "reason_codes": [
+                "configured_identifier"
+              ],
+              "score": 100,
+              "status": "accepted"
+            },
+            "basis": "configured mission identifier",
+            "confidence": "high",
+            "mission_id": "golden-dome",
+            "mission_name": "Golden Dome for America",
+            "score": 100
+          },
+          "record_type": "award_notice",
+          "status": "awarded",
+          "title": "HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME",
+          "url": "https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700"
         },
         {
           "amount": 5.0,
@@ -6618,7 +6669,7 @@
       "base_type": null,
       "close_date": "12/17/2026",
       "date": "2026-03-17",
-      "days_to_close": 16,
+      "days_to_close": 15,
       "deadline_status": "closing_this_month",
       "description_url": null,
       "funding_agency": null,
@@ -6677,7 +6728,7 @@
       "base_type": null,
       "close_date": "01/12/2027",
       "date": "2026-10-08",
-      "days_to_close": 42,
+      "days_to_close": 41,
       "deadline_status": "open_window",
       "description_url": null,
       "funding_agency": null,
@@ -6733,7 +6784,7 @@
       "base_type": "Solicitation",
       "close_date": "2031-04-01T23:59:00-04:00",
       "date": "2026-11-04",
-      "days_to_close": 1582,
+      "days_to_close": 1581,
       "deadline_status": "open_window",
       "description_url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=6150c7f02584434a9ea90adeb8260b15",
       "funding_agency": null,
@@ -6800,7 +6851,7 @@
       "base_type": "Sources Sought",
       "close_date": "2026-12-07T17:00:00-05:00",
       "date": "2026-11-20",
-      "days_to_close": 6,
+      "days_to_close": 5,
       "deadline_status": "closing_soon",
       "description_url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=92c1221a05ca49eb87cd904fc87d7d7b",
       "funding_agency": null,
@@ -6873,6 +6924,66 @@
       "awardee": null,
       "awardee_cage": null,
       "awardee_uei": null,
+      "awarding_agency": "DOE-ARPAE",
+      "base_type": null,
+      "classification_code": null,
+      "close_date": "02/02/2027",
+      "configured_mission_ids": [
+        "golden-dome"
+      ],
+      "date": "2026-12-02",
+      "description_url": null,
+      "first_seen_at": "2026-12-02T19:35:56.058476+00:00",
+      "funding_agency": null,
+      "identifier": "DE-FOA-0003642",
+      "key": "grants_gov:DE-FOA-0003642",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
+      "mission_links": [],
+      "naics_code": null,
+      "parent_name": null,
+      "parent_uei": null,
+      "points_of_contact": [],
+      "provider": "grants_gov",
+      "quarantine_stage": "funding evidence admission",
+      "quarantined_mission_links": [],
+      "query_keyword": "Golden Dome",
+      "query_name": "Golden Dome",
+      "recipient": null,
+      "recipient_cage": null,
+      "recipient_uei": null,
+      "record_type": "grant_opportunity",
+      "resource_links": [],
+      "set_aside": null,
+      "source": "Grants.gov \u00b7 Golden Dome",
+      "status": "open",
+      "status_raw": "posted",
+      "subagency": null,
+      "summary": "Agency: DOE-ARPAE \u00b7 Opportunity: DE-FOA-0003642 \u00b7 Status: posted \u00b7 Matched search: Golden Dome",
+      "technology_domains": [],
+      "title": "Frontier Advancement in Scalable Technologies for Energy Resilience (FASTER)",
+      "url": "https://www.grants.gov/search-results-detail/364330"
+    },
+    {
+      "active": null,
+      "additional_info_link": null,
+      "admission": {
+        "basis": "The search configuration supplied context that the returned record does not contain.",
+        "confidence": "low",
+        "reason_codes": [
+          "official_source",
+          "query_metadata_only",
+          "no_contextual_match"
+        ],
+        "score": 25,
+        "status": "quarantined"
+      },
+      "amount": null,
+      "archive_date": null,
+      "assistance_listing_numbers": [],
+      "award_type": null,
+      "awardee": null,
+      "awardee_cage": null,
+      "awardee_uei": null,
       "awarding_agency": "DOT-OSTP",
       "base_type": null,
       "classification_code": null,
@@ -6886,7 +6997,7 @@
       "funding_agency": null,
       "identifier": "DOT-OST-27-A933-001",
       "key": "grants_gov:DOT-OST-27-A933-001",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "parent_name": null,
@@ -6946,7 +7057,7 @@
       "funding_agency": null,
       "identifier": "EDA-B2S-2027",
       "key": "grants_gov:EDA-B2S-2027",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "parent_name": null,
@@ -7006,7 +7117,7 @@
       "funding_agency": null,
       "identifier": "USDA-FS-2026-LSR",
       "key": "grants_gov:USDA-FS-2026-LSR",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "parent_name": null,
@@ -7066,7 +7177,7 @@
       "funding_agency": null,
       "identifier": "ED-GRANTS-101526-001",
       "key": "grants_gov:ED-GRANTS-101526-001",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "parent_name": null,
@@ -7126,7 +7237,7 @@
       "funding_agency": null,
       "identifier": "HHS-2027-ACL-NIDILRR-IFRE-0303",
       "key": "grants_gov:HHS-2027-ACL-NIDILRR-IFRE-0303",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "parent_name": null,
@@ -7186,7 +7297,7 @@
       "funding_agency": null,
       "identifier": "HHS-2027-ACL-NIDILRR-IFDV-0304",
       "key": "grants_gov:HHS-2027-ACL-NIDILRR-IFDV-0304",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "parent_name": null,
@@ -7246,7 +7357,7 @@
       "funding_agency": null,
       "identifier": "DFOP0018819",
       "key": "grants_gov:DFOP0018819",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "parent_name": null,
@@ -7366,7 +7477,7 @@
       "funding_agency": null,
       "identifier": "RFA-DK-28-116",
       "key": "grants_gov:RFA-DK-28-116",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "parent_name": null,
@@ -7726,7 +7837,7 @@
       "funding_agency": null,
       "identifier": "RFA-OH-27-049",
       "key": "grants_gov:RFA-OH-27-049",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "parent_name": null,
@@ -8506,7 +8617,7 @@
       "funding_agency": null,
       "identifier": "F26AS00083",
       "key": "grants_gov:F26AS00083",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "parent_name": null,
@@ -8686,7 +8797,7 @@
       "funding_agency": null,
       "identifier": "F26AS00085",
       "key": "grants_gov:F26AS00085",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "parent_name": null,
@@ -8746,7 +8857,7 @@
       "funding_agency": null,
       "identifier": "F26AS00084",
       "key": "grants_gov:F26AS00084",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "parent_name": null,
@@ -8866,7 +8977,7 @@
       "funding_agency": null,
       "identifier": "RFA-DC-26-001",
       "key": "grants_gov:RFA-DC-26-001",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "parent_name": null,
@@ -8926,7 +9037,7 @@
       "funding_agency": null,
       "identifier": "PA-26-002",
       "key": "grants_gov:PA-26-002",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "parent_name": null,
@@ -8986,7 +9097,7 @@
       "funding_agency": null,
       "identifier": "PAR-26-121",
       "key": "grants_gov:PAR-26-121",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "parent_name": null,
@@ -9046,7 +9157,7 @@
       "funding_agency": null,
       "identifier": "NNH26ZTR001N",
       "key": "grants_gov:NNH26ZTR001N",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "parent_name": null,
@@ -9106,7 +9217,7 @@
       "funding_agency": null,
       "identifier": "PAR-25-068",
       "key": "grants_gov:PAR-25-068",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "parent_name": null,
@@ -9166,7 +9277,7 @@
       "funding_agency": null,
       "identifier": "24-598",
       "key": "grants_gov:24-598",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "parent_name": null,
@@ -11122,7 +11233,7 @@
           ]
         },
         {
-          "name": "GEORGE MASON UNIVERSITY",
+          "name": "FLORIDA ATLANTIC UNIVERSITY",
           "relationship_type": "market peer / potential competitor",
           "score": 6,
           "shared_agencies": [
@@ -11131,7 +11242,7 @@
           ],
           "shared_missions": [],
           "shared_specialties": [
-            "Advanced computing",
+            "Artificial intelligence",
             "Cybersecurity"
           ]
         }
@@ -12705,6 +12816,145 @@
         }
       ],
       "uei": "QDE5UHE5XD16"
+    },
+    {
+      "agencies": [
+        "Department of Defense"
+      ],
+      "aliases": [
+        "UNIVERSITY OF TEXAS AT AUSTIN"
+      ],
+      "award_count": 2,
+      "award_momentum": "new entrant",
+      "cage_codes": [],
+      "contractor_factors": [
+        "2 collected award(s) +12",
+        "known awards $16.7M +11",
+        "mission activity +10",
+        "technology breadth +2",
+        "new entrant momentum +5"
+      ],
+      "contractor_label": "developing",
+      "contractor_score": 40,
+      "identity_id": "uei:MG1PPMPNS9G3",
+      "incumbency": "emerging entrant",
+      "known_award_value": 16703825.0,
+      "mission_ids": [
+        "golden-dome"
+      ],
+      "name": "UNIVERSITY OF TEXAS AT AUSTIN",
+      "network_peers": [
+        {
+          "name": "KPMG LLP",
+          "relationship_type": "mission peer / potential teaming or competition",
+          "score": 7,
+          "shared_agencies": [
+            "Department of Defense"
+          ],
+          "shared_missions": [
+            "golden-dome"
+          ],
+          "shared_specialties": []
+        },
+        {
+          "name": "CITY OF HUNTSVILLE",
+          "relationship_type": "mission peer / potential teaming or competition",
+          "score": 7,
+          "shared_agencies": [
+            "Department of Defense"
+          ],
+          "shared_missions": [
+            "golden-dome"
+          ],
+          "shared_specialties": []
+        },
+        {
+          "name": "UNIVERSITY OF MARYLAND, COLLEGE PARK",
+          "relationship_type": "market peer / potential competitor",
+          "score": 3,
+          "shared_agencies": [
+            "Department of Defense"
+          ],
+          "shared_missions": [],
+          "shared_specialties": [
+            "Autonomy and sensing"
+          ]
+        },
+        {
+          "name": "THE TRUSTEES OF THE STEVENS INSTITUTE OF TECHNOLOGY",
+          "relationship_type": "market peer / potential competitor",
+          "score": 3,
+          "shared_agencies": [
+            "Department of Defense"
+          ],
+          "shared_missions": [],
+          "shared_specialties": [
+            "Autonomy and sensing"
+          ]
+        },
+        {
+          "name": "THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC",
+          "relationship_type": "market peer / potential competitor",
+          "score": 3,
+          "shared_agencies": [
+            "Department of Defense"
+          ],
+          "shared_missions": [],
+          "shared_specialties": [
+            "Autonomy and sensing"
+          ]
+        }
+      ],
+      "opportunity_count": 0,
+      "parent_name": null,
+      "parent_uei": null,
+      "previous_period_award_count": 0,
+      "previous_period_award_value": 0,
+      "recent_award_count": 2,
+      "recent_award_value": 16703825.0,
+      "record_count": 2,
+      "record_keys": [
+        "usaspending:N0002426F8528",
+        "usaspending:N0002426F8513"
+      ],
+      "related_patents": [],
+      "resolution_basis": "authoritative UEI",
+      "resolution_confidence": "high",
+      "set_asides": [],
+      "small_business_evidence": {
+        "basis": "No small-business classification established from collected records",
+        "classifications": [],
+        "observed": false
+      },
+      "subagencies": [
+        "Department of the Navy"
+      ],
+      "technology_specialties": [
+        "Autonomy and sensing"
+      ],
+      "top_awards": [
+        {
+          "agency": "Department of Defense",
+          "amount": 15053825.0,
+          "date": "2026-08-10",
+          "key": "usaspending:N0002426F8528",
+          "mission_ids": [
+            "golden-dome"
+          ],
+          "title": "HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME",
+          "url": "https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700"
+        },
+        {
+          "agency": "Department of Defense",
+          "amount": 1650000.0,
+          "date": "2026-07-21",
+          "key": "usaspending:N0002426F8513",
+          "mission_ids": [],
+          "title": "ROBOTIC AUTONOMOUS SYSTEMS SUPPORT",
+          "url": "https://www.usaspending.gov/award/CONT_AWD_N0002426F8513_9700_N0002417D6421_9700"
+        }
+      ],
+      "uei": "MG1PPMPNS9G3"
     },
     {
       "agencies": [
@@ -14354,7 +14604,7 @@
           ]
         },
         {
-          "name": "GEORGE MASON UNIVERSITY",
+          "name": "FLORIDA ATLANTIC UNIVERSITY",
           "relationship_type": "market peer / potential competitor",
           "score": 6,
           "shared_agencies": [
@@ -14363,8 +14613,8 @@
           ],
           "shared_missions": [],
           "shared_specialties": [
-            "Advanced computing",
-            "Cybersecurity"
+            "Cybersecurity",
+            "Quantum technology"
           ]
         }
       ],
@@ -16341,6 +16591,18 @@
       ],
       "name": "KPMG LLP",
       "network_peers": [
+        {
+          "name": "UNIVERSITY OF TEXAS AT AUSTIN",
+          "relationship_type": "mission peer / potential teaming or competition",
+          "score": 7,
+          "shared_agencies": [
+            "Department of Defense"
+          ],
+          "shared_missions": [
+            "golden-dome"
+          ],
+          "shared_specialties": []
+        },
         {
           "name": "CITY OF HUNTSVILLE",
           "relationship_type": "mission peer / potential teaming or competition",
@@ -19650,293 +19912,6 @@
         "National Science Foundation"
       ],
       "aliases": [
-        "GEORGE MASON UNIVERSITY"
-      ],
-      "award_count": 2,
-      "award_momentum": "new entrant",
-      "cage_codes": [],
-      "contractor_factors": [
-        "2 collected award(s) +12",
-        "known awards $1.0M +6",
-        "technology breadth +4",
-        "new entrant momentum +5"
-      ],
-      "contractor_label": "observed",
-      "contractor_score": 27,
-      "identity_id": "uei:EADLFP7Z72E5",
-      "incumbency": "emerging entrant",
-      "known_award_value": 1043000.0,
-      "mission_ids": [],
-      "name": "GEORGE MASON UNIVERSITY",
-      "network_peers": [
-        {
-          "name": "UNIVERSITY OF WASHINGTON",
-          "relationship_type": "market peer / potential competitor",
-          "score": 6,
-          "shared_agencies": [
-            "Department of Commerce",
-            "National Science Foundation"
-          ],
-          "shared_missions": [],
-          "shared_specialties": [
-            "Advanced computing",
-            "Cybersecurity"
-          ]
-        },
-        {
-          "name": "UNIVERSITY OF UTAH",
-          "relationship_type": "market peer / potential competitor",
-          "score": 6,
-          "shared_agencies": [
-            "Department of Commerce",
-            "National Science Foundation"
-          ],
-          "shared_missions": [],
-          "shared_specialties": [
-            "Advanced computing",
-            "Cybersecurity"
-          ]
-        },
-        {
-          "name": "UNIVERSITY OF SOUTH FLORIDA",
-          "relationship_type": "market peer / potential competitor",
-          "score": 6,
-          "shared_agencies": [
-            "Department of Commerce",
-            "National Science Foundation"
-          ],
-          "shared_missions": [],
-          "shared_specialties": [
-            "Advanced computing",
-            "Cybersecurity"
-          ]
-        },
-        {
-          "name": "MISSISSIPPI STATE UNIVERSITY",
-          "relationship_type": "market peer / potential competitor",
-          "score": 6,
-          "shared_agencies": [
-            "Department of Commerce",
-            "National Science Foundation"
-          ],
-          "shared_missions": [],
-          "shared_specialties": [
-            "Advanced computing",
-            "Cybersecurity"
-          ]
-        },
-        {
-          "name": "AUBURN UNIVERSITY",
-          "relationship_type": "market peer / potential competitor",
-          "score": 6,
-          "shared_agencies": [
-            "Department of Commerce",
-            "National Science Foundation"
-          ],
-          "shared_missions": [],
-          "shared_specialties": [
-            "Advanced computing",
-            "Cybersecurity"
-          ]
-        }
-      ],
-      "opportunity_count": 0,
-      "parent_name": null,
-      "parent_uei": null,
-      "previous_period_award_count": 0,
-      "previous_period_award_value": 0,
-      "recent_award_count": 2,
-      "recent_award_value": 1043000.0,
-      "record_count": 2,
-      "record_keys": [
-        "usaspending:NA26OARX459C0004",
-        "usaspending:2613889"
-      ],
-      "related_patents": [],
-      "resolution_basis": "authoritative UEI",
-      "resolution_confidence": "high",
-      "set_asides": [],
-      "small_business_evidence": {
-        "basis": "No small-business classification established from collected records",
-        "classifications": [],
-        "observed": false
-      },
-      "subagencies": [
-        "National Oceanic and Atmospheric Administration",
-        "National Science Foundation"
-      ],
-      "technology_specialties": [
-        "Advanced computing",
-        "Cybersecurity"
-      ],
-      "top_awards": [
-        {
-          "agency": "National Science Foundation",
-          "amount": 163000.0,
-          "date": "2026-10-15",
-          "key": "usaspending:2613889",
-          "mission_ids": [],
-          "title": "COLLABORATIVE RESEARCH: AN INTELLIGENT CODING AGENT TO SUPPORT ENGAGED LEARNING IN UNDERGRADUATE SOFTWARE SECURITY EDUCATION -THIS PROJECT AIMS TO SERVE THE NATIONAL INTEREST BY\u2026",
-          "url": "https://www.usaspending.gov/award/ASST_NON_2613889_049"
-        },
-        {
-          "agency": "Department of Commerce",
-          "amount": 880000.0,
-          "date": "2026-08-01",
-          "key": "usaspending:NA26OARX459C0004",
-          "mission_ids": [],
-          "title": "PROJECT GOAL: THE OVERALL GOAL IS TO IMPROVE SPATIAL AND TEMPORAL VARIATIONS OF ANTHROPOGENIC AND FIRE EMISSIONS FOR THE UNIFIED FORECAST SYSTEM-AIR QUALITY MODEL (UFS-AQM) TO SUP...",
-          "url": "https://www.usaspending.gov/award/ASST_NON_NA26OARX459C0004_013"
-        }
-      ],
-      "uei": "EADLFP7Z72E5"
-    },
-    {
-      "agencies": [
-        "National Science Foundation"
-      ],
-      "aliases": [
-        "UNIVERSITY OF NOTRE DAME DU LAC"
-      ],
-      "award_count": 2,
-      "award_momentum": "new entrant",
-      "cage_codes": [],
-      "contractor_factors": [
-        "2 collected award(s) +12",
-        "known awards $964.0K +6",
-        "technology breadth +4",
-        "new entrant momentum +5"
-      ],
-      "contractor_label": "observed",
-      "contractor_score": 27,
-      "identity_id": "uei:FPU6XGFXMBE9",
-      "incumbency": "emerging entrant",
-      "known_award_value": 963959.0,
-      "mission_ids": [],
-      "name": "UNIVERSITY OF NOTRE DAME DU LAC",
-      "network_peers": [
-        {
-          "name": "UNIVERSITY OF ILLINOIS",
-          "relationship_type": "market peer / potential competitor",
-          "score": 4,
-          "shared_agencies": [
-            "National Science Foundation"
-          ],
-          "shared_missions": [],
-          "shared_specialties": [
-            "Autonomy and sensing",
-            "Cybersecurity"
-          ]
-        },
-        {
-          "name": "UNIVERSITY OF ALABAMA",
-          "relationship_type": "market peer / potential competitor",
-          "score": 4,
-          "shared_agencies": [
-            "National Science Foundation"
-          ],
-          "shared_missions": [],
-          "shared_specialties": [
-            "Autonomy and sensing",
-            "Cybersecurity"
-          ]
-        },
-        {
-          "name": "THE TRUSTEES OF THE STEVENS INSTITUTE OF TECHNOLOGY",
-          "relationship_type": "market peer / potential competitor",
-          "score": 4,
-          "shared_agencies": [
-            "National Science Foundation"
-          ],
-          "shared_missions": [],
-          "shared_specialties": [
-            "Autonomy and sensing",
-            "Cybersecurity"
-          ]
-        },
-        {
-          "name": "THE RESEARCH FOUNDATION FOR THE STATE UNIVERSITY OF NEW YORK",
-          "relationship_type": "market peer / potential competitor",
-          "score": 4,
-          "shared_agencies": [
-            "National Science Foundation"
-          ],
-          "shared_missions": [],
-          "shared_specialties": [
-            "Autonomy and sensing",
-            "Cybersecurity"
-          ]
-        },
-        {
-          "name": "PURDUE UNIVERSITY",
-          "relationship_type": "market peer / potential competitor",
-          "score": 4,
-          "shared_agencies": [
-            "National Science Foundation"
-          ],
-          "shared_missions": [],
-          "shared_specialties": [
-            "Autonomy and sensing",
-            "Cybersecurity"
-          ]
-        }
-      ],
-      "opportunity_count": 0,
-      "parent_name": null,
-      "parent_uei": null,
-      "previous_period_award_count": 0,
-      "previous_period_award_value": 0,
-      "recent_award_count": 2,
-      "recent_award_value": 963959.0,
-      "record_count": 2,
-      "record_keys": [
-        "usaspending:2617355",
-        "usaspending:2613887"
-      ],
-      "related_patents": [],
-      "resolution_basis": "authoritative UEI",
-      "resolution_confidence": "high",
-      "set_asides": [],
-      "small_business_evidence": {
-        "basis": "No small-business classification established from collected records",
-        "classifications": [],
-        "observed": false
-      },
-      "subagencies": [
-        "National Science Foundation"
-      ],
-      "technology_specialties": [
-        "Autonomy and sensing",
-        "Cybersecurity"
-      ],
-      "top_awards": [
-        {
-          "agency": "National Science Foundation",
-          "amount": 163995.0,
-          "date": "2026-10-15",
-          "key": "usaspending:2613887",
-          "mission_ids": [],
-          "title": "COLLABORATIVE RESEARCH: AN INTELLIGENT CODING AGENT TO SUPPORT ENGAGED LEARNING IN UNDERGRADUATE SOFTWARE SECURITY EDUCATION -THIS PROJECT AIMS TO SERVE THE NATIONAL INTEREST BY\u2026",
-          "url": "https://www.usaspending.gov/award/ASST_NON_2613887_049"
-        },
-        {
-          "agency": "National Science Foundation",
-          "amount": 799964.0,
-          "date": "2026-10-01",
-          "key": "usaspending:2617355",
-          "mission_ids": [],
-          "title": "HCC: HUMAN-CENTERED INTERFACES FOR SAFE AND EFFECTIVE SUPERVISION OF AUTONOMOUS DRONE SWARMS -AUTONOMOUS DRONE SWARMS, GROUPS OF AERIAL VEHICLES THAT OPERATE COOPERATIVELY WITHOUT...",
-          "url": "https://www.usaspending.gov/award/ASST_NON_2617355_049"
-        }
-      ],
-      "uei": "FPU6XGFXMBE9"
-    },
-    {
-      "agencies": [
-        "Department of Commerce",
-        "National Science Foundation"
-      ],
-      "aliases": [
         "NEVADA SYSTEM OF HIGHER EDUCATION"
       ],
       "award_count": 2,
@@ -20069,7 +20044,7 @@
           "date": "2026-09-30",
           "key": "usaspending:1332KP26F0048",
           "mission_ids": [],
-          "title": "CLIMATE ENGINE ADVANCING CLOUD-BASED ANALYTICS AND ARTIFICIAL INTELLIGENCE INTEGRATION FOR ENHANCED DROUGHT INFORMATION ACCESS AND APPLICATION POP: 9/30/2026-9/29/2027",
+          "title": "CLIMATE ENGINE ADVANCING CLOUD-BASED ANALYTICS AND ARTIFICIAL INTELLIGENCE INTEGRATION FOR ENHANCED DROUGHT INFORMATION ACCESS AND APPLICATION\\NPOP: 9/30/2026-9/29/2027",
           "url": "https://www.usaspending.gov/award/CONT_AWD_1332KP26F0048_1330_1332KP21DNEEN0006_1330"
         }
       ],
@@ -20099,19 +20074,6 @@
       "mission_ids": [],
       "name": "THE RESEARCH FOUNDATION FOR THE STATE UNIVERSITY OF NEW YORK",
       "network_peers": [
-        {
-          "name": "UNIVERSITY OF NOTRE DAME DU LAC",
-          "relationship_type": "market peer / potential competitor",
-          "score": 4,
-          "shared_agencies": [
-            "National Science Foundation"
-          ],
-          "shared_missions": [],
-          "shared_specialties": [
-            "Autonomy and sensing",
-            "Cybersecurity"
-          ]
-        },
         {
           "name": "UNIVERSITY OF ILLINOIS",
           "relationship_type": "market peer / potential competitor",
@@ -20153,6 +20115,19 @@
         },
         {
           "name": "PURDUE UNIVERSITY",
+          "relationship_type": "market peer / potential competitor",
+          "score": 4,
+          "shared_agencies": [
+            "National Science Foundation"
+          ],
+          "shared_missions": [],
+          "shared_specialties": [
+            "Autonomy and sensing",
+            "Cybersecurity"
+          ]
+        },
+        {
+          "name": "NEW MEXICO STATE UNIVERSITY",
           "relationship_type": "market peer / potential competitor",
           "score": 4,
           "shared_agencies": [
@@ -21812,18 +21787,6 @@
       "mission_ids": [],
       "name": "NATIONWIDE IT SERVICES INC",
       "network_peers": [
-        {
-          "name": "SDVO SOLUTIONS, LLC",
-          "relationship_type": "market peer / potential competitor",
-          "score": 3,
-          "shared_agencies": [
-            "Department of the Interior"
-          ],
-          "shared_missions": [],
-          "shared_specialties": [
-            "Advanced computing"
-          ]
-        },
         {
           "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
           "relationship_type": "market peer / potential competitor",
@@ -28797,6 +28760,118 @@
     },
     {
       "agencies": [
+        "Department of the Interior"
+      ],
+      "aliases": [
+        "GOVERNMENT OF GUAM- DEPARTMENT OF ADMINISTRATION"
+      ],
+      "award_count": 1,
+      "award_momentum": "new entrant",
+      "cage_codes": [],
+      "contractor_factors": [
+        "1 collected award(s) +6",
+        "known awards $2.4M +7",
+        "technology breadth +2",
+        "new entrant momentum +5"
+      ],
+      "contractor_label": "observed",
+      "contractor_score": 20,
+      "identity_id": "uei:J5DHQHSHTJE7",
+      "incumbency": "emerging entrant",
+      "known_award_value": 2350000.0,
+      "mission_ids": [],
+      "name": "GOVERNMENT OF GUAM- DEPARTMENT OF ADMINISTRATION",
+      "network_peers": [
+        {
+          "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+          "relationship_type": "market peer / potential competitor",
+          "score": 3,
+          "shared_agencies": [
+            "Department of the Interior"
+          ],
+          "shared_missions": [],
+          "shared_specialties": [
+            "Cybersecurity"
+          ]
+        },
+        {
+          "name": "CHICKASAW SERVICE SOLUTIONS, LLC",
+          "relationship_type": "market peer / potential competitor",
+          "score": 3,
+          "shared_agencies": [
+            "Department of the Interior"
+          ],
+          "shared_missions": [],
+          "shared_specialties": [
+            "Cybersecurity"
+          ]
+        },
+        {
+          "name": "BOOZ ALLEN HAMILTON INC",
+          "relationship_type": "market peer / potential competitor",
+          "score": 3,
+          "shared_agencies": [
+            "Department of the Interior"
+          ],
+          "shared_missions": [],
+          "shared_specialties": [
+            "Cybersecurity"
+          ]
+        },
+        {
+          "name": "AKIMA DATA MANAGEMENT LLC",
+          "relationship_type": "market peer / potential competitor",
+          "score": 3,
+          "shared_agencies": [
+            "Department of the Interior"
+          ],
+          "shared_missions": [],
+          "shared_specialties": [
+            "Cybersecurity"
+          ]
+        }
+      ],
+      "opportunity_count": 0,
+      "parent_name": null,
+      "parent_uei": null,
+      "previous_period_award_count": 0,
+      "previous_period_award_value": 0,
+      "recent_award_count": 1,
+      "recent_award_value": 2350000.0,
+      "record_count": 1,
+      "record_keys": [
+        "usaspending:D27AP00100"
+      ],
+      "related_patents": [],
+      "resolution_basis": "authoritative UEI",
+      "resolution_confidence": "high",
+      "set_asides": [],
+      "small_business_evidence": {
+        "basis": "No small-business classification established from collected records",
+        "classifications": [],
+        "observed": false
+      },
+      "subagencies": [
+        "Insular Affairs"
+      ],
+      "technology_specialties": [
+        "Cybersecurity"
+      ],
+      "top_awards": [
+        {
+          "agency": "Department of the Interior",
+          "amount": 2350000.0,
+          "date": "2026-11-23",
+          "key": "usaspending:D27AP00100",
+          "mission_ids": [],
+          "title": "THIS PROPOSAL REQUESTS $2.35 MILLION IN DEPARTMENT OF THE INTERIOR CAPITAL IMPROVEMENT PROJECT (CIP) FUNDS TO SUPPORT THE ARCHITECTURE AND ENGINEERING (A E) DESIGN OF A NEW\u2026",
+          "url": "https://www.usaspending.gov/award/ASST_NON_D27AP00100_014"
+        }
+      ],
+      "uei": "J5DHQHSHTJE7"
+    },
+    {
+      "agencies": [
         "Department of Justice"
       ],
       "aliases": [
@@ -30879,130 +30954,6 @@
         }
       ],
       "uei": null
-    },
-    {
-      "agencies": [
-        "Department of Defense"
-      ],
-      "aliases": [
-        "UNIVERSITY OF TEXAS AT AUSTIN"
-      ],
-      "award_count": 1,
-      "award_momentum": "new entrant",
-      "cage_codes": [],
-      "contractor_factors": [
-        "1 collected award(s) +6",
-        "known awards $1.6M +7",
-        "technology breadth +2",
-        "new entrant momentum +5"
-      ],
-      "contractor_label": "observed",
-      "contractor_score": 20,
-      "identity_id": "uei:MG1PPMPNS9G3",
-      "incumbency": "emerging entrant",
-      "known_award_value": 1650000.0,
-      "mission_ids": [],
-      "name": "UNIVERSITY OF TEXAS AT AUSTIN",
-      "network_peers": [
-        {
-          "name": "UNIVERSITY OF MARYLAND, COLLEGE PARK",
-          "relationship_type": "market peer / potential competitor",
-          "score": 3,
-          "shared_agencies": [
-            "Department of Defense"
-          ],
-          "shared_missions": [],
-          "shared_specialties": [
-            "Autonomy and sensing"
-          ]
-        },
-        {
-          "name": "THE TRUSTEES OF THE STEVENS INSTITUTE OF TECHNOLOGY",
-          "relationship_type": "market peer / potential competitor",
-          "score": 3,
-          "shared_agencies": [
-            "Department of Defense"
-          ],
-          "shared_missions": [],
-          "shared_specialties": [
-            "Autonomy and sensing"
-          ]
-        },
-        {
-          "name": "THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC",
-          "relationship_type": "market peer / potential competitor",
-          "score": 3,
-          "shared_agencies": [
-            "Department of Defense"
-          ],
-          "shared_missions": [],
-          "shared_specialties": [
-            "Autonomy and sensing"
-          ]
-        },
-        {
-          "name": "POST QUANTUM LABS LLC",
-          "relationship_type": "market peer / potential competitor",
-          "score": 3,
-          "shared_agencies": [
-            "Department of Defense"
-          ],
-          "shared_missions": [],
-          "shared_specialties": [
-            "Autonomy and sensing"
-          ]
-        },
-        {
-          "name": "NODA AI, INC",
-          "relationship_type": "market peer / potential competitor",
-          "score": 3,
-          "shared_agencies": [
-            "Department of Defense"
-          ],
-          "shared_missions": [],
-          "shared_specialties": [
-            "Autonomy and sensing"
-          ]
-        }
-      ],
-      "opportunity_count": 0,
-      "parent_name": null,
-      "parent_uei": null,
-      "previous_period_award_count": 0,
-      "previous_period_award_value": 0,
-      "recent_award_count": 1,
-      "recent_award_value": 1650000.0,
-      "record_count": 1,
-      "record_keys": [
-        "usaspending:N0002426F8513"
-      ],
-      "related_patents": [],
-      "resolution_basis": "authoritative UEI",
-      "resolution_confidence": "high",
-      "set_asides": [],
-      "small_business_evidence": {
-        "basis": "No small-business classification established from collected records",
-        "classifications": [],
-        "observed": false
-      },
-      "subagencies": [
-        "Department of the Navy"
-      ],
-      "technology_specialties": [
-        "Autonomy and sensing"
-      ],
-      "top_awards": [
-        {
-          "agency": "Department of Defense",
-          "amount": 1650000.0,
-          "date": "2026-07-21",
-          "key": "usaspending:N0002426F8513",
-          "mission_ids": [],
-          "title": "ROBOTIC AUTONOMOUS SYSTEMS SUPPORT",
-          "url": "https://www.usaspending.gov/award/CONT_AWD_N0002426F8513_9700_N0002417D6421_9700"
-        }
-      ],
-      "uei": "MG1PPMPNS9G3"
     },
     {
       "agencies": [
@@ -33320,6 +33271,18 @@
       "mission_ids": [],
       "name": "AKIMA DATA MANAGEMENT LLC",
       "network_peers": [
+        {
+          "name": "GOVERNMENT OF GUAM- DEPARTMENT OF ADMINISTRATION",
+          "relationship_type": "market peer / potential competitor",
+          "score": 3,
+          "shared_agencies": [
+            "Department of the Interior"
+          ],
+          "shared_missions": [],
+          "shared_specialties": [
+            "Cybersecurity"
+          ]
+        },
         {
           "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
           "relationship_type": "market peer / potential competitor",
@@ -35870,6 +35833,130 @@
     },
     {
       "agencies": [
+        "Department of Commerce"
+      ],
+      "aliases": [
+        "GEORGE MASON UNIVERSITY"
+      ],
+      "award_count": 1,
+      "award_momentum": "new entrant",
+      "cage_codes": [],
+      "contractor_factors": [
+        "1 collected award(s) +6",
+        "known awards $880.0K +6",
+        "technology breadth +2",
+        "new entrant momentum +5"
+      ],
+      "contractor_label": "observed",
+      "contractor_score": 19,
+      "identity_id": "uei:EADLFP7Z72E5",
+      "incumbency": "emerging entrant",
+      "known_award_value": 880000.0,
+      "mission_ids": [],
+      "name": "GEORGE MASON UNIVERSITY",
+      "network_peers": [
+        {
+          "name": "VIRGINIA INSTITUTE OF MARINE SCIENCE",
+          "relationship_type": "market peer / potential competitor",
+          "score": 3,
+          "shared_agencies": [
+            "Department of Commerce"
+          ],
+          "shared_missions": [],
+          "shared_specialties": [
+            "Advanced computing"
+          ]
+        },
+        {
+          "name": "UNIVERSITY OF WASHINGTON",
+          "relationship_type": "market peer / potential competitor",
+          "score": 3,
+          "shared_agencies": [
+            "Department of Commerce"
+          ],
+          "shared_missions": [],
+          "shared_specialties": [
+            "Advanced computing"
+          ]
+        },
+        {
+          "name": "UNIVERSITY OF UTAH",
+          "relationship_type": "market peer / potential competitor",
+          "score": 3,
+          "shared_agencies": [
+            "Department of Commerce"
+          ],
+          "shared_missions": [],
+          "shared_specialties": [
+            "Advanced computing"
+          ]
+        },
+        {
+          "name": "UNIVERSITY OF TEXAS HEALTH SCIENCE CENTER AT HOUSTON",
+          "relationship_type": "market peer / potential competitor",
+          "score": 3,
+          "shared_agencies": [
+            "Department of Commerce"
+          ],
+          "shared_missions": [],
+          "shared_specialties": [
+            "Advanced computing"
+          ]
+        },
+        {
+          "name": "UNIVERSITY OF SOUTH FLORIDA",
+          "relationship_type": "market peer / potential competitor",
+          "score": 3,
+          "shared_agencies": [
+            "Department of Commerce"
+          ],
+          "shared_missions": [],
+          "shared_specialties": [
+            "Advanced computing"
+          ]
+        }
+      ],
+      "opportunity_count": 0,
+      "parent_name": null,
+      "parent_uei": null,
+      "previous_period_award_count": 0,
+      "previous_period_award_value": 0,
+      "recent_award_count": 1,
+      "recent_award_value": 880000.0,
+      "record_count": 1,
+      "record_keys": [
+        "usaspending:NA26OARX459C0004"
+      ],
+      "related_patents": [],
+      "resolution_basis": "authoritative UEI",
+      "resolution_confidence": "high",
+      "set_asides": [],
+      "small_business_evidence": {
+        "basis": "No small-business classification established from collected records",
+        "classifications": [],
+        "observed": false
+      },
+      "subagencies": [
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "technology_specialties": [
+        "Advanced computing"
+      ],
+      "top_awards": [
+        {
+          "agency": "Department of Commerce",
+          "amount": 880000.0,
+          "date": "2026-08-01",
+          "key": "usaspending:NA26OARX459C0004",
+          "mission_ids": [],
+          "title": "PROJECT GOAL: THE OVERALL GOAL IS TO IMPROVE SPATIAL AND TEMPORAL VARIATIONS OF ANTHROPOGENIC AND FIRE EMISSIONS FOR THE UNIFIED FORECAST SYSTEM-AIR QUALITY MODEL (UFS-AQM) TO SUP...",
+          "url": "https://www.usaspending.gov/award/ASST_NON_NA26OARX459C0004_013"
+        }
+      ],
+      "uei": "EADLFP7Z72E5"
+    },
+    {
+      "agencies": [
         "Department of Homeland Security"
       ],
       "aliases": [
@@ -36184,6 +36271,130 @@
         "National Science Foundation"
       ],
       "aliases": [
+        "UNIVERSITY OF NOTRE DAME DU LAC"
+      ],
+      "award_count": 1,
+      "award_momentum": "new entrant",
+      "cage_codes": [],
+      "contractor_factors": [
+        "1 collected award(s) +6",
+        "known awards $800.0K +6",
+        "technology breadth +2",
+        "new entrant momentum +5"
+      ],
+      "contractor_label": "observed",
+      "contractor_score": 19,
+      "identity_id": "uei:FPU6XGFXMBE9",
+      "incumbency": "emerging entrant",
+      "known_award_value": 799964.0,
+      "mission_ids": [],
+      "name": "UNIVERSITY OF NOTRE DAME DU LAC",
+      "network_peers": [
+        {
+          "name": "WASHINGTON STATE UNIVERSITY",
+          "relationship_type": "market peer / potential competitor",
+          "score": 3,
+          "shared_agencies": [
+            "National Science Foundation"
+          ],
+          "shared_missions": [],
+          "shared_specialties": [
+            "Autonomy and sensing"
+          ]
+        },
+        {
+          "name": "VIRGINIA STATE UNIVERSITY",
+          "relationship_type": "market peer / potential competitor",
+          "score": 3,
+          "shared_agencies": [
+            "National Science Foundation"
+          ],
+          "shared_missions": [],
+          "shared_specialties": [
+            "Autonomy and sensing"
+          ]
+        },
+        {
+          "name": "VANDERBILT UNIVERSITY",
+          "relationship_type": "market peer / potential competitor",
+          "score": 3,
+          "shared_agencies": [
+            "National Science Foundation"
+          ],
+          "shared_missions": [],
+          "shared_specialties": [
+            "Autonomy and sensing"
+          ]
+        },
+        {
+          "name": "UNIVERSITY OF WISCONSIN SYSTEM",
+          "relationship_type": "market peer / potential competitor",
+          "score": 3,
+          "shared_agencies": [
+            "National Science Foundation"
+          ],
+          "shared_missions": [],
+          "shared_specialties": [
+            "Autonomy and sensing"
+          ]
+        },
+        {
+          "name": "UNIVERSITY OF PITTSBURGH - OF THE COMMONWEALTH SYSTEM OF HIGHER EDUCATION",
+          "relationship_type": "market peer / potential competitor",
+          "score": 3,
+          "shared_agencies": [
+            "National Science Foundation"
+          ],
+          "shared_missions": [],
+          "shared_specialties": [
+            "Autonomy and sensing"
+          ]
+        }
+      ],
+      "opportunity_count": 0,
+      "parent_name": null,
+      "parent_uei": null,
+      "previous_period_award_count": 0,
+      "previous_period_award_value": 0,
+      "recent_award_count": 1,
+      "recent_award_value": 799964.0,
+      "record_count": 1,
+      "record_keys": [
+        "usaspending:2617355"
+      ],
+      "related_patents": [],
+      "resolution_basis": "authoritative UEI",
+      "resolution_confidence": "high",
+      "set_asides": [],
+      "small_business_evidence": {
+        "basis": "No small-business classification established from collected records",
+        "classifications": [],
+        "observed": false
+      },
+      "subagencies": [
+        "National Science Foundation"
+      ],
+      "technology_specialties": [
+        "Autonomy and sensing"
+      ],
+      "top_awards": [
+        {
+          "agency": "National Science Foundation",
+          "amount": 799964.0,
+          "date": "2026-10-01",
+          "key": "usaspending:2617355",
+          "mission_ids": [],
+          "title": "HCC: HUMAN-CENTERED INTERFACES FOR SAFE AND EFFECTIVE SUPERVISION OF AUTONOMOUS DRONE SWARMS -AUTONOMOUS DRONE SWARMS, GROUPS OF AERIAL VEHICLES THAT OPERATE COOPERATIVELY WITHOUT...",
+          "url": "https://www.usaspending.gov/award/ASST_NON_2617355_049"
+        }
+      ],
+      "uei": "FPU6XGFXMBE9"
+    },
+    {
+      "agencies": [
+        "National Science Foundation"
+      ],
+      "aliases": [
         "THE UNIVERSITY OF SOUTH DAKOTA"
       ],
       "award_count": 1,
@@ -36327,6 +36538,18 @@
       "mission_ids": [],
       "name": "CHICKASAW SERVICE SOLUTIONS, LLC",
       "network_peers": [
+        {
+          "name": "GOVERNMENT OF GUAM- DEPARTMENT OF ADMINISTRATION",
+          "relationship_type": "market peer / potential competitor",
+          "score": 3,
+          "shared_agencies": [
+            "Department of the Interior"
+          ],
+          "shared_missions": [],
+          "shared_specialties": [
+            "Cybersecurity"
+          ]
+        },
         {
           "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
           "relationship_type": "market peer / potential competitor",
@@ -47100,94 +47323,6 @@
     },
     {
       "agencies": [
-        "Department of the Interior"
-      ],
-      "aliases": [
-        "SDVO SOLUTIONS, LLC"
-      ],
-      "award_count": 1,
-      "award_momentum": "new entrant",
-      "cage_codes": [],
-      "contractor_factors": [
-        "1 collected award(s) +6",
-        "known awards $201.1K +3",
-        "technology breadth +2",
-        "new entrant momentum +5"
-      ],
-      "contractor_label": "observed",
-      "contractor_score": 16,
-      "identity_id": "uei:KL7DMG4LKFM5",
-      "incumbency": "emerging entrant",
-      "known_award_value": 201056.54,
-      "mission_ids": [],
-      "name": "SDVO SOLUTIONS, LLC",
-      "network_peers": [
-        {
-          "name": "NATIONWIDE IT SERVICES INC",
-          "relationship_type": "market peer / potential competitor",
-          "score": 3,
-          "shared_agencies": [
-            "Department of the Interior"
-          ],
-          "shared_missions": [],
-          "shared_specialties": [
-            "Advanced computing"
-          ]
-        },
-        {
-          "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
-          "relationship_type": "market peer / potential competitor",
-          "score": 3,
-          "shared_agencies": [
-            "Department of the Interior"
-          ],
-          "shared_missions": [],
-          "shared_specialties": [
-            "Advanced computing"
-          ]
-        }
-      ],
-      "opportunity_count": 0,
-      "parent_name": null,
-      "parent_uei": null,
-      "previous_period_award_count": 0,
-      "previous_period_award_value": 0,
-      "recent_award_count": 1,
-      "recent_award_value": 201056.54,
-      "record_count": 1,
-      "record_keys": [
-        "usaspending:140DWF27F0001"
-      ],
-      "related_patents": [],
-      "resolution_basis": "authoritative UEI",
-      "resolution_confidence": "high",
-      "set_asides": [],
-      "small_business_evidence": {
-        "basis": "No small-business classification established from collected records",
-        "classifications": [],
-        "observed": false
-      },
-      "subagencies": [
-        "Departmental Offices"
-      ],
-      "technology_specialties": [
-        "Advanced computing"
-      ],
-      "top_awards": [
-        {
-          "agency": "Department of the Interior",
-          "amount": 201056.54,
-          "date": "2026-10-29",
-          "key": "usaspending:140DWF27F0001",
-          "mission_ids": [],
-          "title": "FAMIS SERVICENOW SOFTWARE - FY27",
-          "url": "https://www.usaspending.gov/award/CONT_AWD_140DWF27F0001_1406_NNG15SD32B_8000"
-        }
-      ],
-      "uei": "KL7DMG4LKFM5"
-    },
-    {
-      "agencies": [
         "National Science Foundation"
       ],
       "aliases": [
@@ -47836,6 +47971,18 @@
       ],
       "name": "CITY OF HUNTSVILLE",
       "network_peers": [
+        {
+          "name": "UNIVERSITY OF TEXAS AT AUSTIN",
+          "relationship_type": "mission peer / potential teaming or competition",
+          "score": 7,
+          "shared_agencies": [
+            "Department of Defense"
+          ],
+          "shared_missions": [
+            "golden-dome"
+          ],
+          "shared_specialties": []
+        },
         {
           "name": "KPMG LLP",
           "relationship_type": "mission peer / potential teaming or competition",
@@ -49565,7 +49712,7 @@
       "funding_agency": "Department of Defense",
       "identifier": "HR001126FE003",
       "key": "usaspending:HR001126FE003",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [
         {
           "admission": {
@@ -49668,6 +49815,93 @@
         "score": 95,
         "status": "accepted"
       },
+      "amount": 15053825.0,
+      "archive_date": null,
+      "assistance_listing_numbers": [],
+      "award_type": null,
+      "awardee": null,
+      "awardee_cage": null,
+      "awardee_uei": null,
+      "awarding_agency": "Department of Defense",
+      "base_type": null,
+      "classification_code": null,
+      "close_date": null,
+      "configured_mission_ids": [
+        "golden-dome"
+      ],
+      "contractor_identity_id": "uei:MG1PPMPNS9G3",
+      "date": "2026-08-10",
+      "days_to_close": null,
+      "deadline_status": "not_reported",
+      "description_url": null,
+      "first_seen_at": "2026-12-02T19:35:56.058476+00:00",
+      "funding_agency": "Department of Defense",
+      "identifier": "N0002426F8528",
+      "key": "usaspending:N0002426F8528",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
+      "mission_links": [
+        {
+          "admission": {
+            "basis": "named program match: Golden Dome",
+            "confidence": "high",
+            "reason_codes": [
+              "exact_mission_name"
+            ],
+            "score": 95,
+            "status": "accepted"
+          },
+          "basis": "named program match: Golden Dome",
+          "confidence": "high",
+          "mission_id": "golden-dome",
+          "mission_name": "Golden Dome for America",
+          "score": 95
+        }
+      ],
+      "naics_code": null,
+      "new_since_yesterday": true,
+      "parent_name": null,
+      "parent_uei": null,
+      "points_of_contact": [],
+      "provider": "usaspending",
+      "quarantined_mission_links": [],
+      "query_keyword": "Golden Dome",
+      "query_name": "Golden Dome",
+      "recipient": "UNIVERSITY OF TEXAS AT AUSTIN",
+      "recipient_cage": null,
+      "recipient_uei": "MG1PPMPNS9G3",
+      "record_type": "award",
+      "related_patents": [],
+      "resource_links": [],
+      "set_aside": null,
+      "significance_factors": [
+        "mission relationship +35",
+        "award +18",
+        "reported value $15.1M +10"
+      ],
+      "significance_label": "high",
+      "source": "USAspending \u00b7 Golden Dome",
+      "status": "awarded",
+      "status_raw": null,
+      "strategic_significance_score": 63,
+      "subagency": "Department of the Navy",
+      "summary": "Recipient: UNIVERSITY OF TEXAS AT AUSTIN \u00b7 Federal award: N0002426F8528 \u00b7 Obligated/award amount: $15,053,825 \u00b7 Matched search: Golden Dome",
+      "technology_domains": [],
+      "title": "HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700"
+    },
+    {
+      "active": null,
+      "additional_info_link": null,
+      "admission": {
+        "basis": "The funding evidence explicitly names a tracked mission.",
+        "confidence": "high",
+        "reason_codes": [
+          "official_source",
+          "exact_mission_name"
+        ],
+        "score": 95,
+        "status": "accepted"
+      },
       "amount": 5054982.36,
       "archive_date": null,
       "assistance_listing_numbers": [],
@@ -49691,7 +49925,7 @@
       "funding_agency": "Department of Defense",
       "identifier": "FA714626C0012",
       "key": "usaspending:FA714626C0012",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [
         {
           "admission": {
@@ -49778,7 +50012,7 @@
       "funding_agency": "Department of Energy",
       "identifier": "89303026FSC400007",
       "key": "usaspending:89303026FSC400007",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [
         {
           "admission": {
@@ -49857,7 +50091,7 @@
       "funding_agency": "DOE Federal Science Missions",
       "identifier": "https://www.energy.gov/articles/energy-department-announces-293-million-funding-support-genesis-mission-national-science",
       "key": "mission_tracker:https://www.energy.gov/articles/energy-department-announces-293-million-funding-support-genesis-mission-national-science",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [
         {
           "admission": {
@@ -49930,7 +50164,7 @@
       "funding_agency": "USAspending \u00b7 Quantum Benchmarking Initiative",
       "identifier": "https://www.usaspending.gov/award/CONT_AWD_HR001126FE003_9700_HQ003424D0003_9700",
       "key": "mission_tracker:https://www.usaspending.gov/award/CONT_AWD_HR001126FE003_9700_HQ003424D0003_9700",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [
         {
           "admission": {
@@ -50013,7 +50247,7 @@
       "funding_agency": "Department of Health and Human Services",
       "identifier": "75N98026P01822",
       "key": "usaspending:75N98026P01822",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [
         {
           "admission": {
@@ -50090,7 +50324,7 @@
       "close_date": "10/19/2026",
       "configured_mission_ids": [],
       "date": "2026-09-17",
-      "days_to_close": -43,
+      "days_to_close": -44,
       "deadline_status": "closed",
       "description_url": null,
       "first_seen_at": "2026-09-18T02:36:20.942459+00:00",
@@ -50187,14 +50421,14 @@
       "close_date": "12/17/2026",
       "configured_mission_ids": [],
       "date": "2026-03-17",
-      "days_to_close": 16,
+      "days_to_close": 15,
       "deadline_status": "closing_this_month",
       "description_url": null,
       "first_seen_at": "2026-07-30T21:38:14.471810+00:00",
       "funding_agency": null,
       "identifier": "DE-FOA-0003612",
       "key": "grants_gov:DE-FOA-0003612",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [
         {
           "admission": {
@@ -50286,7 +50520,7 @@
       "funding_agency": "DOE Federal Science Missions",
       "identifier": "https://www.energy.gov/articles/energy-department-announces-new-genesis-mission-awards-advance-super-intelligence-science",
       "key": "mission_tracker:https://www.energy.gov/articles/energy-department-announces-new-genesis-mission-awards-advance-super-intelligence-science",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [
         {
           "admission": {
@@ -50358,7 +50592,7 @@
       "funding_agency": "USAspending \u00b7 AI Forge",
       "identifier": "https://www.usaspending.gov/award/CONT_AWD_75N98026P01822_7529_-NONE-_-NONE-",
       "key": "mission_tracker:https://www.usaspending.gov/award/CONT_AWD_75N98026P01822_7529_-NONE-_-NONE-",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [
         {
           "admission": {
@@ -50430,7 +50664,7 @@
       "funding_agency": "DOE Federal Science Missions",
       "identifier": "https://www.energy.gov/sites/default/files/2026-07/GM-RFA-Awards-List.pdf",
       "key": "mission_tracker:https://www.energy.gov/sites/default/files/2026-07/GM-RFA-Awards-List.pdf",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [
         {
           "admission": {
@@ -50485,6 +50719,78 @@
         "score": 100,
         "status": "accepted"
       },
+      "amount": 15.0,
+      "assistance_listing_numbers": [],
+      "award_type": "observed official update",
+      "awardee": null,
+      "awarding_agency": "USAspending \u00b7 Golden Dome",
+      "classification_code": null,
+      "close_date": null,
+      "configured_mission_ids": [
+        "golden-dome"
+      ],
+      "date": "2026-08-10",
+      "days_to_close": null,
+      "deadline_status": "not_reported",
+      "first_seen_at": "2026-12-02T19:35:56.058476+00:00",
+      "funding_agency": "USAspending \u00b7 Golden Dome",
+      "identifier": "https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700",
+      "key": "mission_tracker:https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
+      "mission_links": [
+        {
+          "admission": {
+            "basis": "configured mission identifier",
+            "confidence": "high",
+            "reason_codes": [
+              "configured_identifier"
+            ],
+            "score": 100,
+            "status": "accepted"
+          },
+          "basis": "configured mission identifier",
+          "confidence": "high",
+          "mission_id": "golden-dome",
+          "mission_name": "Golden Dome for America",
+          "score": 100
+        }
+      ],
+      "naics_code": null,
+      "new_since_yesterday": true,
+      "provider": "mission_tracker",
+      "quarantined_mission_links": [],
+      "query_keyword": null,
+      "query_name": null,
+      "recipient": null,
+      "record_type": "award_notice",
+      "related_patents": [],
+      "set_aside": null,
+      "significance_factors": [
+        "mission relationship +35",
+        "award_notice +18"
+      ],
+      "significance_label": "notable",
+      "source": "Federal mission tracker",
+      "status": "awarded",
+      "status_raw": "announced",
+      "strategic_significance_score": 53,
+      "subagency": null,
+      "summary": "Recipient: UNIVERSITY OF TEXAS AT AUSTIN \u00b7 Federal award: N0002426F8528 \u00b7 Obligated/award amount: $15,053,825 \u00b7 Matched search: Golden Dome",
+      "technology_domains": [],
+      "title": "HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700"
+    },
+    {
+      "admission": {
+        "basis": "The record derives from an admitted or curated federal mission update.",
+        "confidence": "high",
+        "reason_codes": [
+          "official_source",
+          "configured_identifier"
+        ],
+        "score": 100,
+        "status": "accepted"
+      },
       "amount": 700.0,
       "assistance_listing_numbers": [],
       "award_type": "observed official update",
@@ -50502,7 +50808,7 @@
       "funding_agency": "USAspending \u00b7 Genesis Mission",
       "identifier": "https://www.usaspending.gov/award/CONT_AWD_89303026FSC400007_8900_47QRAA22D00E3_4732",
       "key": "mission_tracker:https://www.usaspending.gov/award/CONT_AWD_89303026FSC400007_8900_47QRAA22D00E3_4732",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [
         {
           "admission": {
@@ -50574,7 +50880,7 @@
       "funding_agency": "USAspending \u00b7 Golden Dome",
       "identifier": "https://www.usaspending.gov/award/CONT_AWD_FA714626C0012_9700_-NONE-_-NONE-",
       "key": "mission_tracker:https://www.usaspending.gov/award/CONT_AWD_FA714626C0012_9700_-NONE-_-NONE-",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [
         {
           "admission": {
@@ -50654,7 +50960,7 @@
       "funding_agency": "Department of Defense",
       "identifier": "HQ085425PE001",
       "key": "usaspending:HQ085425PE001",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [
         {
           "admission": {
@@ -50732,7 +51038,7 @@
       "funding_agency": "USAspending \u00b7 Golden Dome",
       "identifier": "https://www.usaspending.gov/award/CONT_AWD_HQ085425PE001_9700_-NONE-_-NONE-",
       "key": "mission_tracker:https://www.usaspending.gov/award/CONT_AWD_HQ085425PE001_9700_-NONE-_-NONE-",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [
         {
           "admission": {
@@ -50804,14 +51110,14 @@
         "genesis-mission"
       ],
       "date": "2026-10-08",
-      "days_to_close": 42,
+      "days_to_close": 41,
       "deadline_status": "open_window",
       "description_url": null,
       "first_seen_at": "2026-10-09T04:00:28.219178+00:00",
       "funding_agency": null,
       "identifier": "DE-FOA-0003673",
       "key": "grants_gov:DE-FOA-0003673",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [
         {
           "admission": {
@@ -50899,7 +51205,7 @@
         "golden-dome"
       ],
       "date": "2026-11-04",
-      "days_to_close": 1582,
+      "days_to_close": 1581,
       "deadline_status": "open_window",
       "description_url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=6150c7f02584434a9ea90adeb8260b15",
       "first_seen_at": "2026-11-06T06:54:48.602420+00:00",
@@ -51005,7 +51311,7 @@
       "funding_agency": "DOE Federal Science Missions",
       "identifier": "https://www.energy.gov/sites/default/files/2026-07/Genesis-Mission-RFI-Analysis.pdf",
       "key": "mission_tracker:https://www.energy.gov/sites/default/files/2026-07/Genesis-Mission-RFI-Analysis.pdf",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [
         {
           "admission": {
@@ -51077,7 +51383,7 @@
       "funding_agency": "DARPA Strategic Technology Missions",
       "identifier": "https://www.darpa.mil/news/2026/ai-forge-accelerating-ai-breakthroughs-national-security",
       "key": "mission_tracker:https://www.darpa.mil/news/2026/ai-forge-accelerating-ai-breakthroughs-national-security",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [
         {
           "admission": {
@@ -51240,7 +51546,7 @@
       "funding_agency": "SAM.gov Opportunities",
       "identifier": "https://sam.gov/workspace/contract/opp/6150c7f02584434a9ea90adeb8260b15/view",
       "key": "mission_tracker:https://sam.gov/workspace/contract/opp/6150c7f02584434a9ea90adeb8260b15/view",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [
         {
           "admission": {
@@ -51318,7 +51624,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2548160",
       "key": "usaspending:2548160",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -51404,7 +51710,7 @@
       "funding_agency": "Department of War",
       "identifier": "https://www.war.gov/serve-from-netstorage/News/Releases/Release/Article/4468089/department-of-war-showcases-progress-on-golden-dome-for-america-the-nations-nex/index.html",
       "key": "mission_tracker:https://www.war.gov/serve-from-netstorage/News/Releases/Release/Article/4468089/department-of-war-showcases-progress-on-golden-dome-for-america-the-nations-nex/index.html",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [
         {
           "admission": {
@@ -51662,7 +51968,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2620285",
       "key": "usaspending:2620285",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -51751,7 +52057,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2625580",
       "key": "usaspending:2625580",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -51823,7 +52129,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2548947",
       "key": "usaspending:2548947",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -51914,7 +52220,7 @@
       "funding_agency": "Department of Education",
       "identifier": "91990026F0124",
       "key": "usaspending:91990026F0124",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -51986,7 +52292,7 @@
       "funding_agency": "Department of Health and Human Services",
       "identifier": "75R60226F80061",
       "key": "usaspending:75R60226F80061",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -52058,7 +52364,7 @@
       "funding_agency": "Department of Veterans Affairs",
       "identifier": "36C10B26F0387",
       "key": "usaspending:36C10B26F0387",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -52219,7 +52525,7 @@
       "funding_agency": "Department of Education",
       "identifier": "91990025F0108",
       "key": "usaspending:91990025F0108",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -52291,7 +52597,7 @@
       "funding_agency": "Department of Education",
       "identifier": "91990025F0111",
       "key": "usaspending:91990025F0111",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -52363,7 +52669,7 @@
       "funding_agency": "Department of Health and Human Services",
       "identifier": "75N92025F00001",
       "key": "usaspending:75N92025F00001",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -52435,7 +52741,7 @@
       "funding_agency": "Department of Homeland Security",
       "identifier": "70B04C26F00001201",
       "key": "usaspending:70B04C26F00001201",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -52613,7 +52919,7 @@
       "funding_agency": "General Services Administration",
       "identifier": "47QACB26C0005",
       "key": "usaspending:47QACB26C0005",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -52622,8 +52928,8 @@
       "points_of_contact": [],
       "provider": "usaspending",
       "quarantined_mission_links": [],
-      "query_keyword": "post quantum",
-      "query_name": "Post-Quantum Cybersecurity",
+      "query_keyword": "quantum",
+      "query_name": "Quantum Technologies",
       "recipient": "SCALAR LLC",
       "recipient_cage": null,
       "recipient_uei": "CABMJKLWXN43",
@@ -52637,12 +52943,12 @@
         "3 strategic domain match(es) +15"
       ],
       "significance_label": "notable",
-      "source": "USAspending \u00b7 Post-Quantum Cybersecurity",
+      "source": "USAspending \u00b7 Quantum Technologies",
       "status": "awarded",
       "status_raw": null,
       "strategic_significance_score": 39,
       "subagency": "Federal Acquisition Service",
-      "summary": "Recipient: SCALAR LLC \u00b7 Federal award: 47QACB26C0005 \u00b7 Obligated/award amount: $1,300,000 \u00b7 Matched search: post quantum",
+      "summary": "Recipient: SCALAR LLC \u00b7 Federal award: 47QACB26C0005 \u00b7 Obligated/award amount: $1,300,000 \u00b7 Matched search: quantum",
       "technology_domains": [
         "quantum",
         "post-quantum cryptography",
@@ -52774,7 +53080,7 @@
       "funding_agency": "Department of Defense",
       "identifier": "FA237725CB008",
       "key": "usaspending:FA237725CB008",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -52918,7 +53224,7 @@
       "funding_agency": "Department of Veterans Affairs",
       "identifier": "36C10B26N0060",
       "key": "usaspending:36C10B26N0060",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -53096,7 +53402,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2541979",
       "key": "usaspending:2541979",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -53384,7 +53690,7 @@
       "funding_agency": "Department of Defense",
       "identifier": "W912HZ26CA026",
       "key": "usaspending:W912HZ26CA026",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -53455,7 +53761,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2613872",
       "key": "usaspending:2613872",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -53527,7 +53833,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2613873",
       "key": "usaspending:2613873",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -53689,7 +53995,7 @@
       "funding_agency": "General Services Administration",
       "identifier": "47QTCX26F0010",
       "key": "usaspending:47QTCX26F0010",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -53850,7 +54156,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2555488",
       "key": "usaspending:2555488",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -53922,7 +54228,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2555487",
       "key": "usaspending:2555487",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -53994,7 +54300,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2552681",
       "key": "usaspending:2552681",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -54477,7 +54783,7 @@
       "funding_agency": "Department of Commerce",
       "identifier": "60NANB26D142",
       "key": "usaspending:60NANB26D142",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -54548,7 +54854,7 @@
       "funding_agency": "Department of Commerce",
       "identifier": "60NANB26D305",
       "key": "usaspending:60NANB26D305",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -54637,7 +54943,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2629633",
       "key": "usaspending:2629633",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -55492,7 +55798,7 @@
       "funding_agency": "Department of Defense",
       "identifier": "FA864926P0255",
       "key": "usaspending:FA864926P0255",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -55654,7 +55960,7 @@
       "funding_agency": "Department of Homeland Security",
       "identifier": "70Z02326F93130001",
       "key": "usaspending:70Z02326F93130001",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -55725,7 +56031,7 @@
       "funding_agency": "Department of Defense",
       "identifier": "FA864925P0164",
       "key": "usaspending:FA864925P0164",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -55797,7 +56103,7 @@
       "funding_agency": "Department of Defense",
       "identifier": "FA864925P0198",
       "key": "usaspending:FA864925P0198",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -55869,7 +56175,7 @@
       "funding_agency": "Department of Defense",
       "identifier": "FA864924P0845",
       "key": "usaspending:FA864924P0845",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -55941,7 +56247,7 @@
       "funding_agency": "Department of Defense",
       "identifier": "FA864924P0713",
       "key": "usaspending:FA864924P0713",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -56475,7 +56781,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2632169",
       "key": "usaspending:2632169",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -56733,7 +57039,7 @@
       "funding_agency": "Department of Defense",
       "identifier": "FA864925P0487",
       "key": "usaspending:FA864925P0487",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -56876,7 +57182,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2535355",
       "key": "usaspending:2535355",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -57096,7 +57402,7 @@
       "funding_agency": "Department of Commerce",
       "identifier": "60NANB26D083",
       "key": "usaspending:60NANB26D083",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -57167,7 +57473,7 @@
       "funding_agency": "Department of Commerce",
       "identifier": "60NANB26D161",
       "key": "usaspending:60NANB26D161",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -57380,7 +57686,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2600140",
       "key": "usaspending:2600140",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -57671,7 +57977,7 @@
       "funding_agency": "Department of Health and Human Services",
       "identifier": "7571MN26F80168",
       "key": "usaspending:7571MN26F80168",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -58148,7 +58454,7 @@
       "funding_agency": "Department of Homeland Security",
       "identifier": "70US0925F1DHS2444",
       "key": "usaspending:70US0925F1DHS2444",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -58220,7 +58526,7 @@
       "funding_agency": "Department of Defense",
       "identifier": "FA864925P0324",
       "key": "usaspending:FA864925P0324",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -58291,7 +58597,7 @@
       "funding_agency": "Department of Defense",
       "identifier": "FA864924P0976",
       "key": "usaspending:FA864924P0976",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -58433,7 +58739,7 @@
       "funding_agency": "Department of Justice",
       "identifier": "15BPCC26F00000096",
       "key": "usaspending:15BPCC26F00000096",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -58504,7 +58810,7 @@
       "funding_agency": "Department of Energy",
       "identifier": "DEAR0002199",
       "key": "usaspending:DEAR0002199",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -58645,7 +58951,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2623305",
       "key": "usaspending:2623305",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -59457,7 +59763,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2548945",
       "key": "usaspending:2548945",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -59598,7 +59904,7 @@
       "funding_agency": "Department of Commerce",
       "identifier": "1332KP26F0048",
       "key": "usaspending:1332KP26F0048",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -59632,7 +59938,7 @@
         "artificial intelligence",
         "advanced computing"
       ],
-      "title": "CLIMATE ENGINE ADVANCING CLOUD-BASED ANALYTICS AND ARTIFICIAL INTELLIGENCE INTEGRATION FOR ENHANCED DROUGHT INFORMATION ACCESS AND APPLICATION POP: 9/30/2026-9/29/2027",
+      "title": "CLIMATE ENGINE ADVANCING CLOUD-BASED ANALYTICS AND ARTIFICIAL INTELLIGENCE INTEGRATION FOR ENHANCED DROUGHT INFORMATION ACCESS AND APPLICATION\\NPOP: 9/30/2026-9/29/2027",
       "url": "https://www.usaspending.gov/award/CONT_AWD_1332KP26F0048_1330_1332KP21DNEEN0006_1330"
     },
     {
@@ -59669,7 +59975,7 @@
       "funding_agency": "Department of Homeland Security",
       "identifier": "70VT1526F00043",
       "key": "usaspending:70VT1526F00043",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -59740,7 +60046,7 @@
       "funding_agency": "Department of Health and Human Services",
       "identifier": "7571TE26F80367",
       "key": "usaspending:7571TE26F80367",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -59810,7 +60116,7 @@
       "funding_agency": "Department of Agriculture",
       "identifier": "1232SA26P0484",
       "key": "usaspending:1232SA26P0484",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -60032,7 +60338,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2552880",
       "key": "usaspending:2552880",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -60669,7 +60975,7 @@
       "funding_agency": "Department of Homeland Security",
       "identifier": "70US0925C70093451",
       "key": "usaspending:70US0925C70093451",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -60810,7 +61116,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2625501",
       "key": "usaspending:2625501",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -60881,7 +61187,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2625502",
       "key": "usaspending:2625502",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -61023,7 +61329,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2624327",
       "key": "usaspending:2624327",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -61094,7 +61400,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2624437",
       "key": "usaspending:2624437",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -61165,7 +61471,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2613412",
       "key": "usaspending:2613412",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -61236,7 +61542,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2613411",
       "key": "usaspending:2613411",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -61307,7 +61613,7 @@
       "funding_agency": "Department of Energy",
       "identifier": "89303027FIM000232",
       "key": "usaspending:89303027FIM000232",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -61377,7 +61683,7 @@
       "funding_agency": "Department of Commerce",
       "identifier": "60NANB26D053",
       "key": "usaspending:60NANB26D053",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -61517,7 +61823,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2548946",
       "key": "usaspending:2548946",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -62031,7 +62337,7 @@
       "funding_agency": "Department of Homeland Security",
       "identifier": "70RCSJ26FR0000046",
       "key": "usaspending:70RCSJ26FR0000046",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -62526,7 +62832,7 @@
       "funding_agency": "Department of Commerce",
       "identifier": "1305M426F0120",
       "key": "usaspending:1305M426F0120",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -63018,7 +63324,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2552882",
       "key": "usaspending:2552882",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -63089,7 +63395,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2552881",
       "key": "usaspending:2552881",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -63231,7 +63537,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2554002",
       "key": "usaspending:2554002",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -63514,7 +63820,7 @@
       "funding_agency": "Department of Defense",
       "identifier": "N000142712090",
       "key": "usaspending:N000142712090",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -63726,7 +64032,7 @@
       "funding_agency": "Department of Commerce",
       "identifier": "60NANB26D101",
       "key": "usaspending:60NANB26D101",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -63936,7 +64242,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2628842",
       "key": "usaspending:2628842",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -64078,7 +64384,7 @@
       "funding_agency": "National Aeronautics and Space Administration",
       "identifier": "80NSSC26P1420",
       "key": "usaspending:80NSSC26P1420",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -64167,7 +64473,7 @@
       "funding_agency": "Department of the Treasury",
       "identifier": "2099AC26F00077",
       "key": "usaspending:2099AC26F00077",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -64237,7 +64543,7 @@
       "funding_agency": "Department of Health and Human Services",
       "identifier": "7571MN26F80153",
       "key": "usaspending:7571MN26F80153",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -64307,7 +64613,7 @@
       "funding_agency": "Department of Homeland Security",
       "identifier": "70RCSJ26FR0000052",
       "key": "usaspending:70RCSJ26FR0000052",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -64878,7 +65184,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2603380",
       "key": "usaspending:2603380",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -65413,7 +65719,7 @@
       "funding_agency": "Department of Energy",
       "identifier": "89233126FNA400803",
       "key": "usaspending:89233126FNA400803",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -65623,7 +65929,7 @@
       "funding_agency": "Department of Defense",
       "identifier": "N0002426C3108",
       "key": "usaspending:N0002426C3108",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -65764,7 +66070,7 @@
       "funding_agency": "Department of Defense",
       "identifier": "FA805126F0003",
       "key": "usaspending:FA805126F0003",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -65834,7 +66140,7 @@
       "funding_agency": "National Aeronautics and Space Administration",
       "identifier": "80JSC026FA027",
       "key": "usaspending:80JSC026FA027",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -65904,7 +66210,7 @@
       "funding_agency": "Department of Homeland Security",
       "identifier": "70Z02325F71100013",
       "key": "usaspending:70Z02325F71100013",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -65974,7 +66280,7 @@
       "funding_agency": "Department of Defense",
       "identifier": "FA860425CB087",
       "key": "usaspending:FA860425CB087",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -66045,7 +66351,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2535322",
       "key": "usaspending:2535322",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -66115,7 +66421,7 @@
       "funding_agency": "Department of Labor",
       "identifier": "1605C226C0006",
       "key": "usaspending:1605C226C0006",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -66185,7 +66491,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2535424",
       "key": "usaspending:2535424",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -66255,7 +66561,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2535023",
       "key": "usaspending:2535023",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -66395,7 +66701,7 @@
       "funding_agency": "Department of Agriculture",
       "identifier": "20276901247450",
       "key": "usaspending:20276901247450",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -66465,7 +66771,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2620197",
       "key": "usaspending:2620197",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -66535,7 +66841,7 @@
       "funding_agency": "Department of Energy",
       "identifier": "89233127FNA400832",
       "key": "usaspending:89233127FNA400832",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -66570,6 +66876,76 @@
       ],
       "title": "THE TASK ORDER INCLUDES THE BASE YEAR TO INCLUDE OPERATIONS AND SUSTAINMENT. THE EFFORT SUPPORTS DEFENSE NUCLEAR SECURITY (DNS/NA-70) IN THE DESIGN, DEVELOPMENT, INTEGRATION,\u2026",
       "url": "https://www.usaspending.gov/award/CONT_AWD_89233127FNA400832_8900_89233126DNA000072_8900"
+    },
+    {
+      "active": null,
+      "additional_info_link": null,
+      "admission": {
+        "basis": "The record itself names a technology within the tracker scope.",
+        "confidence": "medium",
+        "reason_codes": [
+          "official_source",
+          "contextual_domain_match"
+        ],
+        "score": 80,
+        "status": "accepted"
+      },
+      "amount": 2350000.0,
+      "archive_date": null,
+      "assistance_listing_numbers": [],
+      "award_type": "GRANT",
+      "awardee": null,
+      "awardee_cage": null,
+      "awardee_uei": null,
+      "awarding_agency": "Department of the Interior",
+      "base_type": null,
+      "classification_code": null,
+      "close_date": null,
+      "configured_mission_ids": [],
+      "contractor_identity_id": "uei:J5DHQHSHTJE7",
+      "date": "2026-11-23",
+      "days_to_close": null,
+      "deadline_status": "not_reported",
+      "description_url": null,
+      "first_seen_at": "2026-12-02T19:35:56.058476+00:00",
+      "funding_agency": "Department of the Interior",
+      "identifier": "D27AP00100",
+      "key": "usaspending:D27AP00100",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
+      "mission_links": [],
+      "naics_code": null,
+      "new_since_yesterday": true,
+      "parent_name": null,
+      "parent_uei": null,
+      "points_of_contact": [],
+      "provider": "usaspending",
+      "quarantined_mission_links": [],
+      "query_keyword": "cybersecurity",
+      "query_name": "Cybersecurity",
+      "recipient": "GOVERNMENT OF GUAM- DEPARTMENT OF ADMINISTRATION",
+      "recipient_cage": null,
+      "recipient_uei": "J5DHQHSHTJE7",
+      "record_type": "award",
+      "related_patents": [],
+      "resource_links": [],
+      "set_aside": null,
+      "significance_factors": [
+        "award +18",
+        "reported value $2.4M +7",
+        "1 strategic domain match(es) +5"
+      ],
+      "significance_label": "monitor",
+      "source": "USAspending \u00b7 Cybersecurity",
+      "status": "awarded",
+      "status_raw": null,
+      "strategic_significance_score": 30,
+      "subagency": "Insular Affairs",
+      "summary": "Recipient: GOVERNMENT OF GUAM- DEPARTMENT OF ADMINISTRATION \u00b7 Federal award: D27AP00100 \u00b7 Obligated/award amount: $2,350,000 \u00b7 Matched search: cybersecurity",
+      "technology_domains": [
+        "cybersecurity"
+      ],
+      "title": "THIS PROPOSAL REQUESTS $2.35 MILLION IN DEPARTMENT OF THE INTERIOR CAPITAL IMPROVEMENT PROJECT (CIP) FUNDS TO SUPPORT THE ARCHITECTURE AND ENGINEERING (A E) DESIGN OF A NEW\u2026",
+      "url": "https://www.usaspending.gov/award/ASST_NON_D27AP00100_014"
     },
     {
       "active": "Yes",
@@ -66692,7 +67068,7 @@
       "funding_agency": "Department of Commerce",
       "identifier": "60NANB26D162",
       "key": "usaspending:60NANB26D162",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -67112,7 +67488,7 @@
       "funding_agency": "Department of Commerce",
       "identifier": "60NANB26D230",
       "key": "usaspending:60NANB26D230",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -67832,7 +68208,7 @@
       "funding_agency": "Department of the Treasury",
       "identifier": "2099AC26F00078",
       "key": "usaspending:2099AC26F00078",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -67902,7 +68278,7 @@
       "funding_agency": "Department of Commerce",
       "identifier": "1333ND26FNB770130",
       "key": "usaspending:1333ND26FNB770130",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -68042,7 +68418,7 @@
       "funding_agency": "Department of Commerce",
       "identifier": "1305M326F0138",
       "key": "usaspending:1305M326F0138",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -68400,7 +68776,7 @@
       "funding_agency": "Department of Health and Human Services",
       "identifier": "7571TE26F80341",
       "key": "usaspending:7571TE26F80341",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -70296,7 +70672,7 @@
       "funding_agency": "Department of Defense",
       "identifier": "N0002426F8513",
       "key": "usaspending:N0002426F8513",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -70716,7 +71092,7 @@
       "funding_agency": "Department of Defense",
       "identifier": "HQ003425FE449",
       "key": "usaspending:HQ003425FE449",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -70786,7 +71162,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2534958",
       "key": "usaspending:2534958",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -70856,7 +71232,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2535324",
       "key": "usaspending:2535324",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -71207,7 +71583,7 @@
       "funding_agency": "Department of the Interior",
       "identifier": "140A1627F0128",
       "key": "usaspending:140A1627F0128",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -71277,7 +71653,7 @@
       "funding_agency": "Department of the Interior",
       "identifier": "140A1627F0129",
       "key": "usaspending:140A1627F0129",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -71417,7 +71793,7 @@
       "funding_agency": "National Aeronautics and Space Administration",
       "identifier": "80NSSC27C0020",
       "key": "usaspending:80NSSC27C0020",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -71487,7 +71863,7 @@
       "funding_agency": "Department of the Treasury",
       "identifier": "2099CF27F00006",
       "key": "usaspending:2099CF27F00006",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -71557,7 +71933,7 @@
       "funding_agency": "Department of the Treasury",
       "identifier": "2031ZB27F00005",
       "key": "usaspending:2031ZB27F00005",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -71767,7 +72143,7 @@
       "funding_agency": "National Aeronautics and Space Administration",
       "identifier": "80NSSC26M0170",
       "key": "usaspending:80NSSC26M0170",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -71837,7 +72213,7 @@
       "funding_agency": "Department of State",
       "identifier": "SMX53026CA0055",
       "key": "usaspending:SMX53026CA0055",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -71908,7 +72284,7 @@
       "funding_agency": "Securities and Exchange Commission",
       "identifier": "50310226F0135",
       "key": "usaspending:50310226F0135",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -71978,7 +72354,7 @@
       "funding_agency": "Department of Agriculture",
       "identifier": "20273843047635",
       "key": "usaspending:20273843047635",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -72118,7 +72494,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2539366",
       "key": "usaspending:2539366",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -72258,7 +72634,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2511126",
       "key": "usaspending:2511126",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -72538,7 +72914,7 @@
       "funding_agency": "Department of Commerce",
       "identifier": "60NANB26D272",
       "key": "usaspending:60NANB26D272",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -72608,7 +72984,7 @@
       "funding_agency": "Department of Commerce",
       "identifier": "60NANB26D232",
       "key": "usaspending:60NANB26D232",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -72678,7 +73054,7 @@
       "funding_agency": "Department of Commerce",
       "identifier": "60NANB26D144",
       "key": "usaspending:60NANB26D144",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -72818,7 +73194,7 @@
       "funding_agency": "Department of Transportation",
       "identifier": "693JJ326F00088N",
       "key": "usaspending:693JJ326F00088N",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -73308,7 +73684,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2628847",
       "key": "usaspending:2628847",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -73457,7 +73833,7 @@
       "funding_agency": "Department of Homeland Security",
       "identifier": "70T05026F5900N033",
       "key": "usaspending:70T05026F5900N033",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -73597,7 +73973,7 @@
       "funding_agency": "Department of Veterans Affairs",
       "identifier": "36C24126P0730",
       "key": "usaspending:36C24126P0730",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -73807,7 +74183,7 @@
       "funding_agency": "Pension Benefit Guaranty Corporation",
       "identifier": "16PBGC26T0014",
       "key": "usaspending:16PBGC26T0014",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -73949,7 +74325,7 @@
       "funding_agency": "Securities and Exchange Commission",
       "identifier": "50310226F0133",
       "key": "usaspending:50310226F0133",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -74089,7 +74465,7 @@
       "funding_agency": "Department of Homeland Security",
       "identifier": "70US0926F3OTH3157",
       "key": "usaspending:70US0926F3OTH3157",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -76066,7 +76442,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2535115",
       "key": "usaspending:2535115",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -76136,7 +76512,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2548170",
       "key": "usaspending:2548170",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -76206,7 +76582,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2602818",
       "key": "usaspending:2602818",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -76276,7 +76652,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2602821",
       "key": "usaspending:2602821",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -76556,7 +76932,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2603806",
       "key": "usaspending:2603806",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -76626,7 +77002,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2621699",
       "key": "usaspending:2621699",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -76696,7 +77072,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2628818",
       "key": "usaspending:2628818",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -76836,7 +77212,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2552363",
       "key": "usaspending:2552363",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -76906,7 +77282,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2621700",
       "key": "usaspending:2621700",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -77256,7 +77632,7 @@
       "funding_agency": "Department of Health and Human Services",
       "identifier": "75N98027F00014",
       "key": "usaspending:75N98027F00014",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -77326,7 +77702,7 @@
       "funding_agency": "Department of Health and Human Services",
       "identifier": "75N98027P00131",
       "key": "usaspending:75N98027P00131",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -77396,7 +77772,7 @@
       "funding_agency": "Department of Agriculture",
       "identifier": "20276702247733",
       "key": "usaspending:20276702247733",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -77536,7 +77912,7 @@
       "funding_agency": "Department of the Treasury",
       "identifier": "2031ZB27F00004",
       "key": "usaspending:2031ZB27F00004",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -77606,7 +77982,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2537290",
       "key": "usaspending:2537290",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -77816,7 +78192,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2614784",
       "key": "usaspending:2614784",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -78330,7 +78706,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "49100426F0144",
       "key": "usaspending:49100426F0144",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -78960,7 +79336,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2611908",
       "key": "usaspending:2611908",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -79380,7 +79756,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2621763",
       "key": "usaspending:2621763",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -79450,7 +79826,7 @@
       "funding_agency": "Department of Homeland Security",
       "identifier": "70T04026C7573N007",
       "key": "usaspending:70T04026C7573N007",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -79520,7 +79896,7 @@
       "funding_agency": "Department of Homeland Security",
       "identifier": "70FA3126F00000078",
       "key": "usaspending:70FA3126F00000078",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -79590,7 +79966,7 @@
       "funding_agency": "Department of Defense",
       "identifier": "N0018926PL230",
       "key": "usaspending:N0018926PL230",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -79660,7 +80036,7 @@
       "funding_agency": "Department of Energy",
       "identifier": "89233026FNR400155",
       "key": "usaspending:89233026FNR400155",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -79730,7 +80106,7 @@
       "funding_agency": "Department of Homeland Security",
       "identifier": "70B06C26F00001261",
       "key": "usaspending:70B06C26F00001261",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -80018,7 +80394,7 @@
       "funding_agency": "Department of Homeland Security",
       "identifier": "70US0926F3OTH3163",
       "key": "usaspending:70US0926F3OTH3163",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -83514,7 +83890,7 @@
       "funding_agency": "Department of Defense",
       "identifier": "N6133126F0075",
       "key": "usaspending:N6133126F0075",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -83654,7 +84030,7 @@
       "funding_agency": "Department of Homeland Security",
       "identifier": "70Z02325F93130001",
       "key": "usaspending:70Z02325F93130001",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -83724,7 +84100,7 @@
       "funding_agency": "Department of Defense",
       "identifier": "HQ003425FE481",
       "key": "usaspending:HQ003425FE481",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -83794,7 +84170,7 @@
       "funding_agency": "Department of Agriculture",
       "identifier": "20276701247794",
       "key": "usaspending:20276701247794",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -83864,7 +84240,7 @@
       "funding_agency": "Department of Agriculture",
       "identifier": "20276701247726",
       "key": "usaspending:20276701247726",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -84074,7 +84450,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2626002",
       "key": "usaspending:2626002",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -84284,7 +84660,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2624545",
       "key": "usaspending:2624545",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -84354,7 +84730,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2624670",
       "key": "usaspending:2624670",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -84424,7 +84800,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2602820",
       "key": "usaspending:2602820",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -84634,7 +85010,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2625054",
       "key": "usaspending:2625054",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -84704,7 +85080,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2626557",
       "key": "usaspending:2626557",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -84774,7 +85150,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2611897",
       "key": "usaspending:2611897",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -84914,7 +85290,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2624369",
       "key": "usaspending:2624369",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -84984,7 +85360,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2624499",
       "key": "usaspending:2624499",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -85054,7 +85430,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2624558",
       "key": "usaspending:2624558",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -85124,7 +85500,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2624456",
       "key": "usaspending:2624456",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -85264,7 +85640,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2624440",
       "key": "usaspending:2624440",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -85334,7 +85710,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2624439",
       "key": "usaspending:2624439",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -85474,7 +85850,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2624508",
       "key": "usaspending:2624508",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -85544,7 +85920,7 @@
       "funding_agency": "National Science Foundation",
       "identifier": "2625055",
       "key": "usaspending:2625055",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -85676,7 +86052,7 @@
       "close_date": "2026-12-07T17:00:00-05:00",
       "configured_mission_ids": [],
       "date": "2026-11-20",
-      "days_to_close": 6,
+      "days_to_close": 5,
       "deadline_status": "closing_soon",
       "description_url": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=92c1221a05ca49eb87cd904fc87d7d7b",
       "first_seen_at": "2026-11-07T04:01:16.987059+00:00",
@@ -85780,7 +86156,7 @@
       "funding_agency": "Department of Commerce",
       "identifier": "1333ND26FNB670133",
       "key": "usaspending:1333ND26FNB670133",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
+      "last_seen_at": "2026-12-02T19:35:56.058476+00:00",
       "mission_links": [],
       "naics_code": null,
       "new_since_yesterday": false,
@@ -85815,216 +86191,6 @@
       ],
       "title": "OU67-FY26-159-NEW. QUANTUM NETWORK MANAGEMENT AND SIMULATION SUPPORT",
       "url": "https://www.usaspending.gov/award/CONT_AWD_1333ND26FNB670133_1341_1333ND21DNB770022_1341"
-    },
-    {
-      "active": null,
-      "additional_info_link": null,
-      "admission": {
-        "basis": "The record itself names a technology within the tracker scope.",
-        "confidence": "medium",
-        "reason_codes": [
-          "official_source",
-          "contextual_domain_match"
-        ],
-        "score": 80,
-        "status": "accepted"
-      },
-      "amount": 201056.54,
-      "archive_date": null,
-      "assistance_listing_numbers": [],
-      "award_type": null,
-      "awardee": null,
-      "awardee_cage": null,
-      "awardee_uei": null,
-      "awarding_agency": "Department of the Interior",
-      "base_type": null,
-      "classification_code": null,
-      "close_date": null,
-      "configured_mission_ids": [],
-      "contractor_identity_id": "uei:KL7DMG4LKFM5",
-      "date": "2026-10-29",
-      "days_to_close": null,
-      "deadline_status": "not_reported",
-      "description_url": null,
-      "first_seen_at": "2026-10-31T03:36:55.156376+00:00",
-      "funding_agency": "Department of the Interior",
-      "identifier": "140DWF27F0001",
-      "key": "usaspending:140DWF27F0001",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
-      "mission_links": [],
-      "naics_code": null,
-      "new_since_yesterday": false,
-      "parent_name": null,
-      "parent_uei": null,
-      "points_of_contact": [],
-      "provider": "usaspending",
-      "quarantined_mission_links": [],
-      "query_keyword": "high performance computing",
-      "query_name": "Advanced Computing",
-      "recipient": "SDVO SOLUTIONS, LLC",
-      "recipient_cage": null,
-      "recipient_uei": "KL7DMG4LKFM5",
-      "record_type": "award",
-      "related_patents": [],
-      "resource_links": [],
-      "set_aside": null,
-      "significance_factors": [
-        "award +18",
-        "reported value $201.1K +4",
-        "1 strategic domain match(es) +5"
-      ],
-      "significance_label": "monitor",
-      "source": "USAspending \u00b7 Advanced Computing",
-      "status": "awarded",
-      "status_raw": null,
-      "strategic_significance_score": 27,
-      "subagency": "Departmental Offices",
-      "summary": "Recipient: SDVO SOLUTIONS, LLC \u00b7 Federal award: 140DWF27F0001 \u00b7 Obligated/award amount: $201,057 \u00b7 Matched search: high performance computing",
-      "technology_domains": [
-        "advanced computing"
-      ],
-      "title": "FAMIS SERVICENOW SOFTWARE - FY27",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_140DWF27F0001_1406_NNG15SD32B_8000"
-    },
-    {
-      "active": null,
-      "additional_info_link": null,
-      "admission": {
-        "basis": "The record itself names a technology within the tracker scope.",
-        "confidence": "medium",
-        "reason_codes": [
-          "official_source",
-          "contextual_domain_match"
-        ],
-        "score": 80,
-        "status": "accepted"
-      },
-      "amount": 163995.0,
-      "archive_date": null,
-      "assistance_listing_numbers": [],
-      "award_type": "PROJECT GRANT (B)",
-      "awardee": null,
-      "awardee_cage": null,
-      "awardee_uei": null,
-      "awarding_agency": "National Science Foundation",
-      "base_type": null,
-      "classification_code": null,
-      "close_date": null,
-      "configured_mission_ids": [],
-      "contractor_identity_id": "uei:FPU6XGFXMBE9",
-      "date": "2026-10-15",
-      "days_to_close": null,
-      "deadline_status": "not_reported",
-      "description_url": null,
-      "first_seen_at": "2026-08-29T05:05:39.790622+00:00",
-      "funding_agency": "National Science Foundation",
-      "identifier": "2613887",
-      "key": "usaspending:2613887",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
-      "mission_links": [],
-      "naics_code": null,
-      "new_since_yesterday": false,
-      "parent_name": null,
-      "parent_uei": null,
-      "points_of_contact": [],
-      "provider": "usaspending",
-      "quarantined_mission_links": [],
-      "query_keyword": "cybersecurity",
-      "query_name": "Cybersecurity",
-      "recipient": "UNIVERSITY OF NOTRE DAME DU LAC",
-      "recipient_cage": null,
-      "recipient_uei": "FPU6XGFXMBE9",
-      "record_type": "award",
-      "related_patents": [],
-      "resource_links": [],
-      "set_aside": null,
-      "significance_factors": [
-        "award +18",
-        "reported value $164.0K +4",
-        "1 strategic domain match(es) +5"
-      ],
-      "significance_label": "monitor",
-      "source": "USAspending \u00b7 Cybersecurity",
-      "status": "awarded",
-      "status_raw": null,
-      "strategic_significance_score": 27,
-      "subagency": "National Science Foundation",
-      "summary": "Recipient: UNIVERSITY OF NOTRE DAME DU LAC \u00b7 Federal award: 2613887 \u00b7 Obligated/award amount: $163,995 \u00b7 Matched search: cybersecurity",
-      "technology_domains": [
-        "cybersecurity"
-      ],
-      "title": "COLLABORATIVE RESEARCH: AN INTELLIGENT CODING AGENT TO SUPPORT ENGAGED LEARNING IN UNDERGRADUATE SOFTWARE SECURITY EDUCATION -THIS PROJECT AIMS TO SERVE THE NATIONAL INTEREST BY\u2026",
-      "url": "https://www.usaspending.gov/award/ASST_NON_2613887_049"
-    },
-    {
-      "active": null,
-      "additional_info_link": null,
-      "admission": {
-        "basis": "The record itself names a technology within the tracker scope.",
-        "confidence": "medium",
-        "reason_codes": [
-          "official_source",
-          "contextual_domain_match"
-        ],
-        "score": 80,
-        "status": "accepted"
-      },
-      "amount": 163000.0,
-      "archive_date": null,
-      "assistance_listing_numbers": [],
-      "award_type": "PROJECT GRANT (B)",
-      "awardee": null,
-      "awardee_cage": null,
-      "awardee_uei": null,
-      "awarding_agency": "National Science Foundation",
-      "base_type": null,
-      "classification_code": null,
-      "close_date": null,
-      "configured_mission_ids": [],
-      "contractor_identity_id": "uei:EADLFP7Z72E5",
-      "date": "2026-10-15",
-      "days_to_close": null,
-      "deadline_status": "not_reported",
-      "description_url": null,
-      "first_seen_at": "2026-08-29T05:05:39.790622+00:00",
-      "funding_agency": "National Science Foundation",
-      "identifier": "2613889",
-      "key": "usaspending:2613889",
-      "last_seen_at": "2026-12-01T13:32:19.941716+00:00",
-      "mission_links": [],
-      "naics_code": null,
-      "new_since_yesterday": false,
-      "parent_name": null,
-      "parent_uei": null,
-      "points_of_contact": [],
-      "provider": "usaspending",
-      "quarantined_mission_links": [],
-      "query_keyword": "cybersecurity",
-      "query_name": "Cybersecurity",
-      "recipient": "GEORGE MASON UNIVERSITY",
-      "recipient_cage": null,
-      "recipient_uei": "EADLFP7Z72E5",
-      "record_type": "award",
-      "related_patents": [],
-      "resource_links": [],
-      "set_aside": null,
-      "significance_factors": [
-        "award +18",
-        "reported value $163.0K +4",
-        "1 strategic domain match(es) +5"
-      ],
-      "significance_label": "monitor",
-      "source": "USAspending \u00b7 Cybersecurity",
-      "status": "awarded",
-      "status_raw": null,
-      "strategic_significance_score": 27,
-      "subagency": "National Science Foundation",
-      "summary": "Recipient: GEORGE MASON UNIVERSITY \u00b7 Federal award: 2613889 \u00b7 Obligated/award amount: $163,000 \u00b7 Matched search: cybersecurity",
-      "technology_domains": [
-        "cybersecurity"
-      ],
-      "title": "COLLABORATIVE RESEARCH: AN INTELLIGENT CODING AGENT TO SUPPORT ENGAGED LEARNING IN UNDERGRADUATE SOFTWARE SECURITY EDUCATION -THIS PROJECT AIMS TO SERVE THE NATIONAL INTEREST BY\u2026",
-      "url": "https://www.usaspending.gov/award/ASST_NON_2613889_049"
     }
   ],
   "relationship_edges": [
@@ -86638,6 +86804,23 @@
       "target_type": "patent"
     },
     {
+      "basis": "named program match: Golden Dome",
+      "confidence": "high",
+      "source_id": "golden-dome",
+      "source_type": "mission",
+      "target_id": "usaspending:N0002426F8528",
+      "target_type": "award"
+    },
+    {
+      "basis": "reported recipient or awardee",
+      "confidence": "high",
+      "label": "UNIVERSITY OF TEXAS AT AUSTIN",
+      "source_id": "usaspending:N0002426F8528",
+      "source_type": "award",
+      "target_id": "uei:MG1PPMPNS9G3",
+      "target_type": "recipient_or_contractor"
+    },
+    {
       "basis": "named program match: Golden Dome for America",
       "confidence": "high",
       "source_id": "golden-dome",
@@ -86742,6 +86925,14 @@
       "source_id": "genesis-mission",
       "source_type": "mission",
       "target_id": "mission_tracker:https://www.energy.gov/sites/default/files/2026-07/GM-RFA-Awards-List.pdf",
+      "target_type": "award_notice"
+    },
+    {
+      "basis": "configured mission identifier",
+      "confidence": "high",
+      "source_id": "golden-dome",
+      "source_type": "mission",
+      "target_id": "mission_tracker:https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700",
       "target_type": "award_notice"
     },
     {
@@ -88948,6 +89139,15 @@
       "source_id": "usaspending:89233127FNA400832",
       "source_type": "award",
       "target_id": "uei:KC3CH2MSK7Q3",
+      "target_type": "recipient_or_contractor"
+    },
+    {
+      "basis": "reported recipient or awardee",
+      "confidence": "high",
+      "label": "GOVERNMENT OF GUAM- DEPARTMENT OF ADMINISTRATION",
+      "source_id": "usaspending:D27AP00100",
+      "source_type": "award",
+      "target_id": "uei:J5DHQHSHTJE7",
       "target_type": "recipient_or_contractor"
     },
     {
@@ -91379,33 +91579,6 @@
       "source_type": "award",
       "target_id": "uei:MSBDRH33EBK6",
       "target_type": "recipient_or_contractor"
-    },
-    {
-      "basis": "reported recipient or awardee",
-      "confidence": "high",
-      "label": "SDVO SOLUTIONS, LLC",
-      "source_id": "usaspending:140DWF27F0001",
-      "source_type": "award",
-      "target_id": "uei:KL7DMG4LKFM5",
-      "target_type": "recipient_or_contractor"
-    },
-    {
-      "basis": "reported recipient or awardee",
-      "confidence": "high",
-      "label": "UNIVERSITY OF NOTRE DAME DU LAC",
-      "source_id": "usaspending:2613887",
-      "source_type": "award",
-      "target_id": "uei:FPU6XGFXMBE9",
-      "target_type": "recipient_or_contractor"
-    },
-    {
-      "basis": "reported recipient or awardee",
-      "confidence": "high",
-      "label": "GEORGE MASON UNIVERSITY",
-      "source_id": "usaspending:2613889",
-      "source_type": "award",
-      "target_id": "uei:EADLFP7Z72E5",
-      "target_type": "recipient_or_contractor"
     }
   ],
   "relationship_explorer": {
@@ -91922,142 +92095,156 @@
         "target_node": "award:usaspending:HR001126FE003"
       },
       {
-        "basis": "named program match: Golden Dome for America",
+        "basis": "named program match: Golden Dome",
         "confidence": "high",
         "edge_id": "edge-76",
+        "source_node": "mission:golden-dome",
+        "target_node": "award:usaspending:N0002426F8528"
+      },
+      {
+        "basis": "named program match: Golden Dome for America",
+        "confidence": "high",
+        "edge_id": "edge-78",
         "source_node": "mission:golden-dome",
         "target_node": "award:usaspending:FA714626C0012"
       },
       {
         "basis": "named program match: Genesis Mission",
         "confidence": "high",
-        "edge_id": "edge-78",
+        "edge_id": "edge-80",
         "source_node": "mission:genesis-mission",
         "target_node": "award:usaspending:89303026FSC400007"
       },
       {
         "basis": "configured mission identifier",
         "confidence": "high",
-        "edge_id": "edge-80",
+        "edge_id": "edge-82",
         "source_node": "mission:genesis-mission",
         "target_node": "funding_announcement:mission_tracker:https://www.energy.gov/articles/energy-department-announces-293-million-funding-support-genesis-mission-national-science"
       },
       {
         "basis": "configured mission identifier",
         "confidence": "high",
-        "edge_id": "edge-81",
+        "edge_id": "edge-83",
         "source_node": "mission:darpa-qbi",
         "target_node": "award_notice:mission_tracker:https://www.usaspending.gov/award/CONT_AWD_HR001126FE003_9700_HQ003424D0003_9700"
       },
       {
         "basis": "named program match: AI Forge",
         "confidence": "high",
-        "edge_id": "edge-82",
+        "edge_id": "edge-84",
         "source_node": "mission:ai-forge",
         "target_node": "award:usaspending:75N98026P01822"
       },
       {
         "basis": "named program match: Quantum Genesis",
         "confidence": "high",
-        "edge_id": "edge-84",
+        "edge_id": "edge-86",
         "source_node": "mission:quantum-genesis",
         "target_node": "grant_opportunity:grants_gov:DE-FOA-0003657"
       },
       {
         "basis": "named program match: Genesis Mission",
         "confidence": "high",
-        "edge_id": "edge-85",
+        "edge_id": "edge-87",
         "source_node": "mission:genesis-mission",
         "target_node": "grant_opportunity:grants_gov:DE-FOA-0003612"
       },
       {
         "basis": "configured mission identifier",
         "confidence": "high",
-        "edge_id": "edge-86",
+        "edge_id": "edge-88",
         "source_node": "mission:genesis-mission",
         "target_node": "award_notice:mission_tracker:https://www.energy.gov/articles/energy-department-announces-new-genesis-mission-awards-advance-super-intelligence-science"
       },
       {
         "basis": "configured mission identifier",
         "confidence": "high",
-        "edge_id": "edge-87",
+        "edge_id": "edge-89",
         "source_node": "mission:ai-forge",
         "target_node": "award_notice:mission_tracker:https://www.usaspending.gov/award/CONT_AWD_75N98026P01822_7529_-NONE-_-NONE-"
       },
       {
         "basis": "configured mission identifier",
         "confidence": "high",
-        "edge_id": "edge-88",
+        "edge_id": "edge-90",
         "source_node": "mission:genesis-mission",
         "target_node": "award_notice:mission_tracker:https://www.energy.gov/sites/default/files/2026-07/GM-RFA-Awards-List.pdf"
       },
       {
         "basis": "configured mission identifier",
         "confidence": "high",
-        "edge_id": "edge-89",
+        "edge_id": "edge-91",
+        "source_node": "mission:golden-dome",
+        "target_node": "award_notice:mission_tracker:https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700"
+      },
+      {
+        "basis": "configured mission identifier",
+        "confidence": "high",
+        "edge_id": "edge-92",
         "source_node": "mission:genesis-mission",
         "target_node": "award_notice:mission_tracker:https://www.usaspending.gov/award/CONT_AWD_89303026FSC400007_8900_47QRAA22D00E3_4732"
       },
       {
         "basis": "configured mission identifier",
         "confidence": "high",
-        "edge_id": "edge-90",
+        "edge_id": "edge-93",
         "source_node": "mission:golden-dome",
         "target_node": "award_notice:mission_tracker:https://www.usaspending.gov/award/CONT_AWD_FA714626C0012_9700_-NONE-_-NONE-"
       },
       {
         "basis": "named program match: Golden Dome for America",
         "confidence": "high",
-        "edge_id": "edge-91",
+        "edge_id": "edge-94",
         "source_node": "mission:golden-dome",
         "target_node": "award:usaspending:HQ085425PE001"
       },
       {
         "basis": "configured mission identifier",
         "confidence": "high",
-        "edge_id": "edge-93",
+        "edge_id": "edge-96",
         "source_node": "mission:golden-dome",
         "target_node": "award_notice:mission_tracker:https://www.usaspending.gov/award/CONT_AWD_HQ085425PE001_9700_-NONE-_-NONE-"
       },
       {
         "basis": "named program match: Genesis Mission",
         "confidence": "high",
-        "edge_id": "edge-94",
+        "edge_id": "edge-97",
         "source_node": "mission:genesis-mission",
         "target_node": "grant_opportunity:grants_gov:DE-FOA-0003673"
       },
       {
         "basis": "named program match: Golden Dome for America",
         "confidence": "high",
-        "edge_id": "edge-95",
+        "edge_id": "edge-98",
         "source_node": "mission:golden-dome",
         "target_node": "procurement_opportunity:sam_gov:HQ0202-26-S-0001"
       },
       {
         "basis": "configured mission identifier",
         "confidence": "high",
-        "edge_id": "edge-96",
+        "edge_id": "edge-99",
         "source_node": "mission:genesis-mission",
         "target_node": "rfi:mission_tracker:https://www.energy.gov/sites/default/files/2026-07/Genesis-Mission-RFI-Analysis.pdf"
       },
       {
         "basis": "configured mission identifier",
         "confidence": "high",
-        "edge_id": "edge-97",
+        "edge_id": "edge-100",
         "source_node": "mission:ai-forge",
         "target_node": "rfi:mission_tracker:https://www.darpa.mil/news/2026/ai-forge-accelerating-ai-breakthroughs-national-security"
       },
       {
         "basis": "configured mission identifier",
         "confidence": "high",
-        "edge_id": "edge-100",
+        "edge_id": "edge-103",
         "source_node": "mission:golden-dome",
         "target_node": "funding_announcement:mission_tracker:https://sam.gov/workspace/contract/opp/6150c7f02584434a9ea90adeb8260b15/view"
       },
       {
         "basis": "configured mission identifier",
         "confidence": "high",
-        "edge_id": "edge-103",
+        "edge_id": "edge-106",
         "source_node": "mission:golden-dome",
         "target_node": "funding_announcement:mission_tracker:https://www.war.gov/serve-from-netstorage/News/Releases/Release/Article/4468089/department-of-war-showcases-progress-on-golden-dome-for-america-the-nations-nex/index.html"
       },
@@ -92072,27 +92259,34 @@
         "basis": "reported recipient or awardee",
         "confidence": "high",
         "edge_id": "edge-77",
+        "source_node": "award:usaspending:N0002426F8528",
+        "target_node": "recipient_or_contractor:uei:MG1PPMPNS9G3"
+      },
+      {
+        "basis": "reported recipient or awardee",
+        "confidence": "high",
+        "edge_id": "edge-79",
         "source_node": "award:usaspending:FA714626C0012",
         "target_node": "recipient_or_contractor:uei:MAA3SBSDQVM1"
       },
       {
         "basis": "reported recipient or awardee",
         "confidence": "high",
-        "edge_id": "edge-79",
+        "edge_id": "edge-81",
         "source_node": "award:usaspending:89303026FSC400007",
         "target_node": "recipient_or_contractor:uei:N6JZARL64EW5"
       },
       {
         "basis": "reported recipient or awardee",
         "confidence": "high",
-        "edge_id": "edge-83",
+        "edge_id": "edge-85",
         "source_node": "award:usaspending:75N98026P01822",
         "target_node": "recipient_or_contractor:uei:SC8LMLWA6H51"
       },
       {
         "basis": "reported recipient or awardee",
         "confidence": "high",
-        "edge_id": "edge-92",
+        "edge_id": "edge-95",
         "source_node": "award:usaspending:HQ085425PE001",
         "target_node": "recipient_or_contractor:uei:N82MH64U4D96"
       },
@@ -92113,14 +92307,14 @@
       {
         "basis": "assignee match",
         "confidence": "high",
-        "edge_id": "edge-191",
+        "edge_id": "edge-194",
         "source_node": "recipient_or_contractor:uei:NPU8ULVAAS23",
         "target_node": "patent:US20260154602A1"
       },
       {
         "basis": "assignee match",
         "confidence": "high",
-        "edge_id": "edge-192",
+        "edge_id": "edge-195",
         "source_node": "recipient_or_contractor:uei:NPU8ULVAAS23",
         "target_node": "patent:US20260079378A1"
       }
@@ -92172,13 +92366,13 @@
       },
       {
         "identifier": "golden-dome",
-        "known_award_value": 5066926.7700000005,
+        "known_award_value": 20120766.77,
         "label": "Golden Dome for America",
         "node_id": "mission:golden-dome",
         "node_type": "mission",
         "open_opportunities": 1,
         "priority": "critical",
-        "record_count": 7,
+        "record_count": 9,
         "url": "https://www.whitehouse.gov/presidential-actions/2025/01/the-iron-dome-for-america/"
       },
       {
@@ -92314,6 +92508,17 @@
         "url": "https://www.usaspending.gov/award/CONT_AWD_HR001126FE003_9700_HQ003424D0003_9700"
       },
       {
+        "amount": 15053825.0,
+        "close_date": null,
+        "identifier": "usaspending:N0002426F8528",
+        "label": "HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME",
+        "node_id": "award:usaspending:N0002426F8528",
+        "node_type": "award",
+        "score": 63,
+        "status": "awarded",
+        "url": "https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700"
+      },
+      {
         "amount": 5054982.36,
         "close_date": null,
         "identifier": "usaspending:FA714626C0012",
@@ -92413,6 +92618,17 @@
         "url": "https://www.energy.gov/sites/default/files/2026-07/GM-RFA-Awards-List.pdf"
       },
       {
+        "amount": 15.0,
+        "close_date": null,
+        "identifier": "mission_tracker:https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700",
+        "label": "HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME",
+        "node_id": "award_notice:mission_tracker:https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700",
+        "node_type": "award_notice",
+        "score": 53,
+        "status": "awarded",
+        "url": "https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700"
+      },
+      {
         "amount": 5.0,
         "close_date": null,
         "identifier": "mission_tracker:https://www.usaspending.gov/award/CONT_AWD_FA714626C0012_9700_-NONE-_-NONE-",
@@ -92494,6 +92710,20 @@
         "node_type": "recipient_or_contractor",
         "score": 40,
         "uei": "SC8LMLWA6H51"
+      },
+      {
+        "aliases": [
+          "UNIVERSITY OF TEXAS AT AUSTIN"
+        ],
+        "award_momentum": "new entrant",
+        "identifier": "uei:MG1PPMPNS9G3",
+        "incumbency": "emerging entrant",
+        "known_award_value": 16703825.0,
+        "label": "UNIVERSITY OF TEXAS AT AUSTIN",
+        "node_id": "recipient_or_contractor:uei:MG1PPMPNS9G3",
+        "node_type": "recipient_or_contractor",
+        "score": 40,
+        "uei": "MG1PPMPNS9G3"
       },
       {
         "aliases": [
@@ -92779,11 +93009,11 @@
       }
     ],
     "summary": {
-      "contractors": 5,
-      "edges": 102,
-      "execution_records": 21,
+      "contractors": 6,
+      "edges": 105,
+      "execution_records": 23,
       "missions": 10,
-      "nodes": 60,
+      "nodes": 63,
       "patents": 24
     }
   },
@@ -92795,22 +93025,22 @@
     "closing_within_7_days": 1,
     "funding_announcements": 3,
     "grant_opportunities": 3,
-    "known_award_value": 1068028047.0999999,
-    "linked_records": 21,
+    "known_award_value": 1084903835.56,
+    "linked_records": 23,
     "mission_linked_open_opportunities": 3,
     "missions_with_activity": 5,
     "new_since_yesterday": 0,
     "open_opportunities": 4,
     "procurement_opportunities": 4,
     "quarantined_mission_links": 3,
-    "quarantined_records": 39,
+    "quarantined_records": 40,
     "rfis": 3,
     "total_records": 500,
     "tracked_missions": 10,
     "uei_resolved_contractors": 300,
     "unique_recipients_and_contractors": 329,
-    "unlinked_records": 479
+    "unlinked_records": 477
   },
-  "updated_at": "2026-12-01T13:32:19.941716+00:00",
+  "updated_at": "2026-12-02T19:35:56.058476+00:00",
   "version": 4
 }

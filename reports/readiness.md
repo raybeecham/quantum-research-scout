@@ -4,7 +4,7 @@
 
 [Entity Watch](entity-watch.md) · [Historical Evidence](historical-evidence.md) · [Standards Timeline](standards-timeline.md)
 
-_Updated 2026-12-01 13:42 UTC_
+_Updated 2026-12-02 19:44 UTC_
 
 Public evidence indicates observed activity, not an audit of an organization's internal cryptographic posture.
 
@@ -15,7 +15,7 @@ Assessed **24 of 43** configured organizations.
 | IonQ | Pilot / Testing | high | 7 | 2 | 5 | 2026-11-23 |
 | QuSecure | Pilot / Testing | high | 20 | 4 | 16 | 2026-09-22 |
 | Fortanix | Pilot / Testing | medium | 18 | 1 | 18 | 2026-11-12 |
-| PQShield | Pilot / Testing | medium | 9 | 1 | 0 | 2026-10-23 |
+| PQShield | Pilot / Testing | medium | 10 | 1 | 0 | 2026-12-01 |
 | Wiz | Pilot / Testing | medium | 4 | 1 | 4 | 2026-07-02 |
 | Accenture / Accenture Federal Services | Planning | high | 4 | 2 | 4 | 2026-08-27 |
 | Cisco | Planning | high | 22 | 2 | 12 | 2026-10-22 |
@@ -27,7 +27,7 @@ Assessed **24 of 43** configured organizations.
 | PQCA | Inventory | medium | 2 | 1 | 0 | 2026-10-07 |
 | Deloitte | Inventory | low | 1 | 1 | 1 | Unknown |
 | Cloudflare | Awareness | high | 11 | 4 | 0 | 2026-11-09 |
-| IBM | Awareness | high | 4 | 2 | 0 | 2026-11-17 |
+| IBM | Awareness | high | 5 | 3 | 0 | 2026-12-01 |
 | IETF | Awareness | high | 4 | 3 | 3 | 2026-11-12 |
 | ANSSI | Awareness | medium | 2 | 1 | 0 | 2026-09-03 |
 | AWS | Awareness | medium | 3 | 3 | 1 | 2026-11-25 |

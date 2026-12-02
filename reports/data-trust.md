@@ -1,25 +1,25 @@
 # Data Trust and Evidence Admission
 
-_Updated 2026-12-01T13:32:19.941716+00:00_
+_Updated 2026-12-02T19:35:56.058476+00:00_
 
 Evidence must pass a deterministic admission gate before it can influence mission, funding, claim, relationship, or forecast intelligence.
 
-- Accepted evidence: **545**
-- Quarantined evidence or relationships: **142**
-- Acceptance rate: **79.3%**
+- Accepted evidence: **546**
+- Quarantined evidence or relationships: **143**
+- Acceptance rate: **79.2%**
 
 ## Admission Results
 
 | Scope | Accepted | Quarantined | Acceptance rate |
 |---|---:|---:|---:|
-| Federal missions | 45 | 100 | 31.0% |
-| Federal funding | 500 | 42 | 92.3% |
+| Federal missions | 46 | 100 | 31.5% |
+| Federal funding | 500 | 43 | 92.1% |
 
 ## Quarantine Reasons
 
-- **Match appears only in collector query metadata**: 139
-- **No relevant term in the evidence itself**: 139
-- **Official government source**: 96
+- **Match appears only in collector query metadata**: 140
+- **No relevant term in the evidence itself**: 140
+- **Official government source**: 97
 - **Source is not an official .gov or .mil domain**: 43
 - **Agency and technology inference only**: 3
 
@@ -38,6 +38,20 @@ Evidence must pass a deterministic admission gate before it can influence missio
 - Stage: mission evidence admission
 - Reason: Source is not an official .gov or .mil domain, Match appears only in collector query metadata, No relevant term in the evidence itself
 - Admission score: 10
+
+### [Frontier Advancement in Scalable Technologies for Energy Resilience (FASTER)](https://www.grants.gov/search-results-detail/364330)
+
+- Scope: Federal missions
+- Stage: mission evidence admission
+- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
+- Admission score: 25
+
+### [Frontier Advancement in Scalable Technologies for Energy Resilience (FASTER)](https://www.grants.gov/search-results-detail/364330)
+
+- Scope: Federal funding
+- Stage: funding evidence admission
+- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
+- Admission score: 25
 
 ### [FY 2027 National Infrastructure Investments](https://www.grants.gov/search-results-detail/364322)
 
@@ -705,20 +719,6 @@ Evidence must pass a deterministic admission gate before it can influence missio
 - Admission score: 25
 
 ### [Public Diplomacy Small Grants Competition](https://www.grants.gov/search-results-detail/363079)
-
-- Scope: Federal funding
-- Stage: funding evidence admission
-- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
-- Admission score: 25
-
-### [Improved Oil and Gas Recovery and Produced Water Management Technologies](https://www.grants.gov/search-results-detail/363065)
-
-- Scope: Federal missions
-- Stage: mission evidence admission
-- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
-- Admission score: 25
-
-### [Improved Oil and Gas Recovery and Produced Water Management Technologies](https://www.grants.gov/search-results-detail/363065)
 
 - Scope: Federal funding
 - Stage: funding evidence admission

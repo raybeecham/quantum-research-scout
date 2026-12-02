@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Federal Missions](federal-missions.md) · [Patent Intelligence](patents.md)
 
-_Updated 2026-12-01 13:32 UTC_
+_Updated 2026-12-02 19:35 UTC_
 
 Official federal awards and opportunities admitted through explicit mission-name or in-scope technology evidence. Weak query and agency/domain inferences are quarantined.
 
@@ -14,10 +14,10 @@ USAspending records describe reported awards; Grants.gov and SAM.gov records des
 - Awards / grant opportunities / procurement opportunities: **490 / 3 / 4**
 - Open opportunities: **4** (including 0 BAA and 3 RFI records)
 - Opportunity radar: **3 mission-linked**, **2 closing within 30 days**, **0 new since yesterday**
-- Mission-linked records: **21**
+- Mission-linked records: **23**
 - Missions with activity: **5 of 10**
 - Named recipients and contractors: **329**
-- Known reported award value: **$1.07B**
+- Known reported award value: **$1.08B**
 
 ## Opportunity Radar
 
@@ -35,7 +35,7 @@ Open grants, BAAs, RFIs, and procurement notices ranked by mission fit, deadline
 | Mission | Records | Open | Known awards | Announced funding | Contractors / analytical patent matches |
 |---|---:|---:|---:|---:|---|
 | [Genesis Mission](https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission) | 8 | 2 | $700.7K | $293.0M | 1 / 8 |
-| [Golden Dome for America](https://www.whitehouse.gov/presidential-actions/2025/01/the-iron-dome-for-america/) | 7 | 1 | $5.1M | $0 | 2 / 8 |
+| [Golden Dome for America](https://www.whitehouse.gov/presidential-actions/2025/01/the-iron-dome-for-america/) | 9 | 1 | $20.1M | $0 | 3 / 8 |
 | [DARPA Quantum Benchmarking Initiative](https://www.darpa.mil/research/programs/quantum-benchmarking-initiative) | 2 | 0 | $8.7M | $0 | 1 / 8 |
 | [AI Forge](https://www.darpa.mil/news/2026/ai-forge-accelerating-ai-breakthroughs-national-security) | 3 | 0 | $250.2K | $0 | 1 / 0 |
 | [Quantum Genesis](https://www.energy.gov/science/articles/energy-department-announces-initiative-create-and-deploy-worlds-first) | 1 | 0 | $0 | $0 | 0 / 8 |
@@ -59,6 +59,7 @@ Open grants, BAAs, RFIs, and procurement notices ranked by mission fit, deadline
 | Record | Date | Recipient | Value | Mission link |
 |---|---|---|---:|---|
 | [QUANTUM BENCHMARKING INITIATIVE (QBI) EFFORT UNDER THE UNIVERSITY OF MARYLAND (UMD) APPLIED RESEARCH LABORATORY FOR INTELLIGENCE AND SECURITY (ARLIS) UNIVERSITY AFFILIATE…](https://www.usaspending.gov/award/CONT_AWD_HR001126FE003_9700_HQ003424D0003_9700) | 2025-10-06 | UNIVERSITY OF MARYLAND, COLLEGE PARK | $8.7M | DARPA Quantum Benchmarking Initiative |
+| [HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME](https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700) | 2026-08-10 | UNIVERSITY OF TEXAS AT AUSTIN | $15.1M | Golden Dome for America |
 | [THIS ACTION IS PROVIDING WORKFLOW AND WORKSTREAM ESTABLISHMENT FOR THE GOLDEN DOME FOR AMERICA PROGRAM OFFICE.](https://www.usaspending.gov/award/CONT_AWD_FA714626C0012_9700_-NONE-_-NONE-) | 2026-04-01 | KPMG LLP | $5.1M | Golden Dome for America |
 | [GENESIS MISSION ACCELERATION](https://www.usaspending.gov/award/CONT_AWD_89303026FSC400007_8900_47QRAA22D00E3_4732) | 2026-05-19 | MCKINSEY & COMPANY, INC. WASHINGTON D.C. | $700.0K | Genesis Mission |
 | [Energy Department Announces $293 Million in Funding to Support Genesis Mission National Science and Technology Challenges](https://www.energy.gov/articles/energy-department-announces-293-million-funding-support-genesis-mission-national-science) | 2026-09-16 | Not listed | $293.0M | Genesis Mission |
@@ -67,6 +68,7 @@ Open grants, BAAs, RFIs, and procurement notices ranked by mission fit, deadline
 | [Energy Department Announces New Genesis Mission Awards to Advance Super Intelligence for Science](https://www.energy.gov/articles/energy-department-announces-new-genesis-mission-awards-advance-super-intelligence-science) | 2026-10-08 | Not listed | Not reported | Genesis Mission |
 | [AI-DRIVEN (AI FORGE) DEVELOPMENT AUTOMATION PROOF OF CONCEPT](https://www.usaspending.gov/award/CONT_AWD_75N98026P01822_7529_-NONE-_-NONE-) | 2026-09-28 | Not listed | $250 | AI Forge |
 | [Genesis Mission RFA Awards List](https://www.energy.gov/sites/default/files/2026-07/GM-RFA-Awards-List.pdf) | 2026-08-21 | Not listed | Not reported | Genesis Mission |
+| [HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME](https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700) | 2026-08-10 | Not listed | $15 | Golden Dome for America |
 | [GENESIS MISSION ACCELERATION](https://www.usaspending.gov/award/CONT_AWD_89303026FSC400007_8900_47QRAA22D00E3_4732) | 2026-05-19 | Not listed | $700 | Genesis Mission |
 | [THIS ACTION IS PROVIDING WORKFLOW AND WORKSTREAM ESTABLISHMENT FOR THE GOLDEN DOME FOR AMERICA PROGRAM OFFICE.](https://www.usaspending.gov/award/CONT_AWD_FA714626C0012_9700_-NONE-_-NONE-) | 2026-04-01 | Not listed | $5 | Golden Dome for America |
 | [VENUE TO SUPPORT THE GOLDEN DOME FOR AMERICA INDUSTRY SUMMIT, JUNE 10-11, 2025](https://www.usaspending.gov/award/CONT_AWD_HQ085425PE001_9700_-NONE-_-NONE-) | 2025-06-10 | CITY OF HUNTSVILLE | $11.9K | Golden Dome for America |
@@ -86,8 +88,6 @@ Open grants, BAAs, RFIs, and procurement notices ranked by mission fit, deadline
 | [OFFICE OF UNDERSECRETARY OF WAR - DATA ANALYTICS AND ARTIFICIAL INTELLIGENCE 2.0](https://www.usaspending.gov/award/CONT_AWD_47QFHA26F0005_4732_47QFHA24D0005_4732) | 2026-09-15 | BOOZ ALLEN HAMILTON INC | $28.7M | Not linked |
 | [ZERO TRUST ARCHITECTURE PROGRAM AND ENTERPRISE SERVICES - POST QUANTUM CRYPTOGRAPHY CALL ORDER 4](https://www.usaspending.gov/award/CONT_AWD_91990025F0108_9100_91990022A0018_9100) | 2025-09-30 | SHOREPOINT LLC | $1.8M | Not linked |
 | [INFORMATION SYSTEMS SECURITY SUPPORT SERVICES - CALL ORDER 6 POST QUANTUM CRYPTOGRAPHY](https://www.usaspending.gov/award/CONT_AWD_91990025F0111_9100_91990023A0002_9100) | 2025-09-30 | VALIANT SOLUTIONS, LLC | $1.5M | Not linked |
-| [BPA CALL 2 TRUSTED INTERNET CONNECTIONS (TIC) 3.0 MODERNIZATION AND POST QUANTUM CRYPTOGRAPHY INVENTORY AND DATA LOGGING](https://www.usaspending.gov/award/CONT_AWD_75N92025F00001_7529_75N92025A00002_7529) | 2025-09-29 | DELOITTE CONSULTING LLP | $2.3M | Not linked |
-| [70B04C26F00001201 CTO/TECHNOLOGY ROADMAP FOR ARTIFICIAL INTELLIGENCE AND NEXT-GENERATION COMPUTING (TRAIN-C) AND CSPD/TRADE IT MODERNIZATION PROJECTS.](https://www.usaspending.gov/award/CONT_AWD_70B04C26F00001201_7014_47QREA21D0001_4732) | 2026-09-30 | BOOZ ALLEN HAMILTON INC | $14.2M | Not linked |
 
 ## Contractor Intelligence Profiles
 
@@ -115,6 +115,7 @@ Momentum compares collected awards in the latest 365 days with the preceding 365
 | CARAHSOFT TECHNOLOGY CORP | UEI DT8KJHZXVJH5 | **42 · DEVELOPING** | Emerging Entrant | New Entrant | 4 | $19.0M | Department of Homeland Security, Department of the Treasury, General Services Administration | Not linked | 0 |
 | ALVAREZ LLC | UEI Y928UVG75CT6 | **42 · DEVELOPING** | Established Incumbent | Rising | 3 | $5.9M | Department of Health and Human Services, Department of Homeland Security, Department of the Treasury | Not linked | 0 |
 | VIRGINIA POLYTECHNIC INSTITUTE & STATE UNIVERSITY | UEI QDE5UHE5XD16 | **42 · DEVELOPING** | Emerging Entrant | New Entrant | 4 | $2.4M | Department of Transportation, National Science Foundation | Not linked | 0 |
+| UNIVERSITY OF TEXAS AT AUSTIN | UEI MG1PPMPNS9G3 | **40 · DEVELOPING** | Emerging Entrant | New Entrant | 2 | $16.7M | Department of Defense | golden-dome | 0 |
 | FOUR POINTS TECHNOLOGY, L.L.C. | UEI H1KHJPJH9R51 | **40 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $15.4M | Department of Commerce, Department of Health and Human Services | Not linked | 0 |
 | REGENCY CONSULTING INC | UEI SC8LMLWA6H51 | **40 · DEVELOPING** | Emerging Entrant | New Entrant | 2 | $15.2M | Department of Health and Human Services | ai-forge | 0 |
 | DELOITTE CONSULTING LLP | UEI CKV2L9GZKJK3 | **40 · DEVELOPING** | Established Incumbent | Rising | 3 | $2.8M | Department of Health and Human Services, Pension Benefit Guaranty Corporation | Not linked | 0 |
@@ -134,7 +135,6 @@ Momentum compares collected awards in the latest 365 days with the preceding 365
 | DELOITTE & TOUCHE LLP | UEI F9KSDU7L9VP6 | **33 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $2.8M | Department of the Treasury, Social Security Administration | Not linked | 0 |
 | NORTH CAROLINA STATE UNIVERSITY | UEI U3NVH931QJJ3 | **33 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $1.2M | National Science Foundation | Not linked | 0 |
 | GENERAL ELECTRIC COMPANY | Name-resolved | **32 · DEVELOPING** | Emerging Entrant | New Entrant | 2 | $48.5M | DEPT OF DEFENSE.DEFENSE LOGISTICS AGENCY.DLA AVIATION.DLA AVIATION OKLAHOMA CITY.DLA AVIATION AT OKLAHOMA CITY, OK | Not linked | 0 |
-| DUKE UNIVERSITY | UEI TP7EK8DZV6N5 | **31 · DEVELOPING** | Emerging Entrant | New Entrant | 2 | $3.4M | National Science Foundation | Not linked | 0 |
 
 ## Recipient and Contractor Patent Connections
 

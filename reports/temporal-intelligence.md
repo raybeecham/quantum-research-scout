@@ -2,17 +2,27 @@
 
 [Report Index](README.md) · [What Changed](intelligence-changes.md) · [Strategic Forecasts](strategic-forecasts.md)
 
-_Updated 2026-12-01T13:32:19.941716+00:00_
+_Updated 2026-12-02T19:35:56.058476+00:00_
 
 Dates are assigned explicit roles. Event, publication, effective, and observation times are not treated as interchangeable; newly discovered historical evidence is labeled separately from a newly occurring event.
 
 - Actual or recent changes: **0**
-- Newly discovered historical evidence: **0**
-- Newly observed with no reliable source date: **0**
+- Newly discovered historical evidence: **13**
+- Newly observed with no reliable source date: **4**
 - Upcoming dated events: **11**
 
 ## Priority timeline
 
+- **Newly observed · event date unknown** · UNIVERSITY OF TEXAS AT AUSTIN — cage code ([evidence](https://sam.gov/entity/MG1PPMPNS9G3/coreData))
+  - Frontier Signal observed the assertion during this comparison, but the source does not provide a reliable event or publication date.
+- **Newly discovered historical evidence** · HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME — awarding agency ([evidence](https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700))
+  - Frontier Signal first observed this on 2026-12-02; the source date is 2026-08-10.
+- **Newly discovered historical evidence** · HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME — awarding agency ([evidence](https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700))
+  - Frontier Signal first observed this on 2026-12-02; the source date is 2026-08-10.
+- **Newly discovered historical evidence** · THIS PROPOSAL REQUESTS $2.35 MILLION IN DEPARTMENT OF THE INTERIOR CAPITAL IMPROVEMENT PROJECT (CIP) FUNDS TO SUPPORT THE ARCHITECTURE AND ENGINEERING (A E) DESIGN OF A NEW… — awarding agency ([evidence](https://www.usaspending.gov/award/ASST_NON_D27AP00100_014))
+  - Frontier Signal first observed this on 2026-12-02; the source date is 2026-11-23.
+- **Newly discovered historical evidence** · Golden Dome for America — executes through ([evidence](https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700))
+  - Frontier Signal first observed this on 2026-12-02; the source date is 2026-08-10.
 - **Resolved since prior run** · DOW Combat Readiness – Medical Research Program Translational Research Award — awarding agency ([evidence](https://www.grants.gov/search-results-detail/362961))
   - The assertion moved out of the active set after comparison.
 - **Resolved since prior run** · F26AS00085 Aquatic Invasive Species Interjurisdictional Grants to the Great Lakes States and Tribes - Fiscal Year 2026 Great Lakes Restoration Initiative — awarding agency ([evidence](https://www.grants.gov/search-results-detail/362498))

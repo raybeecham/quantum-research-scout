@@ -2,7 +2,7 @@
 
 [Report Index](README.md) · [Temporal Intelligence](temporal-intelligence.md) · [Federal Missions](federal-missions.md)
 
-_Updated 2026-12-01T13:32:19.941716+00:00_
+_Updated 2026-12-02T19:35:56.058476+00:00_
 
 Forecasts are transparent analytical hypotheses, not facts. Each one has a fixed question, horizon, probability, evidence, confirming and disconfirming indicators, and a machine-checkable resolution rule.
 
@@ -16,7 +16,7 @@ Forecasts are transparent analytical hypotheses, not facts. Each one has a fixed
 
 ### 82% · AI Forge
 
-Will Frontier Signal observe an additional federal solicitation, grant opportunity, BAA, or RFI explicitly linked to AI Forge by 2027-03-01?
+Will Frontier Signal observe an additional federal solicitation, grant opportunity, BAA, or RFI explicitly linked to AI Forge by 2027-03-02?
 
 **Horizon:** 2026-12-30
 
@@ -39,9 +39,9 @@ Will Frontier Signal observe an additional federal solicitation, grant opportuni
 - The horizon closes with no additional linked opportunity.
 - Execution moves entirely through existing vehicles without a new public notice.
 
-### 70% · Golden Dome for America
+### 82% · Golden Dome for America
 
-Will Frontier Signal observe an additional federal solicitation, grant opportunity, BAA, or RFI explicitly linked to Golden Dome for America by 2027-03-01?
+Will Frontier Signal observe an additional federal solicitation, grant opportunity, BAA, or RFI explicitly linked to Golden Dome for America by 2027-03-02?
 
 **Horizon:** 2026-12-30
 
@@ -50,6 +50,7 @@ Will Frontier Signal observe an additional federal solicitation, grant opportuni
 **Evidence**
 
 - [Golden Dome for America Commercial Solutions Opening](https://sam.gov/workspace/contract/opp/6150c7f02584434a9ea90adeb8260b15/view) — official funding announcement · 2026-11-04
+- [HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME](https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700) — official award · 2026-08-10
 - [Golden Dome for America](https://www.whitehouse.gov/presidential-actions/2025/01/the-iron-dome-for-america/) — official mission · date not reported
 
 **Confirming indicators**

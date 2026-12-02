@@ -4538,6 +4538,26 @@
         }
       ]
     },
+    "https://arxiv.org/abs/2612.00139": {
+      "captures": [
+        {
+          "excerpts": [
+            "We present a quantum-sensing protocol for measuring the energy shift of a Rydberg state in a neutral-atom array using entangled many-body states of $N$ two-level atoms",
+            "The protocol is based on a collective $N$-atom Rydberg facilitation scheme applied to a specific atom network in which the atoms are located at the vertices of an $N$-sided regular polygon"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-01",
+              "report_date": "2026-12-01",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.00139"
+            }
+          ],
+          "title": "Probing Rydberg-state energy shifts beyond the standard quantum limit using a one-step entanglement protocol"
+        }
+      ]
+    },
     "https://arxiv.org/abs/2612.00403": {
       "captures": [
         {
@@ -4548,6 +4568,13 @@
           "observations": [
             {
               "published_date": "2026-12-01",
+              "report_date": "2026-12-01",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.00403"
+            },
+            {
+              "published_date": "2026-12-01",
               "report_date": "2026-12-02",
               "sequence": 0,
               "source": "arXiv RSS quant-ph",
@@ -4555,6 +4582,26 @@
             }
           ],
           "title": "Hybrid Physical-Layer and ML-KEM-768 Key Establishment for 5G NR: Composing Entropy-Bounded Channel Keys with a Post-Quantum KEM over RRC"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.00760": {
+      "captures": [
+        {
+          "excerpts": [
+            "In 2026, research with frontier language models led to the withdrawal of a lattice signature candidate from the NIST process, improved an attack on seven-round AES-128, and produced quasi-polynomial quantum algorithms...",
+            "Advances in artificial intelligence affect both the cost of cryptanalytic attacks and the process of discovering them"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-01",
+              "report_date": "2026-12-01",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.00760"
+            }
+          ],
+          "title": "Post-AI Cryptography: Is Cryptographic Security Ready for AI-Driven Cryptanalysis?"
         }
       ]
     },
@@ -6370,6 +6417,27 @@
         }
       ]
     },
+    "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0-rc1": {
+      "captures": [
+        {
+          "excerpts": [
+            "More information on OQS can be found on our website: https://openquantumsafe.org/ and on GitHub at https://github.com/open-quantum-safe/ . liboqs is an open source C library for quantum-resistant cryptographic algorithms",
+            "The Open Quantum Safe (OQS) project has the goal of developing and prototyping quantum-resistant cryptography",
+            "Details about liboqs can be found in README.md"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-01",
+              "report_date": "2026-12-01",
+              "sequence": 0,
+              "source": "Open Quantum Safe",
+              "url": "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0-rc1"
+            }
+          ],
+          "title": "liboqs version 0.17.0-rc1"
+        }
+      ]
+    },
     "https://huggingface.co/blog/allenai/novelty-bench": {
       "captures": [
         {
@@ -6802,6 +6870,13 @@
             "On 30 November 2026, Anthropic published four AI-assisted research papers on lattice cryptography, headlined by a new quantum algorithm that asymptotically speeds up attacks on certain structured lattice problems"
           ],
           "observations": [
+            {
+              "published_date": "2026-12-01",
+              "report_date": "2026-12-01",
+              "sequence": 0,
+              "source": "PQShield",
+              "url": "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why"
+            },
             {
               "published_date": "2026-12-01",
               "report_date": "2026-12-02",
@@ -9978,6 +10053,13 @@
           "observations": [
             {
               "published_date": "2026-12-01",
+              "report_date": "2026-12-01",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/q-ctrl-details-bottom-up-fault-tolerant-software-stack-and-heterogeneous-q-nexus-architecture"
+            },
+            {
+              "published_date": "2026-12-01",
               "report_date": "2026-12-02",
               "sequence": 0,
               "source": "Quantum Computing Report",
@@ -9985,6 +10067,27 @@
             }
           ],
           "title": "Q-CTRL Details Bottom-Up Fault-Tolerant Software Stack and Heterogeneous Q-NEXUS Architecture"
+        }
+      ]
+    },
+    "https://quantumcomputingreport.com/q-ctrl-launches-fire-opal-ftqc-software-suite-and-releases-open-source-cliffordt-synthesizer-for-qiskit-and-nvidia-cuda-q": {
+      "captures": [
+        {
+          "excerpts": [
+            "This innovation aims to minimize physical qubit requirements and execution times for fault-tolerant quantum systems",
+            "Q-CTRL has launched Fire Opal FTQC, a software suite designed to optimize fault-tolerant quantum computing",
+            "Its initial release includes an open-source Clifford+T Synthesizer module, which significantly reduces T-gate counts and speeds up compilation compared to existing methods"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-01",
+              "report_date": "2026-12-01",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/q-ctrl-launches-fire-opal-ftqc-software-suite-and-releases-open-source-cliffordt-synthesizer-for-qiskit-and-nvidia-cuda-q"
+            }
+          ],
+          "title": "Q-CTRL Launches Fire Opal FTQC Software Suite and Releases Open-Source Clifford+T Synthesizer for Qiskit and NVIDIA CUDA-Q"
         }
       ]
     },
@@ -10334,6 +10437,26 @@
             }
           ],
           "title": "Quantum Machines Demonstrates Sub-Microsecond Surface-Code Decoding on OPX1000 Using NVIDIA CUDA-Q QEC and NVQLink"
+        }
+      ]
+    },
+    "https://quantumcomputingreport.com/quantum-machines-releases-end-to-end-latency-telemetry-for-opx1000-and-nvidia-cuda-q-qec-decoding-over-nvqlink": {
+      "captures": [
+        {
+          "excerpts": [
+            "Quantum Machines has demonstrated impressive end-to-end latency telemetry for its OPX1000 controller and NVIDIA CUDA-Q QEC decoding over NVQLink",
+            "A single compiled program can execute 10,000-shot surface-code memory workloads with mid-circuit error decoding on an NVIDIA GH200 Grace Hopper Superchip in 0.75 to 3.7 seconds"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-01",
+              "report_date": "2026-12-01",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/quantum-machines-releases-end-to-end-latency-telemetry-for-opx1000-and-nvidia-cuda-q-qec-decoding-over-nvqlink"
+            }
+          ],
+          "title": "Quantum Machines Releases End-to-End Latency Telemetry for OPX1000 and NVIDIA CUDA-Q QEC Decoding Over NVQLink"
         }
       ]
     },
@@ -18414,6 +18537,22 @@
         {
           "excerpts": [
             "New research from Anthropic has identified a novel approach to attacking ML-KEM and ML-DSA",
+            "Guest Post: Could Anthropic's Lattice Research Be the Start of QKD's ChatGPT Moment? — already featured in Strategic Signals. [Open item](https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-01",
+              "report_date": "2026-12-01",
+              "sequence": 0,
+              "source": "IBM Research Quantum and Cryptography",
+              "url": "https://research.ibm.com/blog/anthropic-pqc-security"
+            }
+          ],
+          "title": "What Anthropic’s new research means for PQC"
+        },
+        {
+          "excerpts": [
+            "New research from Anthropic has identified a novel approach to attacking ML-KEM and ML-DSA",
             "Guest Post: Could Anthropic’s Lattice Research Be the Start of QKD’s ChatGPT Moment? — already featured in Strategic Signals. [Open item](https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment)"
           ],
           "observations": [
@@ -23202,6 +23341,21 @@
       "captures": [
         {
           "excerpts": [
+            "Classiq and Diraq are working to align quantum software and fault-tolerant compilation with Diraq's silicon spin-qubit architecture and hardware constraints"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-01",
+              "report_date": "2026-12-01",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/01/classiq-diraq-fault-tolerant-silicon-quantum-computing"
+            }
+          ],
+          "title": "Classiq and Diraq Partner on Fault-Tolerant Silicon Quantum Computing"
+        },
+        {
+          "excerpts": [
             "Classiq, a leading quantum computing software company, and Diraq today announced a collaboration to connect Classiq’s full-stack quantum software development and fault-tolerance capabilities with Diraq’s silicon..."
           ],
           "observations": [
@@ -23221,6 +23375,28 @@
       "captures": [
         {
           "excerpts": [
+            "Anthropic's AI-assisted lattice result does not provide a practical attack on today's ML-KEM and ML-DSA standards"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-01",
+              "report_date": "2026-12-01",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment"
+            },
+            {
+              "published_date": "2026-12-01",
+              "report_date": "2026-12-02",
+              "sequence": 1,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment"
+            }
+          ],
+          "title": "Guest Post: Could Anthropic's Lattice Research Be the Start of QKD's ChatGPT Moment?"
+        },
+        {
+          "excerpts": [
             "Prof. Irit Hadar, Dean, Faculty of Computer and Information Science & Director, Center for Cyber, Law and Policy, University of Haifa Sean Galantzan, Researcher, Tel Aviv University Miriam Shtilman, Tal Ventures..."
           ],
           "observations": [
@@ -23233,21 +23409,6 @@
             }
           ],
           "title": "Guest Post: Could Anthropic’s Lattice Research Be the Start of QKD’s ChatGPT Moment?"
-        },
-        {
-          "excerpts": [
-            "Anthropic's AI-assisted lattice result does not provide a practical attack on today's ML-KEM and ML-DSA standards"
-          ],
-          "observations": [
-            {
-              "published_date": "2026-12-01",
-              "report_date": "2026-12-02",
-              "sequence": 1,
-              "source": "The Quantum Insider",
-              "url": "https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment"
-            }
-          ],
-          "title": "Guest Post: Could Anthropic's Lattice Research Be the Start of QKD's ChatGPT Moment?"
         }
       ]
     },
@@ -23267,6 +23428,25 @@
             }
           ],
           "title": "Q-CTRL Expands Fire Opal Into Fault-Tolerant Quantum Computing"
+        }
+      ]
+    },
+    "https://thequantuminsider.com/2026/12/01/quantized-technologies-raises-5-5-million-seed-funding": {
+      "captures": [
+        {
+          "excerpts": [
+            "Quantized Technologies has raised US$5.5 million in seed funding to develop networking infrastructure connecting quantum computers and sensors across platforms"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-01",
+              "report_date": "2026-12-01",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/01/quantized-technologies-raises-5-5-million-seed-funding"
+            }
+          ],
+          "title": "Quantized Technologies Raises $5.5 Million for Quantum Networking"
         }
       ]
     },
@@ -23925,14 +24105,20 @@
       "captures": [
         {
           "excerpts": [
-            "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography...",
-            "Anthropic’s Crypto Research: Why Crypto-Agility Matters | Thales — already featured in Strategic Signals. [Open item](https://cpl.thalesgroup.com/blog/data-security/anthropic-cryptographic-research-crypto-agility)"
+            "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography..."
           ],
           "observations": [
             {
               "published_date": "2026-12-01",
-              "report_date": "2026-12-02",
+              "report_date": "2026-12-01",
               "sequence": 0,
+              "source": "NCSC UK News",
+              "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research"
+            },
+            {
+              "published_date": "2026-12-01",
+              "report_date": "2026-12-02",
+              "sequence": 1,
               "source": "NCSC UK News",
               "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research"
             }
@@ -23941,13 +24127,14 @@
         },
         {
           "excerpts": [
-            "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography..."
+            "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography...",
+            "Anthropic’s Crypto Research: Why Crypto-Agility Matters | Thales — already featured in Strategic Signals. [Open item](https://cpl.thalesgroup.com/blog/data-security/anthropic-cryptographic-research-crypto-agility)"
           ],
           "observations": [
             {
               "published_date": "2026-12-01",
               "report_date": "2026-12-02",
-              "sequence": 1,
+              "sequence": 0,
               "source": "NCSC UK News",
               "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research"
             }
@@ -23986,6 +24173,25 @@
             }
           ],
           "title": "NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards"
+        }
+      ]
+    },
+    "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding": {
+      "captures": [
+        {
+          "excerpts": [
+            "Quantinuum a leading full-stack quantum computing company, today published a paper detailing what it believes to be the industry’s first universal, fault-tolerant logical computation guided by real-time GPU decoding"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-01",
+              "report_date": "2026-12-01",
+              "sequence": 0,
+              "source": "Quantinuum News",
+              "url": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding"
+            }
+          ],
+          "title": "Quantinuum Demonstrates First Fault-Tolerant Quantum Computation Enabled by Real-Time GPU Decoding"
         }
       ]
     },
@@ -24029,6 +24235,26 @@
             }
           ],
           "title": "The AI encryption rumors, explained"
+        }
+      ]
+    },
+    "https://www.qusecure.com/when-encryption-breaks": {
+      "captures": [
+        {
+          "excerpts": [
+            "Why the PQC migration should continue, and why cryptographic agility should be its goal",
+            "AI research is testing post-quantum encryption"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-01",
+              "report_date": "2026-12-01",
+              "sequence": 0,
+              "source": "QuSecure Press Releases",
+              "url": "https://www.qusecure.com/when-encryption-breaks"
+            }
+          ],
+          "title": "When Encryption Breaks: Why Cryptographic Agility Is the Answer"
         }
       ]
     },

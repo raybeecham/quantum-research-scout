@@ -2196,6 +2196,106 @@
     },
     {
       "aliases": [
+        "UNIVERSITY OF TEXAS AT AUSTIN"
+      ],
+      "business_types": [
+        "Educational Institution",
+        "State Controlled Institution of Higher Learning",
+        "U.S. State Government"
+      ],
+      "cache_status": "refreshed",
+      "cage_code": "55354",
+      "checked_at": "2026-12-02T19:35:56.058476+00:00",
+      "contractor_name": "UNIVERSITY OF TEXAS AT AUSTIN",
+      "contractor_score": 40,
+      "dba_name": null,
+      "entity_structure": "U.S. Government Entity",
+      "exclusion_status": "N",
+      "identity_id": "uei:MG1PPMPNS9G3",
+      "immediate_parent": {
+        "name": null,
+        "uei": null
+      },
+      "legal_business_name": "UNIVERSITY OF TEXAS AT AUSTIN",
+      "naics": [
+        {
+          "code": "541330",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "541330",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "541330",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "541330",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "541714",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "541715",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "541715",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "541715",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "541715",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        }
+      ],
+      "organization_structure": null,
+      "psc": [
+        {
+          "code": null,
+          "name": null
+        }
+      ],
+      "purpose_of_registration": "All Awards",
+      "registration_expiration_date": "2027-02-25",
+      "registration_status": "Active",
+      "resolution_basis": "exact UEI match",
+      "resolution_confidence": "high",
+      "resolution_status": "resolved",
+      "sba_business_types": [],
+      "source_url": "https://sam.gov/entity/MG1PPMPNS9G3/coreData",
+      "uei": "MG1PPMPNS9G3",
+      "ultimate_parent": {
+        "name": null,
+        "uei": null
+      }
+    },
+    {
+      "aliases": [
         "REGENTS OF THE UNIVERSITY OF CALIFORNIA, THE"
       ],
       "business_types": [
@@ -6795,7 +6895,7 @@
         "Business or Organization",
         "Non-Profit Organization"
       ],
-      "cache_status": "refreshed",
+      "cache_status": "fresh",
       "cage_code": "1D969",
       "checked_at": "2026-12-01T13:32:19.941716+00:00",
       "contractor_name": "NATIONAL ACADEMY OF SCIENCES",
@@ -6897,7 +6997,7 @@
         "State Controlled Institution of Higher Learning",
         "U.S. State Government"
       ],
-      "cache_status": "refreshed",
+      "cache_status": "fresh",
       "cage_code": "1JHM5",
       "checked_at": "2026-12-01T13:32:19.941716+00:00",
       "contractor_name": "FLORIDA INTERNATIONAL UNIVERSITY",
@@ -8593,7 +8693,7 @@
         "Non-Profit Organization",
         "Private University or College"
       ],
-      "cache_status": "fresh",
+      "cache_status": "retained",
       "cage_code": "5B002",
       "checked_at": "2026-11-22T04:30:12.838176+00:00",
       "contractor_name": "UNIVERSITY OF NOTRE DAME DU LAC",
@@ -9425,7 +9525,7 @@
         "State Controlled Institution of Higher Learning",
         "U.S. State Government"
       ],
-      "cache_status": "fresh",
+      "cache_status": "retained",
       "cage_code": "7X764",
       "checked_at": "2026-11-22T04:30:12.838176+00:00",
       "contractor_name": "GEORGE MASON UNIVERSITY",
@@ -12546,7 +12646,7 @@
       "aliases": [
         "CARAHSOFT TECHNOLOGY CORP"
       ],
-      "cache_status": "fresh",
+      "cache_status": "refreshed",
       "candidates": [
         {
           "cage_code": "4VRA5",
@@ -12559,7 +12659,7 @@
           "uei": "DT8KJHZXVJH5"
         }
       ],
-      "checked_at": "2026-11-02T03:48:27.661639+00:00",
+      "checked_at": "2026-12-02T19:35:56.058476+00:00",
       "contractor_name": "CARAHSOFT TECHNOLOGY CORP",
       "contractor_score": 42,
       "identity_id": "uei:DT8KJHZXVJH5",
@@ -12714,7 +12814,7 @@
       "aliases": [
         "CMA TECHNOLOGY INC"
       ],
-      "cache_status": "fresh",
+      "cache_status": "refreshed",
       "candidates": [
         {
           "cage_code": "96KG3",
@@ -12732,7 +12832,7 @@
           "uei": "PG4AHPP8MDN6"
         }
       ],
-      "checked_at": "2026-11-02T03:48:27.661639+00:00",
+      "checked_at": "2026-12-02T19:35:56.058476+00:00",
       "contractor_name": "CMA TECHNOLOGY INC",
       "contractor_score": 30,
       "identity_id": "uei:PG4AHPP8MDN6",
@@ -14292,14 +14392,14 @@
     "ambiguous": 8,
     "api_key_configured": true,
     "name_only": 123,
-    "newly_resolved": 0,
+    "newly_resolved": 1,
     "no_match": 1,
     "pending": 114,
-    "queries_remaining": 1,
-    "resolved": 105,
+    "queries_remaining": 0,
+    "resolved": 106,
     "tracked_contractors": 75,
-    "uei_coverage_percent": 140.0
+    "uei_coverage_percent": 141.3
   },
-  "updated_at": "2026-12-01T13:32:19.941716+00:00",
+  "updated_at": "2026-12-02T19:35:56.058476+00:00",
   "version": 1
 }

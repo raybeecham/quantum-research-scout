@@ -13,7 +13,7 @@
           "type": "primary"
         }
       ],
-      "days_to_close": 1582,
+      "days_to_close": 1581,
       "deadline": "2031-04-01T23:59:00-04:00",
       "decision_freshness": {
         "current_gate": "qualify",
@@ -196,7 +196,7 @@
       "amount": null,
       "analytical_caveat": "This is a provisional qualification gate, not an authorized bid/no-bid decision. Market participants and teaming candidates are analytical matches.",
       "contacts": [],
-      "days_to_close": 16,
+      "days_to_close": 15,
       "deadline": "12/17/2026",
       "decision_freshness": {
         "current_gate": "qualify",
@@ -300,7 +300,7 @@
       "amount": null,
       "analytical_caveat": "This is a provisional qualification gate, not an authorized bid/no-bid decision. Market participants and teaming candidates are analytical matches.",
       "contacts": [],
-      "days_to_close": 42,
+      "days_to_close": 41,
       "deadline": "01/12/2027",
       "decision_freshness": {
         "current_gate": "targeted review",
@@ -415,7 +415,7 @@
           "type": "secondary"
         }
       ],
-      "days_to_close": 6,
+      "days_to_close": 5,
       "deadline": "2026-12-07T17:00:00-05:00",
       "decision_freshness": {
         "current_gate": "targeted review",
@@ -669,7 +669,7 @@
       ],
       "requirements": [],
       "risks": [
-        "Compressed response window: 6 day(s) remaining",
+        "Compressed response window: 5 day(s) remaining",
         "Document evidence is incomplete; review the controlling files manually",
         "A high amendment impact makes prior qualification assumptions stale",
         "Response deadline extended from 2026-12-07 to 2026-12-07.",
@@ -710,6 +710,6 @@
     "qualify": 2,
     "targeted_review": 2
   },
-  "updated_at": "2026-12-01T13:32:19.941716+00:00",
+  "updated_at": "2026-12-02T19:35:56.058476+00:00",
   "version": 1
 }

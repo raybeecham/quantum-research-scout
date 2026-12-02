@@ -4,11 +4,11 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-01 13:42 UTC_
+_Updated 2026-12-02 19:44 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 50 | 8 | 10 | 6 | 34 |
+| 50 | 8 | 9 | 6 | 35 |
 
 ## 🔴 Critical theme: AI Security
 
@@ -21,7 +21,7 @@ _Updated 2026-12-01 13:42 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 PQC / Crypto Agility has critical strategic importance and rising momentum.
+- 🔴 PQC / Crypto Agility has critical strategic importance and stable momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: QEC / Fault Tolerance
@@ -56,7 +56,7 @@ _Updated 2026-12-01 13:42 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Quantum Software / Tooling has critical strategic importance and stable momentum.
+- 🔴 Quantum Software / Tooling has critical strategic importance and rising momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Standards / Government
@@ -70,22 +70,8 @@ _Updated 2026-12-01 13:42 UTC_
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 94.9% reliability with 4 warning day(s).
+- 🔴 94.5% reliability with 5 warning day(s).
 - [Open supporting view](source-health.md)
-
-## 🔴 Source failing: NIST CSRC News 🆕
-
-- Severity: **critical**
-- Status: **failing**
-- 🔴 99.9% reliability with 1 warning day(s).
-- [Open supporting view](source-health.md)
-
-## 🟠 Actionable signal: PQC / Crypto Agility 🆕
-
-- Severity: **high**
-- Status: **actionable**
-- 🎯 PQC / Crypto Agility is actionable with high confidence.
-- [Open supporting view](signals.md)
 
 ## 🟠 Actionable signal: Quantum Sensing
 
@@ -94,39 +80,46 @@ _Updated 2026-12-01 13:42 UTC_
 - 🎯 Quantum Sensing is actionable with high confidence.
 - [Open supporting view](signals.md)
 
-## 🟠 Actionable signal: Standards / Government 🆕
+## 🟠 Actionable signal: Quantum Software / Tooling 🆕
+
+- Severity: **high**
+- Status: **actionable**
+- 🎯 Quantum Software / Tooling is actionable with high confidence.
+- [Open supporting view](signals.md)
+
+## 🟠 Actionable signal: Standards / Government
 
 - Severity: **high**
 - Status: **actionable**
 - 🎯 Standards / Government is actionable with high confidence.
 - [Open supporting view](signals.md)
 
-## 🟠 Rising momentum: PQC / Crypto Agility 🆕
-
-- Severity: **high**
-- Status: **rising**
-- ↗️ Recent evidence is 20 versus 13 in the prior period.
-- [Open supporting view](signals.md)
-
 ## 🟠 Rising momentum: Quantum Sensing
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 2 versus 0 in the prior period.
+- ↗️ Recent evidence is 3 versus 0 in the prior period.
 - [Open supporting view](signals.md)
 
-## 🟠 Rising momentum: Standards / Government 🆕
+## 🟠 Rising momentum: Quantum Software / Tooling 🆕
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 4 versus 2 in the prior period.
+- ↗️ Recent evidence is 9 versus 3 in the prior period.
+- [Open supporting view](signals.md)
+
+## 🟠 Rising momentum: Standards / Government
+
+- Severity: **high**
+- Status: **rising**
+- ↗️ Recent evidence is 5 versus 2 in the prior period.
 - [Open supporting view](signals.md)
 
 ## 🟡 Federal opportunity closing soon: Post Quantum Cryptography (PQC) Readiness and Validation Status
 
 - Severity: **medium**
 - Status: **closing-soon**
-- 6 day(s) remain · radar score 42 · Review requirements and make a bid/no-bid decision immediately.
+- 5 day(s) remain · radar score 42 · Review requirements and make a bid/no-bid decision immediately.
 - [Open direct evidence](https://sam.gov/workspace/contract/opp/92c1221a05ca49eb87cd904fc87d7d7b/view)
 - [Open supporting view](federal-funding.md)
 
@@ -149,6 +142,13 @@ _Updated 2026-12-01 13:42 UTC_
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-10-26; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: DARPA Strategic Technology Missions 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-11-16; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
 ## 🟡 Source stale: DOE Federal Science Missions
@@ -277,13 +277,6 @@ _Updated 2026-12-01 13:42 UTC_
 - The latest dated item is from 2026-10-15; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: NCSC UK News
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-11-11; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
 ## 🟡 Source stale: NIST Cybersecurity Insights
 
 - Severity: **medium**
@@ -298,25 +291,11 @@ _Updated 2026-12-01 13:42 UTC_
 - The latest dated item is from 2026-10-08; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: Open Quantum Safe
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-07-09; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
 ## 🟡 Source stale: PQCA Blog and News
 
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-11-02; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: PQCA Readiness Tracking
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-11-04; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
 ## 🟡 Source stale: PsiQuantum News
@@ -326,6 +305,13 @@ _Updated 2026-12-01 13:42 UTC_
 - The latest dated item is from 2026-11-12; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
+## 🟡 Source stale: QCi Press Releases 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-11-17; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
 ## 🟡 Source stale: QuEra Press Releases
 
 - Severity: **medium**
@@ -333,30 +319,44 @@ _Updated 2026-12-01 13:42 UTC_
 - The latest dated item is from 2026-11-10; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: Quantinuum News
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-11-10; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: SandboxAQ Blog 🆕
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-10-08; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: USAspending · AI Forge 🆕
+## 🟡 Source stale: USAspending · AI Forge
 
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-09-28; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: USAspending · Artificial Intelligence 🆕
+## 🟡 Source stale: USAspending · Artificial Intelligence
 
 - Severity: **medium**
 - Status: **stale**
-- The latest dated item is from 2026-10-01; collection may be healthy but the content stream is stale.
+- The latest dated item is from 2026-10-15; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: USAspending · Genesis Mission 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-05-19; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: USAspending · Golden Dome 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-08-10; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: USAspending · Post-Quantum Cybersecurity 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-11-01; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: USAspending · Quantum Benchmarking Initiative 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2025-10-06; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)

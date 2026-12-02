@@ -1,7 +1,433 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T13:43:31.897360+00:00",
+  "updated_at": "2026-12-02T19:45:20.546300+00:00",
   "records": {
+    "https://quantumzeitgeist.com/quantum-resistant-cryptography-aws-plans-upgrades": {
+      "page_url": "https://quantumzeitgeist.com/quantum-resistant-cryptography-aws-plans-upgrades",
+      "resolved_url": "https://quantumzeitgeist.com/quantum-resistant-cryptography-aws-plans-upgrades/",
+      "fetched_at": "2026-12-02T19:45:20.546300+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://thequantuminsider.com/2026/12/01/q-ctrl-expands-fire-opal-into-fault-tolerant-quantum-computing": {
+      "page_url": "https://thequantuminsider.com/2026/12/01/q-ctrl-expands-fire-opal-into-fault-tolerant-quantum-computing",
+      "resolved_url": "https://thequantuminsider.com/2026/12/01/q-ctrl-expands-fire-opal-into-fault-tolerant-quantum-computing/",
+      "fetched_at": "2026-12-02T19:45:20.546300+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumzeitgeist.com/infleqtion-deployment-quantum-installs-computer-nvidia": {
+      "page_url": "https://quantumzeitgeist.com/infleqtion-deployment-quantum-installs-computer-nvidia",
+      "resolved_url": "https://quantumzeitgeist.com/infleqtion-deployment-quantum-installs-computer-nvidia/",
+      "fetched_at": "2026-12-02T19:45:20.546300+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumzeitgeist.com/quantum-attack-lattice-nist-anthropic": {
+      "page_url": "https://quantumzeitgeist.com/quantum-attack-lattice-nist-anthropic",
+      "resolved_url": "https://quantumzeitgeist.com/quantum-attack-lattice-nist-anthropic/",
+      "fetched_at": "2026-12-02T19:45:20.546300+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks": {
+      "page_url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+      "resolved_url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+      "fetched_at": "2026-12-02T19:45:20.546300+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumzeitgeist.com/quantum-resistant-encryption-anthropic-flaw": {
+      "page_url": "https://quantumzeitgeist.com/quantum-resistant-encryption-anthropic-flaw",
+      "resolved_url": "https://quantumzeitgeist.com/quantum-resistant-encryption-anthropic-flaw/",
+      "fetched_at": "2026-12-02T19:45:20.546300+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumcomputingreport.com/quantinuum-demonstrates-real-time-gpu-decoded-universal-fault-tolerant-computation-on-98-qubit-helios-processor": {
+      "page_url": "https://quantumcomputingreport.com/quantinuum-demonstrates-real-time-gpu-decoded-universal-fault-tolerant-computation-on-98-qubit-helios-processor",
+      "resolved_url": "https://quantumcomputingreport.com/quantinuum-demonstrates-real-time-gpu-decoded-universal-fault-tolerant-computation-on-98-qubit-helios-processor/",
+      "fetched_at": "2026-12-02T19:45:20.546300+00:00",
+      "status": "ok",
+      "links": [
+        {
+          "url": "https://arxiv.org/pdf/2612.02257",
+          "kind": "paper",
+          "label": "Scholarly record or preprint",
+          "title": "arXiv",
+          "relationship": "publisher_linked",
+          "anchor_text": "arXiv",
+          "context": "ding (BP+OSD) through the CUDA-Q QEC framework. Detailed in an accompanying technical manuscript on arXiv, the hybrid Guppy/Nexus workflow encoded eight logical qubits inside Bring’s [[30,8,3]] hyperbolic surface code—a constant-rate quantum low-density parity check (qLDPC) code—and executed live mid-circuit feed-forwa",
+          "referring_url": "https://quantumcomputingreport.com/quantinuum-demonstrates-real-time-gpu-decoded-universal-fault-tolerant-computation-on-98-qubit-helios-processor/",
+          "discovered_at": "2026-12-02T19:45:20.546300+00:00"
+        },
+        {
+          "url": "https://arxiv.org/abs/1506.04029",
+          "kind": "paper",
+          "label": "Scholarly record or preprint",
+          "title": "constant-rate",
+          "relationship": "publisher_linked",
+          "anchor_text": "constant-rate",
+          "context": "ppy/Nexus workflow encoded eight logical qubits inside Bring’s [[30,8,3]] hyperbolic surface code—a constant-rate quantum low-density parity check (qLDPC) code—and executed live mid-circuit feed-forward across four progressive logical benchmarks ahead of Quantinuum’s 2029 fault-tolerant Apollo system.",
+          "referring_url": "https://quantumcomputingreport.com/quantinuum-demonstrates-real-time-gpu-decoded-universal-fault-tolerant-computation-on-98-qubit-helios-processor/",
+          "discovered_at": "2026-12-02T19:45:20.546300+00:00"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2202.06647",
+          "kind": "paper",
+          "label": "Scholarly record or preprint",
+          "title": "fold-transversal gates",
+          "relationship": "publisher_linked",
+          "anchor_text": "fold-transversal gates",
+          "context": "LDPC block, the researchers combined symmetry-based “quantum origami” Clifford operations—utilizing fold-transversal gates (Breuckmann and Burton) and zero-cost virtual qubit relabelings—with “quantum kirigami” generalized lattice surgery, using a shared three-ancilla reduced adapter to teleport S and T magic states fr",
+          "referring_url": "https://quantumcomputingreport.com/quantinuum-demonstrates-real-time-gpu-decoded-universal-fault-tolerant-computation-on-98-qubit-helios-processor/",
+          "discovered_at": "2026-12-02T19:45:20.546300+00:00"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2410.03628v3",
+          "kind": "paper",
+          "label": "Scholarly record or preprint",
+          "title": "generalized lattice surgery",
+          "relationship": "publisher_linked",
+          "anchor_text": "generalized lattice surgery",
+          "context": "ersal gates (Breuckmann and Burton) and zero-cost virtual qubit relabelings—with “quantum kirigami” generalized lattice surgery, using a shared three-ancilla reduced adapter to teleport S and T magic states from a flagged seven-qubit Steane block onto a single port qubit while a Pauli-steering compiler routed operation",
+          "referring_url": "https://quantumcomputingreport.com/quantinuum-demonstrates-real-time-gpu-decoded-universal-fault-tolerant-computation-on-98-qubit-helios-processor/",
+          "discovered_at": "2026-12-02T19:45:20.546300+00:00"
+        },
+        {
+          "url": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding",
+          "kind": "official_release",
+          "label": "Organization's own announcement",
+          "title": "here",
+          "relationship": "publisher_linked",
+          "anchor_text": "here",
+          "context": "Read Quantinuum’s official press release here, view Quantinuum’s technical blog overview here, and access the full technical manuscript on arXiv here. Related QCR coverage includes Quantinuum’s Helix QEC architecture demonstration here, its 99.9995% logical memory fidelity milestone using color codes here, and Sandia N",
+          "referring_url": "https://quantumcomputingreport.com/quantinuum-demonstrates-real-time-gpu-decoded-universal-fault-tolerant-computation-on-98-qubit-helios-processor/",
+          "discovered_at": "2026-12-02T19:45:20.546300+00:00"
+        },
+        {
+          "url": "https://www.quantinuum.com/blog/quantinuum-demonstrates-real-time-decoding-with-universal-logic",
+          "kind": "official_release",
+          "label": "Organization's own announcement",
+          "title": "here",
+          "relationship": "publisher_linked",
+          "anchor_text": "here",
+          "context": "Read Quantinuum’s official press release here, view Quantinuum’s technical blog overview here, and access the full technical manuscript on arXiv here. Related QCR coverage includes Quantinuum’s Helix QEC architecture demonstration here, its 99.9995% logical memory fidelity milestone using color codes here, and Sandia N",
+          "referring_url": "https://quantumcomputingreport.com/quantinuum-demonstrates-real-time-gpu-decoded-universal-fault-tolerant-computation-on-98-qubit-helios-processor/",
+          "discovered_at": "2026-12-02T19:45:20.546300+00:00"
+        }
+      ]
+    },
+    "https://pqshield.com/events/we-are-attending-pkic": {
+      "page_url": "https://pqshield.com/events/we-are-attending-pkic",
+      "resolved_url": "https://pqshield.com/events/we-are-attending-pkic/",
+      "fetched_at": "2026-12-02T19:45:20.546300+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumcomputingreport.com/haiqu-launches-orqid-toolkit-and-open-qecx-exchange-standard-for-early-fault-tolerant-quantum-applications-research": {
+      "page_url": "https://quantumcomputingreport.com/haiqu-launches-orqid-toolkit-and-open-qecx-exchange-standard-for-early-fault-tolerant-quantum-applications-research",
+      "resolved_url": "https://quantumcomputingreport.com/haiqu-launches-orqid-toolkit-and-open-qecx-exchange-standard-for-early-fault-tolerant-quantum-applications-research/",
+      "fetched_at": "2026-12-02T19:45:20.546300+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumzeitgeist.com/haiqu-orqid-toolkit-speed-quantum-error": {
+      "page_url": "https://quantumzeitgeist.com/haiqu-orqid-toolkit-speed-quantum-error",
+      "resolved_url": "https://quantumzeitgeist.com/haiqu-orqid-toolkit-speed-quantum-error/",
+      "fetched_at": "2026-12-02T19:45:20.546300+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumzeitgeist.com/quantum-safe-encryption-nsa-urges-systems": {
+      "page_url": "https://quantumzeitgeist.com/quantum-safe-encryption-nsa-urges-systems",
+      "resolved_url": "https://quantumzeitgeist.com/quantum-safe-encryption-nsa-urges-systems/",
+      "fetched_at": "2026-12-02T19:45:20.546300+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://thequantuminsider.com/2026/12/02/nsa-faster-post-quantum-cryptography-migration": {
+      "page_url": "https://thequantuminsider.com/2026/12/02/nsa-faster-post-quantum-cryptography-migration",
+      "resolved_url": "https://thequantuminsider.com/2026/12/02/nsa-faster-post-quantum-cryptography-migration/",
+      "fetched_at": "2026-12-02T19:45:20.546300+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography": {
+      "page_url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+      "resolved_url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+      "fetched_at": "2026-12-02T19:45:20.546300+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumzeitgeist.com/quantum-sky-buys-sprezzatura-boost": {
+      "page_url": "https://quantumzeitgeist.com/quantum-sky-buys-sprezzatura-boost",
+      "resolved_url": "https://quantumzeitgeist.com/quantum-sky-buys-sprezzatura-boost/",
+      "fetched_at": "2026-12-02T19:45:20.546300+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why": {
+      "page_url": "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why",
+      "resolved_url": "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why/",
+      "fetched_at": "2026-12-02T19:45:20.546300+00:00",
+      "status": "ok",
+      "links": [
+        {
+          "url": "https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption",
+          "kind": "government",
+          "label": "Official government source",
+          "title": "selected in March 2025",
+          "relationship": "publisher_linked",
+          "anchor_text": "selected in March 2025",
+          "context": "NIST. HQC, a code-based KEM, was selected in March 2025 as a backup for ML-KEM. The additional signatures on-ramp advanced nine candidates to a third round in May 2026, most of them not based on lattices. One of them, HAWK, was withdrawn in July 2026 after Anthropic found a vulnerability in it.",
+          "referring_url": "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why/",
+          "discovered_at": "2026-12-02T19:45:20.546300+00:00"
+        },
+        {
+          "url": "https://www.nist.gov/news-events/news/2026/05/nine-candidates-advance-third-round-additional-digital-signatures-pqc",
+          "kind": "government",
+          "label": "Official government source",
+          "title": "additional signatures on-ramp",
+          "relationship": "publisher_linked",
+          "anchor_text": "additional signatures on-ramp",
+          "context": "NIST. HQC, a code-based KEM, was selected in March 2025 as a backup for ML-KEM. The additional signatures on-ramp advanced nine candidates to a third round in May 2026, most of them not based on lattices. One of them, HAWK, was withdrawn in July 2026 after Anthropic found a vulnerability in it.",
+          "referring_url": "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why/",
+          "discovered_at": "2026-12-02T19:45:20.546300+00:00"
+        },
+        {
+          "url": "https://eprint.iacr.org/2026/2266",
+          "kind": "paper",
+          "label": "Scholarly record or preprint",
+          "title": "NGCC programme",
+          "relationship": "publisher_linked",
+          "anchor_text": "NGCC programme",
+          "context": "China. The NGCC programme published 119 first-round candidates on 20 September 2026, including 34 signature schemes and 41 KEMs.",
+          "referring_url": "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why/",
+          "discovered_at": "2026-12-02T19:45:20.546300+00:00"
+        }
+      ]
+    },
+    "https://research.ibm.com/blog/anthropic-pqc-security": {
+      "page_url": "https://research.ibm.com/blog/anthropic-pqc-security",
+      "resolved_url": "https://research.ibm.com/blog/anthropic-pqc-security",
+      "fetched_at": "2026-12-02T19:45:20.546300+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumcomputingreport.com/ibm-details-six-subsystem-hardware-progress-toward-2029-fault-tolerant-quantum-starling-system": {
+      "page_url": "https://quantumcomputingreport.com/ibm-details-six-subsystem-hardware-progress-toward-2029-fault-tolerant-quantum-starling-system",
+      "resolved_url": "https://quantumcomputingreport.com/ibm-details-six-subsystem-hardware-progress-toward-2029-fault-tolerant-quantum-starling-system/",
+      "fetched_at": "2026-12-02T19:45:20.546300+00:00",
+      "status": "ok",
+      "links": [
+        {
+          "url": "https://www.ibm.com/quantum/blog/path-to-ibm-quantum-starling",
+          "kind": "technical",
+          "label": "Official technical source",
+          "title": "here",
+          "relationship": "publisher_linked",
+          "anchor_text": "here",
+          "context": "Read IBM Research’s full technical progress report on IBM Quantum Starling here, explore the Tour de gross modular bicycle architecture paper on arXiv here, review the 2024 bivariate-bicycle qLDPC memory study in Nature here and IBM’s accompanying overview here, and see IBM’s technical blogs on the Relay-BP decoder her",
+          "referring_url": "https://quantumcomputingreport.com/ibm-details-six-subsystem-hardware-progress-toward-2029-fault-tolerant-quantum-starling-system/",
+          "discovered_at": "2026-12-02T19:45:20.546300+00:00"
+        },
+        {
+          "url": "https://arxiv.org/abs/2506.03094",
+          "kind": "paper",
+          "label": "Scholarly record or preprint",
+          "title": "here",
+          "relationship": "publisher_linked",
+          "anchor_text": "here",
+          "context": "Read IBM Research’s full technical progress report on IBM Quantum Starling here, explore the Tour de gross modular bicycle architecture paper on arXiv here, review the 2024 bivariate-bicycle qLDPC memory study in Nature here and IBM’s accompanying overview here, and see IBM’s technical blogs on the Relay-BP decoder her",
+          "referring_url": "https://quantumcomputingreport.com/ibm-details-six-subsystem-hardware-progress-toward-2029-fault-tolerant-quantum-starling-system/",
+          "discovered_at": "2026-12-02T19:45:20.546300+00:00"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41586-024-07107-7",
+          "kind": "paper",
+          "label": "Scholarly record or preprint",
+          "title": "here",
+          "relationship": "publisher_linked",
+          "anchor_text": "here",
+          "context": "Read IBM Research’s full technical progress report on IBM Quantum Starling here, explore the Tour de gross modular bicycle architecture paper on arXiv here, review the 2024 bivariate-bicycle qLDPC memory study in Nature here and IBM’s accompanying overview here, and see IBM’s technical blogs on the Relay-BP decoder her",
+          "referring_url": "https://quantumcomputingreport.com/ibm-details-six-subsystem-hardware-progress-toward-2029-fault-tolerant-quantum-starling-system/",
+          "discovered_at": "2026-12-02T19:45:20.546300+00:00"
+        },
+        {
+          "url": "https://www.ibm.com/quantum/blog/nature-qldpc-error-correction",
+          "kind": "technical",
+          "label": "Official technical source",
+          "title": "here",
+          "relationship": "publisher_linked",
+          "anchor_text": "here",
+          "context": "Read IBM Research’s full technical progress report on IBM Quantum Starling here, explore the Tour de gross modular bicycle architecture paper on arXiv here, review the 2024 bivariate-bicycle qLDPC memory study in Nature here and IBM’s accompanying overview here, and see IBM’s technical blogs on the Relay-BP decoder her",
+          "referring_url": "https://quantumcomputingreport.com/ibm-details-six-subsystem-hardware-progress-toward-2029-fault-tolerant-quantum-starling-system/",
+          "discovered_at": "2026-12-02T19:45:20.546300+00:00"
+        },
+        {
+          "url": "https://www.ibm.com/quantum/blog/relay-bp-error-correction-decoder",
+          "kind": "technical",
+          "label": "Official technical source",
+          "title": "here",
+          "relationship": "publisher_linked",
+          "anchor_text": "here",
+          "context": "Read IBM Research’s full technical progress report on IBM Quantum Starling here, explore the Tour de gross modular bicycle architecture paper on arXiv here, review the 2024 bivariate-bicycle qLDPC memory study in Nature here and IBM’s accompanying overview here, and see IBM’s technical blogs on the Relay-BP decoder her",
+          "referring_url": "https://quantumcomputingreport.com/ibm-details-six-subsystem-hardware-progress-toward-2029-fault-tolerant-quantum-starling-system/",
+          "discovered_at": "2026-12-02T19:45:20.546300+00:00"
+        },
+        {
+          "url": "https://www.ibm.com/quantum/blog/qdc-2025",
+          "kind": "technical",
+          "label": "Official technical source",
+          "title": "here",
+          "relationship": "publisher_linked",
+          "anchor_text": "here",
+          "context": "Read IBM Research’s full technical progress report on IBM Quantum Starling here, explore the Tour de gross modular bicycle architecture paper on arXiv here, review the 2024 bivariate-bicycle qLDPC memory study in Nature here and IBM’s accompanying overview here, and see IBM’s technical blogs on the Relay-BP decoder her",
+          "referring_url": "https://quantumcomputingreport.com/ibm-details-six-subsystem-hardware-progress-toward-2029-fault-tolerant-quantum-starling-system/",
+          "discovered_at": "2026-12-02T19:45:20.546300+00:00"
+        }
+      ]
+    },
+    "https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment": {
+      "page_url": "https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment",
+      "resolved_url": "https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment/",
+      "fetched_at": "2026-12-02T19:45:20.546300+00:00",
+      "status": "ok",
+      "links": [
+        {
+          "url": "https://csrc.nist.gov/pubs/fips/203/final",
+          "kind": "government",
+          "label": "Official government source",
+          "title": "ML-KEM",
+          "relationship": "publisher_linked",
+          "anchor_text": "ML-KEM",
+          "context": "certain structured-lattice problems, the mathematical family underneath the post-quantum standards ML-KEM and ML-DSA.",
+          "referring_url": "https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment/",
+          "discovered_at": "2026-12-02T19:45:20.546300+00:00"
+        },
+        {
+          "url": "https://csrc.nist.gov/pubs/fips/204/final",
+          "kind": "government",
+          "label": "Official government source",
+          "title": "ML-DSA",
+          "relationship": "publisher_linked",
+          "anchor_text": "ML-DSA",
+          "context": "ructured-lattice problems, the mathematical family underneath the post-quantum standards ML-KEM and ML-DSA.",
+          "referring_url": "https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment/",
+          "discovered_at": "2026-12-02T19:45:20.546300+00:00"
+        },
+        {
+          "url": "https://doi.org/10.1103/RevModPhys.94.025008",
+          "kind": "paper",
+          "label": "Scholarly record or preprint",
+          "title": "suitable security proof",
+          "relationship": "publisher_linked",
+          "anchor_text": "suitable security proof",
+          "context": "d on what an eavesdropper could know. If the physical model, devices and local processing satisfy a suitable security proof, key secrecy can withstand unlimited computation. A new lattice algorithm, however clever, cannot by itself invalidate a proof that never assumed lattices were hard.",
+          "referring_url": "https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment/",
+          "discovered_at": "2026-12-02T19:45:20.546300+00:00"
+        },
+        {
+          "url": "https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption",
+          "kind": "government",
+          "label": "Official government source",
+          "title": "selected by NIST for standardization in 2025",
+          "relationship": "publisher_linked",
+          "anchor_text": "selected by NIST for standardization in 2025",
+          "context": "atical foundations. For example, ML-KEM relies on structured lattices, while the code-based HQC was selected by NIST for standardization in 2025. Such combinations can add mathematical diversity on conventional infrastructure, although deployment still requires suitable protocols, implementation support and performance",
+          "referring_url": "https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment/",
+          "discovered_at": "2026-12-02T19:45:20.546300+00:00"
+        },
+        {
+          "url": "https://doi.org/10.1103/PhysRevApplied.22.044076",
+          "kind": "paper",
+          "label": "Scholarly record or preprint",
+          "title": "published attacks",
+          "relationship": "publisher_linked",
+          "anchor_text": "published attacks",
+          "context": "s advocates should say so. AI-assisted research could also uncover implementation weaknesses, while published attacks already demonstrate the importance of controlling side channels in QKD equipment.",
+          "referring_url": "https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment/",
+          "discovered_at": "2026-12-02T19:45:20.546300+00:00"
+        },
+        {
+          "url": "https://www.nsa.gov/Cybersecurity/Post-Quantum-Cryptography-Resource-Hub/Article-Display/Article/4616320/quantum-cryptographic-solutions-are-limited-compared-to-post-quantum-algorithms/",
+          "kind": "government",
+          "label": "Official government source",
+          "title": "article dated October 1, 2026",
+          "relationship": "publisher_linked",
+          "anchor_text": "article dated October 1, 2026",
+          "context": "ical guarantees still have to translate into systems that satisfy their security assumptions. In an article dated October 1, 2026, the US National Security Agency (NSA) describes its position as of June that year. It does not recommend QKD for National Security Systems unless its technical limitations are overcome. The",
+          "referring_url": "https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment/",
+          "discovered_at": "2026-12-02T19:45:20.546300+00:00"
+        },
+        {
+          "url": "https://www.nist.gov/system/files/documents/2025/05/01/Worldwide_standardization_activity_for_quantum_key_distribution.pdf",
+          "kind": "government",
+          "label": "Official government source",
+          "title": "Using QKD-derived keys with AES",
+          "relationship": "publisher_linked",
+          "anchor_text": "Using QKD-derived keys with AES",
+          "context": "QKD establishes shared keys, while their storage and subsequent use still require protection. Using QKD-derived keys with AES does not make the resulting ciphertext secure against unlimited computation. Signed software updates still require secure signing algorithms, while compromised endpoints or key managers can expo",
+          "referring_url": "https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment/",
+          "discovered_at": "2026-12-02T19:45:20.546300+00:00"
+        }
+      ]
+    },
+    "https://quantumcomputingreport.com/classiq-and-diraq-collaborate-to-align-fault-tolerant-compilation-with-silicon-spin-qubit-hardware": {
+      "page_url": "https://quantumcomputingreport.com/classiq-and-diraq-collaborate-to-align-fault-tolerant-compilation-with-silicon-spin-qubit-hardware",
+      "resolved_url": "https://quantumcomputingreport.com/classiq-and-diraq-collaborate-to-align-fault-tolerant-compilation-with-silicon-spin-qubit-hardware/",
+      "fetched_at": "2026-12-02T19:45:20.546300+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research": {
+      "page_url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+      "resolved_url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+      "fetched_at": "2026-12-02T19:45:20.546300+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumcomputingreport.com/q-ctrl-details-bottom-up-fault-tolerant-software-stack-and-heterogeneous-q-nexus-architecture": {
+      "page_url": "https://quantumcomputingreport.com/q-ctrl-details-bottom-up-fault-tolerant-software-stack-and-heterogeneous-q-nexus-architecture",
+      "resolved_url": "https://quantumcomputingreport.com/q-ctrl-details-bottom-up-fault-tolerant-software-stack-and-heterogeneous-q-nexus-architecture/",
+      "fetched_at": "2026-12-02T19:45:20.546300+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://cpl.thalesgroup.com/blog/data-security/anthropic-cryptographic-research-crypto-agility": {
+      "page_url": "https://cpl.thalesgroup.com/blog/data-security/anthropic-cryptographic-research-crypto-agility",
+      "resolved_url": "https://cpl.thalesgroup.com/blog/data-security/anthropic-cryptographic-research-crypto-agility",
+      "fetched_at": "2026-12-02T19:45:20.546300+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding": {
+      "page_url": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding",
+      "resolved_url": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding",
+      "fetched_at": "2026-12-02T19:45:20.546300+00:00",
+      "status": "ok",
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2612.02257",
+          "kind": "paper",
+          "label": "Scholarly record or preprint",
+          "title": "here",
+          "relationship": "publisher_linked",
+          "anchor_text": "here",
+          "context": "Read the full paper published here.",
+          "referring_url": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding",
+          "discovered_at": "2026-12-02T19:45:20.546300+00:00"
+        }
+      ]
+    },
+    "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0-rc1": {
+      "page_url": "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0-rc1",
+      "resolved_url": "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0-rc1",
+      "fetched_at": "2026-12-02T19:45:20.546300+00:00",
+      "status": "no_links",
+      "links": []
+    },
     "https://quantumcomputingreport.com/the-investors-guide-to-quantum-computing-part-4": {
       "page_url": "https://quantumcomputingreport.com/the-investors-guide-to-quantum-computing-part-4",
       "resolved_url": "https://quantumcomputingreport.com/the-investors-guide-to-quantum-computing-part-4/",
@@ -67,41 +493,6 @@
       "status": "failed",
       "links": [],
       "reason": "article_body_unavailable"
-    },
-    "https://quantumzeitgeist.com/quantum-resistant-cryptography-aws-plans-upgrades": {
-      "page_url": "https://quantumzeitgeist.com/quantum-resistant-cryptography-aws-plans-upgrades",
-      "resolved_url": "https://quantumzeitgeist.com/quantum-resistant-cryptography-aws-plans-upgrades/",
-      "fetched_at": "2026-12-01T13:43:31.897360+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://thequantuminsider.com/2026/12/01/q-ctrl-expands-fire-opal-into-fault-tolerant-quantum-computing": {
-      "page_url": "https://thequantuminsider.com/2026/12/01/q-ctrl-expands-fire-opal-into-fault-tolerant-quantum-computing",
-      "resolved_url": "https://thequantuminsider.com/2026/12/01/q-ctrl-expands-fire-opal-into-fault-tolerant-quantum-computing/",
-      "fetched_at": "2026-12-01T13:43:31.897360+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumzeitgeist.com/infleqtion-deployment-quantum-installs-computer-nvidia": {
-      "page_url": "https://quantumzeitgeist.com/infleqtion-deployment-quantum-installs-computer-nvidia",
-      "resolved_url": "https://quantumzeitgeist.com/infleqtion-deployment-quantum-installs-computer-nvidia/",
-      "fetched_at": "2026-12-01T13:43:31.897360+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumzeitgeist.com/quantum-attack-lattice-nist-anthropic": {
-      "page_url": "https://quantumzeitgeist.com/quantum-attack-lattice-nist-anthropic",
-      "resolved_url": "https://quantumzeitgeist.com/quantum-attack-lattice-nist-anthropic/",
-      "fetched_at": "2026-12-01T13:43:31.897360+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks": {
-      "page_url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-      "resolved_url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-      "fetched_at": "2026-12-01T13:43:31.897360+00:00",
-      "status": "no_links",
-      "links": []
     },
     "https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices": {
       "page_url": "https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices",
@@ -502,20 +893,6 @@
         }
       ]
     },
-    "https://quantumzeitgeist.com/totm-labs-partnership-aires-quantum-security": {
-      "page_url": "https://quantumzeitgeist.com/totm-labs-partnership-aires-quantum-security",
-      "resolved_url": "https://quantumzeitgeist.com/totm-labs-partnership-aires-quantum-security/",
-      "fetched_at": "2026-11-29T05:03:17.595135+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumzeitgeist.com/perimeter-institute-topological-qubits-hold-partial": {
-      "page_url": "https://quantumzeitgeist.com/perimeter-institute-topological-qubits-hold-partial",
-      "resolved_url": "https://quantumzeitgeist.com/perimeter-institute-topological-qubits-hold-partial/",
-      "fetched_at": "2026-11-29T05:03:17.595135+00:00",
-      "status": "no_links",
-      "links": []
-    },
     "https://thequantuminsider.com/2026/11/24/pasqal-leads-european-defence-fund-project-fault-tolerant-quantum-computing": {
       "page_url": "https://thequantuminsider.com/2026/11/24/pasqal-leads-european-defence-fund-project-fault-tolerant-quantum-computing",
       "resolved_url": "https://thequantuminsider.com/2026/11/24/pasqal-leads-european-defence-fund-project-fault-tolerant-quantum-computing/",
@@ -841,13 +1218,6 @@
         }
       ]
     },
-    "https://thequantuminsider.com/2026/11/23/quera-12-million-doe-ai-quantum-error-correction": {
-      "page_url": "https://thequantuminsider.com/2026/11/23/quera-12-million-doe-ai-quantum-error-correction",
-      "resolved_url": "https://thequantuminsider.com/2026/11/23/quera-12-million-doe-ai-quantum-error-correction/",
-      "fetched_at": "2026-11-28T05:53:19.195076+00:00",
-      "status": "no_links",
-      "links": []
-    },
     "https://quantumzeitgeist.com/trusted-platform-entropy-attack-suite-tests": {
       "page_url": "https://quantumzeitgeist.com/trusted-platform-entropy-attack-suite-tests",
       "resolved_url": "https://quantumzeitgeist.com/trusted-platform-entropy-attack-suite-tests/",
@@ -855,37 +1225,9 @@
       "status": "no_links",
       "links": []
     },
-    "https://quantumzeitgeist.com/riverlane-quantum-error-correction-codes-cut": {
-      "page_url": "https://quantumzeitgeist.com/riverlane-quantum-error-correction-codes-cut",
-      "resolved_url": "https://quantumzeitgeist.com/riverlane-quantum-error-correction-codes-cut/",
-      "fetched_at": "2026-11-28T05:53:19.195076+00:00",
-      "status": "no_links",
-      "links": []
-    },
     "https://quantumcomputingreport.com/riverlane-and-nature-research-intelligence-release-2026-quantum-error-correction-report-highlighting-shift-to-full-stack-engineering": {
       "page_url": "https://quantumcomputingreport.com/riverlane-and-nature-research-intelligence-release-2026-quantum-error-correction-report-highlighting-shift-to-full-stack-engineering",
       "resolved_url": "https://quantumcomputingreport.com/riverlane-and-nature-research-intelligence-release-2026-quantum-error-correction-report-highlighting-shift-to-full-stack-engineering/",
-      "fetched_at": "2026-11-28T05:53:19.195076+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumzeitgeist.com/ccn-quantum-safe-migration-spain-deadline": {
-      "page_url": "https://quantumzeitgeist.com/ccn-quantum-safe-migration-spain-deadline",
-      "resolved_url": "https://quantumzeitgeist.com/ccn-quantum-safe-migration-spain-deadline/",
-      "fetched_at": "2026-11-28T05:53:19.195076+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumzeitgeist.com/eindhoven-technology-qubit-parity-coherent-oscillations": {
-      "page_url": "https://quantumzeitgeist.com/eindhoven-technology-qubit-parity-coherent-oscillations",
-      "resolved_url": "https://quantumzeitgeist.com/eindhoven-technology-qubit-parity-coherent-oscillations/",
-      "fetched_at": "2026-11-28T05:53:19.195076+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumzeitgeist.com/silicon-quantum-computing-diraq-38m-chips": {
-      "page_url": "https://quantumzeitgeist.com/silicon-quantum-computing-diraq-38m-chips",
-      "resolved_url": "https://quantumzeitgeist.com/silicon-quantum-computing-diraq-38m-chips/",
       "fetched_at": "2026-11-28T05:53:19.195076+00:00",
       "status": "no_links",
       "links": []
@@ -1006,27 +1348,6 @@
       "page_url": "https://quantumcomputingreport.com/classiq-updates-qmod-compiler-to-synthesize-2048-bit-shors-algorithm-in-under-10-seconds",
       "resolved_url": "https://quantumcomputingreport.com/classiq-updates-qmod-compiler-to-synthesize-2048-bit-shors-algorithm-in-under-10-seconds/",
       "fetched_at": "2026-11-28T05:53:19.195076+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumzeitgeist.com/neutral-atom-quantum-error-fund-pasqal": {
-      "page_url": "https://quantumzeitgeist.com/neutral-atom-quantum-error-fund-pasqal",
-      "resolved_url": "https://quantumzeitgeist.com/neutral-atom-quantum-error-fund-pasqal/",
-      "fetched_at": "2026-11-27T06:13:49.472435+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumzeitgeist.com/artix-7-fpga-hosts-coprocessor-post": {
-      "page_url": "https://quantumzeitgeist.com/artix-7-fpga-hosts-coprocessor-post",
-      "resolved_url": "https://quantumzeitgeist.com/artix-7-fpga-hosts-coprocessor-post/",
-      "fetched_at": "2026-11-27T06:13:49.472435+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://thequantuminsider.com/2026/11/24/quantum-art-appoints-mark-solomon-tal-inbar-business-development": {
-      "page_url": "https://thequantuminsider.com/2026/11/24/quantum-art-appoints-mark-solomon-tal-inbar-business-development",
-      "resolved_url": "https://thequantuminsider.com/2026/11/24/quantum-art-appoints-mark-solomon-tal-inbar-business-development/",
-      "fetched_at": "2026-11-27T06:13:49.472435+00:00",
       "status": "no_links",
       "links": []
     },
@@ -1235,6 +1556,173 @@
         }
       ]
     },
+    "https://cpl.thalesgroup.com/blog/data-security/building-an-evidence-based-quantum-safe-migration-plan": {
+      "page_url": "https://cpl.thalesgroup.com/blog/data-security/building-an-evidence-based-quantum-safe-migration-plan",
+      "resolved_url": "https://cpl.thalesgroup.com/blog/data-security/building-an-evidence-based-quantum-safe-migration-plan",
+      "fetched_at": "2026-11-25T06:34:26.751178+00:00",
+      "status": "ok",
+      "links": [
+        {
+          "url": "https://www.csa.gov.sg/news-events/speeches/opening-address-by-minister-josephine-teo-at-the-singapore-international-cyber-week-day-2-on-14-oct-2026/",
+          "kind": "government",
+          "label": "Official government source",
+          "title": "announced guidance for organisations beyond CII owners",
+          "relationship": "publisher_linked",
+          "anchor_text": "announced guidance for organisations beyond CII owners",
+          "context": "At Singapore International Cyber Week, Minister Josephine Teo announced guidance for organisations beyond CII owners to work towards quantum-safe migration by 2035. CSA’s accompanying advisory asks these organisations to have a plan in place by 2027.",
+          "referring_url": "https://cpl.thalesgroup.com/blog/data-security/building-an-evidence-based-quantum-safe-migration-plan",
+          "discovered_at": "2026-11-25T06:34:26.751178+00:00"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/totm-labs-partnership-aires-quantum-security": {
+      "page_url": "https://quantumzeitgeist.com/totm-labs-partnership-aires-quantum-security",
+      "resolved_url": "https://quantumzeitgeist.com/totm-labs-partnership-aires-quantum-security/",
+      "fetched_at": "2026-11-29T05:03:17.595135+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumzeitgeist.com/perimeter-institute-topological-qubits-hold-partial": {
+      "page_url": "https://quantumzeitgeist.com/perimeter-institute-topological-qubits-hold-partial",
+      "resolved_url": "https://quantumzeitgeist.com/perimeter-institute-topological-qubits-hold-partial/",
+      "fetched_at": "2026-11-29T05:03:17.595135+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://thequantuminsider.com/2026/11/23/quera-12-million-doe-ai-quantum-error-correction": {
+      "page_url": "https://thequantuminsider.com/2026/11/23/quera-12-million-doe-ai-quantum-error-correction",
+      "resolved_url": "https://thequantuminsider.com/2026/11/23/quera-12-million-doe-ai-quantum-error-correction/",
+      "fetched_at": "2026-11-28T05:53:19.195076+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumzeitgeist.com/riverlane-quantum-error-correction-codes-cut": {
+      "page_url": "https://quantumzeitgeist.com/riverlane-quantum-error-correction-codes-cut",
+      "resolved_url": "https://quantumzeitgeist.com/riverlane-quantum-error-correction-codes-cut/",
+      "fetched_at": "2026-11-28T05:53:19.195076+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumzeitgeist.com/ccn-quantum-safe-migration-spain-deadline": {
+      "page_url": "https://quantumzeitgeist.com/ccn-quantum-safe-migration-spain-deadline",
+      "resolved_url": "https://quantumzeitgeist.com/ccn-quantum-safe-migration-spain-deadline/",
+      "fetched_at": "2026-11-28T05:53:19.195076+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumzeitgeist.com/eindhoven-technology-qubit-parity-coherent-oscillations": {
+      "page_url": "https://quantumzeitgeist.com/eindhoven-technology-qubit-parity-coherent-oscillations",
+      "resolved_url": "https://quantumzeitgeist.com/eindhoven-technology-qubit-parity-coherent-oscillations/",
+      "fetched_at": "2026-11-28T05:53:19.195076+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumzeitgeist.com/silicon-quantum-computing-diraq-38m-chips": {
+      "page_url": "https://quantumzeitgeist.com/silicon-quantum-computing-diraq-38m-chips",
+      "resolved_url": "https://quantumzeitgeist.com/silicon-quantum-computing-diraq-38m-chips/",
+      "fetched_at": "2026-11-28T05:53:19.195076+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumzeitgeist.com/neutral-atom-quantum-error-fund-pasqal": {
+      "page_url": "https://quantumzeitgeist.com/neutral-atom-quantum-error-fund-pasqal",
+      "resolved_url": "https://quantumzeitgeist.com/neutral-atom-quantum-error-fund-pasqal/",
+      "fetched_at": "2026-11-27T06:13:49.472435+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumzeitgeist.com/artix-7-fpga-hosts-coprocessor-post": {
+      "page_url": "https://quantumzeitgeist.com/artix-7-fpga-hosts-coprocessor-post",
+      "resolved_url": "https://quantumzeitgeist.com/artix-7-fpga-hosts-coprocessor-post/",
+      "fetched_at": "2026-11-27T06:13:49.472435+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://thequantuminsider.com/2026/11/24/quantum-art-appoints-mark-solomon-tal-inbar-business-development": {
+      "page_url": "https://thequantuminsider.com/2026/11/24/quantum-art-appoints-mark-solomon-tal-inbar-business-development",
+      "resolved_url": "https://thequantuminsider.com/2026/11/24/quantum-art-appoints-mark-solomon-tal-inbar-business-development/",
+      "fetched_at": "2026-11-27T06:13:49.472435+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://thequantuminsider.com/2026/11/24/gary-brito-joins-qtonic-quantum-senior-military-advisor": {
+      "page_url": "https://thequantuminsider.com/2026/11/24/gary-brito-joins-qtonic-quantum-senior-military-advisor",
+      "resolved_url": "https://thequantuminsider.com/2026/11/24/gary-brito-joins-qtonic-quantum-senior-military-advisor/",
+      "fetched_at": "2026-11-27T06:13:49.472435+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumzeitgeist.com/qtonic-quantum-adds-ex-army-command": {
+      "page_url": "https://quantumzeitgeist.com/qtonic-quantum-adds-ex-army-command",
+      "resolved_url": "https://quantumzeitgeist.com/qtonic-quantum-adds-ex-army-command/",
+      "fetched_at": "2026-11-27T06:13:49.472435+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumzeitgeist.com/ilod-reduces-spin-count-error-correction": {
+      "page_url": "https://quantumzeitgeist.com/ilod-reduces-spin-count-error-correction",
+      "resolved_url": "https://quantumzeitgeist.com/ilod-reduces-spin-count-error-correction/",
+      "fetched_at": "2026-11-27T06:13:49.472435+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumzeitgeist.com/quantum-resistant-security-splendor-labs-blockchain": {
+      "page_url": "https://quantumzeitgeist.com/quantum-resistant-security-splendor-labs-blockchain",
+      "resolved_url": "https://quantumzeitgeist.com/quantum-resistant-security-splendor-labs-blockchain/",
+      "fetched_at": "2026-11-27T06:13:49.472435+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumzeitgeist.com/infleqtion-sqale-entangles-logical-qubits-atoms": {
+      "page_url": "https://quantumzeitgeist.com/infleqtion-sqale-entangles-logical-qubits-atoms",
+      "resolved_url": "https://quantumzeitgeist.com/infleqtion-sqale-entangles-logical-qubits-atoms/",
+      "fetched_at": "2026-11-27T06:13:49.472435+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://thequantuminsider.com/2026/11/20/kt-lg-electronics-quantum-secure-direct-communication": {
+      "page_url": "https://thequantuminsider.com/2026/11/20/kt-lg-electronics-quantum-secure-direct-communication",
+      "resolved_url": "https://thequantuminsider.com/2026/11/20/kt-lg-electronics-quantum-secure-direct-communication/",
+      "fetched_at": "2026-11-27T06:13:49.472435+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantum-journal.org/papers/q-2026-11-20-2279": {
+      "page_url": "https://quantum-journal.org/papers/q-2026-11-20-2279",
+      "resolved_url": "",
+      "fetched_at": "2026-11-27T06:13:49.472435+00:00",
+      "status": "failed",
+      "links": [],
+      "reason": "article_body_unavailable"
+    },
+    "https://quantumcomputingreport.com/vendavo-adapts-quantum-amplitude-estimation-on-nvidia-cuda-q-to-model-b2b-rebate-budget-risk": {
+      "page_url": "https://quantumcomputingreport.com/vendavo-adapts-quantum-amplitude-estimation-on-nvidia-cuda-q-to-model-b2b-rebate-budget-risk",
+      "resolved_url": "https://quantumcomputingreport.com/vendavo-adapts-quantum-amplitude-estimation-on-nvidia-cuda-q-to-model-b2b-rebate-budget-risk/",
+      "fetched_at": "2026-11-27T06:13:49.472435+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumcomputingreport.com/international-consortium-demonstrates-8000-km-hybrid-qkd-and-post-quantum-network-linking-europe-and-the-u-s-at-sc26": {
+      "page_url": "https://quantumcomputingreport.com/international-consortium-demonstrates-8000-km-hybrid-qkd-and-post-quantum-network-linking-europe-and-the-u-s-at-sc26",
+      "resolved_url": "https://quantumcomputingreport.com/international-consortium-demonstrates-8000-km-hybrid-qkd-and-post-quantum-network-linking-europe-and-the-u-s-at-sc26/",
+      "fetched_at": "2026-11-27T06:13:49.472435+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumcomputingreport.com/french-national-quantum-strategy-backs-e14m-16m-usd-qubit-control-2030-consortium-to-scale-cryogenic-photonic-interconnects": {
+      "page_url": "https://quantumcomputingreport.com/french-national-quantum-strategy-backs-e14m-16m-usd-qubit-control-2030-consortium-to-scale-cryogenic-photonic-interconnects",
+      "resolved_url": "https://quantumcomputingreport.com/french-national-quantum-strategy-backs-e14m-16m-usd-qubit-control-2030-consortium-to-scale-cryogenic-photonic-interconnects/",
+      "fetched_at": "2026-11-27T06:13:49.472435+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumcomputingreport.com/sealsq-signs-letter-of-intent-to-acquire-australian-quantum-cybersecurity-firm-quintessencelabs": {
+      "page_url": "https://quantumcomputingreport.com/sealsq-signs-letter-of-intent-to-acquire-australian-quantum-cybersecurity-firm-quintessencelabs",
+      "resolved_url": "https://quantumcomputingreport.com/sealsq-signs-letter-of-intent-to-acquire-australian-quantum-cybersecurity-firm-quintessencelabs/",
+      "fetched_at": "2026-11-27T06:13:49.472435+00:00",
+      "status": "no_links",
+      "links": []
+    },
     "https://quantumzeitgeist.com/universita-politecnica-css-distance-bounds-codes": {
       "page_url": "https://quantumzeitgeist.com/universita-politecnica-css-distance-bounds-codes",
       "resolved_url": "https://quantumzeitgeist.com/universita-politecnica-css-distance-bounds-codes/",
@@ -1254,6 +1742,90 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/doe-quantum-classical-computing-need-integrated": {
+      "page_url": "https://quantumzeitgeist.com/doe-quantum-classical-computing-need-integrated",
+      "resolved_url": "https://quantumzeitgeist.com/doe-quantum-classical-computing-need-integrated/",
+      "fetched_at": "2026-11-26T06:26:33.819649+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumzeitgeist.com/penn-state-quantum-sensing-work-delta": {
+      "page_url": "https://quantumzeitgeist.com/penn-state-quantum-sensing-work-delta",
+      "resolved_url": "https://quantumzeitgeist.com/penn-state-quantum-sensing-work-delta/",
+      "fetched_at": "2026-11-26T06:26:33.819649+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumzeitgeist.com/exequantum-sleex-partnership-quantum-safe-migration": {
+      "page_url": "https://quantumzeitgeist.com/exequantum-sleex-partnership-quantum-safe-migration",
+      "resolved_url": "https://quantumzeitgeist.com/exequantum-sleex-partnership-quantum-safe-migration/",
+      "fetched_at": "2026-11-26T06:26:33.819649+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://thequantuminsider.com/2026/11/23/q-security-launches-with-11-5-million-from-castle-island-ventures-new-york-life-ventures-and-coinbase-ventures": {
+      "page_url": "https://thequantuminsider.com/2026/11/23/q-security-launches-with-11-5-million-from-castle-island-ventures-new-york-life-ventures-and-coinbase-ventures",
+      "resolved_url": "https://thequantuminsider.com/2026/11/23/q-security-launches-with-11-5-million-from-castle-island-ventures-new-york-life-ventures-and-coinbase-ventures/",
+      "fetched_at": "2026-11-26T06:26:33.819649+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumzeitgeist.com/wiseqey-wisetrustcom-framework-digital-trust": {
+      "page_url": "https://quantumzeitgeist.com/wiseqey-wisetrustcom-framework-digital-trust",
+      "resolved_url": "https://quantumzeitgeist.com/wiseqey-wisetrustcom-framework-digital-trust/",
+      "fetched_at": "2026-11-26T06:26:33.819649+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://thequantuminsider.com/2026/11/23/rotonium-unveils-a-quantum-computer-that-operates-at-room-temperature": {
+      "page_url": "https://thequantuminsider.com/2026/11/23/rotonium-unveils-a-quantum-computer-that-operates-at-room-temperature",
+      "resolved_url": "https://thequantuminsider.com/2026/11/23/rotonium-unveils-a-quantum-computer-that-operates-at-room-temperature/",
+      "fetched_at": "2026-11-26T06:26:33.819649+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumzeitgeist.com/toshiba-quantum-noise-normalised-key-rate": {
+      "page_url": "https://quantumzeitgeist.com/toshiba-quantum-noise-normalised-key-rate",
+      "resolved_url": "https://quantumzeitgeist.com/toshiba-quantum-noise-normalised-key-rate/",
+      "fetched_at": "2026-11-26T06:26:33.819649+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumzeitgeist.com/cavendish-laboratory-planqc-quantum-computing-cambridge": {
+      "page_url": "https://quantumzeitgeist.com/cavendish-laboratory-planqc-quantum-computing-cambridge",
+      "resolved_url": "https://quantumzeitgeist.com/cavendish-laboratory-planqc-quantum-computing-cambridge/",
+      "fetched_at": "2026-11-26T06:26:33.819649+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://thequantuminsider.com/2026/11/23/planqc-expands-into-the-uk-with-new-cambridge-site": {
+      "page_url": "https://thequantuminsider.com/2026/11/23/planqc-expands-into-the-uk-with-new-cambridge-site",
+      "resolved_url": "https://thequantuminsider.com/2026/11/23/planqc-expands-into-the-uk-with-new-cambridge-site/",
+      "fetched_at": "2026-11-26T06:26:33.819649+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://thequantuminsider.com/2026/11/23/cyberridge-european-innovation-council-co-funding": {
+      "page_url": "https://thequantuminsider.com/2026/11/23/cyberridge-european-innovation-council-co-funding",
+      "resolved_url": "https://thequantuminsider.com/2026/11/23/cyberridge-european-innovation-council-co-funding/",
+      "fetched_at": "2026-11-26T06:26:33.819649+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumzeitgeist.com/nist-pqc-qkd-niche-policy-high": {
+      "page_url": "https://quantumzeitgeist.com/nist-pqc-qkd-niche-policy-high",
+      "resolved_url": "https://quantumzeitgeist.com/nist-pqc-qkd-niche-policy-high/",
+      "fetched_at": "2026-11-26T06:26:33.819649+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumzeitgeist.com/aliro-technologies-three-parties-share-quantum": {
+      "page_url": "https://quantumzeitgeist.com/aliro-technologies-three-parties-share-quantum",
+      "resolved_url": "https://quantumzeitgeist.com/aliro-technologies-three-parties-share-quantum/",
+      "fetched_at": "2026-11-26T06:26:33.819649+00:00",
+      "status": "no_links",
+      "links": []
+    },
     "https://quantumcomputingreport.com/idemia-secure-transactions-and-ionq-validate-qkd-interoperability-with-idemia-sphere-cybersecurity-platform": {
       "page_url": "https://quantumcomputingreport.com/idemia-secure-transactions-and-ionq-validate-qkd-interoperability-with-idemia-sphere-cybersecurity-platform",
       "resolved_url": "https://quantumcomputingreport.com/idemia-secure-transactions-and-ionq-validate-qkd-interoperability-with-idemia-sphere-cybersecurity-platform/",
@@ -1269,25 +1841,6 @@
           "anchor_text": "here",
           "context": "Read IonQ’s announcement here, view IDEMIA’s press release here, and read our earlier report on IDEMIA Secure Transactions’ EMVCo-certified post-quantum payment card platform here.",
           "referring_url": "https://quantumcomputingreport.com/idemia-secure-transactions-and-ionq-validate-qkd-interoperability-with-idemia-sphere-cybersecurity-platform/",
-          "discovered_at": "2026-11-25T06:34:26.751178+00:00"
-        }
-      ]
-    },
-    "https://cpl.thalesgroup.com/blog/data-security/building-an-evidence-based-quantum-safe-migration-plan": {
-      "page_url": "https://cpl.thalesgroup.com/blog/data-security/building-an-evidence-based-quantum-safe-migration-plan",
-      "resolved_url": "https://cpl.thalesgroup.com/blog/data-security/building-an-evidence-based-quantum-safe-migration-plan",
-      "fetched_at": "2026-11-25T06:34:26.751178+00:00",
-      "status": "ok",
-      "links": [
-        {
-          "url": "https://www.csa.gov.sg/news-events/speeches/opening-address-by-minister-josephine-teo-at-the-singapore-international-cyber-week-day-2-on-14-oct-2026/",
-          "kind": "government",
-          "label": "Official government source",
-          "title": "announced guidance for organisations beyond CII owners",
-          "relationship": "publisher_linked",
-          "anchor_text": "announced guidance for organisations beyond CII owners",
-          "context": "At Singapore International Cyber Week, Minister Josephine Teo announced guidance for organisations beyond CII owners to work towards quantum-safe migration by 2035. CSA’s accompanying advisory asks these organisations to have a plan in place by 2027.",
-          "referring_url": "https://cpl.thalesgroup.com/blog/data-security/building-an-evidence-based-quantum-safe-migration-plan",
           "discovered_at": "2026-11-25T06:34:26.751178+00:00"
         }
       ]
@@ -1329,6 +1882,88 @@
           "discovered_at": "2026-11-25T06:34:26.751178+00:00"
         }
       ]
+    },
+    "https://quantumzeitgeist.com/tsinghua-quantum-atom-entanglement-university-546hz": {
+      "page_url": "https://quantumzeitgeist.com/tsinghua-quantum-atom-entanglement-university-546hz",
+      "resolved_url": "https://quantumzeitgeist.com/tsinghua-quantum-atom-entanglement-university-546hz/",
+      "fetched_at": "2026-11-25T06:34:26.751178+00:00",
+      "status": "ok",
+      "links": [
+        {
+          "url": "https://arxiv.org/html/2611.30150v1",
+          "kind": "paper",
+          "label": "Scholarly record or preprint",
+          "title": "https://arxiv.org/html/2611.30150v1",
+          "relationship": "publisher_linked",
+          "anchor_text": "https://arxiv.org/html/2611.30150v1",
+          "context": "Yuedong Sun, Yibo Liang, Sheng Zhang, Pingyuan Liu, Zhaibin Cui, Luming Duan and Yunfei Pu🧠 ArXiv: https://arxiv.org/html/2611.30150v1",
+          "referring_url": "https://quantumzeitgeist.com/tsinghua-quantum-atom-entanglement-university-546hz/",
+          "discovered_at": "2026-11-25T06:34:26.751178+00:00"
+        }
+      ]
+    },
+    "https://quantumcomputingreport.com/mastercard-launches-quantum-advisory-practice-with-qiz-security-and-releases-pqc-readiness-whitepaper": {
+      "page_url": "https://quantumcomputingreport.com/mastercard-launches-quantum-advisory-practice-with-qiz-security-and-releases-pqc-readiness-whitepaper",
+      "resolved_url": "https://quantumcomputingreport.com/mastercard-launches-quantum-advisory-practice-with-qiz-security-and-releases-pqc-readiness-whitepaper/",
+      "fetched_at": "2026-11-25T06:34:26.751178+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumcomputingreport.com/memq-and-infleqtion-sign-mou-to-validate-quantum-networking-interoperability-for-distributed-neutral-atom-systems": {
+      "page_url": "https://quantumcomputingreport.com/memq-and-infleqtion-sign-mou-to-validate-quantum-networking-interoperability-for-distributed-neutral-atom-systems",
+      "resolved_url": "https://quantumcomputingreport.com/memq-and-infleqtion-sign-mou-to-validate-quantum-networking-interoperability-for-distributed-neutral-atom-systems/",
+      "fetched_at": "2026-11-25T06:34:26.751178+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://thequantuminsider.com/2026/11/19/delta-gold-launches-dedicated-quantum-sensing-program": {
+      "page_url": "https://thequantuminsider.com/2026/11/19/delta-gold-launches-dedicated-quantum-sensing-program",
+      "resolved_url": "https://thequantuminsider.com/2026/11/19/delta-gold-launches-dedicated-quantum-sensing-program/",
+      "fetched_at": "2026-11-25T06:34:26.751178+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://thequantuminsider.com/2026/11/19/googles-quantum-chip-beats-classical-limits-in-tests-of-teamwork": {
+      "page_url": "https://thequantuminsider.com/2026/11/19/googles-quantum-chip-beats-classical-limits-in-tests-of-teamwork",
+      "resolved_url": "https://thequantuminsider.com/2026/11/19/googles-quantum-chip-beats-classical-limits-in-tests-of-teamwork/",
+      "fetched_at": "2026-11-25T06:34:26.751178+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://thequantuminsider.com/2026/11/20/quantus-quantum-secure-cold-wallet-spare-phone": {
+      "page_url": "https://thequantuminsider.com/2026/11/20/quantus-quantum-secure-cold-wallet-spare-phone",
+      "resolved_url": "https://thequantuminsider.com/2026/11/20/quantus-quantum-secure-cold-wallet-spare-phone/",
+      "fetched_at": "2026-11-25T06:34:26.751178+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumzeitgeist.com/quantum-security-work-hospitals-suppliers-share": {
+      "page_url": "https://quantumzeitgeist.com/quantum-security-work-hospitals-suppliers-share",
+      "resolved_url": "https://quantumzeitgeist.com/quantum-security-work-hospitals-suppliers-share/",
+      "fetched_at": "2026-11-25T06:34:26.751178+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumzeitgeist.com/senetas-sees-quantum-ready-defence-tech": {
+      "page_url": "https://quantumzeitgeist.com/senetas-sees-quantum-ready-defence-tech",
+      "resolved_url": "https://quantumzeitgeist.com/senetas-sees-quantum-ready-defence-tech/",
+      "fetched_at": "2026-11-25T06:34:26.751178+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumcomputingreport.com/aalborg-university-orders-conscience-plugnteach-superconducting-quantum-computer-for-hands-on-engineering-training": {
+      "page_url": "https://quantumcomputingreport.com/aalborg-university-orders-conscience-plugnteach-superconducting-quantum-computer-for-hands-on-engineering-training",
+      "resolved_url": "https://quantumcomputingreport.com/aalborg-university-orders-conscience-plugnteach-superconducting-quantum-computer-for-hands-on-engineering-training/",
+      "fetched_at": "2026-11-25T06:34:26.751178+00:00",
+      "status": "no_links",
+      "links": []
+    },
+    "https://quantumzeitgeist.com/ionq-quantum-computing-roadmap-office-science": {
+      "page_url": "https://quantumzeitgeist.com/ionq-quantum-computing-roadmap-office-science",
+      "resolved_url": "https://quantumzeitgeist.com/ionq-quantum-computing-roadmap-office-science/",
+      "fetched_at": "2026-11-25T06:34:26.751178+00:00",
+      "status": "no_links",
+      "links": []
     },
     "https://aws.amazon.com/blogs/security/introducing-api-and-ai-security-on-aws-from-discovery-to-protection": {
       "page_url": "https://aws.amazon.com/blogs/security/introducing-api-and-ai-security-on-aws-from-discovery-to-protection",
@@ -1425,250 +2060,6 @@
           "discovered_at": "2026-11-24T07:59:14.052448+00:00"
         }
       ]
-    },
-    "https://thequantuminsider.com/2026/11/24/gary-brito-joins-qtonic-quantum-senior-military-advisor": {
-      "page_url": "https://thequantuminsider.com/2026/11/24/gary-brito-joins-qtonic-quantum-senior-military-advisor",
-      "resolved_url": "https://thequantuminsider.com/2026/11/24/gary-brito-joins-qtonic-quantum-senior-military-advisor/",
-      "fetched_at": "2026-11-27T06:13:49.472435+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumzeitgeist.com/qtonic-quantum-adds-ex-army-command": {
-      "page_url": "https://quantumzeitgeist.com/qtonic-quantum-adds-ex-army-command",
-      "resolved_url": "https://quantumzeitgeist.com/qtonic-quantum-adds-ex-army-command/",
-      "fetched_at": "2026-11-27T06:13:49.472435+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumzeitgeist.com/ilod-reduces-spin-count-error-correction": {
-      "page_url": "https://quantumzeitgeist.com/ilod-reduces-spin-count-error-correction",
-      "resolved_url": "https://quantumzeitgeist.com/ilod-reduces-spin-count-error-correction/",
-      "fetched_at": "2026-11-27T06:13:49.472435+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumzeitgeist.com/quantum-resistant-security-splendor-labs-blockchain": {
-      "page_url": "https://quantumzeitgeist.com/quantum-resistant-security-splendor-labs-blockchain",
-      "resolved_url": "https://quantumzeitgeist.com/quantum-resistant-security-splendor-labs-blockchain/",
-      "fetched_at": "2026-11-27T06:13:49.472435+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumzeitgeist.com/infleqtion-sqale-entangles-logical-qubits-atoms": {
-      "page_url": "https://quantumzeitgeist.com/infleqtion-sqale-entangles-logical-qubits-atoms",
-      "resolved_url": "https://quantumzeitgeist.com/infleqtion-sqale-entangles-logical-qubits-atoms/",
-      "fetched_at": "2026-11-27T06:13:49.472435+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://thequantuminsider.com/2026/11/20/kt-lg-electronics-quantum-secure-direct-communication": {
-      "page_url": "https://thequantuminsider.com/2026/11/20/kt-lg-electronics-quantum-secure-direct-communication",
-      "resolved_url": "https://thequantuminsider.com/2026/11/20/kt-lg-electronics-quantum-secure-direct-communication/",
-      "fetched_at": "2026-11-27T06:13:49.472435+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantum-journal.org/papers/q-2026-11-20-2279": {
-      "page_url": "https://quantum-journal.org/papers/q-2026-11-20-2279",
-      "resolved_url": "",
-      "fetched_at": "2026-11-27T06:13:49.472435+00:00",
-      "status": "failed",
-      "links": [],
-      "reason": "article_body_unavailable"
-    },
-    "https://quantumcomputingreport.com/vendavo-adapts-quantum-amplitude-estimation-on-nvidia-cuda-q-to-model-b2b-rebate-budget-risk": {
-      "page_url": "https://quantumcomputingreport.com/vendavo-adapts-quantum-amplitude-estimation-on-nvidia-cuda-q-to-model-b2b-rebate-budget-risk",
-      "resolved_url": "https://quantumcomputingreport.com/vendavo-adapts-quantum-amplitude-estimation-on-nvidia-cuda-q-to-model-b2b-rebate-budget-risk/",
-      "fetched_at": "2026-11-27T06:13:49.472435+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumcomputingreport.com/international-consortium-demonstrates-8000-km-hybrid-qkd-and-post-quantum-network-linking-europe-and-the-u-s-at-sc26": {
-      "page_url": "https://quantumcomputingreport.com/international-consortium-demonstrates-8000-km-hybrid-qkd-and-post-quantum-network-linking-europe-and-the-u-s-at-sc26",
-      "resolved_url": "https://quantumcomputingreport.com/international-consortium-demonstrates-8000-km-hybrid-qkd-and-post-quantum-network-linking-europe-and-the-u-s-at-sc26/",
-      "fetched_at": "2026-11-27T06:13:49.472435+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumcomputingreport.com/french-national-quantum-strategy-backs-e14m-16m-usd-qubit-control-2030-consortium-to-scale-cryogenic-photonic-interconnects": {
-      "page_url": "https://quantumcomputingreport.com/french-national-quantum-strategy-backs-e14m-16m-usd-qubit-control-2030-consortium-to-scale-cryogenic-photonic-interconnects",
-      "resolved_url": "https://quantumcomputingreport.com/french-national-quantum-strategy-backs-e14m-16m-usd-qubit-control-2030-consortium-to-scale-cryogenic-photonic-interconnects/",
-      "fetched_at": "2026-11-27T06:13:49.472435+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumcomputingreport.com/sealsq-signs-letter-of-intent-to-acquire-australian-quantum-cybersecurity-firm-quintessencelabs": {
-      "page_url": "https://quantumcomputingreport.com/sealsq-signs-letter-of-intent-to-acquire-australian-quantum-cybersecurity-firm-quintessencelabs",
-      "resolved_url": "https://quantumcomputingreport.com/sealsq-signs-letter-of-intent-to-acquire-australian-quantum-cybersecurity-firm-quintessencelabs/",
-      "fetched_at": "2026-11-27T06:13:49.472435+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumzeitgeist.com/doe-quantum-classical-computing-need-integrated": {
-      "page_url": "https://quantumzeitgeist.com/doe-quantum-classical-computing-need-integrated",
-      "resolved_url": "https://quantumzeitgeist.com/doe-quantum-classical-computing-need-integrated/",
-      "fetched_at": "2026-11-26T06:26:33.819649+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumzeitgeist.com/penn-state-quantum-sensing-work-delta": {
-      "page_url": "https://quantumzeitgeist.com/penn-state-quantum-sensing-work-delta",
-      "resolved_url": "https://quantumzeitgeist.com/penn-state-quantum-sensing-work-delta/",
-      "fetched_at": "2026-11-26T06:26:33.819649+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumzeitgeist.com/exequantum-sleex-partnership-quantum-safe-migration": {
-      "page_url": "https://quantumzeitgeist.com/exequantum-sleex-partnership-quantum-safe-migration",
-      "resolved_url": "https://quantumzeitgeist.com/exequantum-sleex-partnership-quantum-safe-migration/",
-      "fetched_at": "2026-11-26T06:26:33.819649+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://thequantuminsider.com/2026/11/23/q-security-launches-with-11-5-million-from-castle-island-ventures-new-york-life-ventures-and-coinbase-ventures": {
-      "page_url": "https://thequantuminsider.com/2026/11/23/q-security-launches-with-11-5-million-from-castle-island-ventures-new-york-life-ventures-and-coinbase-ventures",
-      "resolved_url": "https://thequantuminsider.com/2026/11/23/q-security-launches-with-11-5-million-from-castle-island-ventures-new-york-life-ventures-and-coinbase-ventures/",
-      "fetched_at": "2026-11-26T06:26:33.819649+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumzeitgeist.com/wiseqey-wisetrustcom-framework-digital-trust": {
-      "page_url": "https://quantumzeitgeist.com/wiseqey-wisetrustcom-framework-digital-trust",
-      "resolved_url": "https://quantumzeitgeist.com/wiseqey-wisetrustcom-framework-digital-trust/",
-      "fetched_at": "2026-11-26T06:26:33.819649+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://thequantuminsider.com/2026/11/23/rotonium-unveils-a-quantum-computer-that-operates-at-room-temperature": {
-      "page_url": "https://thequantuminsider.com/2026/11/23/rotonium-unveils-a-quantum-computer-that-operates-at-room-temperature",
-      "resolved_url": "https://thequantuminsider.com/2026/11/23/rotonium-unveils-a-quantum-computer-that-operates-at-room-temperature/",
-      "fetched_at": "2026-11-26T06:26:33.819649+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumzeitgeist.com/toshiba-quantum-noise-normalised-key-rate": {
-      "page_url": "https://quantumzeitgeist.com/toshiba-quantum-noise-normalised-key-rate",
-      "resolved_url": "https://quantumzeitgeist.com/toshiba-quantum-noise-normalised-key-rate/",
-      "fetched_at": "2026-11-26T06:26:33.819649+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumzeitgeist.com/cavendish-laboratory-planqc-quantum-computing-cambridge": {
-      "page_url": "https://quantumzeitgeist.com/cavendish-laboratory-planqc-quantum-computing-cambridge",
-      "resolved_url": "https://quantumzeitgeist.com/cavendish-laboratory-planqc-quantum-computing-cambridge/",
-      "fetched_at": "2026-11-26T06:26:33.819649+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://thequantuminsider.com/2026/11/23/planqc-expands-into-the-uk-with-new-cambridge-site": {
-      "page_url": "https://thequantuminsider.com/2026/11/23/planqc-expands-into-the-uk-with-new-cambridge-site",
-      "resolved_url": "https://thequantuminsider.com/2026/11/23/planqc-expands-into-the-uk-with-new-cambridge-site/",
-      "fetched_at": "2026-11-26T06:26:33.819649+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://thequantuminsider.com/2026/11/23/cyberridge-european-innovation-council-co-funding": {
-      "page_url": "https://thequantuminsider.com/2026/11/23/cyberridge-european-innovation-council-co-funding",
-      "resolved_url": "https://thequantuminsider.com/2026/11/23/cyberridge-european-innovation-council-co-funding/",
-      "fetched_at": "2026-11-26T06:26:33.819649+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumzeitgeist.com/nist-pqc-qkd-niche-policy-high": {
-      "page_url": "https://quantumzeitgeist.com/nist-pqc-qkd-niche-policy-high",
-      "resolved_url": "https://quantumzeitgeist.com/nist-pqc-qkd-niche-policy-high/",
-      "fetched_at": "2026-11-26T06:26:33.819649+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumzeitgeist.com/aliro-technologies-three-parties-share-quantum": {
-      "page_url": "https://quantumzeitgeist.com/aliro-technologies-three-parties-share-quantum",
-      "resolved_url": "https://quantumzeitgeist.com/aliro-technologies-three-parties-share-quantum/",
-      "fetched_at": "2026-11-26T06:26:33.819649+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumzeitgeist.com/tsinghua-quantum-atom-entanglement-university-546hz": {
-      "page_url": "https://quantumzeitgeist.com/tsinghua-quantum-atom-entanglement-university-546hz",
-      "resolved_url": "https://quantumzeitgeist.com/tsinghua-quantum-atom-entanglement-university-546hz/",
-      "fetched_at": "2026-11-25T06:34:26.751178+00:00",
-      "status": "ok",
-      "links": [
-        {
-          "url": "https://arxiv.org/html/2611.30150v1",
-          "kind": "paper",
-          "label": "Scholarly record or preprint",
-          "title": "https://arxiv.org/html/2611.30150v1",
-          "relationship": "publisher_linked",
-          "anchor_text": "https://arxiv.org/html/2611.30150v1",
-          "context": "Yuedong Sun, Yibo Liang, Sheng Zhang, Pingyuan Liu, Zhaibin Cui, Luming Duan and Yunfei Pu🧠 ArXiv: https://arxiv.org/html/2611.30150v1",
-          "referring_url": "https://quantumzeitgeist.com/tsinghua-quantum-atom-entanglement-university-546hz/",
-          "discovered_at": "2026-11-25T06:34:26.751178+00:00"
-        }
-      ]
-    },
-    "https://quantumcomputingreport.com/mastercard-launches-quantum-advisory-practice-with-qiz-security-and-releases-pqc-readiness-whitepaper": {
-      "page_url": "https://quantumcomputingreport.com/mastercard-launches-quantum-advisory-practice-with-qiz-security-and-releases-pqc-readiness-whitepaper",
-      "resolved_url": "https://quantumcomputingreport.com/mastercard-launches-quantum-advisory-practice-with-qiz-security-and-releases-pqc-readiness-whitepaper/",
-      "fetched_at": "2026-11-25T06:34:26.751178+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumcomputingreport.com/memq-and-infleqtion-sign-mou-to-validate-quantum-networking-interoperability-for-distributed-neutral-atom-systems": {
-      "page_url": "https://quantumcomputingreport.com/memq-and-infleqtion-sign-mou-to-validate-quantum-networking-interoperability-for-distributed-neutral-atom-systems",
-      "resolved_url": "https://quantumcomputingreport.com/memq-and-infleqtion-sign-mou-to-validate-quantum-networking-interoperability-for-distributed-neutral-atom-systems/",
-      "fetched_at": "2026-11-25T06:34:26.751178+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://thequantuminsider.com/2026/11/19/delta-gold-launches-dedicated-quantum-sensing-program": {
-      "page_url": "https://thequantuminsider.com/2026/11/19/delta-gold-launches-dedicated-quantum-sensing-program",
-      "resolved_url": "https://thequantuminsider.com/2026/11/19/delta-gold-launches-dedicated-quantum-sensing-program/",
-      "fetched_at": "2026-11-25T06:34:26.751178+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://thequantuminsider.com/2026/11/19/googles-quantum-chip-beats-classical-limits-in-tests-of-teamwork": {
-      "page_url": "https://thequantuminsider.com/2026/11/19/googles-quantum-chip-beats-classical-limits-in-tests-of-teamwork",
-      "resolved_url": "https://thequantuminsider.com/2026/11/19/googles-quantum-chip-beats-classical-limits-in-tests-of-teamwork/",
-      "fetched_at": "2026-11-25T06:34:26.751178+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://thequantuminsider.com/2026/11/20/quantus-quantum-secure-cold-wallet-spare-phone": {
-      "page_url": "https://thequantuminsider.com/2026/11/20/quantus-quantum-secure-cold-wallet-spare-phone",
-      "resolved_url": "https://thequantuminsider.com/2026/11/20/quantus-quantum-secure-cold-wallet-spare-phone/",
-      "fetched_at": "2026-11-25T06:34:26.751178+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumzeitgeist.com/quantum-security-work-hospitals-suppliers-share": {
-      "page_url": "https://quantumzeitgeist.com/quantum-security-work-hospitals-suppliers-share",
-      "resolved_url": "https://quantumzeitgeist.com/quantum-security-work-hospitals-suppliers-share/",
-      "fetched_at": "2026-11-25T06:34:26.751178+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumzeitgeist.com/senetas-sees-quantum-ready-defence-tech": {
-      "page_url": "https://quantumzeitgeist.com/senetas-sees-quantum-ready-defence-tech",
-      "resolved_url": "https://quantumzeitgeist.com/senetas-sees-quantum-ready-defence-tech/",
-      "fetched_at": "2026-11-25T06:34:26.751178+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumcomputingreport.com/aalborg-university-orders-conscience-plugnteach-superconducting-quantum-computer-for-hands-on-engineering-training": {
-      "page_url": "https://quantumcomputingreport.com/aalborg-university-orders-conscience-plugnteach-superconducting-quantum-computer-for-hands-on-engineering-training",
-      "resolved_url": "https://quantumcomputingreport.com/aalborg-university-orders-conscience-plugnteach-superconducting-quantum-computer-for-hands-on-engineering-training/",
-      "fetched_at": "2026-11-25T06:34:26.751178+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumzeitgeist.com/ionq-quantum-computing-roadmap-office-science": {
-      "page_url": "https://quantumzeitgeist.com/ionq-quantum-computing-roadmap-office-science",
-      "resolved_url": "https://quantumzeitgeist.com/ionq-quantum-computing-roadmap-office-science/",
-      "fetched_at": "2026-11-25T06:34:26.751178+00:00",
-      "status": "no_links",
-      "links": []
     },
     "https://ionq.com/blog/pqc-and-qkd-what-mission-owners-need-to-know-about-quantum-era-security": {
       "page_url": "https://ionq.com/blog/pqc-and-qkd-what-mission-owners-need-to-know-about-quantum-era-security",
@@ -5278,343 +5669,6 @@
           "context": "nal Laboratory); Hailey S. Murray, Greeshma Oruganti and Mark M. Wilde (Cornell University)🧠 ArXiv: https://arxiv.org/abs/2610.37589",
           "referring_url": "https://quantumzeitgeist.com/spin-simulations-hidden-data-extraction-technique/",
           "discovered_at": "2026-11-02T03:53:56.555832+00:00"
-        }
-      ]
-    },
-    "https://quantumzeitgeist.com/quantum-key-distribution-cloning-attack-security-analysis": {
-      "page_url": "https://quantumzeitgeist.com/quantum-key-distribution-cloning-attack-security-analysis",
-      "resolved_url": "https://quantumzeitgeist.com/quantum-key-distribution-cloning-attack-security-analysis/",
-      "fetched_at": "2026-11-02T03:53:56.555832+00:00",
-      "status": "ok",
-      "links": [
-        {
-          "url": "https://arxiv.org/abs/2610.37337",
-          "kind": "paper",
-          "label": "Scholarly record or preprint",
-          "title": "https://arxiv.org/abs/2610.37337",
-          "relationship": "publisher_linked",
-          "anchor_text": "https://arxiv.org/abs/2610.37337",
-          "context": "g Attacks✍️ Kaushiki Mukherjee (Jhargram Raj College); Sumana Karmakar (Chandrapur College)🧠 ArXiv: https://arxiv.org/abs/2610.37337",
-          "referring_url": "https://quantumzeitgeist.com/quantum-key-distribution-cloning-attack-security-analysis/",
-          "discovered_at": "2026-11-02T03:53:56.555832+00:00"
-        }
-      ]
-    },
-    "https://www.infoq.com/news/2026/10/cf-pq-geokey-manager": {
-      "page_url": "https://www.infoq.com/news/2026/10/cf-pq-geokey-manager",
-      "resolved_url": "https://www.infoq.com/news/2026/10/cf-pq-geokey-manager/",
-      "fetched_at": "2026-11-01T03:53:46.214045+00:00",
-      "status": "ok",
-      "links": [
-        {
-          "url": "https://blog.cloudflare.com/post-quantum-geo-key-manager/",
-          "kind": "technical",
-          "label": "Official technical source",
-          "title": "describe the redesign",
-          "relationship": "publisher_linked",
-          "anchor_text": "describe the redesign",
-          "context": "Chetan Agrawal, Arka Nayan and Erik Engstrom describe the redesign as addressing two requirements at once: data sovereignty rules that confine plaintext processing to a region, and harvest-now, decrypt-later attacks in which traffic captured today is decrypted once a quantum computer exists. GeoKey Manager first shippe",
-          "referring_url": "https://www.infoq.com/news/2026/10/cf-pq-geokey-manager/",
-          "discovered_at": "2026-11-01T03:53:46.214045+00:00"
-        }
-      ]
-    },
-    "https://quantumcomputingreport.com/university-of-stuttgart-deploys-quantum-dot-qkd-link-using-frequency-conversion-over-campus-fiber": {
-      "page_url": "https://quantumcomputingreport.com/university-of-stuttgart-deploys-quantum-dot-qkd-link-using-frequency-conversion-over-campus-fiber",
-      "resolved_url": "https://quantumcomputingreport.com/university-of-stuttgart-deploys-quantum-dot-qkd-link-using-frequency-conversion-over-campus-fiber/",
-      "fetched_at": "2026-11-01T03:53:46.214045+00:00",
-      "status": "ok",
-      "links": [
-        {
-          "url": "https://arxiv.org/abs/2610.37268",
-          "kind": "paper",
-          "label": "Scholarly record or preprint",
-          "title": "Deployed entanglement-based BBM92 quantum key distribution using frequency-converted photons emitted by a quantum dot",
-          "relationship": "publisher_linked",
-          "anchor_text": "Deployed entanglement-based BBM92 quantum key distribution using frequency-converted photons emitted by a quantum dot",
-          "context": "In a preprint titled Deployed entanglement-based BBM92 quantum key distribution using frequency-converted photons emitted by a quantum dot, a collaborative team led by the University of Stuttgart alongside Saarland University and Leibniz IFW Dresden has demonstrated field-deployed entanglement-based quantum key distrib",
-          "referring_url": "https://quantumcomputingreport.com/university-of-stuttgart-deploys-quantum-dot-qkd-link-using-frequency-conversion-over-campus-fiber/",
-          "discovered_at": "2026-11-01T03:53:46.214045+00:00"
-        }
-      ]
-    },
-    "https://quantumzeitgeist.com/quantum-error-correction-partial-decoding-boost": {
-      "page_url": "https://quantumzeitgeist.com/quantum-error-correction-partial-decoding-boost",
-      "resolved_url": "https://quantumzeitgeist.com/quantum-error-correction-partial-decoding-boost/",
-      "fetched_at": "2026-11-01T03:53:46.214045+00:00",
-      "status": "ok",
-      "links": [
-        {
-          "url": "https://arxiv.org/abs/2610.40567",
-          "kind": "paper",
-          "label": "Scholarly record or preprint",
-          "title": "https://arxiv.org/abs/2610.40567",
-          "relationship": "publisher_linked",
-          "anchor_text": "https://arxiv.org/abs/2610.40567",
-          "context": "y in the surface code✍️ Stephen W. Yan, Yimu Bao and Sagar Vijay (University of California)🧠 ArXiv: https://arxiv.org/abs/2610.40567",
-          "referring_url": "https://quantumzeitgeist.com/quantum-error-correction-partial-decoding-boost/",
-          "discovered_at": "2026-11-01T03:53:46.214045+00:00"
-        }
-      ]
-    },
-    "https://quantumzeitgeist.com/quantum-communication-squeezed-light-energy-loss-bound": {
-      "page_url": "https://quantumzeitgeist.com/quantum-communication-squeezed-light-energy-loss-bound",
-      "resolved_url": "https://quantumzeitgeist.com/quantum-communication-squeezed-light-energy-loss-bound/",
-      "fetched_at": "2026-11-01T03:53:46.214045+00:00",
-      "status": "ok",
-      "links": [
-        {
-          "url": "https://arxiv.org/abs/2610.39091",
-          "kind": "paper",
-          "label": "Scholarly record or preprint",
-          "title": "https://arxiv.org/abs/2610.39091",
-          "relationship": "publisher_linked",
-          "anchor_text": "https://arxiv.org/abs/2610.39091",
-          "context": "and Ioannis Krikidis (Department of); Francisco A. Monteiro (Instituto de Telecommunicac¸˜)🧠 ArXiv: https://arxiv.org/abs/2610.39091",
-          "referring_url": "https://quantumzeitgeist.com/quantum-communication-squeezed-light-energy-loss-bound/",
-          "discovered_at": "2026-11-01T03:53:46.214045+00:00"
-        }
-      ]
-    },
-    "https://quantumcomputingreport.com/chalmers-university-demonstrates-hardware-level-microwave-crosstalk-suppression-via-parasitic-capacitance-engineering": {
-      "page_url": "https://quantumcomputingreport.com/chalmers-university-demonstrates-hardware-level-microwave-crosstalk-suppression-via-parasitic-capacitance-engineering",
-      "resolved_url": "https://quantumcomputingreport.com/chalmers-university-demonstrates-hardware-level-microwave-crosstalk-suppression-via-parasitic-capacitance-engineering/",
-      "fetched_at": "2026-11-01T03:53:46.214045+00:00",
-      "status": "ok",
-      "links": [
-        {
-          "url": "https://arxiv.org/abs/2610.36365",
-          "kind": "paper",
-          "label": "Scholarly record or preprint",
-          "title": "Suppressing microwave crosstalk in superconducting quantum processors by designing parasitic drive capacitances",
-          "relationship": "publisher_linked",
-          "anchor_text": "Suppressing microwave crosstalk in superconducting quantum processors by designing parasitic drive capacitances",
-          "context": "rconducting processors by engineering on-chip parasitic capacitances. Detailed in a preprint titled Suppressing microwave crosstalk in superconducting quantum processors by designing parasitic drive capacitances, the study challenges conventional assumptions by showing that microwave crosstalk suppression does not orig",
-          "referring_url": "https://quantumcomputingreport.com/chalmers-university-demonstrates-hardware-level-microwave-crosstalk-suppression-via-parasitic-capacitance-engineering/",
-          "discovered_at": "2026-11-01T03:53:46.214045+00:00"
-        }
-      ]
-    },
-    "https://quantumzeitgeist.com/quantum-entanglement-cryo-array-rydberg-interaction-fidelity": {
-      "page_url": "https://quantumzeitgeist.com/quantum-entanglement-cryo-array-rydberg-interaction-fidelity",
-      "resolved_url": "https://quantumzeitgeist.com/quantum-entanglement-cryo-array-rydberg-interaction-fidelity/",
-      "fetched_at": "2026-11-01T03:53:46.214045+00:00",
-      "status": "ok",
-      "links": [
-        {
-          "url": "https://arxiv.org/abs/2610.40329",
-          "kind": "paper",
-          "label": "Scholarly record or preprint",
-          "title": "https://arxiv.org/abs/2610.40329",
-          "relationship": "publisher_linked",
-          "anchor_text": "https://arxiv.org/abs/2610.40329",
-          "context": "Donghyuk Seo, Yue Shi, Yukai Lu, Jeff D. Thompson and Waseem S. Bakr (Princeton University)🧠 ArXiv: https://arxiv.org/abs/2610.40329",
-          "referring_url": "https://quantumzeitgeist.com/quantum-entanglement-cryo-array-rydberg-interaction-fidelity/",
-          "discovered_at": "2026-11-01T03:53:46.214045+00:00"
-        }
-      ]
-    },
-    "https://quantumzeitgeist.com/ibm-watson-qubits-simulate-molecular-reactions-subspace-methods": {
-      "page_url": "https://quantumzeitgeist.com/ibm-watson-qubits-simulate-molecular-reactions-subspace-methods",
-      "resolved_url": "https://quantumzeitgeist.com/ibm-watson-qubits-simulate-molecular-reactions-subspace-methods/",
-      "fetched_at": "2026-11-01T03:53:46.214045+00:00",
-      "status": "ok",
-      "links": [
-        {
-          "url": "https://arxiv.org/abs/2610.38701",
-          "kind": "paper",
-          "label": "Scholarly record or preprint",
-          "title": "https://arxiv.org/abs/2610.38701",
-          "relationship": "publisher_linked",
-          "anchor_text": "https://arxiv.org/abs/2610.38701",
-          "context": "ometries✍️ Matthieu Fortin-Deschenes and Ibrahim Shehzad (Thomas J. Watson Research Center)🧠 ArXiv: https://arxiv.org/abs/2610.38701",
-          "referring_url": "https://quantumzeitgeist.com/ibm-watson-qubits-simulate-molecular-reactions-subspace-methods/",
-          "discovered_at": "2026-11-01T03:53:46.214045+00:00"
-        }
-      ]
-    },
-    "https://quantumcomputingreport.com/sandia-and-quantinuum-introduce-logical-gate-set-tomography-to-map-fault-tolerant-qubit-noise": {
-      "page_url": "https://quantumcomputingreport.com/sandia-and-quantinuum-introduce-logical-gate-set-tomography-to-map-fault-tolerant-qubit-noise",
-      "resolved_url": "https://quantumcomputingreport.com/sandia-and-quantinuum-introduce-logical-gate-set-tomography-to-map-fault-tolerant-qubit-noise/",
-      "fetched_at": "2026-11-01T03:53:46.214045+00:00",
-      "status": "ok",
-      "links": [
-        {
-          "url": "https://arxiv.org/abs/2610.19034",
-          "kind": "paper",
-          "label": "Scholarly record or preprint",
-          "title": "Logical Gate Set Tomography",
-          "relationship": "publisher_linked",
-          "anchor_text": "Logical Gate Set Tomography",
-          "context": "In a joint study published on arXiv under the title Logical Gate Set Tomography, researchers from Sandia National Laboratories and Quantinuum have introduced “Logical GST.” Executed as the final experimental campaign on the 20-qubit trapped-ion Quantinuum System Model H1-1, the work provides the first self-consistent,",
-          "referring_url": "https://quantumcomputingreport.com/sandia-and-quantinuum-introduce-logical-gate-set-tomography-to-map-fault-tolerant-qubit-noise/",
-          "discovered_at": "2026-11-01T03:53:46.214045+00:00"
-        }
-      ]
-    },
-    "https://quantumzeitgeist.com/post-quantum-crypto-masked-convolutional-codes-security-boost": {
-      "page_url": "https://quantumzeitgeist.com/post-quantum-crypto-masked-convolutional-codes-security-boost",
-      "resolved_url": "https://quantumzeitgeist.com/post-quantum-crypto-masked-convolutional-codes-security-boost/",
-      "fetched_at": "2026-11-01T03:53:46.214045+00:00",
-      "status": "ok",
-      "links": [
-        {
-          "url": "https://arxiv.org/abs/2610.39873",
-          "kind": "paper",
-          "label": "Scholarly record or preprint",
-          "title": "https://arxiv.org/abs/2610.39873",
-          "relationship": "publisher_linked",
-          "anchor_text": "https://arxiv.org/abs/2610.39873",
-          "context": "Syndrome Trellis Decryption in Post-Quantum Cryptography✍️ Meir Ariel (Tel Aviv University)🧠 ArXiv: https://arxiv.org/abs/2610.39873",
-          "referring_url": "https://quantumzeitgeist.com/post-quantum-crypto-masked-convolutional-codes-security-boost/",
-          "discovered_at": "2026-11-01T03:53:46.214045+00:00"
-        }
-      ]
-    },
-    "https://quantumzeitgeist.com/higher-dimensional-topological-quantum-error-codes-decoupling": {
-      "page_url": "https://quantumzeitgeist.com/higher-dimensional-topological-quantum-error-codes-decoupling",
-      "resolved_url": "https://quantumzeitgeist.com/higher-dimensional-topological-quantum-error-codes-decoupling/",
-      "fetched_at": "2026-11-01T03:53:46.214045+00:00",
-      "status": "ok",
-      "links": [
-        {
-          "url": "https://arxiv.org/abs/2610.40592",
-          "kind": "paper",
-          "label": "Scholarly record or preprint",
-          "title": "https://arxiv.org/abs/2610.40592",
-          "relationship": "publisher_linked",
-          "anchor_text": "https://arxiv.org/abs/2610.40592",
-          "context": "He, Yifei Wang and Yingfei Gu (Tsinghua University); Hao Song (Chinese Academy of Sciences)🧠 ArXiv: https://arxiv.org/abs/2610.40592",
-          "referring_url": "https://quantumzeitgeist.com/higher-dimensional-topological-quantum-error-codes-decoupling/",
-          "discovered_at": "2026-11-01T03:53:46.214045+00:00"
-        }
-      ]
-    },
-    "https://quantumcomputingreport.com/iqm-verifies-full-chip-entanglement-across-54-qubit-emerald-superconducting-processor": {
-      "page_url": "https://quantumcomputingreport.com/iqm-verifies-full-chip-entanglement-across-54-qubit-emerald-superconducting-processor",
-      "resolved_url": "https://quantumcomputingreport.com/iqm-verifies-full-chip-entanglement-across-54-qubit-emerald-superconducting-processor/",
-      "fetched_at": "2026-10-31T03:45:59.848201+00:00",
-      "status": "ok",
-      "links": [
-        {
-          "url": "https://iqm.tech/press-releases/iqm-demonstrates-entanglement-across-a-complete-54-qubit-processor-bringing-full-chip-performance-to-cloud-users/",
-          "kind": "official_release",
-          "label": "Organization's own announcement",
-          "title": "here",
-          "relationship": "publisher_linked",
-          "anchor_text": "here",
-          "context": "Technical details are available in the official IQM Announcement here, with architecture specifications detailed on the IQM Emerald Platform Portal here.",
-          "referring_url": "https://quantumcomputingreport.com/iqm-verifies-full-chip-entanglement-across-54-qubit-emerald-superconducting-processor/",
-          "discovered_at": "2026-10-31T03:45:59.848201+00:00"
-        }
-      ]
-    },
-    "https://quantumzeitgeist.com/fibonacci-anyon-gates-low-leakage-gpu-pipeline": {
-      "page_url": "https://quantumzeitgeist.com/fibonacci-anyon-gates-low-leakage-gpu-pipeline",
-      "resolved_url": "https://quantumzeitgeist.com/fibonacci-anyon-gates-low-leakage-gpu-pipeline/",
-      "fetched_at": "2026-10-31T03:45:59.848201+00:00",
-      "status": "ok",
-      "links": [
-        {
-          "url": "https://arxiv.org/abs/2610.37552",
-          "kind": "paper",
-          "label": "Scholarly record or preprint",
-          "title": "https://arxiv.org/abs/2610.37552",
-          "relationship": "publisher_linked",
-          "anchor_text": "https://arxiv.org/abs/2610.37552",
-          "context": "s and Technology); Andrey Morozov (Affiliation: Moscow Institute of Physics and Technology)🧠 ArXiv: https://arxiv.org/abs/2610.37552",
-          "referring_url": "https://quantumzeitgeist.com/fibonacci-anyon-gates-low-leakage-gpu-pipeline/",
-          "discovered_at": "2026-10-31T03:45:59.848201+00:00"
-        }
-      ]
-    },
-    "https://quantumzeitgeist.com/satellite-quantum-networks-hybrid-simulation-tool-qnetisim": {
-      "page_url": "https://quantumzeitgeist.com/satellite-quantum-networks-hybrid-simulation-tool-qnetisim",
-      "resolved_url": "https://quantumzeitgeist.com/satellite-quantum-networks-hybrid-simulation-tool-qnetisim/",
-      "fetched_at": "2026-10-31T03:45:59.848201+00:00",
-      "status": "ok",
-      "links": [
-        {
-          "url": "https://arxiv.org/abs/2610.37204",
-          "kind": "paper",
-          "label": "Scholarly record or preprint",
-          "title": "https://arxiv.org/abs/2610.37204",
-          "relationship": "publisher_linked",
-          "anchor_text": "https://arxiv.org/abs/2610.37204",
-          "context": "Bedhief, Juan Carlos Hernandez Hernandez and Symeon Chatzinotas (University of Luxembourg)🧠 ArXiv: https://arxiv.org/abs/2610.37204",
-          "referring_url": "https://quantumzeitgeist.com/satellite-quantum-networks-hybrid-simulation-tool-qnetisim/",
-          "discovered_at": "2026-10-31T03:45:59.848201+00:00"
-        }
-      ]
-    },
-    "https://quantumzeitgeist.com/quantum-key-distribution-information-leakage-bound-device-independence": {
-      "page_url": "https://quantumzeitgeist.com/quantum-key-distribution-information-leakage-bound-device-independence",
-      "resolved_url": "https://quantumzeitgeist.com/quantum-key-distribution-information-leakage-bound-device-independence/",
-      "fetched_at": "2026-10-31T03:45:59.848201+00:00",
-      "status": "ok",
-      "links": [
-        {
-          "url": "https://arxiv.org/abs/2610.37296",
-          "kind": "paper",
-          "label": "Scholarly record or preprint",
-          "title": "https://arxiv.org/abs/2610.37296",
-          "relationship": "publisher_linked",
-          "anchor_text": "https://arxiv.org/abs/2610.37296",
-          "context": "uandó and Stefano Pironio (Université libre de Bruxelles); Armin Tavakoli (Lund University)🧠 ArXiv: https://arxiv.org/abs/2610.37296",
-          "referring_url": "https://quantumzeitgeist.com/quantum-key-distribution-information-leakage-bound-device-independence/",
-          "discovered_at": "2026-10-31T03:45:59.848201+00:00"
-        }
-      ]
-    },
-    "https://quantumcomputingreport.com/idemia-secure-transactions-achieves-industry-first-emvco-certification-for-post-quantum-payment-cards": {
-      "page_url": "https://quantumcomputingreport.com/idemia-secure-transactions-achieves-industry-first-emvco-certification-for-post-quantum-payment-cards",
-      "resolved_url": "https://quantumcomputingreport.com/idemia-secure-transactions-achieves-industry-first-emvco-certification-for-post-quantum-payment-cards/",
-      "fetched_at": "2026-10-31T03:45:59.848201+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumcomputingreport.com/appviewx-launches-standalone-quantum-trust-hub-to-automate-post-quantum-cryptographic-posture-management-and-remediation": {
-      "page_url": "https://quantumcomputingreport.com/appviewx-launches-standalone-quantum-trust-hub-to-automate-post-quantum-cryptographic-posture-management-and-remediation",
-      "resolved_url": "https://quantumcomputingreport.com/appviewx-launches-standalone-quantum-trust-hub-to-automate-post-quantum-cryptographic-posture-management-and-remediation/",
-      "fetched_at": "2026-10-31T03:45:59.848201+00:00",
-      "status": "no_links",
-      "links": []
-    },
-    "https://quantumcomputingreport.com/alice-bob-demonstrates-end-to-end-shors-algorithm-compilation-requiring-23000-cat-qubits-to-break-rsa-2048": {
-      "page_url": "https://quantumcomputingreport.com/alice-bob-demonstrates-end-to-end-shors-algorithm-compilation-requiring-23000-cat-qubits-to-break-rsa-2048",
-      "resolved_url": "https://quantumcomputingreport.com/alice-bob-demonstrates-end-to-end-shors-algorithm-compilation-requiring-23000-cat-qubits-to-break-rsa-2048/",
-      "fetched_at": "2026-10-31T03:45:59.848201+00:00",
-      "status": "ok",
-      "links": [
-        {
-          "url": "https://eprint.iacr.org/2026/2665",
-          "kind": "paper",
-          "label": "Scholarly record or preprint",
-          "title": "Shor’s algorithm compiled on cat qubits: 22 593 qubits for RSA-2048 in 3.14 days",
-          "relationship": "publisher_linked",
-          "anchor_text": "Shor’s algorithm compiled on cat qubits: 22 593 qubits for RSA-2048 in 3.14 days",
-          "context": "published via the International Association for Cryptologic Research (IACR ePrint 2026/2665) titled Shor’s algorithm compiled on cat qubits: 22 593 qubits for RSA-2048 in 3.14 days, the study provides a complete schedule down to physical routing, magic-state factory floor plans, and adder operations, lowering the physi",
-          "referring_url": "https://quantumcomputingreport.com/alice-bob-demonstrates-end-to-end-shors-algorithm-compilation-requiring-23000-cat-qubits-to-break-rsa-2048/",
-          "discovered_at": "2026-10-31T03:45:59.848201+00:00"
-        }
-      ]
-    },
-    "https://quantumcomputingreport.com/e-on-qoro-quantum-and-nqcc-scale-constrained-optimization-on-ibm-heron-qpus-via-distributed-qaoa-and-spatial-packing": {
-      "page_url": "https://quantumcomputingreport.com/e-on-qoro-quantum-and-nqcc-scale-constrained-optimization-on-ibm-heron-qpus-via-distributed-qaoa-and-spatial-packing",
-      "resolved_url": "https://quantumcomputingreport.com/e-on-qoro-quantum-and-nqcc-scale-constrained-optimization-on-ibm-heron-qpus-via-distributed-qaoa-and-spatial-packing/",
-      "fetched_at": "2026-10-31T03:45:59.848201+00:00",
-      "status": "ok",
-      "links": [
-        {
-          "url": "https://arxiv.org/abs/2610.10772",
-          "kind": "paper",
-          "label": "Scholarly record or preprint",
-          "title": "Scaling Quantum Optimization to the Thousand-Qubit Scale with Distributed Quantum Sampling",
-          "relationship": "publisher_linked",
-          "anchor_text": "Scaling Quantum Optimization to the Thousand-Qubit Scale with Distributed Quantum Sampling",
-          "context": "time on IBM Quantum hardware by approximately 3×. The investigation, detailed in a preprint titled Scaling Quantum Optimization to the Thousand-Qubit Scale with Distributed Quantum Sampling, focuses on the Minimum Birkhoff Decomposition (MBD)—an NP-hard problem central to network scheduling, optical routing, and decen",
-          "referring_url": "https://quantumcomputingreport.com/e-on-qoro-quantum-and-nqcc-scale-constrained-optimization-on-ibm-heron-qpus-via-distributed-qaoa-and-spatial-packing/",
-          "discovered_at": "2026-10-31T03:45:59.848201+00:00"
         }
       ]
     }
