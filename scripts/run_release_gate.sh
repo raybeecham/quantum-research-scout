@@ -23,7 +23,7 @@ main() {
   python -u -m http.server 8765 --bind 127.0.0.1 --directory site >site/verification/gate/server.log 2>&1 &
   preview_pid=$!
   trap 'kill "$preview_pid" 2>/dev/null || true' EXIT
-  for check in frontier_round2 lazy_data round4 hourly_news tab_cleanup conferences; do
+  for check in frontier_round2 lazy_data round4 hourly_news tab_cleanup conferences editorial; do
     run_check "$check" 5m python -u "scripts/verify_${check}_browser.py" --channel chromium
   done
   run_check accessibility 10m python -u scripts/verify_accessibility_browser.py --channel chromium
