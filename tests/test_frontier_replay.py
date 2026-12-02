@@ -258,3 +258,49 @@ def test_two_missing_dispatches_cross_watchdog_threshold():
     t = datetime(2026, 12, 2, 12, tzinfo=timezone.utc)
     ages = sample([(t, t)], t, t + timedelta(hours=3))
     assert [age >= timedelta(hours=2).total_seconds() for age in ages] == [False, False, True]
+
+
+@pytest.mark.parametrize(
+    ("shallow", "age_hours", "exit_code"),
+    [
+        ("false", 1, 0),
+        ("false", 3, 1),
+        ("true", 1, 2),
+    ],
+)
+def test_freshness_cli_exit_codes_and_shallow_guard(
+    monkeypatch, capsys, shallow, age_hours, exit_code
+):
+    import sys
+
+    from scripts import replay_news_freshness as replay
+
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        [
+            "replay_news_freshness",
+            "--start",
+            "2026-11-18",
+            "--baseline-days",
+            "1",
+        ],
+    )
+    monkeypatch.setattr(replay, "git", lambda *args: shallow)
+    start = datetime(2026, 11, 18, tzinfo=timezone.utc)
+    t0 = start - timedelta(days=1)
+    baseline = [(t0 + timedelta(hours=i), t0 + timedelta(hours=i)) for i in range(25)]
+    later = [
+        (start + timedelta(hours=i), start + timedelta(hours=i))
+        for i in range(age_hours, 336, age_hours)
+    ]
+
+    def fake_times(*args, **kwargs):
+        assert shallow == "false", "do not read a log in a shallow repo"
+        return baseline + later
+
+    monkeypatch.setattr(replay, "times", fake_times)
+    assert replay.main() == exit_code
+    report = json.loads(capsys.readouterr().out)
+    assert report["freshness_gate_passed"] == (exit_code == 0)
+    assert ("measurement_error" in report) == (exit_code == 2)

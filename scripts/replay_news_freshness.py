@@ -143,18 +143,25 @@ def main():
     end = start + timedelta(days=14)
     earliest = start - timedelta(days=args.baseline_days + 2)
     skipped = Counter()
-    events = times(args.ref, earliest, end, skipped=skipped)
-    diagnostics = {"total": sum(skipped.values()), "by_reason": dict(sorted(skipped.items()))}
     try:
+        shallow = git("rev-parse", "--is-shallow-repository").strip()
+        if shallow != "false":
+            raise ValueError("Replay requires a full Git checkout; fetch full history first")
+        events = times(args.ref, earliest, end, skipped=skipped)
         results = measure(events, start, end, args.baseline_days, args.target_hours)
-    except ValueError as exc:
+    except (OSError, subprocess.CalledProcessError, ValueError) as exc:
         results = {"freshness_gate_passed": False, "measurement_error": str(exc)}
-    results["skipped_records"] = diagnostics
+    results["skipped_records"] = {
+        "total": sum(skipped.values()),
+        "by_reason": dict(sorted(skipped.items())),
+    }
     output = json.dumps(results, indent=2) + "\n"
     if args.output:
         args.output.write_text(output, encoding="utf-8")
     print(output, end="")
-    return 2 if "measurement_error" in results else 0
+    if "measurement_error" in results:
+        return 2
+    return 0 if results["freshness_gate_passed"] else 1
 
 
 if __name__ == "__main__":
