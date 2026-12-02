@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-02 22:15 UTC_
+_Updated 2026-12-02 23:15 UTC_
 
 Rolling health is inferred from **28** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -45,7 +45,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | DOE Federal Science Missions | watch | 100% | 0 | 0 | 2026-12-02 | 2026-11-10 | stale | 🟢 healthy |
 | Deloitte Quantum Cyber Readiness | watch | 100% | 0 | 0 | 2026-12-02 | — | reference | 🟢 healthy |
 | Department of War Strategic Technology Releases | watch | 100% | 0 | 0 | 2026-12-02 | 2026-11-19 | fresh | 🟢 healthy |
-| DigiCert Blog | rss | 100% | 0 | 0 | 2026-12-02 | 2026-11-23 | fresh | 🟢 healthy |
+| DigiCert Blog | rss | 100% | 0 | 0 | 2026-12-02 | 2026-12-02 | fresh | 🟢 healthy |
 | Distributed Sensing and Smart Dust Patents | patent | 99% | 0 | 0 | 2026-12-02 | 2026-11-19 | fresh | 🟢 healthy |
 | Fortanix Quantum Security | watch | 100% | 0 | 0 | 2026-12-02 | 2026-11-12 | stale | 🟢 healthy |
 | Google Security Blog | rss | 100% | 0 | 0 | 2026-12-02 | 2026-12-01 | fresh | 🟢 healthy |
@@ -87,7 +87,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | NSF Strategic Science and Technology Missions | watch | 100% | 0 | 0 | 2026-12-02 | 2026-10-08 | stale | 🟢 healthy |
 | Open Quantum Safe | rss | 100% | 0 | 0 | 2026-12-02 | 2026-12-01 | fresh | 🟢 healthy |
 | OpenSSL Library Releases | rss | 100% | 0 | 0 | 2026-12-02 | 2026-12-01 | fresh | 🟢 healthy |
-| PQCA Blog and News | rss | 100% | 0 | 0 | 2026-12-02 | 2026-11-02 | stale | 🟢 healthy |
+| PQCA Blog and News | rss | 100% | 0 | 0 | 2026-12-02 | 2026-12-02 | fresh | 🟢 healthy |
 | PQCA Readiness Tracking | rss | 100% | 0 | 0 | 2026-12-02 | 2026-12-01 | fresh | 🟢 healthy |
 | PQShield | rss | 100% | 0 | 0 | 2026-12-02 | 2026-12-02 | fresh | 🟢 healthy |
 | Palo Alto Networks LIVEcommunity Blogs | watch | 100% | 0 | 0 | 2026-12-02 | 2026-12-01 | fresh | 🟢 healthy |
