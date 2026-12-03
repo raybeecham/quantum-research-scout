@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-03 14:15 UTC_
+_Updated 2026-12-03 15:16 UTC_
 
 Rolling health is inferred from **28** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -15,7 +15,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Source | Type | Success rate | Failure days | Advisory days | Last checked | Latest item | Freshness | Status |
 |---|---|---:|---:|---:|---|---|---|---|
 | Google Quantum AI | watch | 64% | 7 | 0 | 2026-12-03 | 2026-10-15 | fresh | 🟢 healthy |
-| ETSI Quantum Standards News | watch | 93% | 5 | 0 | 2026-12-03 | 2026-09-24 | stale | 🔴 failing |
+| ETSI Quantum Standards News | watch | 92% | 5 | 0 | 2026-12-03 | 2026-09-24 | stale | 🔴 failing |
 | Department of War Strategic Technology News | watch | 87% | 4 | 0 | 2026-12-03 | 2026-11-20 | fresh | 🟢 healthy |
 | Quantum Computing Patents | patent | 90% | 4 | 0 | 2026-12-02 | 2026-11-26 | fresh | 🟢 healthy |
 | arXiv PQC and Quantum-Safe Cryptography | arxiv | 61% | 4 | 0 | 2026-11-10 | 2026-10-28 | standby | ⚪ standby |
@@ -32,7 +32,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | AWS Security Blog | rss | 100% | 0 | 0 | 2026-12-03 | 2026-12-03 | fresh | 🟢 healthy |
 | Accenture Federal Services Quantum Readiness | watch | 100% | 0 | 0 | 2026-12-02 | 2026-08-04 | reference | 🟢 healthy |
 | Accenture Quantum and PQC News | watch | 100% | 0 | 0 | 2026-12-03 | 2025-10-20 | stale | 🟢 healthy |
-| Atom Computing News and Research | watch | 100% | 0 | 0 | 2026-12-03 | 2026-12-01 | fresh | 🟢 healthy |
+| Atom Computing News and Research | watch | 100% | 0 | 0 | 2026-12-03 | 2026-12-03 | fresh | 🟢 healthy |
 | BSI Germany Quantum-Safe Guidance | watch | 100% | 0 | 0 | 2026-12-02 | 2026-10-21 | reference | 🟢 healthy |
 | Booz Allen Quantum and PQC | watch | 100% | 0 | 0 | 2026-12-03 | 2026-09-29 | stale | 🟢 healthy |
 | CISA Cybersecurity Advisories | rss | 97% | 0 | 0 | 2026-12-03 | 2026-12-02 | fresh | 🟢 healthy |
@@ -65,7 +65,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Grants.gov · Quantum Technologies | grant_opportunity | 100% | 0 | 0 | 2026-12-02 | 2026-10-28 | stale | 🟢 healthy |
 | Grants.gov · QuantumEAGLe | grant_opportunity | 100% | 0 | 0 | 2026-12-02 | — | unknown | 🟢 healthy |
 | Hugging Face Technical Blog | rss | 100% | 0 | 0 | 2026-12-03 | 2026-12-03 | fresh | 🟢 healthy |
-| IACR ePrint | iacr_eprint | 99% | 0 | 0 | 2026-12-03 | 2026-11-30 | fresh | 🔴 failing |
+| IACR ePrint | iacr_eprint | 99% | 0 | 0 | 2026-12-03 | 2026-11-30 | fresh | 🟢 healthy |
 | IBM Quantum Blog | url | 100% | 0 | 0 | 2026-12-03 | 2026-12-02 | fresh | 🟢 healthy |
 | IBM Research Quantum and Cryptography | watch | 100% | 0 | 0 | 2026-12-03 | 2026-12-02 | fresh | 🟢 healthy |
 | IETF PQUIP | watch | 100% | 0 | 0 | 2026-12-02 | — | reference | 🟢 healthy |
@@ -134,7 +134,7 @@ RSS and API are measured separately. Standby means no API request was made; work
 ## Operational Coverage
 
 - Coverage status: **WATCH**
-- Healthy sources: **101** of **108**
+- Healthy sources: **102** of **108**
 - Partial-coverage sources: **2**
 - Critical sources failing: **0**
 - Partial coverage: arXiv RSS cs.CR, arXiv RSS quant-ph
