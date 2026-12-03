@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-03 11:15 UTC_
+_Updated 2026-12-03 12:15 UTC_
 
 Rolling health is inferred from **28** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -38,7 +38,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | CISA Cybersecurity Advisories | rss | 97% | 0 | 0 | 2026-12-03 | 2026-12-02 | fresh | 🟢 healthy |
 | Cisco Quantum-Safe Updates | watch | 99% | 0 | 0 | 2026-12-03 | 2026-10-26 | stale | 🟢 healthy |
 | Cloud and Edge Infrastructure Patents | patent | 100% | 0 | 0 | 2026-12-02 | 2026-11-26 | fresh | 🟢 healthy |
-| Cloudflare Blog | rss | 100% | 0 | 0 | 2026-12-03 | 2026-12-02 | fresh | 🟢 healthy |
+| Cloudflare Blog | rss | 100% | 0 | 0 | 2026-12-03 | 2026-12-03 | fresh | 🟢 healthy |
 | Cloudflare Post-Quantum Blog | rss | 100% | 0 | 0 | 2026-12-03 | 2026-12-01 | fresh | 🟢 healthy |
 | Cybersecurity and Cryptography Patents | patent | 100% | 0 | 0 | 2026-12-02 | 2026-11-26 | fresh | 🟢 healthy |
 | DARPA Strategic Technology Missions | watch | 100% | 0 | 0 | 2026-12-03 | 2026-11-16 | stale | 🟢 healthy |
@@ -72,7 +72,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | IETF Post-Quantum Updates | watch | 100% | 0 | 0 | 2026-12-03 | 2026-11-12 | fresh | 🟢 healthy |
 | InfoQ Quantum Computing | rss | 100% | 0 | 0 | 2026-12-03 | 2026-11-09 | fresh | 🟢 healthy |
 | Intel Quantum Research | watch | 100% | 0 | 0 | 2026-12-02 | — | reference | 🟢 healthy |
-| IonQ News | rss | 100% | 0 | 0 | 2026-12-03 | 2026-11-13 | stale | 🟢 healthy |
+| IonQ News | rss | 100% | 0 | 0 | 2026-12-03 | 2026-12-03 | fresh | 🟢 healthy |
 | IonQ Technical Blog | watch | 100% | 0 | 0 | 2026-12-03 | 2026-12-02 | fresh | 🟢 healthy |
 | Keyfactor Quantum and Crypto-Agility | watch | 100% | 0 | 0 | 2026-12-03 | 2026-10-29 | stale | 🟢 healthy |
 | Kubernetes Blog | rss | 100% | 0 | 0 | 2026-12-03 | 2026-12-01 | fresh | 🟢 healthy |
@@ -83,7 +83,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | NCSC UK Reports | rss | 100% | 0 | 0 | 2026-12-03 | 2026-11-03 | fresh | 🟢 healthy |
 | NIST Cybersecurity Insights | watch | 100% | 0 | 0 | 2026-12-03 | 2026-10-27 | stale | 🟢 healthy |
 | NIST Post-Quantum Cryptography Project | watch | 100% | 0 | 0 | 2026-12-02 | 2025-03-07 | reference | 🟢 healthy |
-| NIST Research News | watch | 100% | 0 | 0 | 2026-12-03 | 2026-11-18 | fresh | 🟢 healthy |
+| NIST Research News | watch | 100% | 0 | 0 | 2026-12-03 | 2026-11-18 | stale | 🟢 healthy |
 | NSF Strategic Science and Technology Missions | watch | 100% | 0 | 0 | 2026-12-03 | 2026-12-02 | fresh | 🟢 healthy |
 | Open Quantum Safe | rss | 100% | 0 | 0 | 2026-12-03 | 2026-12-01 | fresh | 🟢 healthy |
 | OpenSSL Library Releases | rss | 100% | 0 | 0 | 2026-12-03 | 2026-12-01 | fresh | 🟢 healthy |
