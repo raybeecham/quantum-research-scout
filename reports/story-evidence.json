@@ -8761,6 +8761,26 @@
         }
       ]
     },
+    "https://quantumcomputingreport.com/ibm-details-three-wave-post-quantum-cryptography-migration-roadmap-targeting-2029-enterprise-resilience": {
+      "captures": [
+        {
+          "excerpts": [
+            "The plan integrates NIST-standardized PQC algorithms with hardware protection across its platforms and utilizes automated discovery and crypto-agility software",
+            "IBM has unveiled a three-wave roadmap for post-quantum cryptography (PQC) migration, aiming for enterprise-wide resilience against quantum computers by 2029, ahead of NSA deadlines"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-02",
+              "report_date": "2026-12-02",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/ibm-details-three-wave-post-quantum-cryptography-migration-roadmap-targeting-2029-enterprise-resilience"
+            }
+          ],
+          "title": "IBM Details Three-Wave Post-Quantum Cryptography Migration Roadmap Targeting 2029 Enterprise Resilience"
+        }
+      ]
+    },
     "https://quantumcomputingreport.com/ibm-expands-qiskit-beyond-python-with-native-c-api-bindings-for-fortran-c-and-julia": {
       "captures": [
         {
@@ -9654,6 +9674,26 @@
             }
           ],
           "title": "NowSecure Benchmark Finds 97% of Mobile Applications Lack Post-Quantum Cryptography Ahead of Mandated Timelines"
+        }
+      ]
+    },
+    "https://quantumcomputingreport.com/nsa-advises-immediate-acceleration-of-post-quantum-cryptography-transition-ahead-of-2027-cnsa-2-0-procurement-mandate": {
+      "captures": [
+        {
+          "excerpts": [
+            "The NSA has issued an urgent advisory for National Security Systems to accelerate migration to post-quantum cryptography (PQC) due to current vulnerabilities and the 2027 CNSA 2.0 procurement mandate",
+            "This involves inventorying algorithms, upgrading to TLS 1.3, establishing PQC-capable Certificate Authorities, and reissuing certificates and firmware"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-02",
+              "report_date": "2026-12-02",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/nsa-advises-immediate-acceleration-of-post-quantum-cryptography-transition-ahead-of-2027-cnsa-2-0-procurement-mandate"
+            }
+          ],
+          "title": "NSA Advises Immediate Acceleration of Post-Quantum Cryptography Transition Ahead of 2027 CNSA 2.0 Procurement Mandate"
         }
       ]
     },
@@ -16770,6 +16810,22 @@
             }
           ],
           "title": "Anthropic’s AI finds a flaw in quantum-resistant encryption"
+        },
+        {
+          "excerpts": [
+            "Anthropic’s AI identified a potential flaw in ML-KEM and ML-DSA, algorithms designed for post-quantum cryptography and used by Google",
+            "IBM Details Three-Wave Post-Quantum Cryptography Migration Roadmap Targeting 2029 Enterprise Resilience — already featured in Strategic Signals. [Open item](https://quantumcomputingreport.com/ibm-details-three-wave-post-quantum-cryptography-migration-roadmap-targeting-2029-enterprise-resilience)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-02",
+              "report_date": "2026-12-02",
+              "sequence": 1,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/quantum-resistant-encryption-anthropic-flaw"
+            }
+          ],
+          "title": "Anthropic’s AI finds a flaw in quantum-resistant encryption"
         }
       ]
     },
@@ -18597,6 +18653,23 @@
               "published_date": "2026-12-01",
               "report_date": "2026-12-02",
               "sequence": 1,
+              "source": "IBM Research Quantum and Cryptography",
+              "url": "https://research.ibm.com/blog/anthropic-pqc-security"
+            }
+          ],
+          "title": "What Anthropic’s new research means for PQC"
+        },
+        {
+          "excerpts": [
+            "New research from Anthropic has identified a novel approach to attacking ML-KEM and ML-DSA",
+            "NSA Advises Immediate Acceleration of Post-Quantum Cryptography Transition Ahead of 2027 CNSA 2.0 Procurement Mandate — already featured in Strategic Signals. [Open item](https://quantumcomputingreport.com/nsa-advises-immediate-acceleration-of-post-quantum-cryptography-transition-ahead-of-2027-cnsa-2-0-procurement-mandate)",
+            "Guest Post: Could Anthropic's Lattice Research Be the Start of QKD's ChatGPT Moment? — already featured in Strategic Signals. [Open item](https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-01",
+              "report_date": "2026-12-02",
+              "sequence": 2,
               "source": "IBM Research Quantum and Cryptography",
               "url": "https://research.ibm.com/blog/anthropic-pqc-security"
             }
