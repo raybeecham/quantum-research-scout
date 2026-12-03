@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T06:15:33.500526+00:00",
+  "updated_at": "2026-12-03T07:16:18.244720+00:00",
   "records": {
     "https://quantumzeitgeist.com/quantum-resistant-encryption-anthropic-flaw": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/anthropics-ai-flaw-quantum-resistant-encryption-1200x630.jpeg",
@@ -41,6 +41,11 @@
       "provenance": "og:image",
       "fetched_at": "2026-12-02T19:16:49.930941+00:00",
       "status": "ok"
+    },
+    "https://arxiv.org/abs/2612.03088": {
+      "page_url": "https://arxiv.org/abs/2612.03088",
+      "status": "unavailable",
+      "fetched_at": "2026-12-03T06:15:33.500526+00:00"
     },
     "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why": {
       "page_url": "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why",
@@ -896,11 +901,6 @@
       "provenance": "og:image",
       "fetched_at": "2026-11-28T05:53:15.640239+00:00",
       "status": "ok"
-    },
-    "https://arxiv.org/abs/2612.03088": {
-      "page_url": "https://arxiv.org/abs/2612.03088",
-      "fetched_at": "2026-12-03T06:15:33.500526+00:00",
-      "status": "unavailable"
     }
   }
 }
