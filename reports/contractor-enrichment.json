@@ -2203,7 +2203,7 @@
         "State Controlled Institution of Higher Learning",
         "U.S. State Government"
       ],
-      "cache_status": "refreshed",
+      "cache_status": "fresh",
       "cage_code": "55354",
       "checked_at": "2026-12-02T19:35:56.058476+00:00",
       "contractor_name": "UNIVERSITY OF TEXAS AT AUSTIN",
@@ -6559,9 +6559,9 @@
         "Other Not For Profit Organization",
         "State Controlled Institution of Higher Learning"
       ],
-      "cache_status": "fresh",
+      "cache_status": "refreshed",
       "cage_code": "4B858",
-      "checked_at": "2026-11-02T03:48:27.661639+00:00",
+      "checked_at": "2026-12-03T23:10:09.665308+00:00",
       "contractor_name": "UNIVERSITY OF NORTH DAKOTA",
       "contractor_score": 29,
       "dba_name": null,
@@ -10101,9 +10101,9 @@
         "Service-Disabled Veteran-Owned Business",
         "Veteran-Owned Business"
       ],
-      "cache_status": "retained",
+      "cache_status": "refreshed",
       "cage_code": "7LRX4",
-      "checked_at": "2026-10-19T02:43:46.166709+00:00",
+      "checked_at": "2026-12-03T23:10:09.665308+00:00",
       "contractor_name": "ARETE CONSULTING LLC",
       "contractor_score": 26,
       "dba_name": null,
@@ -10117,7 +10117,37 @@
       "legal_business_name": "ARETE CONSULTING LLC",
       "naics": [
         {
-          "code": "541330",
+          "code": "541618",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "518210",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "541519",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "561110",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "541612",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "541511",
           "name": null,
           "primary": null,
           "small_business": null
@@ -10135,43 +10165,13 @@
           "small_business": null
         },
         {
-          "code": "541519",
-          "name": null,
-          "primary": null,
-          "small_business": null
-        },
-        {
-          "code": "541519",
-          "name": null,
-          "primary": null,
-          "small_business": null
-        },
-        {
           "code": "541330",
           "name": null,
           "primary": null,
           "small_business": null
         },
         {
-          "code": "541611",
-          "name": null,
-          "primary": null,
-          "small_business": null
-        },
-        {
-          "code": "561110",
-          "name": null,
-          "primary": null,
-          "small_business": null
-        },
-        {
-          "code": "541618",
-          "name": null,
-          "primary": null,
-          "small_business": null
-        },
-        {
-          "code": "541511",
+          "code": "541330",
           "name": null,
           "primary": null,
           "small_business": null
@@ -10189,7 +10189,13 @@
           "small_business": null
         },
         {
-          "code": "518210",
+          "code": "541519",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "541611",
           "name": null,
           "primary": null,
           "small_business": null
@@ -10200,10 +10206,14 @@
         {
           "code": "R408",
           "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT"
+        },
+        {
+          "code": "DA01",
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)"
         }
       ],
       "purpose_of_registration": "All Awards",
-      "registration_expiration_date": "2027-09-07",
+      "registration_expiration_date": "2027-11-06",
       "registration_status": "Active",
       "resolution_basis": "exact UEI match",
       "resolution_confidence": "high",
@@ -12646,7 +12656,7 @@
       "aliases": [
         "CARAHSOFT TECHNOLOGY CORP"
       ],
-      "cache_status": "refreshed",
+      "cache_status": "fresh",
       "candidates": [
         {
           "cage_code": "4VRA5",
@@ -12814,7 +12824,7 @@
       "aliases": [
         "CMA TECHNOLOGY INC"
       ],
-      "cache_status": "refreshed",
+      "cache_status": "fresh",
       "candidates": [
         {
           "cage_code": "96KG3",
@@ -14392,14 +14402,14 @@
     "ambiguous": 8,
     "api_key_configured": true,
     "name_only": 123,
-    "newly_resolved": 1,
+    "newly_resolved": 0,
     "no_match": 1,
     "pending": 114,
-    "queries_remaining": 0,
+    "queries_remaining": 1,
     "resolved": 106,
     "tracked_contractors": 75,
     "uei_coverage_percent": 141.3
   },
-  "updated_at": "2026-12-02T19:35:56.058476+00:00",
+  "updated_at": "2026-12-03T23:10:09.665308+00:00",
   "version": 1
 }

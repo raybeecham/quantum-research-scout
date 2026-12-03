@@ -1,25 +1,25 @@
 # Data Trust and Evidence Admission
 
-_Updated 2026-12-02T19:35:56.058476+00:00_
+_Updated 2026-12-03T23:10:09.665308+00:00_
 
 Evidence must pass a deterministic admission gate before it can influence mission, funding, claim, relationship, or forecast intelligence.
 
 - Accepted evidence: **546**
-- Quarantined evidence or relationships: **143**
-- Acceptance rate: **79.2%**
+- Quarantined evidence or relationships: **145**
+- Acceptance rate: **79.0%**
 
 ## Admission Results
 
 | Scope | Accepted | Quarantined | Acceptance rate |
 |---|---:|---:|---:|
 | Federal missions | 46 | 100 | 31.5% |
-| Federal funding | 500 | 43 | 92.1% |
+| Federal funding | 500 | 45 | 91.7% |
 
 ## Quarantine Reasons
 
-- **Match appears only in collector query metadata**: 140
-- **No relevant term in the evidence itself**: 140
-- **Official government source**: 97
+- **Match appears only in collector query metadata**: 142
+- **No relevant term in the evidence itself**: 142
+- **Official government source**: 99
 - **Source is not an official .gov or .mil domain**: 43
 - **Agency and technology inference only**: 3
 
@@ -38,6 +38,34 @@ Evidence must pass a deterministic admission gate before it can influence missio
 - Stage: mission evidence admission
 - Reason: Source is not an official .gov or .mil domain, Match appears only in collector query metadata, No relevant term in the evidence itself
 - Admission score: 10
+
+### [NASA Innovative Advanced Concepts (NIAC) Phase III](https://www.grants.gov/search-results-detail/364332)
+
+- Scope: Federal missions
+- Stage: mission evidence admission
+- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
+- Admission score: 25
+
+### [NASA Innovative Advanced Concepts (NIAC) Phase III](https://www.grants.gov/search-results-detail/364332)
+
+- Scope: Federal funding
+- Stage: funding evidence admission
+- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
+- Admission score: 25
+
+### [Accelerated Bachelor's to PhD (AccelPhD)](https://www.grants.gov/search-results-detail/364341)
+
+- Scope: Federal missions
+- Stage: mission evidence admission
+- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
+- Admission score: 25
+
+### [Accelerated Bachelor's to PhD (AccelPhD)](https://www.grants.gov/search-results-detail/364341)
+
+- Scope: Federal funding
+- Stage: funding evidence admission
+- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
+- Admission score: 25
 
 ### [Frontier Advancement in Scalable Technologies for Energy Resilience (FASTER)](https://www.grants.gov/search-results-detail/364330)
 
@@ -691,34 +719,6 @@ Evidence must pass a deterministic admission gate before it can influence missio
 - Admission score: 25
 
 ### [National Estuarine Research Reserve System (NERRS) Land Acquisition and Construction Program for Fiscal Year 2026](https://www.grants.gov/search-results-detail/363229)
-
-- Scope: Federal funding
-- Stage: funding evidence admission
-- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
-- Admission score: 25
-
-### [English Language Exchange Programs: AI and Educational Technology Integration](https://www.grants.gov/search-results-detail/363105)
-
-- Scope: Federal missions
-- Stage: mission evidence admission
-- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
-- Admission score: 25
-
-### [English Language Exchange Programs: AI and Educational Technology Integration](https://www.grants.gov/search-results-detail/363105)
-
-- Scope: Federal missions
-- Stage: mission evidence admission
-- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
-- Admission score: 25
-
-### [Public Diplomacy Small Grants Competition](https://www.grants.gov/search-results-detail/363079)
-
-- Scope: Federal missions
-- Stage: mission evidence admission
-- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
-- Admission score: 25
-
-### [Public Diplomacy Small Grants Competition](https://www.grants.gov/search-results-detail/363079)
 
 - Scope: Federal funding
 - Stage: funding evidence admission

@@ -4,33 +4,34 @@
 
 [Entity Watch](entity-watch.md) · [Historical Evidence](historical-evidence.md) · [Standards Timeline](standards-timeline.md)
 
-_Updated 2026-12-02 19:44 UTC_
+_Updated 2026-12-03 23:23 UTC_
 
 Public evidence indicates observed activity, not an audit of an organization's internal cryptographic posture.
 
-Assessed **24 of 43** configured organizations.
+Assessed **25 of 43** configured organizations.
 
 | Organization | Observed stage | Confidence | PQC evidence | Sources | Historical | Latest dated evidence |
 |---|---|---|---:|---:|---:|---|
+| NIST | Production | high | 14 | 7 | 1 | 2026-12-02 |
 | IonQ | Pilot / Testing | high | 7 | 2 | 5 | 2026-11-23 |
-| QuSecure | Pilot / Testing | high | 20 | 4 | 16 | 2026-09-22 |
+| QuSecure | Pilot / Testing | high | 21 | 4 | 16 | 2026-12-02 |
 | Fortanix | Pilot / Testing | medium | 18 | 1 | 18 | 2026-11-12 |
-| PQShield | Pilot / Testing | medium | 10 | 1 | 0 | 2026-12-01 |
+| PQShield | Pilot / Testing | medium | 11 | 1 | 0 | 2026-12-02 |
 | Wiz | Pilot / Testing | medium | 4 | 1 | 4 | 2026-07-02 |
 | Accenture / Accenture Federal Services | Planning | high | 4 | 2 | 4 | 2026-08-27 |
 | Cisco | Planning | high | 22 | 2 | 12 | 2026-10-22 |
 | DigiCert | Planning | high | 6 | 4 | 0 | 2026-09-25 |
+| IBM | Planning | high | 6 | 3 | 0 | 2026-12-02 |
 | Keyfactor | Planning | high | 13 | 3 | 5 | 2026-10-29 |
-| NIST | Planning | high | 13 | 6 | 1 | 2026-10-28 |
 | Thales | Planning | high | 4 | 3 | 0 | 2026-11-24 |
 | CISA | Planning | medium | 2 | 1 | 0 | 2026-11-05 |
+| NSA | Planning | low | 1 | 1 | 0 | 2026-12-02 |
 | PQCA | Inventory | medium | 2 | 1 | 0 | 2026-10-07 |
 | Deloitte | Inventory | low | 1 | 1 | 1 | Unknown |
+| AWS | Awareness | high | 4 | 3 | 1 | 2026-12-02 |
 | Cloudflare | Awareness | high | 11 | 4 | 0 | 2026-11-09 |
-| IBM | Awareness | high | 5 | 3 | 0 | 2026-12-01 |
 | IETF | Awareness | high | 4 | 3 | 3 | 2026-11-12 |
 | ANSSI | Awareness | medium | 2 | 1 | 0 | 2026-09-03 |
-| AWS | Awareness | medium | 3 | 3 | 1 | 2026-11-25 |
 | ISO/IEC | Awareness | medium | 2 | 2 | 0 | 2026-07-15 |
 | Booz Allen Hamilton | Awareness | low | 1 | 1 | 1 | 2025-02-06 |
 | ETSI | Awareness | low | 1 | 1 | 0 | 2026-11-30 |
@@ -47,7 +48,6 @@ Assessed **24 of 43** configured organizations.
 | Lockheed Martin | Not assessed | none | 0 | 0 | 0 | Unknown |
 | MITRE | Not assessed | none | 0 | 0 | 0 | Unknown |
 | Microsoft Quantum | Not assessed | none | 0 | 0 | 0 | Unknown |
-| NSA | Not assessed | none | 0 | 0 | 0 | Unknown |
 | Open Quantum Safe | Not assessed | none | 0 | 0 | 0 | Unknown |
 | PsiQuantum | Not assessed | none | 0 | 0 | 0 | Unknown |
 | QuEra | Not assessed | none | 0 | 0 | 0 | Unknown |

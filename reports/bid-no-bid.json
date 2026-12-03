@@ -13,7 +13,7 @@
           "type": "primary"
         }
       ],
-      "days_to_close": 1581,
+      "days_to_close": 1580,
       "deadline": "2031-04-01T23:59:00-04:00",
       "decision_freshness": {
         "current_gate": "qualify",
@@ -196,7 +196,7 @@
       "amount": null,
       "analytical_caveat": "This is a provisional qualification gate, not an authorized bid/no-bid decision. Market participants and teaming candidates are analytical matches.",
       "contacts": [],
-      "days_to_close": 15,
+      "days_to_close": 14,
       "deadline": "12/17/2026",
       "decision_freshness": {
         "current_gate": "qualify",
@@ -272,6 +272,7 @@
         "Assign an opportunity owner and validate mission/capability fit",
         "Confirm controlling requirements in the controlling solicitation",
         "Confirm evaluation criteria in the controlling solicitation",
+        "Confirm response calendar, internal reviews, and submission lead time",
         "Record an authorized bid/no-bid decision with owner and rationale"
       ],
       "requirements": [],
@@ -300,7 +301,7 @@
       "amount": null,
       "analytical_caveat": "This is a provisional qualification gate, not an authorized bid/no-bid decision. Market participants and teaming candidates are analytical matches.",
       "contacts": [],
-      "days_to_close": 41,
+      "days_to_close": 40,
       "deadline": "01/12/2027",
       "decision_freshness": {
         "current_gate": "targeted review",
@@ -415,7 +416,7 @@
           "type": "secondary"
         }
       ],
-      "days_to_close": 5,
+      "days_to_close": 4,
       "deadline": "2026-12-07T17:00:00-05:00",
       "decision_freshness": {
         "current_gate": "targeted review",
@@ -669,7 +670,7 @@
       ],
       "requirements": [],
       "risks": [
-        "Compressed response window: 5 day(s) remaining",
+        "Compressed response window: 4 day(s) remaining",
         "Document evidence is incomplete; review the controlling files manually",
         "A high amendment impact makes prior qualification assumptions stale",
         "Response deadline extended from 2026-12-07 to 2026-12-07.",
@@ -710,6 +711,6 @@
     "qualify": 2,
     "targeted_review": 2
   },
-  "updated_at": "2026-12-02T19:35:56.058476+00:00",
+  "updated_at": "2026-12-03T23:10:09.665308+00:00",
   "version": 1
 }

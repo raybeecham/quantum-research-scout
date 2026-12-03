@@ -38,6 +38,142 @@
   "organizations": [
     {
       "confidence": "high",
+      "evidence_count": 14,
+      "historical_evidence_count": 1,
+      "latest_evidence_at": "2026-12-02",
+      "name": "NIST",
+      "priority": "critical",
+      "source_count": 7,
+      "stage": "production",
+      "stage_label": "Production",
+      "stage_rank": 5,
+      "supporting_evidence": [
+        {
+          "date": "2026-12-02",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "in production"
+          ],
+          "observed_stage": "production",
+          "observed_stage_label": "Production",
+          "rank": 5,
+          "source": "arXiv RSS cs.CR",
+          "title": "PQCImplement-Bench: Evaluating LLMs on Implementing NIST Post-Quantum Standards in Production Cryptographic Libraries",
+          "url": "https://arxiv.org/abs/2612.03088"
+        },
+        {
+          "date": "2026-10-27",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "historical": true,
+          "matched_patterns": [
+            "readiness"
+          ],
+          "observed_stage": "planning",
+          "observed_stage_label": "Planning",
+          "rank": 3,
+          "source": "NIST Research News",
+          "title": "NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards",
+          "url": "https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography"
+        },
+        {
+          "date": "2026-06-25",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "crypto-agility"
+          ],
+          "observed_stage": "planning",
+          "observed_stage_label": "Planning",
+          "rank": 3,
+          "source": "Quantum Zeitgeist",
+          "title": "NIST Defines Crypto-Agility as Key to PQC Resilience Says Microsoft",
+          "url": "https://quantumzeitgeist.com/microsoft-nist-defines-crypto-agility-key"
+        },
+        {
+          "date": "2026-10-28",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "The Quantum Insider",
+          "title": "What NIST\u2019s Post-Quantum Cryptography Plan Means For Companies And Their Suppliers",
+          "url": "https://thequantuminsider.com/2026/10/28/what-nists-post-quantum-cryptography-plan-means-for-companies-and-their-suppliers"
+        },
+        {
+          "date": "2026-10-27",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "The Quantum Insider",
+          "title": "NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards",
+          "url": "https://thequantuminsider.com/2026/10/27/nist-report-provides-guidelines-for-transition-to-post-quantum-cryptography-standards"
+        },
+        {
+          "date": "2026-10-26",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "pqc",
+            "quantum-resistant"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "Quantum Computing Report",
+          "title": "IDEMIA and KT Deploy Quantum-Resistant SIMs Supporting Dual NIST and KpqC Algorithms for South Korean Military Networks",
+          "url": "https://quantumcomputingreport.com/idemia-and-kt-deploy-quantum-resistant-sims-supporting-dual-nist-and-kpqc-algorithms-for-south-korean-military-networks"
+        },
+        {
+          "date": "2026-10-06",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "quantum cyber"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "Quantum Computing Report",
+          "title": "Florida Atlantic University Receives NIST Grant to Build South Florida Quantum Cybersecurity Workforce Ecosystem",
+          "url": "https://quantumcomputingreport.com/florida-atlantic-university-receives-nist-grant-to-build-south-florida-quantum-cybersecurity-workforce-ecosystem"
+        },
+        {
+          "date": "2026-10-06",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "quantum cyber"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "The Quantum Insider",
+          "title": "FAU Receives $200,000 NIST Award for Quantum Cybersecurity Workforce",
+          "url": "https://thequantuminsider.com/2026/10/06/fau-nist-grant-quantum-cybersecurity-workforce"
+        }
+      ],
+      "type": "government"
+    },
+    {
+      "confidence": "high",
       "evidence_count": 7,
       "historical_evidence_count": 5,
       "latest_evidence_at": "2026-11-23",
@@ -162,9 +298,9 @@
     },
     {
       "confidence": "high",
-      "evidence_count": 20,
+      "evidence_count": 21,
       "historical_evidence_count": 16,
-      "latest_evidence_at": "2026-09-22",
+      "latest_evidence_at": "2026-12-02",
       "name": "QuSecure",
       "priority": "high",
       "source_count": 4,
@@ -187,6 +323,21 @@
           "source": "QuSecure Press Releases",
           "title": "Case Study: Oil and Gas Operator Validates Post-Quantum Encryption on Systems With No Migration Path",
           "url": "https://www.qusecure.com/oil-gas-critical-infrastructure-post-quantum-case-study/"
+        },
+        {
+          "date": "2026-12-02",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "crypto-agility"
+          ],
+          "observed_stage": "planning",
+          "observed_stage_label": "Planning",
+          "rank": 3,
+          "source": "QuSecure Press Releases",
+          "title": "Upgrade to Post-Quantum Cryptography and Crypto-Agility Today: QuSecure Responds to NSA's Call for Immediate Transition",
+          "url": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition"
         },
         {
           "date": "2026-09-02",
@@ -278,21 +429,6 @@
           "source": "QuSecure Press Releases",
           "title": "OMB M-23-02: The Memo That Made Federal Cryptographic Inventory a Requirement",
           "url": "https://www.qusecure.com/omb-m-23-02-federal-cryptographic-inventory/"
-        },
-        {
-          "date": "2026-09-22",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "historical": true,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "QuSecure Press Releases",
-          "title": "QuSecure Recognized in the Gartner\u00ae Coolest Vendor Innovations in Data Security Report for its Post-Quantum Cryptography Solution",
-          "url": "https://www.qusecure.com/qusecure-gartner-cool-vendor-data-security/"
         }
       ],
       "type": "company"
@@ -442,9 +578,9 @@
     },
     {
       "confidence": "medium",
-      "evidence_count": 10,
+      "evidence_count": 11,
       "historical_evidence_count": 0,
-      "latest_evidence_at": "2026-12-01",
+      "latest_evidence_at": "2026-12-02",
       "name": "PQShield",
       "priority": "high",
       "source_count": 1,
@@ -496,6 +632,21 @@
           "source": "PQShield",
           "title": "EUDI wallet security and quantum-readiness Wei Yuan, Lab Manager at Applus+ Laboratories, explains the certification challenges of the 2026 European Digital Identity Wallet mandate and why secure implementation is critical for post-quantum digital identity.",
           "url": "https://pqshield.com/eudi-wallet-security-and-quantum-readiness"
+        },
+        {
+          "date": "2026-12-02",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "PQShield",
+          "title": "We are attending PKIC\u2019s Post-Quantum Cryptography Conference",
+          "url": "https://pqshield.com/events/we-are-attending-pkic"
         },
         {
           "date": "2026-12-01",
@@ -556,22 +707,6 @@
           "source": "PQShield",
           "title": "PQShield expands leadership as PQC adoption accelerates",
           "url": "https://pqshield.com/pqshield-expands-leadership-as-pqc-adoption-accelerates"
-        },
-        {
-          "date": "2026-09-17",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "post-quantum",
-            "quantum cyber"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "PQShield",
-          "title": "Why the energy sector must plan for post-quantum cyber security now, WEF, Sep 2026",
-          "url": "https://pqshield.com/why-the-energy-sector-must-plan-for-post-quantum-cyber-security-now-wef-sep-2026"
         }
       ],
       "type": "company"
@@ -973,6 +1108,113 @@
     },
     {
       "confidence": "high",
+      "evidence_count": 6,
+      "historical_evidence_count": 0,
+      "latest_evidence_at": "2026-12-02",
+      "name": "IBM",
+      "priority": "high",
+      "source_count": 3,
+      "stage": "planning",
+      "stage_label": "Planning",
+      "stage_rank": 3,
+      "supporting_evidence": [
+        {
+          "date": "2026-12-02",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "migration roadmap"
+          ],
+          "observed_stage": "planning",
+          "observed_stage_label": "Planning",
+          "rank": 3,
+          "source": "Quantum Computing Report",
+          "title": "IBM Details Three-Wave Post-Quantum Cryptography Migration Roadmap Targeting 2029 Enterprise Resilience",
+          "url": "https://quantumcomputingreport.com/ibm-details-three-wave-post-quantum-cryptography-migration-roadmap-targeting-2029-enterprise-resilience"
+        },
+        {
+          "date": "2026-12-01",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "pqc"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "IBM Research Quantum and Cryptography",
+          "title": "What Anthropic\u2019s new research means for PQC",
+          "url": "https://research.ibm.com/blog/anthropic-pqc-security"
+        },
+        {
+          "date": "2026-11-17",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "Quantum Zeitgeist",
+          "title": "NEC and IBM Japan link quantum keys with post-quantum security",
+          "url": "https://quantumzeitgeist.com/quantum-keys-post-security-nec-japan"
+        },
+        {
+          "date": "2026-11-16",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "Quantum Computing Report",
+          "title": "NEC and IBM Japan Demonstrate Hybrid QKD and Post-Quantum Cryptography TLS Proxy Architecture",
+          "url": "https://quantumcomputingreport.com/nec-and-ibm-japan-demonstrate-hybrid-qkd-and-post-quantum-cryptography-tls-proxy-architecture"
+        },
+        {
+          "date": "2026-11-01",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "quantum safe",
+            "quantum-resistant"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "Quantum Zeitgeist",
+          "title": "IBM Quantum Safe helps firms plan a move to quantum-resistant data",
+          "url": "https://quantumzeitgeist.com/quantum-safe-helps-firms-ibm"
+        },
+        {
+          "date": "2026-10-31",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "pqc",
+            "quantum safe"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "Quantum Computing Report",
+          "title": "IBM Launches Unified Quantum Safe Software Suite to Automate Enterprise PQC Migration",
+          "url": "https://quantumcomputingreport.com/ibm-launches-unified-quantum-safe-software-suite-to-automate-enterprise-pqc-migration"
+        }
+      ],
+      "type": "company"
+    },
+    {
+      "confidence": "high",
       "evidence_count": 13,
       "historical_evidence_count": 5,
       "latest_evidence_at": "2026-10-29",
@@ -1110,142 +1352,6 @@
     },
     {
       "confidence": "high",
-      "evidence_count": 13,
-      "historical_evidence_count": 1,
-      "latest_evidence_at": "2026-10-28",
-      "name": "NIST",
-      "priority": "critical",
-      "source_count": 6,
-      "stage": "planning",
-      "stage_label": "Planning",
-      "stage_rank": 3,
-      "supporting_evidence": [
-        {
-          "date": "2026-10-27",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "historical": true,
-          "matched_patterns": [
-            "readiness"
-          ],
-          "observed_stage": "planning",
-          "observed_stage_label": "Planning",
-          "rank": 3,
-          "source": "NIST Research News",
-          "title": "NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards",
-          "url": "https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography"
-        },
-        {
-          "date": "2026-06-25",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "crypto-agility"
-          ],
-          "observed_stage": "planning",
-          "observed_stage_label": "Planning",
-          "rank": 3,
-          "source": "Quantum Zeitgeist",
-          "title": "NIST Defines Crypto-Agility as Key to PQC Resilience Says Microsoft",
-          "url": "https://quantumzeitgeist.com/microsoft-nist-defines-crypto-agility-key"
-        },
-        {
-          "date": "2026-10-28",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "The Quantum Insider",
-          "title": "What NIST\u2019s Post-Quantum Cryptography Plan Means For Companies And Their Suppliers",
-          "url": "https://thequantuminsider.com/2026/10/28/what-nists-post-quantum-cryptography-plan-means-for-companies-and-their-suppliers"
-        },
-        {
-          "date": "2026-10-27",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "The Quantum Insider",
-          "title": "NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards",
-          "url": "https://thequantuminsider.com/2026/10/27/nist-report-provides-guidelines-for-transition-to-post-quantum-cryptography-standards"
-        },
-        {
-          "date": "2026-10-26",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "pqc",
-            "quantum-resistant"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "Quantum Computing Report",
-          "title": "IDEMIA and KT Deploy Quantum-Resistant SIMs Supporting Dual NIST and KpqC Algorithms for South Korean Military Networks",
-          "url": "https://quantumcomputingreport.com/idemia-and-kt-deploy-quantum-resistant-sims-supporting-dual-nist-and-kpqc-algorithms-for-south-korean-military-networks"
-        },
-        {
-          "date": "2026-10-06",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "quantum cyber"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "Quantum Computing Report",
-          "title": "Florida Atlantic University Receives NIST Grant to Build South Florida Quantum Cybersecurity Workforce Ecosystem",
-          "url": "https://quantumcomputingreport.com/florida-atlantic-university-receives-nist-grant-to-build-south-florida-quantum-cybersecurity-workforce-ecosystem"
-        },
-        {
-          "date": "2026-10-06",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "quantum cyber"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "The Quantum Insider",
-          "title": "FAU Receives $200,000 NIST Award for Quantum Cybersecurity Workforce",
-          "url": "https://thequantuminsider.com/2026/10/06/fau-nist-grant-quantum-cybersecurity-workforce"
-        },
-        {
-          "date": "2026-09-21",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "DigiCert Blog",
-          "title": "NIST advances post-quantum signature algorithms | DigiCert",
-          "url": "https://www.digicert.com/blog/nist-advances-post-quantum-signature-algorithms"
-        }
-      ],
-      "type": "government"
-    },
-    {
-      "confidence": "high",
       "evidence_count": 4,
       "historical_evidence_count": 0,
       "latest_evidence_at": "2026-11-24",
@@ -1365,6 +1471,36 @@
       "type": "government"
     },
     {
+      "confidence": "low",
+      "evidence_count": 1,
+      "historical_evidence_count": 0,
+      "latest_evidence_at": "2026-12-02",
+      "name": "NSA",
+      "priority": "high",
+      "source_count": 1,
+      "stage": "planning",
+      "stage_label": "Planning",
+      "stage_rank": 3,
+      "supporting_evidence": [
+        {
+          "date": "2026-12-02",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "crypto-agility"
+          ],
+          "observed_stage": "planning",
+          "observed_stage_label": "Planning",
+          "rank": 3,
+          "source": "QuSecure Press Releases",
+          "title": "Upgrade to Post-Quantum Cryptography and Crypto-Agility Today: QuSecure Responds to NSA's Call for Immediate Transition",
+          "url": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition"
+        }
+      ],
+      "type": "government"
+    },
+    {
       "confidence": "medium",
       "evidence_count": 2,
       "historical_evidence_count": 0,
@@ -1438,6 +1574,81 @@
         }
       ],
       "type": "consulting"
+    },
+    {
+      "confidence": "high",
+      "evidence_count": 4,
+      "historical_evidence_count": 1,
+      "latest_evidence_at": "2026-12-02",
+      "name": "AWS",
+      "priority": "medium",
+      "source_count": 3,
+      "stage": "awareness",
+      "stage_label": "Awareness",
+      "stage_rank": 1,
+      "supporting_evidence": [
+        {
+          "date": "2026-12-02",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "AWS Security Blog",
+          "title": "Accelerating the adoption of post-quantum cryptography",
+          "url": "https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography"
+        },
+        {
+          "date": "2026-11-25",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "AWS Security Blog",
+          "title": "Make post-quantum cryptography updates routine with AWS-LC",
+          "url": "https://aws.amazon.com/blogs/security/make-post-quantum-cryptography-updates-routine-with-aws-lc"
+        },
+        {
+          "date": "2026-07-14",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "historical": true,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "QuSecure Press Releases",
+          "title": "QuSecure Featured in Quantum Computing Report: QuProtect R3 Listed in AWS ICMP Post-Quantum Cryptography",
+          "url": "https://www.qusecure.com/quantum-computing-report-aws-icmp-quprotect-r3/"
+        },
+        {
+          "date": "2026-07-01",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "Quantum Zeitgeist",
+          "title": "AWS Builds for Quantum Computing & Post-Quantum Security Mandates",
+          "url": "https://quantumzeitgeist.com/quantum-computing-security-aws-post"
+        }
+      ],
+      "type": "company"
     },
     {
       "confidence": "high",
@@ -1576,98 +1787,6 @@
     },
     {
       "confidence": "high",
-      "evidence_count": 5,
-      "historical_evidence_count": 0,
-      "latest_evidence_at": "2026-12-01",
-      "name": "IBM",
-      "priority": "high",
-      "source_count": 3,
-      "stage": "awareness",
-      "stage_label": "Awareness",
-      "stage_rank": 1,
-      "supporting_evidence": [
-        {
-          "date": "2026-12-01",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "pqc"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "IBM Research Quantum and Cryptography",
-          "title": "What Anthropic\u2019s new research means for PQC",
-          "url": "https://research.ibm.com/blog/anthropic-pqc-security"
-        },
-        {
-          "date": "2026-11-17",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "Quantum Zeitgeist",
-          "title": "NEC and IBM Japan link quantum keys with post-quantum security",
-          "url": "https://quantumzeitgeist.com/quantum-keys-post-security-nec-japan"
-        },
-        {
-          "date": "2026-11-16",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "Quantum Computing Report",
-          "title": "NEC and IBM Japan Demonstrate Hybrid QKD and Post-Quantum Cryptography TLS Proxy Architecture",
-          "url": "https://quantumcomputingreport.com/nec-and-ibm-japan-demonstrate-hybrid-qkd-and-post-quantum-cryptography-tls-proxy-architecture"
-        },
-        {
-          "date": "2026-11-01",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "quantum safe",
-            "quantum-resistant"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "Quantum Zeitgeist",
-          "title": "IBM Quantum Safe helps firms plan a move to quantum-resistant data",
-          "url": "https://quantumzeitgeist.com/quantum-safe-helps-firms-ibm"
-        },
-        {
-          "date": "2026-10-31",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "pqc",
-            "quantum safe"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "Quantum Computing Report",
-          "title": "IBM Launches Unified Quantum Safe Software Suite to Automate Enterprise PQC Migration",
-          "url": "https://quantumcomputingreport.com/ibm-launches-unified-quantum-safe-software-suite-to-automate-enterprise-pqc-migration"
-        }
-      ],
-      "type": "company"
-    },
-    {
-      "confidence": "high",
       "evidence_count": 4,
       "historical_evidence_count": 3,
       "latest_evidence_at": "2026-11-12",
@@ -1785,66 +1904,6 @@
         }
       ],
       "type": "government"
-    },
-    {
-      "confidence": "medium",
-      "evidence_count": 3,
-      "historical_evidence_count": 1,
-      "latest_evidence_at": "2026-11-25",
-      "name": "AWS",
-      "priority": "medium",
-      "source_count": 3,
-      "stage": "awareness",
-      "stage_label": "Awareness",
-      "stage_rank": 1,
-      "supporting_evidence": [
-        {
-          "date": "2026-11-25",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "AWS Security Blog",
-          "title": "Make post-quantum cryptography updates routine with AWS-LC",
-          "url": "https://aws.amazon.com/blogs/security/make-post-quantum-cryptography-updates-routine-with-aws-lc"
-        },
-        {
-          "date": "2026-07-14",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "historical": true,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "QuSecure Press Releases",
-          "title": "QuSecure Featured in Quantum Computing Report: QuProtect R3 Listed in AWS ICMP Post-Quantum Cryptography",
-          "url": "https://www.qusecure.com/quantum-computing-report-aws-icmp-quprotect-r3/"
-        },
-        {
-          "date": "2026-07-01",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "Quantum Zeitgeist",
-          "title": "AWS Builds for Quantum Computing & Post-Quantum Security Mandates",
-          "url": "https://quantumzeitgeist.com/quantum-computing-security-aws-post"
-        }
-      ],
-      "type": "company"
     },
     {
       "confidence": "medium",
@@ -2170,20 +2229,6 @@
       "evidence_count": 0,
       "historical_evidence_count": 0,
       "latest_evidence_at": null,
-      "name": "NSA",
-      "priority": "high",
-      "source_count": 0,
-      "stage": "not_assessed",
-      "stage_label": "Not assessed",
-      "stage_rank": 0,
-      "supporting_evidence": [],
-      "type": "government"
-    },
-    {
-      "confidence": "none",
-      "evidence_count": 0,
-      "historical_evidence_count": 0,
-      "latest_evidence_at": null,
       "name": "Open Quantum Safe",
       "priority": "high",
       "source_count": 0,
@@ -2279,17 +2324,18 @@
     }
   ],
   "summary": {
-    "assessed": 24,
+    "assessed": 25,
     "by_stage": {
-      "awareness": 10,
+      "awareness": 9,
       "inventory": 2,
-      "not_assessed": 19,
+      "not_assessed": 18,
       "pilot": 5,
-      "planning": 7
+      "planning": 8,
+      "production": 1
     },
-    "not_assessed": 19,
+    "not_assessed": 18,
     "organizations": 43
   },
-  "updated_at": "2026-12-02T19:44:33.019864+00:00",
+  "updated_at": "2026-12-03T23:23:44.164670+00:00",
   "version": 1
 }
