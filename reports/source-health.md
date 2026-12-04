@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-04 17:20 UTC_
+_Updated 2026-12-04 18:15 UTC_
 
 Rolling health is inferred from **29** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -23,13 +23,13 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | arXiv Quantum Networking and Sensing | arxiv | 62% | 3 | 0 | 2026-11-10 | 2026-10-29 | standby | ⚪ standby |
 | arXiv RSS cs.CR | arxiv_rss | 95% | 1 | 11 | 2026-12-04 | 2026-12-04 | fresh | 🟠 partial |
 | arXiv RSS quant-ph | arxiv_rss | 95% | 1 | 11 | 2026-12-04 | 2026-12-04 | fresh | 🟠 partial |
-| NIST CSRC News | url | 100% | 1 | 1 | 2026-12-04 | 2026-12-01 | fresh | 🟠 partial |
+| NIST CSRC News | url | 100% | 1 | 1 | 2026-12-04 | 2026-12-01 | fresh | 🟢 healthy |
 | DOE Office of Science Updates | watch | 97% | 1 | 0 | 2026-12-04 | 2026-11-10 | stale | 🟢 healthy |
 | Quantum Networking and Sensing Patents | patent | 98% | 1 | 0 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
 | ENISA Cryptography and PQC | watch | 100% | 0 | 9 | 2026-12-04 | 2024-03-12 | reference | 🟢 healthy |
 | SAM.gov Opportunities | procurement | 98% | 0 | 3 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
 | AWS Quantum Technologies Blog | rss | 100% | 0 | 0 | 2026-12-04 | 2026-11-17 | fresh | 🟢 healthy |
-| AWS Security Blog | rss | 100% | 0 | 0 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
+| AWS Security Blog | rss | 100% | 0 | 0 | 2026-12-04 | 2026-12-04 | fresh | 🟢 healthy |
 | Accenture Federal Services Quantum Readiness | watch | 100% | 0 | 0 | 2026-12-04 | 2026-08-04 | reference | 🟢 healthy |
 | Accenture Quantum and PQC News | watch | 100% | 0 | 0 | 2026-12-04 | 2025-10-20 | stale | 🟢 healthy |
 | Atom Computing News and Research | watch | 100% | 0 | 0 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
@@ -44,7 +44,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | DARPA Strategic Technology Missions | watch | 100% | 0 | 0 | 2026-12-04 | 2026-11-16 | stale | 🟢 healthy |
 | DOE Federal Science Missions | watch | 100% | 0 | 0 | 2026-12-04 | 2026-11-10 | stale | 🟢 healthy |
 | Deloitte Quantum Cyber Readiness | watch | 100% | 0 | 0 | 2026-12-04 | — | reference | 🟢 healthy |
-| Department of War Strategic Technology Releases | watch | 100% | 0 | 0 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
+| Department of War Strategic Technology Releases | watch | 100% | 0 | 0 | 2026-12-04 | 2026-12-04 | fresh | 🟢 healthy |
 | DigiCert Blog | rss | 100% | 0 | 0 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
 | Distributed Sensing and Smart Dust Patents | patent | 99% | 0 | 0 | 2026-12-04 | 2026-11-19 | stale | 🟢 healthy |
 | Fortanix Quantum Security | watch | 100% | 0 | 0 | 2026-12-04 | 2026-11-12 | stale | 🟢 healthy |
@@ -65,7 +65,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Grants.gov · Quantum Technologies | grant_opportunity | 100% | 0 | 0 | 2026-12-04 | 2026-10-28 | stale | 🟢 healthy |
 | Grants.gov · QuantumEAGLe | grant_opportunity | 100% | 0 | 0 | 2026-12-04 | — | unknown | 🟢 healthy |
 | Hugging Face Technical Blog | rss | 100% | 0 | 0 | 2026-12-04 | 2026-12-04 | fresh | 🟢 healthy |
-| IACR ePrint | iacr_eprint | 98% | 0 | 0 | 2026-12-04 | 2026-12-01 | fresh | 🔴 failing |
+| IACR ePrint | iacr_eprint | 98% | 0 | 0 | 2026-12-04 | 2026-12-01 | fresh | 🟢 healthy |
 | IBM Quantum Blog | url | 100% | 0 | 0 | 2026-12-04 | 2026-12-02 | fresh | 🟢 healthy |
 | IBM Research Quantum and Cryptography | watch | 100% | 0 | 0 | 2026-12-04 | 2026-12-02 | fresh | 🟢 healthy |
 | IETF PQUIP | watch | 100% | 0 | 0 | 2026-12-04 | — | reference | 🟢 healthy |
@@ -134,10 +134,10 @@ RSS and API are measured separately. Standby means no API request was made; work
 ## Operational Coverage
 
 - Coverage status: **WATCH**
-- Healthy sources: **100** of **108**
-- Partial-coverage sources: **3**
+- Healthy sources: **102** of **108**
+- Partial-coverage sources: **2**
 - Critical sources failing: **0**
-- Partial coverage: NIST CSRC News, arXiv RSS cs.CR, arXiv RSS quant-ph
+- Partial coverage: arXiv RSS cs.CR, arXiv RSS quant-ph
 
 ## Disabled Sources
 
