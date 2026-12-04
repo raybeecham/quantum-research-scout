@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T10:15:18.668473+00:00",
+  "updated_at": "2026-12-04T11:15:41.686499+00:00",
   "records": {
     "https://quantumzeitgeist.com/quantum-safe-upgrade-cisco-dont-your": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/cisco-dont-pause-your-quantum-safe-1200x630.png",
@@ -100,14 +100,6 @@
       "fetched_at": "2026-12-04T04:16:09.304022+00:00",
       "status": "ok"
     },
-    "https://thequantuminsider.com/2026/12/03/classiq-carahsoft-quantum-software-government": {
-      "image_url": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-03_17-29.png",
-      "page_url": "https://thequantuminsider.com/2026/12/03/classiq-carahsoft-quantum-software-government",
-      "publisher": "The Quantum Insider",
-      "provenance": "og:image",
-      "fetched_at": "2026-12-04T07:15:55.800036+00:00",
-      "status": "ok"
-    },
     "https://quantumcomputingreport.com/parityqc-and-university-of-innsbruck-chart-nisq-to-fault-tolerance-roadmap-for-exchange-only-spin-qubits": {
       "image_url": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-57.png",
       "page_url": "https://quantumcomputingreport.com/parityqc-and-university-of-innsbruck-chart-nisq-to-fault-tolerance-roadmap-for-exchange-only-spin-qubits",
@@ -122,6 +114,14 @@
       "publisher": "Quantum Computing Report",
       "provenance": "og:image",
       "fetched_at": "2026-12-04T02:15:10.472090+00:00",
+      "status": "ok"
+    },
+    "https://thequantuminsider.com/2026/12/03/classiq-carahsoft-quantum-software-government": {
+      "image_url": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-03_17-29.png",
+      "page_url": "https://thequantuminsider.com/2026/12/03/classiq-carahsoft-quantum-software-government",
+      "publisher": "The Quantum Insider",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-04T07:15:55.800036+00:00",
       "status": "ok"
     },
     "https://quantumzeitgeist.com/quantum-resistant-encryption-anthropic-flaw": {
@@ -213,11 +213,6 @@
       "page_url": "https://arxiv.org/abs/2612.03088",
       "status": "unavailable",
       "fetched_at": "2026-12-04T07:15:55.800036+00:00"
-    },
-    "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why": {
-      "page_url": "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why",
-      "status": "unavailable",
-      "fetched_at": "2026-12-03T11:15:35.861291+00:00"
     },
     "https://quantumzeitgeist.com/anthropic-cryptographic-quickly-networks-must-adapt": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/networks-must-adapt-cryptographic-quickly-1200x630.jpeg",
@@ -363,11 +358,6 @@
       "fetched_at": "2026-12-03T23:24:28.095003+00:00",
       "status": "ok"
     },
-    "https://arxiv.org/abs/2612.00403": {
-      "page_url": "https://arxiv.org/abs/2612.00403",
-      "status": "unavailable",
-      "fetched_at": "2026-12-03T11:15:35.861291+00:00"
-    },
     "https://data.uspto.gov/patent-file-wrapper/search/details/19765408/application-data": {
       "page_url": "https://data.uspto.gov/patent-file-wrapper/search/details/19765408/application-data",
       "status": "unavailable",
@@ -382,11 +372,6 @@
       "page_url": "https://data.uspto.gov/patent-file-wrapper/search/details/19775465/application-data",
       "status": "unavailable",
       "fetched_at": "2026-12-03T23:24:28.095003+00:00"
-    },
-    "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks": {
-      "page_url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-      "status": "unavailable",
-      "fetched_at": "2026-12-03T11:15:35.861291+00:00"
     },
     "https://quantumzeitgeist.com/quantum-resistant-cryptography-aws-plans-upgrades": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/aws-plans-quantum-resistant-cryptography-upgrades-for-users-1200x630.png",
@@ -1002,6 +987,21 @@
       "provenance": "og:image",
       "fetched_at": "2026-11-28T04:58:20.273114+00:00",
       "status": "ok"
+    },
+    "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why": {
+      "page_url": "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why",
+      "fetched_at": "2026-12-04T11:15:41.686499+00:00",
+      "status": "unavailable"
+    },
+    "https://arxiv.org/abs/2612.00403": {
+      "page_url": "https://arxiv.org/abs/2612.00403",
+      "fetched_at": "2026-12-04T11:15:41.686499+00:00",
+      "status": "unavailable"
+    },
+    "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks": {
+      "page_url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+      "fetched_at": "2026-12-04T11:15:41.686499+00:00",
+      "status": "unavailable"
     }
   }
 }
