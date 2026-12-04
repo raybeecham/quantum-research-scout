@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-04 18:15 UTC_
+_Updated 2026-12-04 19:18 UTC_
 
 Rolling health is inferred from **29** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -14,7 +14,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 
 | Source | Type | Success rate | Failure days | Advisory days | Last checked | Latest item | Freshness | Status |
 |---|---|---:|---:|---:|---|---|---|---|
-| ETSI Quantum Standards News | watch | 90% | 7 | 0 | 2026-12-04 | 2026-09-24 | stale | 🔴 failing |
+| ETSI Quantum Standards News | watch | 89% | 7 | 0 | 2026-12-04 | 2026-09-24 | stale | 🔴 failing |
 | Google Quantum AI | watch | 65% | 6 | 0 | 2026-12-04 | 2026-10-15 | fresh | 🟢 healthy |
 | Department of War Strategic Technology News | watch | 87% | 4 | 0 | 2026-12-04 | 2026-11-20 | fresh | 🟢 healthy |
 | Quantum Computing Patents | patent | 91% | 4 | 0 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
@@ -23,7 +23,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | arXiv Quantum Networking and Sensing | arxiv | 62% | 3 | 0 | 2026-11-10 | 2026-10-29 | standby | ⚪ standby |
 | arXiv RSS cs.CR | arxiv_rss | 95% | 1 | 11 | 2026-12-04 | 2026-12-04 | fresh | 🟠 partial |
 | arXiv RSS quant-ph | arxiv_rss | 95% | 1 | 11 | 2026-12-04 | 2026-12-04 | fresh | 🟠 partial |
-| NIST CSRC News | url | 100% | 1 | 1 | 2026-12-04 | 2026-12-01 | fresh | 🟢 healthy |
+| NIST CSRC News | url | 100% | 1 | 1 | 2026-12-04 | 2026-12-01 | fresh | 🟠 partial |
 | DOE Office of Science Updates | watch | 97% | 1 | 0 | 2026-12-04 | 2026-11-10 | stale | 🟢 healthy |
 | Quantum Networking and Sensing Patents | patent | 98% | 1 | 0 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
 | ENISA Cryptography and PQC | watch | 100% | 0 | 9 | 2026-12-04 | 2024-03-12 | reference | 🟢 healthy |
@@ -134,10 +134,10 @@ RSS and API are measured separately. Standby means no API request was made; work
 ## Operational Coverage
 
 - Coverage status: **WATCH**
-- Healthy sources: **102** of **108**
-- Partial-coverage sources: **2**
+- Healthy sources: **101** of **108**
+- Partial-coverage sources: **3**
 - Critical sources failing: **0**
-- Partial coverage: arXiv RSS cs.CR, arXiv RSS quant-ph
+- Partial coverage: NIST CSRC News, arXiv RSS cs.CR, arXiv RSS quant-ph
 
 ## Disabled Sources
 
