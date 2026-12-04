@@ -4666,6 +4666,21 @@
             }
           ],
           "title": "A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange"
+        },
+        {
+          "excerpts": [
+            "Organisations migrating to post-quantum cryptography use TLS scanners to check whether their servers negotiate hybrid or post-quantum key exchange, but the scanners are rarely tested against servers whose behaviour is..."
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-03",
+              "report_date": "2026-12-04",
+              "sequence": 2,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.05462"
+            }
+          ],
+          "title": "A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange"
         }
       ]
     },
@@ -24573,6 +24588,25 @@
             }
           ],
           "title": "ParityQC And Partners Launch CoPaNA Project in Innsbruck"
+        }
+      ]
+    },
+    "https://thequantuminsider.com/2026/12/04/ibm-supports-nsa-call-accelerate-post-quantum-cryptography-migration": {
+      "captures": [
+        {
+          "excerpts": [
+            "IBM backs the NSA's call for faster PQC migration, citing its contributions to NIST standards and quantum-safe protections across enterprise systems"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-04",
+              "report_date": "2026-12-04",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/04/ibm-supports-nsa-call-accelerate-post-quantum-cryptography-migration"
+            }
+          ],
+          "title": "IBM Supports NSA Call to Accelerate Post-Quantum Cryptography Migration"
         }
       ]
     },
