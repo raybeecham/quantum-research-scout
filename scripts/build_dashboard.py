@@ -266,6 +266,7 @@ def build_dashboard(
         patents=patents,
         standards=standards,
         historical=historical,
+        strict_leads=True,
     )
     payload["news_intelligence"]["coverage_audit"] = build_news_coverage(
         payload["reading_brief"],

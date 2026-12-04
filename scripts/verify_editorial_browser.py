@@ -523,6 +523,28 @@ def main() -> None:
         expect(page.locator("#news-roundup")).to_be_hidden()
         expect(page.locator("#news-lead")).to_contain_text("FROM THE COLLECTION")
         expect(page.locator("#news-editorial-note")).to_contain_text("No recent dated development")
+        # The release selector cannot promote secondary coverage, even when
+        # topic filtering and other sort orders remove the authoritative row.
+        state["payload"] = freshness_fixture()
+        brief = state["payload"]["reading_brief"]
+        brief["stories"] = [
+            item for item in brief["stories"] if item["id"] in {"fresh-policy", "fresh-quantum"}
+        ]
+        state["payload"]["news_intelligence"] = build_news_intelligence(brief, strict_leads=True)
+        page.evaluate("key => localStorage.removeItem(key)", PREFERENCES_KEY)
+        page.reload()
+        expect(page.locator("#news-lead article")).to_have_attribute("data-news-id", "fresh-policy")
+        open_tools(page)
+        page.locator('[data-news-topic="quantum"]').click()
+        expect(page.locator("#news-lead")).to_be_hidden()
+        expect(page.locator("#news-roundup article")).to_have_attribute(
+            "data-news-id", "fresh-quantum"
+        )
+        page.locator("#news-sort").select_option("relevance")
+        expect(page.locator("#news-lead")).to_be_hidden()
+        expect(page.locator("#news-roundup article")).to_have_attribute(
+            "data-news-id", "fresh-quantum"
+        )
         assert not posts, posts
         assert not errors, errors
         assert not unexpected, unexpected
@@ -542,6 +564,7 @@ def main() -> None:
                     "story-first controls",
                     "unique lead and roundup",
                     "filter-aware editorial selection",
+                    "release lead guard across filters and sorts",
                     "freshness-first filtered lead and bounded policy exception",
                     "fixed stabilizers do not trigger security priority",
                     "source-backed progression and safe text",

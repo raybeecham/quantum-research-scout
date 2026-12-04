@@ -773,7 +773,65 @@ def _lead_priority_basis(row, edition):
     return ""
 
 
-def _editorial_picks(candidates, edition):
+_RELEASE_ISSUERS = {
+    "ibm.com": "IBM",
+    "q-ctrl.com": "Q-CTRL",
+    "openquantumsafe.org": "Open Quantum Safe",
+    "cloudflare.com": "Cloudflare",
+    "aws.amazon.com": "AWS",
+}
+_RELEASE_VERB = r"(?:releases?|released|launches?|launched|ships?|shipped|now offers?)"
+
+
+def _vendor_release_evidence(row):
+    host = (urlsplit(row["url"]).hostname or "").casefold()
+    issuer = next(
+        (
+            name
+            for domain, name in _RELEASE_ISSUERS.items()
+            if host == domain or host.endswith("." + domain)
+        ),
+        None,
+    )
+    if issuer is None:
+        return False
+    # Insist on a first-party assertion in the actual classified evidence.
+    # A company domain that merely reports another issuer's release is not enough.
+    evidence = row["news_editorial"]["why_now"]
+    return bool(
+        re.search(
+            rf"(?:^|[.!?]\s+)(?:{re.escape(issuer)}|we)\s+(?:(?:has|have|today)\s+)*{_RELEASE_VERB}\b",
+            evidence,
+            re.I,
+        )
+        and not (_NEGATED.search(evidence) or _FUTURE.search(evidence))
+    )
+
+
+def _primary_lead_candidate(row):
+    """Conservative first pass for replay; source role is separate from topic/kind.
+
+    Vendor releases require evidence naming the publisher as the releasing party.
+    The replay must not treat a story as primary merely because a headline
+    identifies a result or a vendor appears in the excerpt.
+    """
+    editorial = row["news_editorial"]
+    perspective, kind = editorial["source_perspective"], editorial["kind"]
+    return (
+        (perspective == "Official source" and kind == "policy" and editorial["status"] == "issued")
+        or (kind == "release" and _vendor_release_evidence(row))
+        or (
+            perspective in {"Research publication", "Research preprint"}
+            and kind in {"research", "evaluation"}
+        )
+        or (
+            perspective in {"Software maintainer", "Software maintainer community"}
+            and kind in {"release", "security"}
+        )
+    )
+
+
+def _editorial_picks(candidates, edition, *, strict_leads=False):
     eligible = [row for row in candidates if row["news_editorial"]["eligible"]]
     weights = {
         "security": 76,
@@ -817,7 +875,8 @@ def _editorial_picks(candidates, edition):
             str(row.get("id") or row["url"]),
         )
 
-    ranked = sorted(eligible, key=lead_rank, reverse=True)
+    lead_pool = [row for row in eligible if not strict_leads or _primary_lead_candidate(row)]
+    ranked = sorted(lead_pool, key=lead_rank, reverse=True)
     # Separate lead reasons preserve freshness and honest explanations after filtering.
     lead_reasons = {
         row["id"]: {
@@ -835,7 +894,9 @@ def _editorial_picks(candidates, edition):
     }
     selected = []
     reasons = {}
-    while eligible and len(selected) < 4:
+    has_lead = bool(ranked)
+    pick_limit = 4 if has_lead else 3
+    while eligible and len(selected) < pick_limit:
         publishers = {urlsplit(row["url"]).hostname.removeprefix("www.") for row in selected}
         available = [
             row
@@ -852,12 +913,13 @@ def _editorial_picks(candidates, edition):
         ]
         reserved_paper = bool(len(selected) == 1 and papers)
         pool = papers if reserved_paper else available
+        is_lead = not selected and has_lead
         item = (
-            max(pool, key=lambda row: rank(row, selected)) if selected else max(pool, key=lead_rank)
+            max(lead_pool, key=lead_rank)
+            if is_lead
+            else max(pool, key=lambda row: rank(row, selected))
         )
-        rule = (
-            "research_slot" if reserved_paper else "lead_rank" if not selected else "diverse_rank"
-        )
+        rule = "research_slot" if reserved_paper else "lead_rank" if is_lead else "diverse_rank"
         editorial = item["news_editorial"]
         signal = {
             "kind": editorial["kind"],
@@ -884,9 +946,9 @@ def _editorial_picks(candidates, edition):
         )
         reasons[item.get("id")] = {
             "rule": rule,
-            "text": label if selected else lead_reasons[item["id"]]["text"],
+            "text": lead_reasons[item["id"]]["text"] if is_lead else label,
             "signal": signal,
-            "secondary_note": "Publisher diversity" if selected else "Edition lead",
+            "secondary_note": "Edition lead" if is_lead else "Publisher diversity",
             "score": rank(item, selected)[0],
             "publication_age_days": (edition - _published(item)).days,
             "kind": item["news_editorial"]["kind"],
@@ -896,16 +958,17 @@ def _editorial_picks(candidates, edition):
         selected.append(item)
         eligible.remove(item)
     return {
-        "lead_id": selected[0].get("id") if selected else None,
-        "roundup_ids": [row.get("id") for row in selected[1:]],
+        "strict_leads": strict_leads,
+        "lead_id": selected[0].get("id") if has_lead else None,
+        "roundup_ids": [row.get("id") for row in selected[int(has_lead) :]],
         "ranked_ids": [row.get("id") for row in ranked],
         "lead_reasons": lead_reasons,
         "pick_reasons": reasons,
         "method": _EDITORIAL_METHOD,
         "empty_reason": ""
-        if selected
+        if has_lead
         else (
-            "No sufficiently recent, explicitly dated development qualifies for a lead. "
+            "No recent development with qualifying source evidence can lead. "
             "Browse the collected stories below; unknown dates and commentary are not breaking news."
         ),
     }
@@ -1523,6 +1586,7 @@ def build_news_intelligence(
     patents=None,
     standards=None,
     historical=None,
+    strict_leads=False,
 ):
     """Build a news-only payload without changing source reports or the reading desk."""
     brief = reading_brief if isinstance(reading_brief, dict) else {}
@@ -1617,7 +1681,7 @@ def build_news_intelligence(
         "edition_comparison": copy.deepcopy(brief.get("edition_comparison") or {}),
         "stories": candidates,
         "accounts": accounts,
-        "editorial": _editorial_picks(candidates, edition),
+        "editorial": _editorial_picks(candidates, edition, strict_leads=strict_leads),
         "progression": progression,
         "coverage": {
             "topics": [
