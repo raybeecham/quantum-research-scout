@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-04 21:15 UTC_
+_Updated 2026-12-04 22:15 UTC_
 
 Rolling health is inferred from **29** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -47,7 +47,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Department of War Strategic Technology Releases | watch | 100% | 0 | 0 | 2026-12-04 | 2026-12-04 | fresh | 🟢 healthy |
 | DigiCert Blog | rss | 100% | 0 | 0 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
 | Distributed Sensing and Smart Dust Patents | patent | 99% | 0 | 0 | 2026-12-04 | 2026-11-19 | stale | 🟢 healthy |
-| Fortanix Quantum Security | watch | 100% | 0 | 0 | 2026-12-04 | 2026-11-12 | stale | 🟢 healthy |
+| Fortanix Quantum Security | watch | 100% | 0 | 0 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
 | Google Security Blog | rss | 100% | 0 | 0 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
 | Grants.gov · AI Forge | grant_opportunity | 100% | 0 | 0 | 2026-12-04 | 2026-07-22 | stale | 🟢 healthy |
 | Grants.gov · Advanced Computing | grant_opportunity | 100% | 0 | 0 | 2026-12-04 | 2026-10-16 | stale | 🟢 healthy |
@@ -99,7 +99,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Quantinuum News | url | 100% | 0 | 0 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
 | Quantum Computing Report | rss | 96% | 0 | 0 | 2026-12-04 | 2026-12-04 | fresh | 🟢 healthy |
 | Quantum Journal | rss | 98% | 0 | 0 | 2026-12-04 | 2026-11-27 | fresh | 🟢 healthy |
-| Quantum Zeitgeist | rss | 99% | 0 | 0 | 2026-12-04 | 2026-12-04 | fresh | 🔴 failing |
+| Quantum Zeitgeist | rss | 99% | 0 | 0 | 2026-12-04 | 2026-12-04 | fresh | 🟢 healthy |
 | SandboxAQ Blog | url | 100% | 0 | 0 | 2026-12-04 | 2026-12-01 | fresh | 🟢 healthy |
 | Strategic AI Systems Patents | patent | 99% | 0 | 0 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
 | Thales Cybersecurity Blog | url | 100% | 0 | 0 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
@@ -134,7 +134,7 @@ RSS and API are measured separately. Standby means no API request was made; work
 ## Operational Coverage
 
 - Coverage status: **WATCH**
-- Healthy sources: **101** of **108**
+- Healthy sources: **102** of **108**
 - Partial-coverage sources: **2**
 - Critical sources failing: **0**
 - Partial coverage: arXiv RSS cs.CR, arXiv RSS quant-ph

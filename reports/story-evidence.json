@@ -4683,6 +4683,13 @@
               "sequence": 1,
               "source": "arXiv RSS cs.CR",
               "url": "https://arxiv.org/abs/2612.05462"
+            },
+            {
+              "published_date": "2026-12-03",
+              "report_date": "2026-12-04",
+              "sequence": 3,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.05462"
             }
           ],
           "title": "A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange"
@@ -24712,6 +24719,13 @@
               "sequence": 0,
               "source": "The Quantum Insider",
               "url": "https://thequantuminsider.com/2026/12/04/abu-dhabi-government-post-quantum-security-readiness-programme"
+            },
+            {
+              "published_date": "2026-12-04",
+              "report_date": "2026-12-04",
+              "sequence": 2,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/04/abu-dhabi-government-post-quantum-security-readiness-programme"
             }
           ],
           "title": "Abu Dhabi Launches Government Post-Quantum Security Readiness Programme"
@@ -25102,6 +25116,26 @@
             }
           ],
           "title": "Your TLS certificate may unexpectedly expire soon | DigiCert"
+        }
+      ]
+    },
+    "https://www.fortanix.com/blog/post-quantum-cryptography-migration-accelerates-amid-cryptanalytic-findings": {
+      "captures": [
+        {
+          "excerpts": [
+            "New lattice cryptanalysis doesn't break ML-KEM or ML-DSA",
+            "Learn what experts and the NSA advise, and how Fortanix helps accelerate your PQC migration"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-02",
+              "report_date": "2026-12-04",
+              "sequence": 0,
+              "source": "Fortanix Quantum Security",
+              "url": "https://www.fortanix.com/blog/post-quantum-cryptography-migration-accelerates-amid-cryptanalytic-findings"
+            }
+          ],
+          "title": "Post Quantum Cryptography Migration Accelerates Amid Cryptanalytic Findings"
         }
       ]
     },
