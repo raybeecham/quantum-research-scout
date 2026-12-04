@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-04 08:15 UTC_
+_Updated 2026-12-04 09:15 UTC_
 
 Rolling health is inferred from **29** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -14,7 +14,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 
 | Source | Type | Success rate | Failure days | Advisory days | Last checked | Latest item | Freshness | Status |
 |---|---|---:|---:|---:|---|---|---|---|
-| ETSI Quantum Standards News | watch | 91% | 7 | 0 | 2026-12-04 | 2026-09-24 | stale | 🔴 failing |
+| ETSI Quantum Standards News | watch | 90% | 7 | 0 | 2026-12-04 | 2026-09-24 | stale | 🔴 failing |
 | Google Quantum AI | watch | 65% | 6 | 0 | 2026-12-04 | 2026-10-15 | fresh | 🟢 healthy |
 | Department of War Strategic Technology News | watch | 87% | 4 | 0 | 2026-12-04 | 2026-11-20 | fresh | 🟢 healthy |
 | Quantum Computing Patents | patent | 91% | 4 | 0 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
@@ -99,11 +99,11 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Quantinuum News | url | 100% | 0 | 0 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
 | Quantum Computing Report | rss | 96% | 0 | 0 | 2026-12-04 | 2026-12-04 | fresh | 🟢 healthy |
 | Quantum Journal | rss | 98% | 0 | 0 | 2026-12-04 | 2026-11-27 | fresh | 🟢 healthy |
-| Quantum Zeitgeist | rss | 99% | 0 | 0 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
+| Quantum Zeitgeist | rss | 99% | 0 | 0 | 2026-12-04 | 2026-12-04 | fresh | 🟢 healthy |
 | SandboxAQ Blog | url | 100% | 0 | 0 | 2026-12-04 | 2026-12-01 | fresh | 🟢 healthy |
 | Strategic AI Systems Patents | patent | 99% | 0 | 0 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
 | Thales Cybersecurity Blog | url | 100% | 0 | 0 | 2026-12-04 | 2026-12-02 | fresh | 🟢 healthy |
-| The Quantum Insider | rss | 100% | 0 | 0 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
+| The Quantum Insider | rss | 100% | 0 | 0 | 2026-12-04 | 2026-12-04 | fresh | 🟢 healthy |
 | Trail of Bits Cryptography | rss | 100% | 0 | 0 | 2026-12-04 | 2026-12-01 | fresh | 🟢 healthy |
 | USAspending · AI Forge | federal_award | 100% | 0 | 0 | 2026-12-04 | 2026-09-28 | stale | 🟢 healthy |
 | USAspending · Advanced Computing | federal_award | 100% | 0 | 0 | 2026-12-04 | 2026-12-01 | fresh | 🟢 healthy |
