@@ -27,7 +27,7 @@
           "type": "url"
         }
       ],
-      "evidence_count": 1,
+      "evidence_count": 2,
       "first_party_evidence_count": 0,
       "name": "NSA",
       "priority": "high",
@@ -241,8 +241,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 33,
-      "first_party_evidence_count": 26,
+      "evidence_count": 35,
+      "first_party_evidence_count": 27,
       "name": "Cisco",
       "priority": "high",
       "status": "covered",
@@ -262,8 +262,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 17,
-      "first_party_evidence_count": 13,
+      "evidence_count": 18,
+      "first_party_evidence_count": 14,
       "name": "Cloudflare",
       "priority": "high",
       "status": "covered",
@@ -294,8 +294,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 11,
-      "first_party_evidence_count": 8,
+      "evidence_count": 12,
+      "first_party_evidence_count": 9,
       "name": "DigiCert",
       "priority": "high",
       "status": "covered",
@@ -581,7 +581,7 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 31,
+      "evidence_count": 33,
       "first_party_evidence_count": 20,
       "name": "QuSecure",
       "priority": "high",
@@ -2257,8 +2257,32 @@
         "Cisco Systems"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 20,
+      "current_evidence_count": 22,
       "evidence": [
+        {
+          "date": "2026-12-03",
+          "key": "https://quantumzeitgeist.com/quantum-safe-upgrade-cisco-dont-your",
+          "report": "2026-12/2026-12-03-digest.md",
+          "score": 220,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Cisco says don\u2019t pause your quantum-safe upgrade yet",
+          "url": "https://quantumzeitgeist.com/quantum-safe-upgrade-cisco-dont-your"
+        },
+        {
+          "date": "2026-12-03",
+          "key": "https://blogs.cisco.com/security/ai-just-stress-tested-post-quantum-cryptography-dont-pause-accelerate",
+          "report": "2026-12/2026-12-03-digest.md",
+          "score": 100,
+          "source": "Cisco Quantum-Safe Updates",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "AI Just Stress-Tested Post-Quantum Cryptography. Don\u2019t Pause. Accelerate.",
+          "url": "https://blogs.cisco.com/security/ai-just-stress-tested-post-quantum-cryptography-dont-pause-accelerate"
+        },
         {
           "date": "2026-10-22",
           "key": "https://blogs.cisco.com/news/are-you-post-quantum-ready-build-quantum-readiness-into-todays-infrastructure",
@@ -2812,16 +2836,16 @@
           "url": "https://blogs.cisco.com/tag/quantum-safecomputing"
         }
       ],
-      "evidence_count": 33,
+      "evidence_count": 35,
       "first_seen": "2026-03-25",
       "historical_evidence_count": 13,
-      "latest_seen": "2026-10-22",
-      "momentum": "stable",
+      "latest_seen": "2026-12-03",
+      "momentum": "rising",
       "name": "Cisco",
       "prior_count": 0,
       "priority": "high",
-      "recent_count": 0,
-      "status": "dormant",
+      "recent_count": 2,
+      "status": "active",
       "themes": [
         "PQC / Crypto Agility",
         "Quantum Hardware",
@@ -2834,8 +2858,32 @@
         "QuProtect"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 12,
+      "current_evidence_count": 14,
       "evidence": [
+        {
+          "date": "2026-12-03",
+          "key": "https://quantumzeitgeist.com/post-quantum-security-tls-1-3-qusecure",
+          "report": "2026-12/2026-12-03-digest.md",
+          "score": 175,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "TLS 1.3 is the first step to post-quantum security, QuSecure says",
+          "url": "https://quantumzeitgeist.com/post-quantum-security-tls-1-3-qusecure"
+        },
+        {
+          "date": "2026-12-03",
+          "key": "https://quantumzeitgeist.com/quantum-safe-crypto-air-force-qusecure",
+          "report": "2026-12/2026-12-03-digest.md",
+          "score": 135,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Air Force tests quantum-safe crypto in four weeks with QuSecure",
+          "url": "https://quantumzeitgeist.com/quantum-safe-crypto-air-force-qusecure"
+        },
         {
           "date": "2026-12-02",
           "key": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition",
@@ -3437,15 +3485,15 @@
           "url": "https://newsroom.accenture.com/news/2025/accenture-invests-in-qusecure-to-protect-against-future-quantum-threats-with-crypto-agility"
         }
       ],
-      "evidence_count": 31,
+      "evidence_count": 33,
       "first_seen": "2026-07-07",
       "historical_evidence_count": 19,
-      "latest_seen": "2026-12-02",
+      "latest_seen": "2026-12-03",
       "momentum": "rising",
       "name": "QuSecure",
       "prior_count": 0,
       "priority": "high",
-      "recent_count": 3,
+      "recent_count": 5,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -3772,6 +3820,245 @@
       "recent_count": 0,
       "status": "dormant",
       "themes": [
+        "PQC / Crypto Agility",
+        "Standards / Government"
+      ],
+      "type": "company"
+    },
+    {
+      "aliases": [],
+      "case_sensitive_aliases": [],
+      "current_evidence_count": 18,
+      "evidence": [
+        {
+          "date": "2026-12-03",
+          "key": "https://blog.cloudflare.com/project-quantum-leap",
+          "report": "2026-12/2026-12-03-digest.md",
+          "score": 55,
+          "source": "Cloudflare Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+          "url": "https://blog.cloudflare.com/project-quantum-leap"
+        },
+        {
+          "date": "2026-11-09",
+          "key": "https://www.infoq.com/news/2026/11/cloudflare-merkle-certificates",
+          "report": "2026-11/2026-11-09-digest.md",
+          "score": 60,
+          "source": "InfoQ Quantum Computing",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Cloudflare Develops Public Certificate Authority for Post-Quantum Web Security",
+          "url": "https://www.infoq.com/news/2026/11/cloudflare-merkle-certificates"
+        },
+        {
+          "date": "2026-11-06",
+          "key": "https://blog.cloudflare.com/vole-mole",
+          "report": "2026-11/2026-11-06-digest.md",
+          "score": 55,
+          "source": "Cloudflare Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "The post-quantum future of web privacy",
+          "url": "https://blog.cloudflare.com/vole-mole"
+        },
+        {
+          "date": "2026-10-31",
+          "key": "https://www.infoq.com/news/2026/10/cf-pq-geokey-manager",
+          "report": "2026-10/2026-10-31-digest.md",
+          "score": 116,
+          "source": "InfoQ Quantum Computing",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Cloudflare\u2019s Post-Quantum GeoKey Manager Enters Closed Beta Without Attribute-Based Encryption",
+          "url": "https://www.infoq.com/news/2026/10/cf-pq-geokey-manager"
+        },
+        {
+          "date": "2026-10-23",
+          "key": "https://blog.cloudflare.com/post-quantum-geo-key-manager",
+          "report": "2026-10/2026-10-23-digest.md",
+          "score": 55,
+          "source": "Cloudflare Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Bringing post-quantum cryptography to geographically fenced key management",
+          "url": "https://blog.cloudflare.com/post-quantum-geo-key-manager"
+        },
+        {
+          "date": "2026-10-01",
+          "key": "https://blog.cloudflare.com/workers-ml-kem-ml-dsa-support",
+          "report": "2026-10/2026-10-01-digest.md",
+          "score": 169,
+          "source": "Cloudflare Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Support for modern cryptographic algorithms in Workers",
+          "url": "https://blog.cloudflare.com/workers-ml-kem-ml-dsa-support"
+        },
+        {
+          "date": "2026-09-29",
+          "key": "https://blog.cloudflare.com/pq-ca-with-mtcs",
+          "report": "2026-09/2026-09-29-digest.md",
+          "score": 69,
+          "source": "Cloudflare Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Building a post-quantum certificate authority with Merkle Tree Certificates",
+          "url": "https://blog.cloudflare.com/pq-ca-with-mtcs"
+        },
+        {
+          "date": "2026-09-29",
+          "key": "https://blog.cloudflare.com/cloudflare-certificate-authority",
+          "report": "2026-09/2026-09-29-digest.md",
+          "score": 47,
+          "source": "Cloudflare Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Building a certificate authority for the whole Internet",
+          "url": "https://blog.cloudflare.com/cloudflare-certificate-authority"
+        },
+        {
+          "date": "2026-09-29",
+          "key": "https://blog.cloudflare.com/ipsec-downgrade-protection",
+          "report": "2026-09/2026-09-29-digest.md",
+          "score": 47,
+          "source": "Cloudflare Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Preventing quantum downgrade attacks against IPsec",
+          "url": "https://blog.cloudflare.com/ipsec-downgrade-protection"
+        },
+        {
+          "date": "2026-09-10",
+          "key": "https://blog.cloudflare.com/post-quantum-dnssec-1111",
+          "report": "2026-09/2026-09-10-digest.md",
+          "score": 144,
+          "source": "Cloudflare Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "1.1.1.1 now supports post-quantum DNSSEC, all 2,420 bytes of it",
+          "url": "https://blog.cloudflare.com/post-quantum-dnssec-1111"
+        },
+        {
+          "date": "2026-09-08",
+          "key": "https://blog.cloudflare.com/automatic-key-exchange-for-origins",
+          "report": "2026-09/2026-09-08-digest.md",
+          "score": 69,
+          "source": "Cloudflare Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Automatic Key Exchange: faster, post-quantum secure origin handshakes for 45 billion daily connections (and counting)",
+          "url": "https://blog.cloudflare.com/automatic-key-exchange-for-origins"
+        },
+        {
+          "date": "2026-08-11",
+          "key": "https://quantumzeitgeist.com/quantum-fedramp-high-cloudflare-government",
+          "report": "2026-08/2026-08-11-digest.md",
+          "score": 100,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "Standards / Government"
+          ],
+          "title": "Cloudflare achieves quantum-secure FedRAMP High for U.S. government work",
+          "url": "https://quantumzeitgeist.com/quantum-fedramp-high-cloudflare-government"
+        },
+        {
+          "date": "2026-08-10",
+          "key": "https://thequantuminsider.com/2026/08/10/cloudflare-quantum-safe-government-security-fedramp-high",
+          "report": "2026-08/2026-08-10-digest.md",
+          "score": 100,
+          "source": "The Quantum Insider",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Cloudflare Expands Quantum-Safe Government Security Platform With FedRAMP High Authorization",
+          "url": "https://thequantuminsider.com/2026/08/10/cloudflare-quantum-safe-government-security-fedramp-high"
+        },
+        {
+          "date": "2026-08-06",
+          "key": "https://blog.cloudflare.com/mcp-v2",
+          "report": "2026-08/2026-08-06-digest.md",
+          "score": 26,
+          "source": "Cloudflare Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "The next generation of MCP",
+          "url": "https://blog.cloudflare.com/mcp-v2"
+        },
+        {
+          "date": "2026-08-03",
+          "key": "https://blog.cloudflare.com/smaller-faster-safer-models",
+          "report": "2026-08/2026-08-03-digest.md",
+          "score": 22,
+          "source": "Cloudflare Blog",
+          "themes": [
+            "AI Security"
+          ],
+          "title": "Smaller, faster, safer: running Kimi and GLM at scale",
+          "url": "https://blog.cloudflare.com/smaller-faster-safer-models"
+        },
+        {
+          "date": "2026-07-29",
+          "key": "https://blog.cloudflare.com/post-quantum-authentication-to-origins",
+          "report": "2026-07/2026-07-29-digest.md",
+          "score": 55,
+          "source": "Cloudflare Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Post-quantum authentication to origins is now supported",
+          "url": "https://blog.cloudflare.com/post-quantum-authentication-to-origins"
+        },
+        {
+          "date": "2026-07-09",
+          "key": "https://blog.cloudflare.com/ml-dsa-will-have-to-do",
+          "report": "2026-07/2026-07-09-digest.md",
+          "score": 139,
+          "source": "Cloudflare Post-Quantum Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Why we cannot wait for better post-quantum signature algorithms",
+          "url": "https://blog.cloudflare.com/ml-dsa-will-have-to-do"
+        },
+        {
+          "date": "2026-06-23",
+          "key": "https://blog.cloudflare.com/post-quantum-eo-2026",
+          "report": "2026-06/2026-06-23-digest.md",
+          "score": 50,
+          "source": "Cloudflare Post-Quantum Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "The post-quantum EO is an important milestone. Now it\u2019s time to get to work",
+          "url": "https://blog.cloudflare.com/post-quantum-eo-2026"
+        }
+      ],
+      "evidence_count": 18,
+      "first_seen": "2026-06-23",
+      "historical_evidence_count": 0,
+      "latest_seen": "2026-12-03",
+      "momentum": "rising",
+      "name": "Cloudflare",
+      "prior_count": 0,
+      "priority": "high",
+      "recent_count": 1,
+      "status": "active",
+      "themes": [
+        "AI Security",
         "PQC / Crypto Agility",
         "Standards / Government"
       ],
@@ -4231,233 +4518,6 @@
       "status": "quiet",
       "themes": [
         "PQC / Crypto Agility"
-      ],
-      "type": "company"
-    },
-    {
-      "aliases": [],
-      "case_sensitive_aliases": [],
-      "current_evidence_count": 17,
-      "evidence": [
-        {
-          "date": "2026-11-09",
-          "key": "https://www.infoq.com/news/2026/11/cloudflare-merkle-certificates",
-          "report": "2026-11/2026-11-09-digest.md",
-          "score": 60,
-          "source": "InfoQ Quantum Computing",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Cloudflare Develops Public Certificate Authority for Post-Quantum Web Security",
-          "url": "https://www.infoq.com/news/2026/11/cloudflare-merkle-certificates"
-        },
-        {
-          "date": "2026-11-06",
-          "key": "https://blog.cloudflare.com/vole-mole",
-          "report": "2026-11/2026-11-06-digest.md",
-          "score": 55,
-          "source": "Cloudflare Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "The post-quantum future of web privacy",
-          "url": "https://blog.cloudflare.com/vole-mole"
-        },
-        {
-          "date": "2026-10-31",
-          "key": "https://www.infoq.com/news/2026/10/cf-pq-geokey-manager",
-          "report": "2026-10/2026-10-31-digest.md",
-          "score": 116,
-          "source": "InfoQ Quantum Computing",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Cloudflare\u2019s Post-Quantum GeoKey Manager Enters Closed Beta Without Attribute-Based Encryption",
-          "url": "https://www.infoq.com/news/2026/10/cf-pq-geokey-manager"
-        },
-        {
-          "date": "2026-10-23",
-          "key": "https://blog.cloudflare.com/post-quantum-geo-key-manager",
-          "report": "2026-10/2026-10-23-digest.md",
-          "score": 55,
-          "source": "Cloudflare Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Bringing post-quantum cryptography to geographically fenced key management",
-          "url": "https://blog.cloudflare.com/post-quantum-geo-key-manager"
-        },
-        {
-          "date": "2026-10-01",
-          "key": "https://blog.cloudflare.com/workers-ml-kem-ml-dsa-support",
-          "report": "2026-10/2026-10-01-digest.md",
-          "score": 169,
-          "source": "Cloudflare Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Support for modern cryptographic algorithms in Workers",
-          "url": "https://blog.cloudflare.com/workers-ml-kem-ml-dsa-support"
-        },
-        {
-          "date": "2026-09-29",
-          "key": "https://blog.cloudflare.com/pq-ca-with-mtcs",
-          "report": "2026-09/2026-09-29-digest.md",
-          "score": 69,
-          "source": "Cloudflare Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Building a post-quantum certificate authority with Merkle Tree Certificates",
-          "url": "https://blog.cloudflare.com/pq-ca-with-mtcs"
-        },
-        {
-          "date": "2026-09-29",
-          "key": "https://blog.cloudflare.com/cloudflare-certificate-authority",
-          "report": "2026-09/2026-09-29-digest.md",
-          "score": 47,
-          "source": "Cloudflare Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Building a certificate authority for the whole Internet",
-          "url": "https://blog.cloudflare.com/cloudflare-certificate-authority"
-        },
-        {
-          "date": "2026-09-29",
-          "key": "https://blog.cloudflare.com/ipsec-downgrade-protection",
-          "report": "2026-09/2026-09-29-digest.md",
-          "score": 47,
-          "source": "Cloudflare Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Preventing quantum downgrade attacks against IPsec",
-          "url": "https://blog.cloudflare.com/ipsec-downgrade-protection"
-        },
-        {
-          "date": "2026-09-10",
-          "key": "https://blog.cloudflare.com/post-quantum-dnssec-1111",
-          "report": "2026-09/2026-09-10-digest.md",
-          "score": 144,
-          "source": "Cloudflare Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "1.1.1.1 now supports post-quantum DNSSEC, all 2,420 bytes of it",
-          "url": "https://blog.cloudflare.com/post-quantum-dnssec-1111"
-        },
-        {
-          "date": "2026-09-08",
-          "key": "https://blog.cloudflare.com/automatic-key-exchange-for-origins",
-          "report": "2026-09/2026-09-08-digest.md",
-          "score": 69,
-          "source": "Cloudflare Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Automatic Key Exchange: faster, post-quantum secure origin handshakes for 45 billion daily connections (and counting)",
-          "url": "https://blog.cloudflare.com/automatic-key-exchange-for-origins"
-        },
-        {
-          "date": "2026-08-11",
-          "key": "https://quantumzeitgeist.com/quantum-fedramp-high-cloudflare-government",
-          "report": "2026-08/2026-08-11-digest.md",
-          "score": 100,
-          "source": "Quantum Zeitgeist",
-          "themes": [
-            "Standards / Government"
-          ],
-          "title": "Cloudflare achieves quantum-secure FedRAMP High for U.S. government work",
-          "url": "https://quantumzeitgeist.com/quantum-fedramp-high-cloudflare-government"
-        },
-        {
-          "date": "2026-08-10",
-          "key": "https://thequantuminsider.com/2026/08/10/cloudflare-quantum-safe-government-security-fedramp-high",
-          "report": "2026-08/2026-08-10-digest.md",
-          "score": 100,
-          "source": "The Quantum Insider",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Cloudflare Expands Quantum-Safe Government Security Platform With FedRAMP High Authorization",
-          "url": "https://thequantuminsider.com/2026/08/10/cloudflare-quantum-safe-government-security-fedramp-high"
-        },
-        {
-          "date": "2026-08-06",
-          "key": "https://blog.cloudflare.com/mcp-v2",
-          "report": "2026-08/2026-08-06-digest.md",
-          "score": 26,
-          "source": "Cloudflare Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "The next generation of MCP",
-          "url": "https://blog.cloudflare.com/mcp-v2"
-        },
-        {
-          "date": "2026-08-03",
-          "key": "https://blog.cloudflare.com/smaller-faster-safer-models",
-          "report": "2026-08/2026-08-03-digest.md",
-          "score": 22,
-          "source": "Cloudflare Blog",
-          "themes": [
-            "AI Security"
-          ],
-          "title": "Smaller, faster, safer: running Kimi and GLM at scale",
-          "url": "https://blog.cloudflare.com/smaller-faster-safer-models"
-        },
-        {
-          "date": "2026-07-29",
-          "key": "https://blog.cloudflare.com/post-quantum-authentication-to-origins",
-          "report": "2026-07/2026-07-29-digest.md",
-          "score": 55,
-          "source": "Cloudflare Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Post-quantum authentication to origins is now supported",
-          "url": "https://blog.cloudflare.com/post-quantum-authentication-to-origins"
-        },
-        {
-          "date": "2026-07-09",
-          "key": "https://blog.cloudflare.com/ml-dsa-will-have-to-do",
-          "report": "2026-07/2026-07-09-digest.md",
-          "score": 139,
-          "source": "Cloudflare Post-Quantum Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Why we cannot wait for better post-quantum signature algorithms",
-          "url": "https://blog.cloudflare.com/ml-dsa-will-have-to-do"
-        },
-        {
-          "date": "2026-06-23",
-          "key": "https://blog.cloudflare.com/post-quantum-eo-2026",
-          "report": "2026-06/2026-06-23-digest.md",
-          "score": 50,
-          "source": "Cloudflare Post-Quantum Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "The post-quantum EO is an important milestone. Now it\u2019s time to get to work",
-          "url": "https://blog.cloudflare.com/post-quantum-eo-2026"
-        }
-      ],
-      "evidence_count": 17,
-      "first_seen": "2026-06-23",
-      "historical_evidence_count": 0,
-      "latest_seen": "2026-11-09",
-      "momentum": "stable",
-      "name": "Cloudflare",
-      "prior_count": 0,
-      "priority": "high",
-      "recent_count": 0,
-      "status": "quiet",
-      "themes": [
-        "AI Security",
-        "PQC / Crypto Agility",
-        "Standards / Government"
       ],
       "type": "company"
     },
@@ -5112,8 +5172,20 @@
     {
       "aliases": [],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 11,
+      "current_evidence_count": 12,
       "evidence": [
+        {
+          "date": "2026-12-03",
+          "key": "https://www.digicert.com/blog/before-you-promise-post-quantum-security",
+          "report": "2026-12/2026-12-03-digest.md",
+          "score": 67,
+          "source": "DigiCert Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Before you promise post-quantum security | DigiCert",
+          "url": "https://www.digicert.com/blog/before-you-promise-post-quantum-security"
+        },
         {
           "date": "2026-11-10",
           "key": "https://www.digicert.com/blog/pki-in-transition-lessons-from-emudhra",
@@ -5247,16 +5319,16 @@
           "url": "https://quantumzeitgeist.com/post-quantum-cryptography-digicerts-edition-simplifies"
         }
       ],
-      "evidence_count": 11,
+      "evidence_count": 12,
       "first_seen": "2026-08-03",
       "historical_evidence_count": 0,
-      "latest_seen": "2026-11-10",
-      "momentum": "stable",
+      "latest_seen": "2026-12-03",
+      "momentum": "rising",
       "name": "DigiCert",
       "prior_count": 0,
       "priority": "high",
-      "recent_count": 0,
-      "status": "quiet",
+      "recent_count": 1,
+      "status": "active",
       "themes": [
         "PQC / Crypto Agility"
       ],
@@ -5660,9 +5732,9 @@
       "first_seen": "2024-12-09",
       "historical_evidence_count": 2,
       "latest_seen": "2026-11-19",
-      "momentum": "declining",
+      "momentum": "stable",
       "name": "Google Quantum AI",
-      "prior_count": 1,
+      "prior_count": 0,
       "priority": "high",
       "recent_count": 0,
       "status": "quiet",
@@ -7007,6 +7079,53 @@
     },
     {
       "aliases": [
+        "National Security Agency"
+      ],
+      "case_sensitive_aliases": [],
+      "current_evidence_count": 2,
+      "evidence": [
+        {
+          "date": "2026-12-03",
+          "key": "https://quantumzeitgeist.com/quantum-safe-systems-nsa-buyers-must",
+          "report": "2026-12/2026-12-03-digest.md",
+          "score": 115,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "NSA says buyers must demand quantum-safe systems",
+          "url": "https://quantumzeitgeist.com/quantum-safe-systems-nsa-buyers-must"
+        },
+        {
+          "date": "2026-12-02",
+          "key": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition",
+          "report": "2026-12/2026-12-02-digest.md",
+          "score": 128,
+          "source": "QuSecure Press Releases",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Upgrade to Post-Quantum Cryptography and Crypto-Agility Today: QuSecure Responds to NSA's Call for Immediate Transition",
+          "url": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition"
+        }
+      ],
+      "evidence_count": 2,
+      "first_seen": "2026-12-02",
+      "historical_evidence_count": 0,
+      "latest_seen": "2026-12-03",
+      "momentum": "rising",
+      "name": "NSA",
+      "prior_count": 0,
+      "priority": "high",
+      "recent_count": 2,
+      "status": "active",
+      "themes": [
+        "PQC / Crypto Agility"
+      ],
+      "type": "government"
+    },
+    {
+      "aliases": [
         "OQS",
         "liboqs"
       ],
@@ -7102,41 +7221,6 @@
         "PQC / Crypto Agility"
       ],
       "type": "consulting"
-    },
-    {
-      "aliases": [
-        "National Security Agency"
-      ],
-      "case_sensitive_aliases": [],
-      "current_evidence_count": 1,
-      "evidence": [
-        {
-          "date": "2026-12-02",
-          "key": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition",
-          "report": "2026-12/2026-12-02-digest.md",
-          "score": 128,
-          "source": "QuSecure Press Releases",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Upgrade to Post-Quantum Cryptography and Crypto-Agility Today: QuSecure Responds to NSA's Call for Immediate Transition",
-          "url": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition"
-        }
-      ],
-      "evidence_count": 1,
-      "first_seen": "2026-12-02",
-      "historical_evidence_count": 0,
-      "latest_seen": "2026-12-02",
-      "momentum": "rising",
-      "name": "NSA",
-      "prior_count": 0,
-      "priority": "high",
-      "recent_count": 1,
-      "status": "active",
-      "themes": [
-        "PQC / Crypto Agility"
-      ],
-      "type": "government"
     },
     {
       "aliases": [
@@ -7572,7 +7656,7 @@
       "latest_seen": "2026-11-20",
       "momentum": "declining",
       "name": "Infleqtion",
-      "prior_count": 3,
+      "prior_count": 1,
       "priority": "medium",
       "recent_count": 0,
       "status": "quiet",
@@ -8875,9 +8959,9 @@
       "first_seen": "2026-01-08",
       "historical_evidence_count": 2,
       "latest_seen": "2026-12-02",
-      "momentum": "declining",
+      "momentum": "stable",
       "name": "Quantum error correction",
-      "prior_count": 6,
+      "prior_count": 4,
       "priority": "critical",
       "recent_count": 4,
       "status": "active",
@@ -10534,8 +10618,32 @@
       "case_sensitive_aliases": [
         "QKD"
       ],
-      "current_evidence_count": 33,
+      "current_evidence_count": 35,
       "evidence": [
+        {
+          "date": "2026-12-03",
+          "key": "https://quantumcomputingreport.com/heriot-watt-icfo-and-strathclyde-researchers-extend-single-photon-qkd-reach-to-227-km-using-dynamic-decoy-states",
+          "report": "2026-12/2026-12-03-digest.md",
+          "score": 55,
+          "source": "Quantum Computing Report",
+          "themes": [
+            "Quantum Networking"
+          ],
+          "title": "Heriot-Watt, ICFO, and Strathclyde Researchers Extend Single-Photon QKD Reach to 227 km Using Dynamic Decoy States",
+          "url": "https://quantumcomputingreport.com/heriot-watt-icfo-and-strathclyde-researchers-extend-single-photon-qkd-reach-to-227-km-using-dynamic-decoy-states"
+        },
+        {
+          "date": "2026-12-03",
+          "key": "https://quantumcomputingreport.com/falqon-systems-launches-falqon-5000-series-mdi-qkd-infrastructure-with-forschungszentrum-julich-as-launch-customer",
+          "report": "2026-12/2026-12-03-digest.md",
+          "score": 52,
+          "source": "Quantum Computing Report",
+          "themes": [
+            "Quantum Networking"
+          ],
+          "title": "Falqon Systems Launches Falqon 5000 Series MDI-QKD Infrastructure with Forschungszentrum J\u00fclich as Launch Customer",
+          "url": "https://quantumcomputingreport.com/falqon-systems-launches-falqon-5000-series-mdi-qkd-infrastructure-with-forschungszentrum-julich-as-launch-customer"
+        },
         {
           "date": "2026-12-01",
           "key": "https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment",
@@ -11029,15 +11137,15 @@
           "url": "https://quantumcomputinginc.com/news/press-releases/2026/quantum-computing-inc.-to-showcase-quantum-secure-communications-beyond-quantum-key-distribution-at-ecoc-2026"
         }
       ],
-      "evidence_count": 37,
+      "evidence_count": 39,
       "first_seen": "2026-06-29",
       "historical_evidence_count": 4,
-      "latest_seen": "2026-12-01",
+      "latest_seen": "2026-12-03",
       "momentum": "declining",
       "name": "Quantum key distribution",
       "prior_count": 8,
       "priority": "high",
-      "recent_count": 2,
+      "recent_count": 4,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -11337,7 +11445,7 @@
       "latest_seen": "2026-12-02",
       "momentum": "rising",
       "name": "Quantum networking",
-      "prior_count": 1,
+      "prior_count": 0,
       "priority": "high",
       "recent_count": 3,
       "status": "active",
@@ -11761,6 +11869,6 @@
       "type": "technology"
     }
   ],
-  "updated_at": "2026-12-03T23:23:43.022079+00:00",
+  "updated_at": "2026-12-04T01:16:54.186476+00:00",
   "version": 2
 }

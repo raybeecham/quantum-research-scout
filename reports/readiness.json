@@ -174,6 +174,141 @@
     },
     {
       "confidence": "high",
+      "evidence_count": 24,
+      "historical_evidence_count": 12,
+      "latest_evidence_at": "2026-12-03",
+      "name": "Cisco",
+      "priority": "high",
+      "source_count": 3,
+      "stage": "pilot",
+      "stage_label": "Pilot / Testing",
+      "stage_rank": 4,
+      "supporting_evidence": [
+        {
+          "date": "2026-12-03",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "tested"
+          ],
+          "observed_stage": "pilot",
+          "observed_stage_label": "Pilot / Testing",
+          "rank": 4,
+          "source": "Cisco Quantum-Safe Updates",
+          "title": "AI Just Stress-Tested Post-Quantum Cryptography. Don\u2019t Pause. Accelerate.",
+          "url": "https://blogs.cisco.com/security/ai-just-stress-tested-post-quantum-cryptography-dont-pause-accelerate"
+        },
+        {
+          "date": "2026-10-22",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "readiness"
+          ],
+          "observed_stage": "planning",
+          "observed_stage_label": "Planning",
+          "rank": 3,
+          "source": "Cisco Quantum-Safe Updates",
+          "title": "Are You Post-Quantum Ready? Build Quantum Readiness Into Today\u2019s Infrastructure Strategy",
+          "url": "https://blogs.cisco.com/news/are-you-post-quantum-ready-build-quantum-readiness-into-todays-infrastructure"
+        },
+        {
+          "date": "2026-10-15",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "readiness"
+          ],
+          "observed_stage": "planning",
+          "observed_stage_label": "Planning",
+          "rank": 3,
+          "source": "Cisco Quantum-Safe Updates",
+          "title": "The Quantum Security Transition: A Policy Agenda for Post-Quantum Readiness in Asia Pacific",
+          "url": "https://blogs.cisco.com/gov/the-quantum-security-transition-a-policy-agenda-for-post-quantum-readiness-in-asia-pacific"
+        },
+        {
+          "date": "2026-12-03",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "quantum-safe"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "Quantum Zeitgeist",
+          "title": "Cisco says don\u2019t pause your quantum-safe upgrade yet",
+          "url": "https://quantumzeitgeist.com/quantum-safe-upgrade-cisco-dont-your"
+        },
+        {
+          "date": "2026-09-28",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "Cisco Quantum-Safe Updates",
+          "title": "Automating Post-Quantum IPsec on Cisco Routers \u2013 IPsec Series, Part 12",
+          "url": "https://blogs.cisco.com/developer/automating-post-quantum-ipsec-on-cisco-routers-ipsec-series-part-12"
+        },
+        {
+          "date": "2026-09-28",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "historical": true,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "Cisco Quantum-Safe Updates",
+          "title": "Automating Post-Quantum IPsec on Cisco Routers - IPsec Series, Part 12",
+          "url": "https://blogs.cisco.com/cisco-devnet/automating-post-quantum-ipsec-on-cisco-routers-ipsec-series-part-12"
+        },
+        {
+          "date": "2026-09-22",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "pqc"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "Cisco Quantum-Safe Updates",
+          "title": "PQC for Dummies\u2014Cisco Special Edition: Why we wrote it",
+          "url": "https://blogs.cisco.com/networking/pqc-for-dummies-cisco-special-edition-why-we-wrote-it"
+        },
+        {
+          "date": "2026-09-01",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "Cisco Quantum-Safe Updates",
+          "title": "Post-Quantum Key Exchange on Cisco Routers \u2013 IPsec Series, Part 9",
+          "url": "https://blogs.cisco.com/developer/post-quantum-key-exchange-on-cisco-routers-ipsec-series-part-9"
+        }
+      ],
+      "type": "company"
+    },
+    {
+      "confidence": "high",
       "evidence_count": 7,
       "historical_evidence_count": 5,
       "latest_evidence_at": "2026-11-23",
@@ -298,9 +433,9 @@
     },
     {
       "confidence": "high",
-      "evidence_count": 21,
+      "evidence_count": 23,
       "historical_evidence_count": 16,
-      "latest_evidence_at": "2026-12-02",
+      "latest_evidence_at": "2026-12-03",
       "name": "QuSecure",
       "priority": "high",
       "source_count": 4,
@@ -867,144 +1002,9 @@
     },
     {
       "confidence": "high",
-      "evidence_count": 22,
-      "historical_evidence_count": 12,
-      "latest_evidence_at": "2026-10-22",
-      "name": "Cisco",
-      "priority": "high",
-      "source_count": 2,
-      "stage": "planning",
-      "stage_label": "Planning",
-      "stage_rank": 3,
-      "supporting_evidence": [
-        {
-          "date": "2026-10-22",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "readiness"
-          ],
-          "observed_stage": "planning",
-          "observed_stage_label": "Planning",
-          "rank": 3,
-          "source": "Cisco Quantum-Safe Updates",
-          "title": "Are You Post-Quantum Ready? Build Quantum Readiness Into Today\u2019s Infrastructure Strategy",
-          "url": "https://blogs.cisco.com/news/are-you-post-quantum-ready-build-quantum-readiness-into-todays-infrastructure"
-        },
-        {
-          "date": "2026-10-15",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "readiness"
-          ],
-          "observed_stage": "planning",
-          "observed_stage_label": "Planning",
-          "rank": 3,
-          "source": "Cisco Quantum-Safe Updates",
-          "title": "The Quantum Security Transition: A Policy Agenda for Post-Quantum Readiness in Asia Pacific",
-          "url": "https://blogs.cisco.com/gov/the-quantum-security-transition-a-policy-agenda-for-post-quantum-readiness-in-asia-pacific"
-        },
-        {
-          "date": "2026-09-28",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "Cisco Quantum-Safe Updates",
-          "title": "Automating Post-Quantum IPsec on Cisco Routers \u2013 IPsec Series, Part 12",
-          "url": "https://blogs.cisco.com/developer/automating-post-quantum-ipsec-on-cisco-routers-ipsec-series-part-12"
-        },
-        {
-          "date": "2026-09-28",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "historical": true,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "Cisco Quantum-Safe Updates",
-          "title": "Automating Post-Quantum IPsec on Cisco Routers - IPsec Series, Part 12",
-          "url": "https://blogs.cisco.com/cisco-devnet/automating-post-quantum-ipsec-on-cisco-routers-ipsec-series-part-12"
-        },
-        {
-          "date": "2026-09-22",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "pqc"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "Cisco Quantum-Safe Updates",
-          "title": "PQC for Dummies\u2014Cisco Special Edition: Why we wrote it",
-          "url": "https://blogs.cisco.com/networking/pqc-for-dummies-cisco-special-edition-why-we-wrote-it"
-        },
-        {
-          "date": "2026-09-01",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "Cisco Quantum-Safe Updates",
-          "title": "Post-Quantum Key Exchange on Cisco Routers \u2013 IPsec Series, Part 9",
-          "url": "https://blogs.cisco.com/developer/post-quantum-key-exchange-on-cisco-routers-ipsec-series-part-9"
-        },
-        {
-          "date": "2026-09-01",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "historical": true,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "Cisco Quantum-Safe Updates",
-          "title": "Post-Quantum Key Exchange on Cisco Routers - IPsec Series, Part 9",
-          "url": "https://blogs.cisco.com/cisco-devnet/post-quantum-key-exchange-on-cisco-routers-ipsec-series-part-9"
-        },
-        {
-          "date": "2026-08-25",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "QuantumNews.ai",
-          "title": "strongSwan helps Cisco build a test for post-quantum IKEv2 security",
-          "url": "https://quantumzeitgeist.com/post-quantum-ikev2-security-strongswan-helps"
-        }
-      ],
-      "type": "company"
-    },
-    {
-      "confidence": "high",
-      "evidence_count": 6,
+      "evidence_count": 7,
       "historical_evidence_count": 0,
-      "latest_evidence_at": "2026-09-25",
+      "latest_evidence_at": "2026-12-03",
       "name": "DigiCert",
       "priority": "high",
       "source_count": 4,
@@ -1026,6 +1026,21 @@
           "source": "The Quantum Insider",
           "title": "DigiCert Launches Quantum Central for Post-Quantum Cryptography Readiness",
           "url": "https://thequantuminsider.com/2026/09/25/digicert-quantum-central-pqc-plans-action"
+        },
+        {
+          "date": "2026-12-03",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "DigiCert Blog",
+          "title": "Before you promise post-quantum security | DigiCert",
+          "url": "https://www.digicert.com/blog/before-you-promise-post-quantum-security"
         },
         {
           "date": "2026-09-25",
@@ -1471,13 +1486,13 @@
       "type": "government"
     },
     {
-      "confidence": "low",
-      "evidence_count": 1,
+      "confidence": "medium",
+      "evidence_count": 2,
       "historical_evidence_count": 0,
-      "latest_evidence_at": "2026-12-02",
+      "latest_evidence_at": "2026-12-03",
       "name": "NSA",
       "priority": "high",
-      "source_count": 1,
+      "source_count": 2,
       "stage": "planning",
       "stage_label": "Planning",
       "stage_rank": 3,
@@ -1496,6 +1511,21 @@
           "source": "QuSecure Press Releases",
           "title": "Upgrade to Post-Quantum Cryptography and Crypto-Agility Today: QuSecure Responds to NSA's Call for Immediate Transition",
           "url": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition"
+        },
+        {
+          "date": "2026-12-03",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "quantum-safe"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "Quantum Zeitgeist",
+          "title": "NSA says buyers must demand quantum-safe systems",
+          "url": "https://quantumzeitgeist.com/quantum-safe-systems-nsa-buyers-must"
         }
       ],
       "type": "government"
@@ -1652,9 +1682,9 @@
     },
     {
       "confidence": "high",
-      "evidence_count": 11,
+      "evidence_count": 12,
       "historical_evidence_count": 0,
-      "latest_evidence_at": "2026-11-09",
+      "latest_evidence_at": "2026-12-03",
       "name": "Cloudflare",
       "priority": "high",
       "source_count": 4,
@@ -1662,6 +1692,21 @@
       "stage_label": "Awareness",
       "stage_rank": 1,
       "supporting_evidence": [
+        {
+          "date": "2026-12-03",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "Cloudflare Blog",
+          "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+          "url": "https://blog.cloudflare.com/project-quantum-leap"
+        },
         {
           "date": "2026-11-09",
           "date_confidence": "unknown",
@@ -1766,21 +1811,6 @@
           "source": "Cloudflare Blog",
           "title": "Automatic Key Exchange: faster, post-quantum secure origin handshakes for 45 billion daily connections (and counting)",
           "url": "https://blog.cloudflare.com/automatic-key-exchange-for-origins"
-        },
-        {
-          "date": "2026-08-10",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "quantum-safe"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "The Quantum Insider",
-          "title": "Cloudflare Expands Quantum-Safe Government Security Platform With FedRAMP High Authorization",
-          "url": "https://thequantuminsider.com/2026/08/10/cloudflare-quantum-safe-government-security-fedramp-high"
         }
       ],
       "type": "company"
@@ -2329,13 +2359,13 @@
       "awareness": 9,
       "inventory": 2,
       "not_assessed": 18,
-      "pilot": 5,
-      "planning": 8,
+      "pilot": 6,
+      "planning": 7,
       "production": 1
     },
     "not_assessed": 18,
     "organizations": 43
   },
-  "updated_at": "2026-12-03T23:23:44.164670+00:00",
+  "updated_at": "2026-12-04T01:16:55.075087+00:00",
   "version": 1
 }

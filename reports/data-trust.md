@@ -1,6 +1,6 @@
 # Data Trust and Evidence Admission
 
-_Updated 2026-12-03T23:10:09.665308+00:00_
+_Updated 2026-12-04T01:09:53.843942+00:00_
 
 Evidence must pass a deterministic admission gate before it can influence mission, funding, claim, relationship, or forecast intelligence.
 

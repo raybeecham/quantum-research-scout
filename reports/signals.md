@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-03 23:23 UTC_
+_Updated 2026-12-04 01:16 UTC_
 
 Signals are deduplicated across retained reports and preserved in `signals.json` as the durable evidence ledger.
 
@@ -12,13 +12,13 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 |---|---|---|---|---|---|---|---:|
 | Patent Intelligence | ↗️ rising (8 vs 0) | 🔴 critical | high | 🎯 actionable | 2026-12-02 | 2026-12-02 | 8 |
 | Quantum Sensing | ↗️ rising (3 vs 0) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-01 | 59 |
-| Quantum Software / Tooling | ↗️ rising (8 vs 5) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-02 | 137 |
+| Quantum Software / Tooling | ↗️ rising (9 vs 4) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-03 | 138 |
 | Standards / Government | ↗️ rising (5 vs 2) | 🔴 critical | high | 🎯 actionable | 2026-07-21 | 2026-12-01 | 95 |
 | AI Security | ↘️ declining (3 vs 7) | 🔴 critical | high | 👁️ watching | 2026-07-01 | 2026-11-30 | 41 |
-| PQC / Crypto Agility | ➡️ stable (20 vs 21) | 🔴 critical | high | 👁️ watching | 2026-06-21 | 2026-12-02 | 421 |
+| PQC / Crypto Agility | ➡️ stable (28 vs 19) | 🔴 critical | high | 👁️ watching | 2026-06-21 | 2026-12-03 | 431 |
 | QEC / Fault Tolerance | ➡️ stable (12 vs 14) | 🔴 critical | high | 👁️ watching | 2026-06-23 | 2026-12-02 | 151 |
-| Quantum Hardware | ➡️ stable (19 vs 21) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-11-30 | 456 |
-| Quantum Networking | ↘️ declining (14 vs 21) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-01 | 222 |
+| Quantum Hardware | ↘️ declining (10 vs 22) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-03 | 457 |
+| Quantum Networking | ➡️ stable (16 vs 17) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-03 | 225 |
 
 ## Patent Intelligence
 
@@ -47,11 +47,11 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 - Organizations/sources: Quantum Zeitgeist, The Quantum Insider, QuantumNews.ai, Quantum Computing Report, Quantum Journal
 - Recommended follow-up: Look for reproducible benchmarks, hardware targets, adoption, and production use.
 - Recent supporting evidence:
+  - 2026-12-03 — [Classiq and Carahsoft Partner to Expand Quantum Application Development Across U.S. Public Sector](https://thequantuminsider.com/2026/12/03/classiq-carahsoft-quantum-software-government) (The Quantum Insider, score 100)
   - 2026-12-02 — [PQCImplement-Bench: Evaluating LLMs on Implementing NIST Post-Quantum Standards in Production Cryptographic Libraries](https://arxiv.org/abs/2612.03088) (arXiv RSS cs.CR, score 286)
   - 2026-12-01 — [Q-CTRL Details Bottom-Up Fault-Tolerant Software Stack and Heterogeneous Q-NEXUS Architecture](https://quantumcomputingreport.com/q-ctrl-details-bottom-up-fault-tolerant-software-stack-and-heterogeneous-q-nexus-architecture) (Quantum Computing Report, score 87)
   - 2026-12-01 — [Q-CTRL Launches Fire Opal FTQC Software Suite and Releases Open-Source Clifford+T Synthesizer for Qiskit and NVIDIA CUDA-Q](https://quantumcomputingreport.com/q-ctrl-launches-fire-opal-ftqc-software-suite-and-releases-open-source-cliffordt-synthesizer-for-qiskit-and-nvidia-cuda-q) (Quantum Computing Report, score 77)
   - 2026-12-01 — [Classiq and Diraq Partner on Fault-Tolerant Silicon Quantum Computing](https://thequantuminsider.com/2026/12/01/classiq-diraq-fault-tolerant-silicon-quantum-computing) (The Quantum Insider, score 75)
-  - 2026-12-01 — [liboqs version 0.17.0-rc1](https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0-rc1) (Open Quantum Safe, score 68)
 
 ## Standards / Government
 
@@ -80,11 +80,11 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 - Organizations/sources: The Quantum Insider, Quantum Zeitgeist, QuantumNews.ai, Quantum Computing Report, IACR ePrint
 - Recommended follow-up: Validate standards alignment and look for concrete migration, inventory, and deployment evidence.
 - Recent supporting evidence:
-  - 2026-12-02 — [IBM Details Three-Wave Post-Quantum Cryptography Migration Roadmap Targeting 2029 Enterprise Resilience](https://quantumcomputingreport.com/ibm-details-three-wave-post-quantum-cryptography-migration-roadmap-targeting-2029-enterprise-resilience) (Quantum Computing Report, score 162)
-  - 2026-12-02 — [Upgrade to Post-Quantum Cryptography and Crypto-Agility Today: QuSecure Responds to NSA's Call for Immediate Transition](https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition) (QuSecure Press Releases, score 128)
-  - 2026-12-02 — [We are attending PKIC’s Post-Quantum Cryptography Conference](https://pqshield.com/events/we-are-attending-pkic) (PQShield, score 126)
-  - 2026-12-02 — [NCSC advises urgent action on migration to post-quantum cryptography](https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography) (NCSC UK News, score 100)
-  - 2026-12-02 — [Accelerating the adoption of post-quantum cryptography](https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography) (AWS Security Blog, score 79)
+  - 2026-12-03 — [Cisco says don’t pause your quantum-safe upgrade yet](https://quantumzeitgeist.com/quantum-safe-upgrade-cisco-dont-your) (Quantum Zeitgeist, score 220)
+  - 2026-12-03 — [TLS 1.3 is the first step to post-quantum security, QuSecure says](https://quantumzeitgeist.com/post-quantum-security-tls-1-3-qusecure) (Quantum Zeitgeist, score 175)
+  - 2026-12-03 — [Post-Quantum Cryptography Glossary, 118 Essential Terms Made Easy](https://quantumzeitgeist.com/post-quantum-cryptography-glossary) (Quantum Zeitgeist, score 148)
+  - 2026-12-03 — [Air Force tests quantum-safe crypto in four weeks with QuSecure](https://quantumzeitgeist.com/quantum-safe-crypto-air-force-qusecure) (Quantum Zeitgeist, score 135)
+  - 2026-12-03 — [NSA says buyers must demand quantum-safe systems](https://quantumzeitgeist.com/quantum-safe-systems-nsa-buyers-must) (Quantum Zeitgeist, score 115)
 
 ## QEC / Fault Tolerance
 
@@ -102,19 +102,19 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 - Organizations/sources: The Quantum Insider, Quantum Zeitgeist, QuantumNews.ai, Quantum Computing Report, arXiv RSS quant-ph
 - Recommended follow-up: Compare scaling claims with error rates, manufacturability, integration, and delivered systems.
 - Recent supporting evidence:
+  - 2026-12-03 — [ParityQC And Partners Launch CoPaNA Project in Innsbruck](https://thequantuminsider.com/2026/12/03/parityqc-and-partners-launch-copana-project-in-innsbruck) (The Quantum Insider, score 51)
   - 2026-11-30 — [The continuous variable Clifford hierarchy](https://arxiv.org/abs/2611.38284) (arXiv RSS quant-ph, score 71)
   - 2026-11-29 — [Michigan Team finds helical twist alters qubit coherence rates](https://quantumzeitgeist.com/qubit-coherence-rates-helical-twist-impact) (Quantum Zeitgeist, score 26)
   - 2026-11-28 — [Duke, Virginia Tech, IonQ, BlueQubit, and Caltech Probe Holographic Backreaction and Wormhole Signatures on Trapped-Ion Hardware](https://quantumcomputingreport.com/duke-virginia-tech-ionq-bluequbit-and-caltech-probe-holographic-backreaction-and-wormhole-signatures-on-trapped-ion-hardware) (Quantum Computing Report, score 69)
   - 2026-11-28 — [Qedma, IBM, RIKEN, and BlueQubit Resolve Prethermal Floquet Dynamics on 74 Qubits Beyond Classical Convergence Limits](https://quantumcomputingreport.com/qedma-ibm-riken-and-bluequbit-resolve-prethermal-floquet-dynamics-on-74-qubits-beyond-classical-convergence-limits) (Quantum Computing Report, score 45)
-  - 2026-11-28 — [Conditional thermal qubits could improve precision temperature measurements](https://quantumzeitgeist.com/conditional-thermal-qubits-precision-temperature-measurements) (Quantum Zeitgeist, score 37)
 
 ## Quantum Networking
 
 - Organizations/sources: Quantum Zeitgeist, The Quantum Insider, QuantumNews.ai, Quantum Computing Report, arXiv RSS quant-ph
 - Recommended follow-up: Watch for measured entanglement distance, fidelity, repeater progress, and deployed links.
 - Recent supporting evidence:
+  - 2026-12-03 — [Colt Technology Services Launches Commercial Layer 1 Quantum-Safe Optical Encryption Services Across 10G–400G Networks](https://quantumcomputingreport.com/colt-technology-services-launches-commercial-layer-1-quantum-safe-optical-encryption-services-across-10g-400g-networks) (Quantum Computing Report, score 87)
+  - 2026-12-03 — [Heriot-Watt, ICFO, and Strathclyde Researchers Extend Single-Photon QKD Reach to 227 km Using Dynamic Decoy States](https://quantumcomputingreport.com/heriot-watt-icfo-and-strathclyde-researchers-extend-single-photon-qkd-reach-to-227-km-using-dynamic-decoy-states) (Quantum Computing Report, score 55)
+  - 2026-12-03 — [Falqon Systems Launches Falqon 5000 Series MDI-QKD Infrastructure with Forschungszentrum Jülich as Launch Customer](https://quantumcomputingreport.com/falqon-systems-launches-falqon-5000-series-mdi-qkd-infrastructure-with-forschungszentrum-julich-as-launch-customer) (Quantum Computing Report, score 52)
   - 2026-12-01 — [Guest Post: Could Anthropic's Lattice Research Be the Start of QKD's ChatGPT Moment?](https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment) (The Quantum Insider, score 130)
   - 2026-12-01 — [Quantized Technologies Raises $5.5 Million for Quantum Networking](https://thequantuminsider.com/2026/12/01/quantized-technologies-raises-5-5-million-seed-funding) (The Quantum Insider, score 60)
-  - 2026-11-30 — [Implementation of a Hybrid Scheme Combining Post-Quantum Cryptography and Quantum Key Distribution: A Case Study of ETSI Specifications](https://arxiv.org/abs/2611.38056) (arXiv RSS cs.CR, score 86)
-  - 2026-11-29 — [Molecular modulation identifies route To >99% signal conversion efficiency](https://quantumzeitgeist.com/molecular-modulation-high-efficiency-signal-conversion) (Quantum Zeitgeist, score 36)
-  - 2026-11-29 — [Spin chain structure factors could reveal optimal thermal entanglement criteria](https://quantumzeitgeist.com/spin-chain-structure-factors-thermal-entanglement-criteria) (Quantum Zeitgeist, score 27)

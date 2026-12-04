@@ -4180,12 +4180,102 @@
           "source": "Quantum Computing Report",
           "title": "IBM Details Three-Wave Post-Quantum Cryptography Migration Roadmap Targeting 2029 Enterprise Resilience",
           "url": "https://quantumcomputingreport.com/ibm-details-three-wave-post-quantum-cryptography-migration-roadmap-targeting-2029-enterprise-resilience"
+        },
+        {
+          "date": "2026-12-03",
+          "key": "https://blog.cloudflare.com/project-quantum-leap",
+          "report": "2026-12/2026-12-03-digest.md",
+          "score": 55,
+          "source": "Cloudflare Blog",
+          "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+          "url": "https://blog.cloudflare.com/project-quantum-leap"
+        },
+        {
+          "date": "2026-12-03",
+          "key": "https://www.digicert.com/blog/before-you-promise-post-quantum-security",
+          "report": "2026-12/2026-12-03-digest.md",
+          "score": 67,
+          "source": "DigiCert Blog",
+          "title": "Before you promise post-quantum security | DigiCert",
+          "url": "https://www.digicert.com/blog/before-you-promise-post-quantum-security"
+        },
+        {
+          "date": "2026-12-03",
+          "key": "https://thequantuminsider.com/2026/12/03/cleanstart-pqc-readiness-containerized-software",
+          "report": "2026-12/2026-12-03-digest.md",
+          "score": 81,
+          "source": "The Quantum Insider",
+          "title": "CleanStart Introduces PQC Readiness Capabilities for Containerized Software",
+          "url": "https://thequantuminsider.com/2026/12/03/cleanstart-pqc-readiness-containerized-software"
+        },
+        {
+          "date": "2026-12-03",
+          "key": "https://blogs.cisco.com/security/ai-just-stress-tested-post-quantum-cryptography-dont-pause-accelerate",
+          "report": "2026-12/2026-12-03-digest.md",
+          "score": 100,
+          "source": "Cisco Quantum-Safe Updates",
+          "title": "AI Just Stress-Tested Post-Quantum Cryptography. Don\u2019t Pause. Accelerate.",
+          "url": "https://blogs.cisco.com/security/ai-just-stress-tested-post-quantum-cryptography-dont-pause-accelerate"
+        },
+        {
+          "date": "2026-12-03",
+          "key": "https://thequantuminsider.com/2026/12/03/leading-tech-companies-back-faster-shift-to-post-quantum-cryptography",
+          "report": "2026-12/2026-12-03-digest.md",
+          "score": 100,
+          "source": "The Quantum Insider",
+          "title": "Leading Tech Companies Back Faster Shift to Post-Quantum Cryptography",
+          "url": "https://thequantuminsider.com/2026/12/03/leading-tech-companies-back-faster-shift-to-post-quantum-cryptography"
+        },
+        {
+          "date": "2026-12-03",
+          "key": "https://quantumzeitgeist.com/quantum-safe-systems-nsa-buyers-must",
+          "report": "2026-12/2026-12-03-digest.md",
+          "score": 115,
+          "source": "Quantum Zeitgeist",
+          "title": "NSA says buyers must demand quantum-safe systems",
+          "url": "https://quantumzeitgeist.com/quantum-safe-systems-nsa-buyers-must"
+        },
+        {
+          "date": "2026-12-03",
+          "key": "https://quantumzeitgeist.com/quantum-safe-crypto-air-force-qusecure",
+          "report": "2026-12/2026-12-03-digest.md",
+          "score": 135,
+          "source": "Quantum Zeitgeist",
+          "title": "Air Force tests quantum-safe crypto in four weeks with QuSecure",
+          "url": "https://quantumzeitgeist.com/quantum-safe-crypto-air-force-qusecure"
+        },
+        {
+          "date": "2026-12-03",
+          "key": "https://quantumzeitgeist.com/post-quantum-cryptography-glossary",
+          "report": "2026-12/2026-12-03-digest.md",
+          "score": 148,
+          "source": "Quantum Zeitgeist",
+          "title": "Post-Quantum Cryptography Glossary, 118 Essential Terms Made Easy",
+          "url": "https://quantumzeitgeist.com/post-quantum-cryptography-glossary"
+        },
+        {
+          "date": "2026-12-03",
+          "key": "https://quantumzeitgeist.com/post-quantum-security-tls-1-3-qusecure",
+          "report": "2026-12/2026-12-03-digest.md",
+          "score": 175,
+          "source": "Quantum Zeitgeist",
+          "title": "TLS 1.3 is the first step to post-quantum security, QuSecure says",
+          "url": "https://quantumzeitgeist.com/post-quantum-security-tls-1-3-qusecure"
+        },
+        {
+          "date": "2026-12-03",
+          "key": "https://quantumzeitgeist.com/quantum-safe-upgrade-cisco-dont-your",
+          "report": "2026-12/2026-12-03-digest.md",
+          "score": 220,
+          "source": "Quantum Zeitgeist",
+          "title": "Cisco says don\u2019t pause your quantum-safe upgrade yet",
+          "url": "https://quantumzeitgeist.com/quantum-safe-upgrade-cisco-dont-your"
         }
       ],
       "first_seen": "2026-06-21",
       "follow_up": "Validate standards alignment and look for concrete migration, inventory, and deployment evidence.",
       "importance": "critical",
-      "latest_seen": "2026-12-02",
+      "latest_seen": "2026-12-03",
       "momentum": "stable",
       "organizations": [
         "The Quantum Insider",
@@ -4194,8 +4284,8 @@
         "Quantum Computing Report",
         "IACR ePrint"
       ],
-      "prior_count": 21,
-      "recent_count": 20,
+      "prior_count": 19,
+      "recent_count": 28,
       "status": "watching"
     },
     "Patent Intelligence": {
@@ -9774,13 +9864,22 @@
           "source": "arXiv RSS quant-ph",
           "title": "The continuous variable Clifford hierarchy",
           "url": "https://arxiv.org/abs/2611.38284"
+        },
+        {
+          "date": "2026-12-03",
+          "key": "https://thequantuminsider.com/2026/12/03/parityqc-and-partners-launch-copana-project-in-innsbruck",
+          "report": "2026-12/2026-12-03-digest.md",
+          "score": 51,
+          "source": "The Quantum Insider",
+          "title": "ParityQC And Partners Launch CoPaNA Project in Innsbruck",
+          "url": "https://thequantuminsider.com/2026/12/03/parityqc-and-partners-launch-copana-project-in-innsbruck"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Compare scaling claims with error rates, manufacturability, integration, and delivered systems.",
       "importance": "critical",
-      "latest_seen": "2026-11-30",
-      "momentum": "stable",
+      "latest_seen": "2026-12-03",
+      "momentum": "declining",
       "organizations": [
         "The Quantum Insider",
         "Quantum Zeitgeist",
@@ -9788,8 +9887,8 @@
         "Quantum Computing Report",
         "arXiv RSS quant-ph"
       ],
-      "prior_count": 21,
-      "recent_count": 19,
+      "prior_count": 22,
+      "recent_count": 10,
       "status": "watching"
     },
     "Quantum Networking": {
@@ -11792,13 +11891,40 @@
           "source": "The Quantum Insider",
           "title": "Guest Post: Could Anthropic's Lattice Research Be the Start of QKD's ChatGPT Moment?",
           "url": "https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment"
+        },
+        {
+          "date": "2026-12-03",
+          "key": "https://quantumcomputingreport.com/falqon-systems-launches-falqon-5000-series-mdi-qkd-infrastructure-with-forschungszentrum-julich-as-launch-customer",
+          "report": "2026-12/2026-12-03-digest.md",
+          "score": 52,
+          "source": "Quantum Computing Report",
+          "title": "Falqon Systems Launches Falqon 5000 Series MDI-QKD Infrastructure with Forschungszentrum J\u00fclich as Launch Customer",
+          "url": "https://quantumcomputingreport.com/falqon-systems-launches-falqon-5000-series-mdi-qkd-infrastructure-with-forschungszentrum-julich-as-launch-customer"
+        },
+        {
+          "date": "2026-12-03",
+          "key": "https://quantumcomputingreport.com/heriot-watt-icfo-and-strathclyde-researchers-extend-single-photon-qkd-reach-to-227-km-using-dynamic-decoy-states",
+          "report": "2026-12/2026-12-03-digest.md",
+          "score": 55,
+          "source": "Quantum Computing Report",
+          "title": "Heriot-Watt, ICFO, and Strathclyde Researchers Extend Single-Photon QKD Reach to 227 km Using Dynamic Decoy States",
+          "url": "https://quantumcomputingreport.com/heriot-watt-icfo-and-strathclyde-researchers-extend-single-photon-qkd-reach-to-227-km-using-dynamic-decoy-states"
+        },
+        {
+          "date": "2026-12-03",
+          "key": "https://quantumcomputingreport.com/colt-technology-services-launches-commercial-layer-1-quantum-safe-optical-encryption-services-across-10g-400g-networks",
+          "report": "2026-12/2026-12-03-digest.md",
+          "score": 87,
+          "source": "Quantum Computing Report",
+          "title": "Colt Technology Services Launches Commercial Layer 1 Quantum-Safe Optical Encryption Services Across 10G\u2013400G Networks",
+          "url": "https://quantumcomputingreport.com/colt-technology-services-launches-commercial-layer-1-quantum-safe-optical-encryption-services-across-10g-400g-networks"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Watch for measured entanglement distance, fidelity, repeater progress, and deployed links.",
       "importance": "critical",
-      "latest_seen": "2026-12-01",
-      "momentum": "declining",
+      "latest_seen": "2026-12-03",
+      "momentum": "stable",
       "organizations": [
         "Quantum Zeitgeist",
         "The Quantum Insider",
@@ -11806,8 +11932,8 @@
         "Quantum Computing Report",
         "arXiv RSS quant-ph"
       ],
-      "prior_count": 21,
-      "recent_count": 14,
+      "prior_count": 17,
+      "recent_count": 16,
       "status": "watching"
     },
     "Quantum Sensing": {
@@ -13596,12 +13722,21 @@
           "source": "arXiv RSS cs.CR",
           "title": "PQCImplement-Bench: Evaluating LLMs on Implementing NIST Post-Quantum Standards in Production Cryptographic Libraries",
           "url": "https://arxiv.org/abs/2612.03088"
+        },
+        {
+          "date": "2026-12-03",
+          "key": "https://thequantuminsider.com/2026/12/03/classiq-carahsoft-quantum-software-government",
+          "report": "2026-12/2026-12-03-digest.md",
+          "score": 100,
+          "source": "The Quantum Insider",
+          "title": "Classiq and Carahsoft Partner to Expand Quantum Application Development Across U.S. Public Sector",
+          "url": "https://thequantuminsider.com/2026/12/03/classiq-carahsoft-quantum-software-government"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Look for reproducible benchmarks, hardware targets, adoption, and production use.",
       "importance": "critical",
-      "latest_seen": "2026-12-02",
+      "latest_seen": "2026-12-03",
       "momentum": "rising",
       "organizations": [
         "Quantum Zeitgeist",
@@ -13610,8 +13745,8 @@
         "Quantum Computing Report",
         "Quantum Journal"
       ],
-      "prior_count": 5,
-      "recent_count": 8,
+      "prior_count": 4,
+      "recent_count": 9,
       "status": "actionable"
     },
     "Standards / Government": {
@@ -14490,6 +14625,6 @@
       "status": "actionable"
     }
   },
-  "updated_at": "2026-12-03T23:23:43.002263+00:00",
+  "updated_at": "2026-12-04T01:16:54.170217+00:00",
   "version": 1
 }

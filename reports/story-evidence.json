@@ -4908,6 +4908,26 @@
         }
       ]
     },
+    "https://blog.cloudflare.com/project-quantum-leap": {
+      "captures": [
+        {
+          "excerpts": [
+            "Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027",
+            "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-03",
+              "report_date": "2026-12-03",
+              "sequence": 0,
+              "source": "Cloudflare Blog",
+              "url": "https://blog.cloudflare.com/project-quantum-leap"
+            }
+          ],
+          "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027"
+        }
+      ]
+    },
     "https://blog.cloudflare.com/vole-mole": {
       "captures": [
         {
@@ -5062,6 +5082,23 @@
               "published_date": "2026-12-03",
               "report_date": "2026-12-03",
               "sequence": 0,
+              "source": "Cisco Quantum-Safe Updates",
+              "url": "https://blogs.cisco.com/security/ai-just-stress-tested-post-quantum-cryptography-dont-pause-accelerate"
+            }
+          ],
+          "title": "AI Just Stress-Tested Post-Quantum Cryptography. Don’t Pause. Accelerate."
+        },
+        {
+          "excerpts": [
+            "Recent quantum research underscores the need to accelerate—not pause—your post-quantum migration",
+            "Learn why prioritizing crypto-agility and inventory is essential for long-term security",
+            "Leading Tech Companies Back Faster Shift to Post-Quantum Cryptography — already featured in Strategic Signals. [Open item](https://thequantuminsider.com/2026/12/03/leading-tech-companies-back-faster-shift-to-post-quantum-cryptography)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-03",
+              "report_date": "2026-12-03",
+              "sequence": 1,
               "source": "Cisco Quantum-Safe Updates",
               "url": "https://blogs.cisco.com/security/ai-just-stress-tested-post-quantum-cryptography-dont-pause-accelerate"
             }
@@ -8377,6 +8414,27 @@
         }
       ]
     },
+    "https://quantumcomputingreport.com/falqon-systems-launches-falqon-5000-series-mdi-qkd-infrastructure-with-forschungszentrum-julich-as-launch-customer": {
+      "captures": [
+        {
+          "excerpts": [
+            "Falqon Systems has launched its Falqon 5000 Series MDI-QKD hardware platform, designed for secure quantum networks",
+            "Forschungszentrum Jülich is the launch customer, evaluating the technology for power-grid infrastructure",
+            "This new series improves upon previous versions by eliminating detector vulnerabilities and supporting a star-and-mesh topology for \"QSN-as-a-Service.\""
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-03",
+              "report_date": "2026-12-03",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/falqon-systems-launches-falqon-5000-series-mdi-qkd-infrastructure-with-forschungszentrum-julich-as-launch-customer"
+            }
+          ],
+          "title": "Falqon Systems Launches Falqon 5000 Series MDI-QKD Infrastructure with Forschungszentrum Jülich as Launch Customer"
+        }
+      ]
+    },
     "https://quantumcomputingreport.com/fermilab-sqms-center-identifies-microscopic-origins-of-qubit-performance-variance-across-superconducting-transmons": {
       "captures": [
         {
@@ -8830,6 +8888,27 @@
             }
           ],
           "title": "Harvard, QuEra, NVIDIA, Anthropic, and Three National Labs Secure $12 Million DOE Award for AI-Driven Quantum Error Correction"
+        }
+      ]
+    },
+    "https://quantumcomputingreport.com/heriot-watt-icfo-and-strathclyde-researchers-extend-single-photon-qkd-reach-to-227-km-using-dynamic-decoy-states": {
+      "captures": [
+        {
+          "excerpts": [
+            "Researchers from Heriot-Watt, ICFO, and Strathclyde have significantly extended the range of single-photon quantum key distribution (QKD) to 227 km",
+            "This advancement enhances the security and practicality of long-haul quantum communications",
+            "They achieved this by using a frequency-converted semiconductor quantum-dot single-photon source and dynamic decoy states, which improves upon previous methods by increasing loss tolerance and negating the need for..."
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-03",
+              "report_date": "2026-12-03",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/heriot-watt-icfo-and-strathclyde-researchers-extend-single-photon-qkd-reach-to-227-km-using-dynamic-decoy-states"
+            }
+          ],
+          "title": "Heriot-Watt, ICFO, and Strathclyde Researchers Extend Single-Photon QKD Reach to 227 km Using Dynamic Decoy States"
         }
       ]
     },
@@ -17318,6 +17397,22 @@
             }
           ],
           "title": "Air Force tests quantum-safe crypto in four weeks with QuSecure"
+        },
+        {
+          "excerpts": [
+            "QuSecure rapidly deployed ML-KEM 768 and mTLS protection for a certified Air Force system in just four weeks, enabling post-quantum cryptography without code changes",
+            "NSA says buyers must demand quantum-safe systems — already featured in Strategic Signals. [Open item](https://quantumzeitgeist.com/quantum-safe-systems-nsa-buyers-must)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-03",
+              "report_date": "2026-12-03",
+              "sequence": 2,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/quantum-safe-crypto-air-force-qusecure"
+            }
+          ],
+          "title": "Air Force tests quantum-safe crypto in four weeks with QuSecure"
         }
       ]
     },
@@ -24185,6 +24280,25 @@
         }
       ]
     },
+    "https://thequantuminsider.com/2026/12/03/parityqc-and-partners-launch-copana-project-in-innsbruck": {
+      "captures": [
+        {
+          "excerpts": [
+            "With CoPaNA (Concatenated Parity codes on Neutral Atoms), ParityQC, Pasqal and Thales are laying the foundation for a practical quantum computer that is both scalable and fault tolerant"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-03",
+              "report_date": "2026-12-03",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/03/parityqc-and-partners-launch-copana-project-in-innsbruck"
+            }
+          ],
+          "title": "ParityQC And Partners Launch CoPaNA Project in Innsbruck"
+        }
+      ]
+    },
     "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks": {
       "captures": [
         {
@@ -24267,6 +24381,26 @@
             }
           ],
           "title": "Post-Quantum Questions to Ask Your Vendors"
+        }
+      ]
+    },
+    "https://www.digicert.com/blog/before-you-promise-post-quantum-security": {
+      "captures": [
+        {
+          "excerpts": [
+            "Learn what buyers and suppliers should clarify about post-quantum migration, responsibilities, and testing",
+            "PQC readiness is becoming a contract issue"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-03",
+              "report_date": "2026-12-03",
+              "sequence": 0,
+              "source": "DigiCert Blog",
+              "url": "https://www.digicert.com/blog/before-you-promise-post-quantum-security"
+            }
+          ],
+          "title": "Before you promise post-quantum security | DigiCert"
         }
       ]
     },
