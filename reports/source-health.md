@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-04 04:16 UTC_
+_Updated 2026-12-04 05:15 UTC_
 
 Rolling health is inferred from **29** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -21,9 +21,9 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | arXiv PQC and Quantum-Safe Cryptography | arxiv | 61% | 3 | 0 | 2026-11-10 | 2026-10-28 | standby | ⚪ standby |
 | arXiv Quantum Computing | arxiv | 61% | 3 | 0 | 2026-11-10 | 2026-10-29 | standby | ⚪ standby |
 | arXiv Quantum Networking and Sensing | arxiv | 62% | 3 | 0 | 2026-11-10 | 2026-10-29 | standby | ⚪ standby |
-| arXiv RSS cs.CR | arxiv_rss | 95% | 1 | 11 | 2026-12-04 | 2026-12-03 | fresh | 🟠 partial |
-| arXiv RSS quant-ph | arxiv_rss | 95% | 1 | 11 | 2026-12-04 | 2026-12-03 | fresh | 🟠 partial |
-| NIST CSRC News | url | 100% | 1 | 1 | 2026-12-04 | 2026-12-01 | fresh | 🟢 healthy |
+| arXiv RSS cs.CR | arxiv_rss | 95% | 1 | 11 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
+| arXiv RSS quant-ph | arxiv_rss | 95% | 1 | 11 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
+| NIST CSRC News | url | 100% | 1 | 1 | 2026-12-04 | 2026-12-01 | fresh | 🔴 failing |
 | DOE Office of Science Updates | watch | 97% | 1 | 0 | 2026-12-04 | 2026-11-10 | stale | 🟢 healthy |
 | Quantum Networking and Sensing Patents | patent | 98% | 1 | 0 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
 | ENISA Cryptography and PQC | watch | 100% | 0 | 9 | 2026-12-04 | 2024-03-12 | reference | 🟢 healthy |
@@ -48,7 +48,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | DigiCert Blog | rss | 100% | 0 | 0 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
 | Distributed Sensing and Smart Dust Patents | patent | 99% | 0 | 0 | 2026-12-04 | 2026-11-19 | stale | 🟢 healthy |
 | Fortanix Quantum Security | watch | 100% | 0 | 0 | 2026-12-04 | 2026-11-12 | stale | 🟢 healthy |
-| Google Security Blog | rss | 100% | 0 | 0 | 2026-12-04 | 2026-12-01 | fresh | 🟢 healthy |
+| Google Security Blog | rss | 100% | 0 | 0 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
 | Grants.gov · AI Forge | grant_opportunity | 100% | 0 | 0 | 2026-12-04 | 2026-07-22 | stale | 🟢 healthy |
 | Grants.gov · Advanced Computing | grant_opportunity | 100% | 0 | 0 | 2026-12-04 | 2026-10-16 | stale | 🟢 healthy |
 | Grants.gov · Artificial Intelligence | grant_opportunity | 100% | 0 | 0 | 2026-12-04 | 2026-11-30 | fresh | 🟢 healthy |
@@ -134,10 +134,9 @@ RSS and API are measured separately. Standby means no API request was made; work
 ## Operational Coverage
 
 - Coverage status: **WATCH**
-- Healthy sources: **102** of **108**
-- Partial-coverage sources: **2**
+- Healthy sources: **103** of **108**
+- Partial-coverage sources: **0**
 - Critical sources failing: **0**
-- Partial coverage: arXiv RSS cs.CR, arXiv RSS quant-ph
 
 ## Disabled Sources
 
