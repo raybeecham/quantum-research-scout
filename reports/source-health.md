@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-04 01:16 UTC_
+_Updated 2026-12-04 01:25 UTC_
 
 Rolling health is inferred from **29** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -23,7 +23,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | arXiv Quantum Networking and Sensing | arxiv | 62% | 3 | 0 | 2026-11-10 | 2026-10-29 | standby | ⚪ standby |
 | arXiv RSS cs.CR | arxiv_rss | 95% | 1 | 11 | 2026-12-04 | 2026-12-03 | fresh | 🟠 partial |
 | arXiv RSS quant-ph | arxiv_rss | 95% | 1 | 11 | 2026-12-04 | 2026-12-03 | fresh | 🟠 partial |
-| NIST CSRC News | url | 100% | 1 | 1 | 2026-12-04 | 2026-12-01 | fresh | 🟠 partial |
+| NIST CSRC News | url | 100% | 1 | 1 | 2026-12-04 | 2026-12-01 | fresh | 🟢 healthy |
 | DOE Office of Science Updates | watch | 97% | 1 | 0 | 2026-12-04 | 2026-11-10 | stale | 🟢 healthy |
 | Quantum Networking and Sensing Patents | patent | 98% | 1 | 0 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
 | ENISA Cryptography and PQC | watch | 100% | 0 | 9 | 2026-12-04 | 2024-03-12 | reference | 🟢 healthy |
@@ -97,7 +97,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | QuEra Press Releases | watch | 100% | 0 | 0 | 2026-12-04 | 2026-11-10 | stale | 🟢 healthy |
 | QuSecure Press Releases | watch | 100% | 0 | 0 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
 | Quantinuum News | url | 100% | 0 | 0 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
-| Quantum Computing Report | rss | 96% | 0 | 0 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
+| Quantum Computing Report | rss | 96% | 0 | 0 | 2026-12-04 | 2026-12-04 | fresh | 🟢 healthy |
 | Quantum Journal | rss | 98% | 0 | 0 | 2026-12-04 | 2026-11-27 | fresh | 🟢 healthy |
 | Quantum Zeitgeist | rss | 99% | 0 | 0 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
 | SandboxAQ Blog | url | 100% | 0 | 0 | 2026-12-04 | 2026-12-01 | fresh | 🟢 healthy |
@@ -134,10 +134,10 @@ RSS and API are measured separately. Standby means no API request was made; work
 ## Operational Coverage
 
 - Coverage status: **WATCH**
-- Healthy sources: **101** of **108**
-- Partial-coverage sources: **3**
+- Healthy sources: **102** of **108**
+- Partial-coverage sources: **2**
 - Critical sources failing: **0**
-- Partial coverage: NIST CSRC News, arXiv RSS cs.CR, arXiv RSS quant-ph
+- Partial coverage: arXiv RSS cs.CR, arXiv RSS quant-ph
 
 ## Disabled Sources
 
