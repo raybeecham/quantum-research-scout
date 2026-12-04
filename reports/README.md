@@ -2,7 +2,7 @@
 
 > **Frontier Signal** · Intelligence archive and operational dashboard
 
-_Updated 2026-12-04 01:16 UTC_
+_Updated 2026-12-04 21:52 UTC_
 
 [Latest Reports](#latest-reports) · [Intelligence Tracking](#intelligence-tracking) · [Current Themes](#current-high-priority-themes) · [Archive](#archive-summary)
 
@@ -11,7 +11,7 @@ _Updated 2026-12-04 01:16 UTC_
 ## Latest Reports
 
 - Daily: [2026-12-03-digest](2026-12/2026-12-03-digest.md)
-- Weekly: [2026-11-23_to_2026-11-27-weekly](weekly/2026/2026-11-23_to_2026-11-27-weekly.md)
+- Weekly: [2026-11-30_to_2026-12-04-weekly](weekly/2026/2026-11-30_to_2026-12-04-weekly.md)
 - Monthly: [2026-11-monthly](monthly/2026/2026-11-monthly.md)
 
 ## Intelligence Tracking
@@ -38,17 +38,18 @@ _Updated 2026-12-04 01:16 UTC_
 
 ## Current High-Priority Themes
 
-- PQC migration and crypto-agility appeared in 22 signal(s), with emphasis on readiness, inventory, and implementation planning.
+- 8 patent publication signal(s) indicated technical investment or IP positioning.
+- Treat publications as early indicators, then check related families, prosecution status, citations, and implementation evidence.
+- PQC migration and crypto-agility appeared in 35 signal(s), with emphasis on readiness, inventory, and implementation planning.
 - Watch for TLS, PKI, CBOM, FIPS, HNDL, and inventory-specific movement next week.
 - Quantum-safe platform claims appeared and should be checked against concrete standards alignment.
 - QEC and fault-tolerance signals centered on logical-qubit reliability and code overhead.
 - Track whether decoder, LDPC, surface-code, or logical-qubit results translate into implementation guidance.
 - Hardware activity focused on scaling architectures, qubit modalities, and processor integration choices.
-- The practical question is whether device-level progress connects to lower error rates and manufacturable systems.
-- Networking signals emphasized distributed quantum computing, entanglement, and network resilience.
 
 ## Recent Weekly Reports
 
+- [2026-11-30_to_2026-12-04-weekly](weekly/2026/2026-11-30_to_2026-12-04-weekly.md)
 - [2026-11-23_to_2026-11-27-weekly](weekly/2026/2026-11-23_to_2026-11-27-weekly.md)
 - [2026-11-16_to_2026-11-20-weekly](weekly/2026/2026-11-16_to_2026-11-20-weekly.md)
 - [2026-11-09_to_2026-11-13-weekly](weekly/2026/2026-11-09_to_2026-11-13-weekly.md)
@@ -60,7 +61,6 @@ _Updated 2026-12-04 01:16 UTC_
 - [2026-09-21_to_2026-09-25-weekly](weekly/2026/2026-09-21_to_2026-09-25-weekly.md)
 - [2026-09-14_to_2026-09-18-weekly](weekly/2026/2026-09-14_to_2026-09-18-weekly.md)
 - [2026-09-07_to_2026-09-11-weekly](weekly/2026/2026-09-07_to_2026-09-11-weekly.md)
-- [2026-08-31_to_2026-09-04-weekly](weekly/2026/2026-08-31_to_2026-09-04-weekly.md)
 
 ## Recent Monthly Reports
 
@@ -75,6 +75,6 @@ _Updated 2026-12-04 01:16 UTC_
 ## Archive Summary
 
 - Daily reports retained: **29**
-- Weekly syntheses retained: **27**
+- Weekly syntheses retained: **28**
 - Monthly syntheses retained: **7**
 - Daily reports use a rolling 30-day retention window; weekly and monthly syntheses are retained indefinitely.
