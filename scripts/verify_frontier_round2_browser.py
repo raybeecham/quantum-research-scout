@@ -8,7 +8,7 @@ import re
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from feed_boilerplate import BOILERPLATE, find_boilerplate
+from feed_boilerplate import find_boilerplate, find_story_page_boilerplate
 from playwright.sync_api import expect, sync_playwright
 from verify_theme_browser import ROUTES, assert_no_overflow
 
@@ -74,7 +74,8 @@ def main():
     story_files = sorted(Path("site/stories").glob("*/index.html"))
     assert story_files
     for file in story_files:
-        assert not BOILERPLATE.search(file.read_text(encoding="utf-8")), str(file)
+        found = find_story_page_boilerplate(file.read_text(encoding="utf-8"))
+        assert not found, f"{file}: {found[:5]}"
 
     errors, posts, checked = [], [], []
     with sync_playwright() as p:
