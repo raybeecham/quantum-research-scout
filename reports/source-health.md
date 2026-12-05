@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-05 05:37 UTC_
+_Updated 2026-12-05 06:16 UTC_
 
 Rolling health is inferred from **30** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -21,7 +21,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | arXiv PQC and Quantum-Safe Cryptography | arxiv | 61% | 3 | 0 | 2026-11-10 | 2026-10-28 | standby | ⚪ standby |
 | arXiv Quantum Computing | arxiv | 61% | 3 | 0 | 2026-11-10 | 2026-10-29 | standby | ⚪ standby |
 | arXiv Quantum Networking and Sensing | arxiv | 62% | 3 | 0 | 2026-11-10 | 2026-10-29 | standby | ⚪ standby |
-| NIST CSRC News | url | 100% | 2 | 1 | 2026-12-05 | 2026-12-01 | fresh | 🔴 failing |
+| NIST CSRC News | url | 100% | 2 | 1 | 2026-12-05 | 2026-12-01 | fresh | 🟢 healthy |
 | arXiv RSS cs.CR | arxiv_rss | 95% | 1 | 11 | 2026-12-05 | 2026-12-04 | fresh | 🟢 healthy |
 | arXiv RSS quant-ph | arxiv_rss | 95% | 1 | 11 | 2026-12-05 | 2026-12-04 | fresh | 🟢 healthy |
 | DOE Office of Science Updates | watch | 97% | 1 | 0 | 2026-12-05 | 2026-11-10 | stale | 🟢 healthy |
@@ -134,7 +134,7 @@ RSS and API are measured separately. Standby means no API request was made; work
 ## Operational Coverage
 
 - Coverage status: **WATCH**
-- Healthy sources: **103** of **108**
+- Healthy sources: **104** of **108**
 - Partial-coverage sources: **0**
 - Critical sources failing: **0**
 
