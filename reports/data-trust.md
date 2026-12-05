@@ -1,6 +1,6 @@
 # Data Trust and Evidence Admission
 
-_Updated 2026-12-04T01:09:53.843942+00:00_
+_Updated 2026-12-05T05:33:57.292237+00:00_
 
 Evidence must pass a deterministic admission gate before it can influence mission, funding, claim, relationship, or forecast intelligence.
 
@@ -19,8 +19,8 @@ Evidence must pass a deterministic admission gate before it can influence missio
 
 - **Match appears only in collector query metadata**: 142
 - **No relevant term in the evidence itself**: 142
-- **Official government source**: 99
-- **Source is not an official .gov or .mil domain**: 43
+- **Official government source**: 98
+- **Source is not an official .gov or .mil domain**: 44
 - **Agency and technology inference only**: 3
 
 ## Quarantined Evidence
@@ -257,6 +257,13 @@ Evidence must pass a deterministic admission gate before it can influence missio
 - Admission score: 10
 
 ### [Atom Computing Advances to Final Stage of DARPA Quantum Program](https://thequantuminsider.com/2026/10/08/atom-computing-advances-to-final-stage-of-darpa-quantum-program)
+
+- Scope: Federal missions
+- Stage: mission evidence admission
+- Reason: Source is not an official .gov or .mil domain, Match appears only in collector query metadata, No relevant term in the evidence itself
+- Admission score: 10
+
+### [IBM passes key DARPA test on path to fault tolerance | IBM Quantum Computing Blog](https://www.ibm.com/quantum/blog/darpa-stage-c)
 
 - Scope: Federal missions
 - Stage: mission evidence admission
@@ -715,13 +722,6 @@ Evidence must pass a deterministic admission gate before it can influence missio
 
 - Scope: Federal missions
 - Stage: mission evidence admission
-- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
-- Admission score: 25
-
-### [National Estuarine Research Reserve System (NERRS) Land Acquisition and Construction Program for Fiscal Year 2026](https://www.grants.gov/search-results-detail/363229)
-
-- Scope: Federal funding
-- Stage: funding evidence admission
 - Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
 - Admission score: 25
 

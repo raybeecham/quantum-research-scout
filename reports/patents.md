@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Federal Funding](federal-funding.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-04T01:09:53.843942+00:00_
+_Updated 2026-12-05T05:33:57.292237+00:00_
 
 Patent publications are early intelligence indicators, not proof of implementation, validity, deployment, commercial readiness, infringement, or freedom to operate.
 
@@ -13,11 +13,11 @@ Patent publications are early intelligence indicators, not proof of implementati
 - Tracked publications: **250**
 - Curated notable patents: **2**
 - Automated recent discoveries: **248**
-- Published in the last 30 days: **42**
+- Published in the last 30 days: **41**
 - Unique named assignees: **138**
 - Patent families: **303**
 - Applications / grants: **241 / 9**
-- Known legal status: **224 of 250**
+- Known legal status: **226 of 250**
 - Publications with citation evidence: **0**
 
 ## Highest-Significance Patent Families
@@ -194,6 +194,7 @@ The rolling two-year discovery ledger is populated by the USPTO Open Data Portal
 | [DETECTING MALWARE INFECTION PATH IN A CLOUD COMPUTING ENVIRONMENT UTILIZING A SECURITY GRAPH](https://data.uspto.gov/patent-file-wrapper/search/details/19460885/application-data)<br><small>US20260156128A1</small> | Application · Pending | Wiz, Inc. | 1 member(s) · 0 citation(s) | **65 · HIGH** |
 | [APPARATUS, ARRANGEMENT AND METHOD FOR ELECTROMAGNETIC ISOLATION FOR QUANTUM COMPUTING CIRCUIT](https://data.uspto.gov/patent-file-wrapper/search/details/19455036/application-data)<br><small>US20260149438A1</small> | Application · Pending | IQM FINLAND OY | 1 member(s) · 0 citation(s) | **65 · HIGH** |
 | [SIMULATING QUANTUM COMPUTING CIRCUITS USING KRONECKER FACTORIZATION](https://data.uspto.gov/patent-file-wrapper/search/details/19420562/application-data)<br><small>US20260105340A1</small> | Application · Pending | NVIDIA Corporation | 1 member(s) · 0 citation(s) | **65 · HIGH** |
+| [GENERATING STRUCTURED DATA FROM UNSTRUCTURED DATA USING A LARGE LANGUAGE MODEL](https://data.uspto.gov/patent-file-wrapper/search/details/19722507/application-data)<br><small>US20260329817A1</small> | Application · Pending | Aravo Solutions, Inc. | 5 member(s) · 0 citation(s) | **65 · HIGH** |
 | [SYSTEMS AND METHODS FOR FACILITATING QUANTUM-RESISTANT ENCRYPTION OF DATA](https://data.uspto.gov/patent-file-wrapper/search/details/PCTUS2026025557/application-data)<br><small>Publication number unavailable</small> | Application · Unknown | JEFFREY DAUER | 2 member(s) · 0 citation(s) | **63 · HIGH** |
 | [METHOD AND APPARATUS FOR PROTECTING CRYPTOGRAPHIC KEYS IN THE PROCESS OF MIGRATION TO POST-QUANTUM CRYPTOGRAPHY](https://data.uspto.gov/patent-file-wrapper/search/details/PCTUS2025049807/application-data)<br><small>Publication number unavailable</small> | Application · Unknown | ARRIS ENTERPRISES LLC | 2 member(s) · 0 citation(s) | **63 · HIGH** |
 | [CLASSICAL CRYPTOGRAPHY AND POST-QUANTUM CRYPTOGRAPHY AUTHENTICATION FOR VEHICLE-TO-EVERYTHING (V2X) COMMUNICATION](https://data.uspto.gov/patent-file-wrapper/search/details/PCTUS2026018405/application-data)<br><small>Publication number unavailable</small> | Application · Unknown | QUALCOMM INCORPORATED | 2 member(s) · 0 citation(s) | **63 · HIGH** |
@@ -280,6 +281,7 @@ The rolling two-year discovery ledger is populated by the USPTO Open Data Portal
 | [QUBIT INITIALISATION METHOD AND DEVICE](https://data.uspto.gov/patent-file-wrapper/search/details/19497230/application-data)<br><small>Publication number unavailable</small> | Application · Pending | Diraq Pty Ltd | 1 member(s) · 0 citation(s) | **60 · HIGH** |
 | [QUANTUM STATE CODING DEVICE, METHOD, AND SOFTWARE-DEFINED QUANTUM COMMUNICATION SYSTEM](https://data.uspto.gov/patent-file-wrapper/search/details/19480652/application-data)<br><small>Publication number unavailable</small> | Application · Pending | CHINA ACADEMY OF ELECTRONICS AND INFORMATION TECHNOLOGY OF CETC | 1 member(s) · 0 citation(s) | **60 · HIGH** |
 | [QUANTUM STATE CODING DEVICE, METHOD, AND SOFTWARE-DEFINED QUANTUM COMMUNICATION SYSTEM](https://data.uspto.gov/patent-file-wrapper/search/details/19480725/application-data)<br><small>Publication number unavailable</small> | Application · Pending | CHINA ACADEMY OF ELECTRONICS AND INFORMATION TECHNOLOGY OF CETC | 1 member(s) · 0 citation(s) | **60 · HIGH** |
+| [QUANTUM STATE CODING DEVICE, METHOD, AND SOFTWARE-DEFINED QUANTUM COMMUNICATION SYSTEM](https://data.uspto.gov/patent-file-wrapper/search/details/19480530/application-data)<br><small>Publication number unavailable</small> | Application · Pending | CHINA ACADEMY OF ELECTRONICS AND INFORMATION TECHNOLOGY OF CETC | 1 member(s) · 0 citation(s) | **60 · HIGH** |
 | [QUANTUM DIALOGUE METHOD AND DEVICE IN QUANTUM COMMUNICATION SYSTEM](https://data.uspto.gov/patent-file-wrapper/search/details/19500156/application-data)<br><small>Publication number unavailable</small> | Application · Pending | LG ELECTRONICS INC. | 1 member(s) · 0 citation(s) | **60 · HIGH** |
 | [Large-scale multi-qubit trapped-ion gates](https://data.uspto.gov/patent-file-wrapper/search/details/19489905/application-data)<br><small>Publication number unavailable</small> | Application · Pending | Quantum Art Ltd., YEDA RESEARCH AND DEVELOPMENT CO. LTD. | 1 member(s) · 0 citation(s) | **60 · HIGH** |
 | [DEVICE AND METHOD FOR UPDATING NETWORK INFORMATION IN QUANTUM COMMUNICATION SYSTEM](https://data.uspto.gov/patent-file-wrapper/search/details/19147505/application-data)<br><small>Publication number unavailable</small> | Application · Pending | LG ELECTRONICS INC. | 1 member(s) · 0 citation(s) | **60 · HIGH** |
@@ -308,5 +310,3 @@ The rolling two-year discovery ledger is populated by the USPTO Open Data Portal
 | [REPEATER SELECTION FOR QUANTUM COMMUNICATION NETWORKS](https://data.uspto.gov/patent-file-wrapper/search/details/18912681/application-data)<br><small>US20260100765A1</small> | Application · Unknown | KING FAHD UNIVERSITY OF PETROLEUM AND MINERALS | 1 member(s) · 0 citation(s) | **57 · NOTABLE** |
 | [ULTRA-LOW NOISE QUANTUM FREQUENCY CONVERSION FOR TRAPPED ION QUANTUM NETWORK](https://data.uspto.gov/patent-file-wrapper/search/details/19110651/application-data)<br><small>US20260079378A1</small> | Application · Unknown | University of Maryland, College Park | 1 member(s) · 0 citation(s) | **57 · NOTABLE** |
 | [PERMISSION-BASED ACCESS CONTROL AND RESOURCE ALLOCATION FOR QUANTUM-COMPUTING UTILITIES](https://data.uspto.gov/patent-file-wrapper/search/details/19749797/application-data)<br><small>US20260370647A1</small> | Application · Unknown | 8ORCAS, Inc. | 1 member(s) · 0 citation(s) | **57 · NOTABLE** |
-| [DUAL-HELIX QUANTUM ENCODING ARCHITECTURE AND MULTIDIMENSIONAL QUANTUM COMPUTING SYSTEM](https://data.uspto.gov/patent-file-wrapper/search/details/19752381/application-data)<br><small>US20260368595A1</small> | Application · Unknown | Homatch.ai | 1 member(s) · 0 citation(s) | **57 · NOTABLE** |
-| [METHOD FOR MEASURING AN OBSERVABLE ON A QUANTUM COMPUTING DEVICE](https://data.uspto.gov/patent-file-wrapper/search/details/19456147/application-data)<br><small>US20260228588A1</small> | Application · Unknown | QEDMA Quantum Computing LTD. | 1 member(s) · 0 citation(s) | **57 · NOTABLE** |

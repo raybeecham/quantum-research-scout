@@ -1,5 +1,5 @@
 {
-  "as_of_date": "2026-12-04",
+  "as_of_date": "2026-12-05",
   "claims": [
     {
       "authority": "authoritative",
@@ -2108,6 +2108,191 @@
       "verification_status": "source_reported",
       "version": 1,
       "version_hash": "c65ad3ca9b787ab1"
+    },
+    {
+      "authority": "authoritative",
+      "basis": "Reported status in the federal record",
+      "claim_id": "claim-c1023ade68be675c",
+      "confidence": "high",
+      "controlling_status": "not_asserted",
+      "derivation": {
+        "input_claim_ids": [],
+        "rule": "direct-source assertion"
+      },
+      "effective_date": "2026-12-02",
+      "evidence_ids": [
+        "evidence-10e7ce924b997808"
+      ],
+      "first_seen_at": "2026-12-05T05:33:57.292237+00:00",
+      "history": [],
+      "last_seen_at": "2026-12-05T05:33:57.292237+00:00",
+      "missing_observations": 0,
+      "object": null,
+      "observation_status": "observed",
+      "predicate": "opportunity_status",
+      "sources": [
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-10e7ce924b997808",
+          "locator": "opportunity_status:awarded",
+          "title": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
+          "url": "https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050",
+          "verification_status": "source_reported"
+        }
+      ],
+      "status": "active",
+      "subject": {
+        "identifier": "usaspending:2032H527F00009",
+        "label": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
+        "node_id": "award:usaspending:2032H527F00009",
+        "node_type": "award"
+      },
+      "value": "awarded",
+      "verification_status": "source_reported",
+      "version": 1,
+      "version_hash": "4b10da23a60a3167"
+    },
+    {
+      "authority": "authoritative",
+      "basis": "Reported awarding agency in the federal record",
+      "claim_id": "claim-00bb66df8f015fa9",
+      "confidence": "high",
+      "controlling_status": "not_asserted",
+      "derivation": {
+        "input_claim_ids": [],
+        "rule": "direct-source assertion"
+      },
+      "effective_date": "2026-12-02",
+      "evidence_ids": [
+        "evidence-2b0f42877fa6f745"
+      ],
+      "first_seen_at": "2026-12-05T05:33:57.292237+00:00",
+      "history": [],
+      "last_seen_at": "2026-12-05T05:33:57.292237+00:00",
+      "missing_observations": 0,
+      "object": null,
+      "observation_status": "observed",
+      "predicate": "awarding_agency",
+      "sources": [
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-2b0f42877fa6f745",
+          "locator": "awarding_agency:department of the treasury",
+          "title": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
+          "url": "https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050",
+          "verification_status": "source_reported"
+        }
+      ],
+      "status": "active",
+      "subject": {
+        "identifier": "usaspending:2032H527F00009",
+        "label": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
+        "node_id": "award:usaspending:2032H527F00009",
+        "node_type": "award"
+      },
+      "value": "Department of the Treasury",
+      "verification_status": "source_reported",
+      "version": 1,
+      "version_hash": "746070d4493563ad"
+    },
+    {
+      "authority": "authoritative",
+      "basis": "Reported amount in the federal record",
+      "claim_id": "claim-dcd22dc67c7f2d5f",
+      "confidence": "high",
+      "controlling_status": "not_asserted",
+      "derivation": {
+        "input_claim_ids": [],
+        "rule": "direct-source assertion"
+      },
+      "effective_date": "2026-12-02",
+      "evidence_ids": [
+        "evidence-29ea308c49ec50a5"
+      ],
+      "first_seen_at": "2026-12-05T05:33:57.292237+00:00",
+      "history": [],
+      "last_seen_at": "2026-12-05T05:33:57.292237+00:00",
+      "missing_observations": 0,
+      "object": null,
+      "observation_status": "observed",
+      "predicate": "reported_amount",
+      "sources": [
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-29ea308c49ec50a5",
+          "locator": "reported_amount:282790.0",
+          "title": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
+          "url": "https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050",
+          "verification_status": "source_reported"
+        }
+      ],
+      "status": "active",
+      "subject": {
+        "identifier": "usaspending:2032H527F00009",
+        "label": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
+        "node_id": "award:usaspending:2032H527F00009",
+        "node_type": "award"
+      },
+      "value": 282790.0,
+      "verification_status": "source_reported",
+      "version": 1,
+      "version_hash": "2e2798ead9599db4"
+    },
+    {
+      "authority": "authoritative",
+      "basis": "Reported recipient or awardee in the federal record",
+      "claim_id": "claim-83e6cef6638ab0e6",
+      "confidence": "high",
+      "controlling_status": "not_asserted",
+      "derivation": {
+        "input_claim_ids": [],
+        "rule": "direct-source assertion"
+      },
+      "effective_date": "2026-12-02",
+      "evidence_ids": [
+        "evidence-178abae2fa190abe"
+      ],
+      "first_seen_at": "2026-12-05T05:33:57.292237+00:00",
+      "history": [],
+      "last_seen_at": "2026-12-05T05:33:57.292237+00:00",
+      "missing_observations": 0,
+      "object": {
+        "identifier": "uei:ML65Z3L75MQ1",
+        "label": "ZERMOUNT, INC.",
+        "node_id": "recipient_or_contractor:uei:ML65Z3L75MQ1",
+        "node_type": "recipient_or_contractor"
+      },
+      "observation_status": "observed",
+      "predicate": "reported_recipient",
+      "sources": [
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-178abae2fa190abe",
+          "locator": "reported_recipient:recipient_or_contractor:uei:ML65Z3L75MQ1",
+          "title": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
+          "url": "https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050",
+          "verification_status": "source_reported"
+        }
+      ],
+      "status": "active",
+      "subject": {
+        "identifier": "usaspending:2032H527F00009",
+        "label": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
+        "node_id": "award:usaspending:2032H527F00009",
+        "node_type": "award"
+      },
+      "value": null,
+      "verification_status": "source_reported",
+      "version": 1,
+      "version_hash": "7e6339ebb231067f"
     },
     {
       "authority": "authoritative",
@@ -39873,9 +40058,9 @@
       "first_seen_at": "2026-09-17T02:49:46.870870+00:00",
       "history": [],
       "last_seen_at": "2026-09-17T02:49:46.870870+00:00",
-      "missing_observations": 0,
+      "missing_observations": 1,
       "object": null,
-      "observation_status": "observed",
+      "observation_status": "not_observed",
       "predicate": "opportunity_status",
       "sources": [
         {
@@ -39918,9 +40103,9 @@
       "first_seen_at": "2026-09-17T02:49:46.870870+00:00",
       "history": [],
       "last_seen_at": "2026-09-17T02:49:46.870870+00:00",
-      "missing_observations": 0,
+      "missing_observations": 1,
       "object": null,
-      "observation_status": "observed",
+      "observation_status": "not_observed",
       "predicate": "awarding_agency",
       "sources": [
         {
@@ -39963,9 +40148,9 @@
       "first_seen_at": "2026-09-17T02:49:46.870870+00:00",
       "history": [],
       "last_seen_at": "2026-09-17T02:49:46.870870+00:00",
-      "missing_observations": 0,
+      "missing_observations": 1,
       "object": null,
-      "observation_status": "observed",
+      "observation_status": "not_observed",
       "predicate": "reported_amount",
       "sources": [
         {
@@ -40008,14 +40193,14 @@
       "first_seen_at": "2026-09-17T02:49:46.870870+00:00",
       "history": [],
       "last_seen_at": "2026-09-17T02:49:46.870870+00:00",
-      "missing_observations": 0,
+      "missing_observations": 1,
       "object": {
         "identifier": "uei:MSBDRH33EBK6",
         "label": "PROMETHEUS COMPUTING, LLC",
         "node_id": "recipient_or_contractor:uei:MSBDRH33EBK6",
         "node_type": "recipient_or_contractor"
       },
-      "observation_status": "observed",
+      "observation_status": "not_observed",
       "predicate": "reported_recipient",
       "sources": [
         {
@@ -260524,7 +260709,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "opportunity_status",
-      "retracted_at": "2026-12-04T01:09:53.843942+00:00",
+      "retracted_at": "2026-12-05T05:33:57.292237+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -260571,7 +260756,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "awarding_agency",
-      "retracted_at": "2026-12-04T01:09:53.843942+00:00",
+      "retracted_at": "2026-12-05T05:33:57.292237+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -260618,7 +260803,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "opportunity_status",
-      "retracted_at": "2026-12-04T01:09:53.843942+00:00",
+      "retracted_at": "2026-12-05T05:33:57.292237+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -260665,7 +260850,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "awarding_agency",
-      "retracted_at": "2026-12-04T01:09:53.843942+00:00",
+      "retracted_at": "2026-12-05T05:33:57.292237+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -260712,7 +260897,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "opportunity_status",
-      "retracted_at": "2026-12-04T01:09:53.843942+00:00",
+      "retracted_at": "2026-12-05T05:33:57.292237+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -260759,7 +260944,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "awarding_agency",
-      "retracted_at": "2026-12-04T01:09:53.843942+00:00",
+      "retracted_at": "2026-12-05T05:33:57.292237+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -260806,7 +260991,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "opportunity_status",
-      "retracted_at": "2026-12-04T01:09:53.843942+00:00",
+      "retracted_at": "2026-12-05T05:33:57.292237+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -260853,7 +261038,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "awarding_agency",
-      "retracted_at": "2026-12-04T01:09:53.843942+00:00",
+      "retracted_at": "2026-12-05T05:33:57.292237+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -260900,7 +261085,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "opportunity_status",
-      "retracted_at": "2026-12-04T01:09:53.843942+00:00",
+      "retracted_at": "2026-12-05T05:33:57.292237+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -260947,7 +261132,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "awarding_agency",
-      "retracted_at": "2026-12-04T01:09:53.843942+00:00",
+      "retracted_at": "2026-12-05T05:33:57.292237+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -260994,7 +261179,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "opportunity_status",
-      "retracted_at": "2026-12-04T01:09:53.843942+00:00",
+      "retracted_at": "2026-12-05T05:33:57.292237+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261041,7 +261226,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "awarding_agency",
-      "retracted_at": "2026-12-04T01:09:53.843942+00:00",
+      "retracted_at": "2026-12-05T05:33:57.292237+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261088,7 +261273,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "opportunity_status",
-      "retracted_at": "2026-12-04T01:09:53.843942+00:00",
+      "retracted_at": "2026-12-05T05:33:57.292237+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261135,7 +261320,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "awarding_agency",
-      "retracted_at": "2026-12-04T01:09:53.843942+00:00",
+      "retracted_at": "2026-12-05T05:33:57.292237+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261182,7 +261367,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "opportunity_status",
-      "retracted_at": "2026-12-04T01:09:53.843942+00:00",
+      "retracted_at": "2026-12-05T05:33:57.292237+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261229,7 +261414,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "awarding_agency",
-      "retracted_at": "2026-12-04T01:09:53.843942+00:00",
+      "retracted_at": "2026-12-05T05:33:57.292237+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261276,7 +261461,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "opportunity_status",
-      "retracted_at": "2026-12-04T01:09:53.843942+00:00",
+      "retracted_at": "2026-12-05T05:33:57.292237+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261323,7 +261508,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "awarding_agency",
-      "retracted_at": "2026-12-04T01:09:53.843942+00:00",
+      "retracted_at": "2026-12-05T05:33:57.292237+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261375,7 +261560,7 @@
       },
       "observation_status": "retracted",
       "predicate": "executes_through",
-      "retracted_at": "2026-12-04T01:09:53.843942+00:00",
+      "retracted_at": "2026-12-05T05:33:57.292237+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261427,7 +261612,7 @@
       },
       "observation_status": "retracted",
       "predicate": "executes_through",
-      "retracted_at": "2026-12-04T01:09:53.843942+00:00",
+      "retracted_at": "2026-12-05T05:33:57.292237+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261479,7 +261664,7 @@
       },
       "observation_status": "retracted",
       "predicate": "executes_through",
-      "retracted_at": "2026-12-04T01:09:53.843942+00:00",
+      "retracted_at": "2026-12-05T05:33:57.292237+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261531,7 +261716,7 @@
       },
       "observation_status": "retracted",
       "predicate": "executes_through",
-      "retracted_at": "2026-12-04T01:09:53.843942+00:00",
+      "retracted_at": "2026-12-05T05:33:57.292237+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261583,7 +261768,7 @@
       },
       "observation_status": "retracted",
       "predicate": "executes_through",
-      "retracted_at": "2026-12-04T01:09:53.843942+00:00",
+      "retracted_at": "2026-12-05T05:33:57.292237+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261635,7 +261820,7 @@
       },
       "observation_status": "retracted",
       "predicate": "executes_through",
-      "retracted_at": "2026-12-04T01:09:53.843942+00:00",
+      "retracted_at": "2026-12-05T05:33:57.292237+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261687,7 +261872,7 @@
       },
       "observation_status": "retracted",
       "predicate": "executes_through",
-      "retracted_at": "2026-12-04T01:09:53.843942+00:00",
+      "retracted_at": "2026-12-05T05:33:57.292237+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261739,7 +261924,7 @@
       },
       "observation_status": "retracted",
       "predicate": "executes_through",
-      "retracted_at": "2026-12-04T01:09:53.843942+00:00",
+      "retracted_at": "2026-12-05T05:33:57.292237+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261791,7 +261976,7 @@
       },
       "observation_status": "retracted",
       "predicate": "executes_through",
-      "retracted_at": "2026-12-04T01:09:53.843942+00:00",
+      "retracted_at": "2026-12-05T05:33:57.292237+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -265673,6 +265858,16 @@
       "authority": "authoritative",
       "content_hash": null,
       "controlling_status": "not_asserted",
+      "evidence_id": "evidence-10e7ce924b997808",
+      "locator": "opportunity_status:awarded",
+      "title": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050",
+      "verification_status": "source_reported"
+    },
+    {
+      "authority": "authoritative",
+      "content_hash": null,
+      "controlling_status": "not_asserted",
       "evidence_id": "evidence-10eb097755f026ef",
       "locator": "qualification_gate",
       "title": "Sole Source to Zero Drift Technology, INC for Quantum Nitrogen Vacancy Magnetometer",
@@ -266877,6 +267072,16 @@
       "locator": "opportunity_status:closed",
       "title": "Research Training Groups in the Mathematical Sciences",
       "url": "https://www.grants.gov/search-results-detail/353962",
+      "verification_status": "source_reported"
+    },
+    {
+      "authority": "authoritative",
+      "content_hash": null,
+      "controlling_status": "not_asserted",
+      "evidence_id": "evidence-178abae2fa190abe",
+      "locator": "reported_recipient:recipient_or_contractor:uei:ML65Z3L75MQ1",
+      "title": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050",
       "verification_status": "source_reported"
     },
     {
@@ -270673,6 +270878,16 @@
       "authority": "authoritative",
       "content_hash": null,
       "controlling_status": "not_asserted",
+      "evidence_id": "evidence-29ea308c49ec50a5",
+      "locator": "reported_amount:282790.0",
+      "title": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050",
+      "verification_status": "source_reported"
+    },
+    {
+      "authority": "authoritative",
+      "content_hash": null,
+      "controlling_status": "not_asserted",
       "evidence_id": "evidence-2a1fdca408baf990",
       "locator": "reported_recipient:recipient_or_contractor:name:university of wisconsin system",
       "title": "CAREER: OPENGPRXAI: OPEN-SOURCE, AI-POWERED GROUND PENETRATING RADAR TECHNOLOGIES FOR REAL-TIME SUBSURFACE VISION -THIS PROJECT AIMS TO SIGNIFICANTLY ADVANCE SUBSURFACE IMAGING BY...",
@@ -270857,6 +271072,16 @@
       "locator": "awarding_agency:national aeronautics and space administration",
       "title": "PHASE I SBIR - QUANTUM RYDBERG-ATOM FIELD TRANSDUCER",
       "url": "https://www.usaspending.gov/award/CONT_AWD_80NSSC26C0294_8000_-NONE-_-NONE-",
+      "verification_status": "source_reported"
+    },
+    {
+      "authority": "authoritative",
+      "content_hash": null,
+      "controlling_status": "not_asserted",
+      "evidence_id": "evidence-2b0f42877fa6f745",
+      "locator": "awarding_agency:department of the treasury",
+      "title": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050",
       "verification_status": "source_reported"
     },
     {
@@ -315224,16 +315449,16 @@
   "method_note": "Authoritative identifies official provenance for the asserted field; it does not by itself establish that an extracted attachment is the controlling solicitation. Procurement excerpts remain analyst-verification-required until controlling effect is established. Primary means an official organization source. Analytical and analyst claims are labeled and never promoted merely because they score highly.",
   "scope_note": "Versioned public-evidence and analytical claims. Every relationship and decision claim retains its basis, confidence, source authority, and derivation inputs.",
   "summary": {
-    "active_claims": 5235,
-    "authoritative_claims": 5007,
+    "active_claims": 5239,
+    "authoritative_claims": 5011,
     "conflicted_claims": 44,
     "derived_claims": 222,
-    "evidence_items": 5340,
-    "source_urls": 1434,
-    "subjects": 1069,
+    "evidence_items": 5344,
+    "source_urls": 1435,
+    "subjects": 1070,
     "superseded_claims": 0,
-    "total_claims": 5262
+    "total_claims": 5266
   },
-  "updated_at": "2026-12-04T01:09:53.843942+00:00",
+  "updated_at": "2026-12-05T05:33:57.292237+00:00",
   "version": 1
 }

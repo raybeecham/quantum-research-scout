@@ -48,7 +48,7 @@
         "score": 10,
         "status": "quarantined"
       },
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "key": "https://www.quera.com/press-releases/quera-computing-joins-harvard-led-12-million-doe-project-to-design-ai-driven-error-correction-for-fault-tolerant-quantum-computing",
       "mission_id": "genesis-mission",
       "mission_name": "Genesis Mission",
@@ -786,6 +786,29 @@
       "stage": "mission evidence admission",
       "title": "Atom Computing Advances to Final Stage of DARPA Quantum Program",
       "url": "https://thequantuminsider.com/2026/10/08/atom-computing-advances-to-final-stage-of-darpa-quantum-program"
+    },
+    {
+      "admission": {
+        "basis": "The collector query names the mission, but the evidence title, summary, and URL do not.",
+        "confidence": "low",
+        "matched_alias": "Quantum Benchmarking Initiative",
+        "reason_codes": [
+          "non_government_source",
+          "query_metadata_only",
+          "no_contextual_match"
+        ],
+        "score": 10,
+        "status": "quarantined"
+      },
+      "date": "2026-10-07",
+      "key": "https://www.ibm.com/quantum/blog/darpa-stage-c",
+      "mission_id": "darpa-qbi",
+      "mission_name": "DARPA Quantum Benchmarking Initiative",
+      "scope": "Federal missions",
+      "source": "IBM Quantum Blog",
+      "stage": "mission evidence admission",
+      "title": "IBM passes key DARPA test on path to fault tolerance | IBM Quantum Computing Blog",
+      "url": "https://www.ibm.com/quantum/blog/darpa-stage-c"
     },
     {
       "admission": {
@@ -2262,28 +2285,6 @@
       "stage": "mission evidence admission",
       "title": "National Estuarine Research Reserve System (NERRS) Land Acquisition and Construction Program for Fiscal Year 2026",
       "url": "https://www.grants.gov/search-results-detail/363229"
-    },
-    {
-      "admission": {
-        "basis": "The search configuration supplied context that the returned record does not contain.",
-        "confidence": "low",
-        "reason_codes": [
-          "official_source",
-          "query_metadata_only",
-          "no_contextual_match"
-        ],
-        "score": 25,
-        "status": "quarantined"
-      },
-      "date": "2026-07-17",
-      "key": "grants_gov:NOAA-NOS-OCM-2026-33239",
-      "mission_id": null,
-      "mission_name": null,
-      "scope": "Federal funding",
-      "source": "Grants.gov \u00b7 Project Triad",
-      "stage": "funding evidence admission",
-      "title": "National Estuarine Research Reserve System (NERRS) Land Acquisition and Construction Program for Fiscal Year 2026",
-      "url": "https://www.grants.gov/search-results-detail/363229"
     }
   ],
   "reason_counts": [
@@ -2299,12 +2300,12 @@
     },
     {
       "code": "official_source",
-      "count": 99,
+      "count": 98,
       "label": "Official government source"
     },
     {
       "code": "non_government_source",
-      "count": 43,
+      "count": 44,
       "label": "Source is not an official .gov or .mil domain"
     },
     {
@@ -2323,6 +2324,6 @@
     "quarantined": 145,
     "relationship_quarantine": 3
   },
-  "updated_at": "2026-12-04T01:09:53.843942+00:00",
+  "updated_at": "2026-12-05T05:33:57.292237+00:00",
   "version": 1
 }

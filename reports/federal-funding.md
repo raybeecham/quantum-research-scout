@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Federal Missions](federal-missions.md) · [Patent Intelligence](patents.md)
 
-_Updated 2026-12-04 01:09 UTC_
+_Updated 2026-12-05 05:33 UTC_
 
 Official federal awards and opportunities admitted through explicit mission-name or in-scope technology evidence. Weak query and agency/domain inferences are quarantined.
 
@@ -17,7 +17,7 @@ USAspending records describe reported awards; Grants.gov and SAM.gov records des
 - Mission-linked records: **23**
 - Missions with activity: **5 of 10**
 - Named recipients and contractors: **329**
-- Known reported award value: **$1.08B**
+- Known reported award value: **$1.09B**
 
 ## Opportunity Radar
 

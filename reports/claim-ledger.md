@@ -2,15 +2,15 @@
 
 [Report Index](README.md) · [What Changed](intelligence-changes.md) · [Decision Briefs](bid-no-bid.md)
 
-_Updated 2026-12-04T01:09:53.843942+00:00_
+_Updated 2026-12-05T05:33:57.292237+00:00_
 
 Versioned public-evidence and analytical claims. Every relationship and decision claim retains its basis, confidence, source authority, and derivation inputs.
 
-- Active claims: **5235**
-- Authoritative claims: **5007**
+- Active claims: **5239**
+- Authoritative claims: **5011**
 - Analytical claims: **222**
 - Conflicted claims: **44**
-- Evidence items / URLs: **5340 / 1434**
+- Evidence items / URLs: **5344 / 1435**
 
 | Status | Subject | Claim | Value / object | Authority | Evidence |
 |---|---|---|---|---|---|
@@ -58,6 +58,10 @@ Versioned public-evidence and analytical claims. Every relationship and decision
 | conflicted | 16--EXCITER,CTRL SCB,AI, IN REPAIR/MODIFICATION OF | deadline | 2026-09-18T00:00:00-04:00 | authoritative / high | [16--EXCITER,CTRL SCB,AI, IN REPAIR/MODIFICATION OF](https://sam.gov/workspace/contract/opp/cbbf6b02d35b40ed8dc0086ae38b825e/view) |
 | conflicted | Pax Silica Artificial Intelligence Assistance Project | opportunity status | open | authoritative / high | [Pax Silica Artificial Intelligence Assistance Project](https://www.grants.gov/search-results-detail/363422) |
 | conflicted | Pax Silica Artificial Intelligence Assistance Project | opportunity status | open | authoritative / high | [Pax Silica Artificial Intelligence Assistance Project](https://www.grants.gov/search-results-detail/363312) |
+| active | FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)… | opportunity status | awarded | authoritative / high | [FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)…](https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050) |
+| active | FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)… | awarding agency | Department of the Treasury | authoritative / high | [FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)…](https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050) |
+| active | FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)… | reported amount | 282790.0 | authoritative / high | [FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)…](https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050) |
+| active | FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)… | reported recipient | ZERMOUNT, INC. | authoritative / high | [FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)…](https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050) |
 | active | HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME | opportunity status | awarded | authoritative / high | [HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME](https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700) |
 | active | HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME | awarding agency | Department of Defense | authoritative / high | [HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME](https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700) |
 | active | HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME | reported amount | 15053825.0 | authoritative / high | [HYBRID FLEET SYSTEM CONFIGURATION TO SUPPORT AMERICAS GOLDEN DOME](https://www.usaspending.gov/award/CONT_AWD_N0002426F8528_9700_N0002417D6421_9700) |
@@ -260,10 +264,6 @@ Versioned public-evidence and analytical claims. Every relationship and decision
 | active | Genesis Mission Graduate Fellowship Pilot | deadline | 01/12/2027 | authoritative / high | [Genesis Mission Graduate Fellowship Pilot](https://www.grants.gov/search-results-detail/364033) |
 | active | Genesis Mission Graduate Fellowship Pilot | awarding agency | PAMS-SC | authoritative / high | [Genesis Mission Graduate Fellowship Pilot](https://www.grants.gov/search-results-detail/364033) |
 | active | CONDUCT RDT_E PROJECTS FOCUSED ON PROVIDING SOLUTIONS TO IDENTIFIED AIRBASE TECHNOLOGY CAPABILITY GAPS IN THE AREAS OF CIVIL ENGINEER ROBOTIC AND AUTONOMOUS SYSTEMS TECHNOLOGIES (... | reported amount | 3733718.9 | authoritative / high | [CONDUCT RDT_E PROJECTS FOCUSED ON PROVIDING SOLUTIONS TO IDENTIFIED AIRBASE TECHNOLOGY CAPABILITY GAPS IN THE AREAS OF CIVIL ENGINEER ROBOTIC AND AUTONOMOUS SYSTEMS TECHNOLOGIES (...](https://www.usaspending.gov/award/CONT_AWD_FA805126F0003_9700_47QRCA25DU046_4732) |
-| active | THIS ACTION IS PROVIDING WORKFLOW AND WORKSTREAM ESTABLISHMENT FOR THE GOLDEN DOME FOR AMERICA PROGRAM OFFICE. | reported amount | 5054982.36 | authoritative / high | [THIS ACTION IS PROVIDING WORKFLOW AND WORKSTREAM ESTABLISHMENT FOR THE GOLDEN DOME FOR AMERICA PROGRAM OFFICE.](https://www.usaspending.gov/award/CONT_AWD_FA714626C0012_9700_-NONE-_-NONE-) |
-| active | THIS ACTION IS PROVIDING WORKFLOW AND WORKSTREAM ESTABLISHMENT FOR THE GOLDEN DOME FOR AMERICA PROGRAM OFFICE. | reported amount | 5.0 | authoritative / high | [THIS ACTION IS PROVIDING WORKFLOW AND WORKSTREAM ESTABLISHMENT FOR THE GOLDEN DOME FOR AMERICA PROGRAM OFFICE.](https://www.usaspending.gov/award/CONT_AWD_FA714626C0012_9700_-NONE-_-NONE-) |
-| active | SOUTHEAST REGION CYBERSECURITY COLLABORATION CENTER (SERC3) FOR NEXT GENERATION OF CYBER RESEARCH, DEVELOPMENT, AND DEMONSTRATION THE SOUTHEAST REGION CYBERSECURITY COLLABORATION... | opportunity status | awarded | authoritative / high | [SOUTHEAST REGION CYBERSECURITY COLLABORATION CENTER (SERC3) FOR NEXT GENERATION OF CYBER RESEARCH, DEVELOPMENT, AND DEMONSTRATION THE SOUTHEAST REGION CYBERSECURITY COLLABORATION...](https://www.usaspending.gov/award/ASST_NON_DECR0000118_089) |
-| active | SOUTHEAST REGION CYBERSECURITY COLLABORATION CENTER (SERC3) FOR NEXT GENERATION OF CYBER RESEARCH, DEVELOPMENT, AND DEMONSTRATION THE SOUTHEAST REGION CYBERSECURITY COLLABORATION... | awarding agency | Department of Energy | authoritative / high | [SOUTHEAST REGION CYBERSECURITY COLLABORATION CENTER (SERC3) FOR NEXT GENERATION OF CYBER RESEARCH, DEVELOPMENT, AND DEMONSTRATION THE SOUTHEAST REGION CYBERSECURITY COLLABORATION...](https://www.usaspending.gov/award/ASST_NON_DECR0000118_089) |
 
 ## Method
 

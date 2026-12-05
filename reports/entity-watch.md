@@ -4,21 +4,21 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Alerts](alerts.md)
 
-_Updated 2026-12-04 01:16 UTC_
+_Updated 2026-12-05 05:37 UTC_
 
 ## Organizations
 
 | Watch item | Momentum | Priority | Status | First seen | Latest seen | Evidence | Historical |
 |---|---|---|---|---|---|---:|---:|
 | NIST | ↗️ rising (1 vs 0) | 🔴 critical | active | 2025-06-12 | 2026-12-02 | 26 | 3 |
-| IBM | ↗️ rising (4 vs 0) | 🟠 high | active | 2026-06-23 | 2026-12-02 | 65 | 4 |
-| IonQ | ➡️ stable (2 vs 2) | 🟠 high | active | 2026-01-08 | 2026-11-28 | 49 | 12 |
-| Cisco | ↗️ rising (2 vs 0) | 🟠 high | active | 2026-03-25 | 2026-12-03 | 35 | 13 |
+| IBM | ↗️ rising (5 vs 0) | 🟠 high | active | 2026-06-23 | 2026-12-04 | 66 | 4 |
+| IonQ | ↘️ declining (1 vs 3) | 🟠 high | active | 2026-01-08 | 2026-11-28 | 49 | 12 |
+| Cisco | ↗️ rising (4 vs 0) | 🟠 high | active | 2026-03-25 | 2026-12-04 | 37 | 13 |
 | QuSecure | ↗️ rising (5 vs 0) | 🟠 high | active | 2026-07-07 | 2026-12-03 | 33 | 19 |
 | Keyfactor | ➡️ stable (0 vs 0) | 🟠 high | dormant | 2026-07-06 | 2026-10-29 | 20 | 5 |
 | Cloudflare | ↗️ rising (1 vs 0) | 🟠 high | active | 2026-06-23 | 2026-12-03 | 18 | 0 |
 | Fortanix | ➡️ stable (0 vs 0) | 🟠 high | quiet | 2024-12-16 | 2026-11-12 | 18 | 18 |
-| PQShield | ↗️ rising (2 vs 0) | 🟠 high | active | 2026-07-03 | 2026-12-02 | 17 | 0 |
+| PQShield | ↗️ rising (3 vs 0) | 🟠 high | active | 2026-07-03 | 2026-12-04 | 18 | 0 |
 | Quantinuum | ↗️ rising (1 vs 0) | 🟠 high | active | 2026-06-22 | 2026-12-01 | 16 | 0 |
 | QuEra | ↘️ declining (0 vs 7) | 🟠 high | quiet | 2026-07-22 | 2026-11-24 | 15 | 0 |
 | DigiCert | ↗️ rising (1 vs 0) | 🟠 high | active | 2026-08-03 | 2026-12-03 | 12 | 0 |
@@ -36,13 +36,13 @@ _Updated 2026-12-04 01:16 UTC_
 | Wiz | ➡️ stable (0 vs 0) | 🟠 high | dormant | 2026-01-08 | 2026-07-02 | 4 | 4 |
 | Booz Allen Hamilton | ➡️ stable (0 vs 0) | 🟠 high | dormant | 2025-02-06 | 2026-09-29 | 3 | 2 |
 | ETSI | ↗️ rising (1 vs 0) | 🟠 high | active | 2026-09-24 | 2026-11-30 | 3 | 1 |
+| NSA | ↗️ rising (3 vs 0) | 🟠 high | active | 2026-12-02 | 2026-12-04 | 3 | 0 |
 | Quantum Computing Inc. (QCi) | ➡️ stable (0 vs 0) | 🟠 high | documented | Unknown | Unknown | 3 | 3 |
 | ANSSI | ➡️ stable (0 vs 0) | 🟠 high | dormant | 2026-06-23 | 2026-09-03 | 2 | 0 |
 | Microsoft Quantum | ➡️ stable (0 vs 0) | 🟠 high | dormant | 2026-09-22 | 2026-09-22 | 2 | 1 |
-| NSA | ↗️ rising (2 vs 0) | 🟠 high | active | 2026-12-02 | 2026-12-03 | 2 | 0 |
 | Open Quantum Safe | ↗️ rising (1 vs 0) | 🟠 high | active | 2026-07-27 | 2026-12-01 | 2 | 0 |
 | Deloitte | ➡️ stable (0 vs 0) | 🟠 high | documented | Unknown | Unknown | 1 | 1 |
-| Infleqtion | ↘️ declining (0 vs 1) | 🟡 medium | quiet | 2026-06-22 | 2026-11-20 | 35 | 0 |
+| Infleqtion | ➡️ stable (0 vs 0) | 🟡 medium | quiet | 2026-06-22 | 2026-11-20 | 35 | 0 |
 | Pasqal | ↘️ declining (0 vs 1) | 🟡 medium | quiet | 2026-06-29 | 2026-11-24 | 27 | 0 |
 | AWS | ↘️ declining (1 vs 2) | 🟡 medium | active | 2026-06-24 | 2026-12-02 | 13 | 2 |
 | Rigetti | ➡️ stable (0 vs 0) | 🟡 medium | quiet | 2026-07-29 | 2026-11-13 | 8 | 0 |
@@ -56,12 +56,12 @@ _Updated 2026-12-04 01:16 UTC_
 | Watch item | Momentum | Priority | Status | First seen | Latest seen | Evidence | Historical |
 |---|---|---|---|---|---|---:|---:|
 | Quantum error correction | ➡️ stable (4 vs 4) | 🔴 critical | active | 2026-01-08 | 2026-12-02 | 68 | 2 |
-| Logical qubits | ➡️ stable (2 vs 2) | 🔴 critical | active | 2026-01-08 | 2026-12-01 | 44 | 5 |
+| Logical qubits | ↗️ rising (3 vs 1) | 🔴 critical | active | 2026-01-08 | 2026-12-04 | 45 | 5 |
 | Crypto-agility | ↗️ rising (2 vs 0) | 🔴 critical | active | 2025-08-06 | 2026-12-02 | 42 | 22 |
 | ML-DSA | ➡️ stable (0 vs 0) | 🔴 critical | dormant | 2026-06-29 | 2026-10-26 | 10 | 3 |
 | ML-KEM | ↗️ rising (1 vs 0) | 🔴 critical | active | 2026-07-27 | 2026-12-01 | 8 | 5 |
-| Quantum key distribution | ↘️ declining (4 vs 8) | 🟠 high | active | 2026-06-29 | 2026-12-03 | 39 | 4 |
-| Quantum networking | ↗️ rising (3 vs 0) | 🟠 high | active | 2026-07-16 | 2026-12-02 | 23 | 0 |
+| Quantum key distribution | ➡️ stable (5 vs 7) | 🟠 high | active | 2026-06-29 | 2026-12-04 | 40 | 4 |
+| Quantum networking | ↗️ rising (3 vs 1) | 🟠 high | active | 2026-07-16 | 2026-12-04 | 24 | 0 |
 | Hybrid TLS | ➡️ stable (0 vs 0) | 🟠 high | dormant | 2026-10-08 | 2026-10-08 | 1 | 0 |
 | SLH-DSA | ➡️ stable (0 vs 0) | 🟠 high | dormant | 2026-08-10 | 2026-08-10 | 1 | 1 |
 | Quantum sensing | ➡️ stable (1 vs 1) | 🟡 medium | active | 2026-06-24 | 2026-11-30 | 19 | 1 |
@@ -73,7 +73,7 @@ _Updated 2026-12-04 01:16 UTC_
 | Organization | Coverage | Active first-party sources | Evidence |
 |---|---|---:|---:|
 | MITRE | disabled | 0 | 0 |
-| NSA | disabled | 0 | 2 |
+| NSA | disabled | 0 | 3 |
 | Entrust | disabled | 0 | 1 |
 | Rigetti | disabled | 0 | 8 |
 | ANSSI | third-party | 0 | 2 |
@@ -87,7 +87,7 @@ _Updated 2026-12-04 01:16 UTC_
 | BSI Germany | covered | 1 | 0 |
 | Booz Allen Hamilton | covered | 1 | 3 |
 | CISA | covered | 1 | 4 |
-| Cisco | covered | 1 | 35 |
+| Cisco | covered | 1 | 37 |
 | Cloudflare | covered | 2 | 18 |
 | Deloitte | covered | 1 | 1 |
 | DigiCert | covered | 1 | 12 |
@@ -95,7 +95,7 @@ _Updated 2026-12-04 01:16 UTC_
 | ETSI | covered | 1 | 3 |
 | Fortanix | covered | 1 | 18 |
 | Google Quantum AI | covered | 2 | 7 |
-| IBM | covered | 2 | 65 |
+| IBM | covered | 2 | 66 |
 | IETF | covered | 2 | 4 |
 | IonQ | covered | 2 | 49 |
 | Keyfactor | covered | 1 | 20 |
@@ -103,7 +103,7 @@ _Updated 2026-12-04 01:16 UTC_
 | Microsoft Quantum | covered | 1 | 2 |
 | Open Quantum Safe | covered | 1 | 2 |
 | PQCA | covered | 2 | 5 |
-| PQShield | covered | 1 | 17 |
+| PQShield | covered | 1 | 18 |
 | PsiQuantum | covered | 1 | 5 |
 | QuEra | covered | 1 | 15 |
 | QuSecure | covered | 1 | 33 |

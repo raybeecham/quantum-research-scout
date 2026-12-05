@@ -174,9 +174,9 @@
     },
     {
       "confidence": "high",
-      "evidence_count": 24,
+      "evidence_count": 25,
       "historical_evidence_count": 12,
-      "latest_evidence_at": "2026-12-03",
+      "latest_evidence_at": "2026-12-04",
       "name": "Cisco",
       "priority": "high",
       "source_count": 3,
@@ -228,6 +228,21 @@
           "source": "Cisco Quantum-Safe Updates",
           "title": "The Quantum Security Transition: A Policy Agenda for Post-Quantum Readiness in Asia Pacific",
           "url": "https://blogs.cisco.com/gov/the-quantum-security-transition-a-policy-agenda-for-post-quantum-readiness-in-asia-pacific"
+        },
+        {
+          "date": "2026-12-04",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "pqc"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "Cisco Quantum-Safe Updates",
+          "title": "Map the cryptography in your Cisco network: A PQC field guide",
+          "url": "https://blogs.cisco.com/networking/map-the-cryptography-in-your-cisco-network-a-pqc-field-guide"
         },
         {
           "date": "2026-12-03",
@@ -288,21 +303,6 @@
           "source": "Cisco Quantum-Safe Updates",
           "title": "PQC for Dummies\u2014Cisco Special Edition: Why we wrote it",
           "url": "https://blogs.cisco.com/networking/pqc-for-dummies-cisco-special-edition-why-we-wrote-it"
-        },
-        {
-          "date": "2026-09-01",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "Cisco Quantum-Safe Updates",
-          "title": "Post-Quantum Key Exchange on Cisco Routers \u2013 IPsec Series, Part 9",
-          "url": "https://blogs.cisco.com/developer/post-quantum-key-exchange-on-cisco-routers-ipsec-series-part-9"
         }
       ],
       "type": "company"
@@ -427,6 +427,141 @@
           "source": "QuantumNews.ai",
           "title": "IonQ says orders set 2030 deadline for post-quantum crypto migration",
           "url": "https://quantumzeitgeist.com/post-quantum-crypto-migration-ionq-orders"
+        }
+      ],
+      "type": "company"
+    },
+    {
+      "confidence": "high",
+      "evidence_count": 12,
+      "historical_evidence_count": 0,
+      "latest_evidence_at": "2026-12-04",
+      "name": "PQShield",
+      "priority": "high",
+      "source_count": 2,
+      "stage": "pilot",
+      "stage_label": "Pilot / Testing",
+      "stage_rank": 4,
+      "supporting_evidence": [
+        {
+          "date": "2026-07-03",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "testing"
+          ],
+          "observed_stage": "pilot",
+          "observed_stage_label": "Pilot / Testing",
+          "rank": 4,
+          "source": "PQShield",
+          "title": "Why crypto-agility requires real governance Eric Amador explains how pqctoday.com uses AI and WebAssembly to remove friction from testing quantum-safe algorithms. Learn how different organizational personas can map out global migration timelines and prepare for upcoming compliance mandates.",
+          "url": "https://pqshield.com/why-crypto-agility-requires-real-governance"
+        },
+        {
+          "date": "2026-12-04",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "readiness"
+          ],
+          "observed_stage": "planning",
+          "observed_stage_label": "Planning",
+          "rank": 3,
+          "source": "The Quantum Insider",
+          "title": "PQShield Opens Early Access to PQInsight for PQC Readiness Assessments",
+          "url": "https://thequantuminsider.com/2026/12/04/pqshield-pqinsight-early-access-pqc-readiness"
+        },
+        {
+          "date": "2026-09-10",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "governance"
+          ],
+          "observed_stage": "planning",
+          "observed_stage_label": "Planning",
+          "rank": 3,
+          "source": "PQShield",
+          "title": "Reframing quantum risk for board governance Top security leaders from HSBC, Microsoft, Citi, and industry experts break down the executive mandate for post-quantum security. Learn how to reframe cryptographic risk for the C-suite, bridge governance gaps, and execute enterprise migration.",
+          "url": "https://pqshield.com/reframing-quantum-risk-for-board-governance"
+        },
+        {
+          "date": "2026-07-23",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "readiness"
+          ],
+          "observed_stage": "planning",
+          "observed_stage_label": "Planning",
+          "rank": 3,
+          "source": "PQShield",
+          "title": "EUDI wallet security and quantum-readiness Wei Yuan, Lab Manager at Applus+ Laboratories, explains the certification challenges of the 2026 European Digital Identity Wallet mandate and why secure implementation is critical for post-quantum digital identity.",
+          "url": "https://pqshield.com/eudi-wallet-security-and-quantum-readiness"
+        },
+        {
+          "date": "2026-12-02",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "PQShield",
+          "title": "We are attending PKIC\u2019s Post-Quantum Cryptography Conference",
+          "url": "https://pqshield.com/events/we-are-attending-pkic"
+        },
+        {
+          "date": "2026-12-01",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "pqc"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "PQShield",
+          "title": "Did Anthropic break PQC? No, far from it, and here is why",
+          "url": "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why"
+        },
+        {
+          "date": "2026-10-23",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "PQShield",
+          "title": "How to evaluate a post-quantum cryptography provider: 10 questions to ask",
+          "url": "https://pqshield.com/post-quantum-cryptography-provider"
+        },
+        {
+          "date": "2026-10-19",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "PQShield",
+          "title": "The BSI\u2019s new post-quantum roadmap \u2013 a race against quantum and AI",
+          "url": "https://pqshield.com/the-bsis-new-post-quantum-roadmap-a-race-against-quantum-and-ai"
         }
       ],
       "type": "company"
@@ -713,141 +848,6 @@
     },
     {
       "confidence": "medium",
-      "evidence_count": 11,
-      "historical_evidence_count": 0,
-      "latest_evidence_at": "2026-12-02",
-      "name": "PQShield",
-      "priority": "high",
-      "source_count": 1,
-      "stage": "pilot",
-      "stage_label": "Pilot / Testing",
-      "stage_rank": 4,
-      "supporting_evidence": [
-        {
-          "date": "2026-07-03",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "testing"
-          ],
-          "observed_stage": "pilot",
-          "observed_stage_label": "Pilot / Testing",
-          "rank": 4,
-          "source": "PQShield",
-          "title": "Why crypto-agility requires real governance Eric Amador explains how pqctoday.com uses AI and WebAssembly to remove friction from testing quantum-safe algorithms. Learn how different organizational personas can map out global migration timelines and prepare for upcoming compliance mandates.",
-          "url": "https://pqshield.com/why-crypto-agility-requires-real-governance"
-        },
-        {
-          "date": "2026-09-10",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "governance"
-          ],
-          "observed_stage": "planning",
-          "observed_stage_label": "Planning",
-          "rank": 3,
-          "source": "PQShield",
-          "title": "Reframing quantum risk for board governance Top security leaders from HSBC, Microsoft, Citi, and industry experts break down the executive mandate for post-quantum security. Learn how to reframe cryptographic risk for the C-suite, bridge governance gaps, and execute enterprise migration.",
-          "url": "https://pqshield.com/reframing-quantum-risk-for-board-governance"
-        },
-        {
-          "date": "2026-07-23",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "readiness"
-          ],
-          "observed_stage": "planning",
-          "observed_stage_label": "Planning",
-          "rank": 3,
-          "source": "PQShield",
-          "title": "EUDI wallet security and quantum-readiness Wei Yuan, Lab Manager at Applus+ Laboratories, explains the certification challenges of the 2026 European Digital Identity Wallet mandate and why secure implementation is critical for post-quantum digital identity.",
-          "url": "https://pqshield.com/eudi-wallet-security-and-quantum-readiness"
-        },
-        {
-          "date": "2026-12-02",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "PQShield",
-          "title": "We are attending PKIC\u2019s Post-Quantum Cryptography Conference",
-          "url": "https://pqshield.com/events/we-are-attending-pkic"
-        },
-        {
-          "date": "2026-12-01",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "pqc"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "PQShield",
-          "title": "Did Anthropic break PQC? No, far from it, and here is why",
-          "url": "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why"
-        },
-        {
-          "date": "2026-10-23",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "PQShield",
-          "title": "How to evaluate a post-quantum cryptography provider: 10 questions to ask",
-          "url": "https://pqshield.com/post-quantum-cryptography-provider"
-        },
-        {
-          "date": "2026-10-19",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "PQShield",
-          "title": "The BSI\u2019s new post-quantum roadmap \u2013 a race against quantum and AI",
-          "url": "https://pqshield.com/the-bsis-new-post-quantum-roadmap-a-race-against-quantum-and-ai"
-        },
-        {
-          "date": "2026-10-06",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "pqc"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "PQShield",
-          "title": "PQShield expands leadership as PQC adoption accelerates",
-          "url": "https://pqshield.com/pqshield-expands-leadership-as-pqc-adoption-accelerates"
-        }
-      ],
-      "type": "company"
-    },
-    {
-      "confidence": "medium",
       "evidence_count": 4,
       "historical_evidence_count": 4,
       "latest_evidence_at": "2026-07-02",
@@ -1123,12 +1123,12 @@
     },
     {
       "confidence": "high",
-      "evidence_count": 6,
+      "evidence_count": 7,
       "historical_evidence_count": 0,
-      "latest_evidence_at": "2026-12-02",
+      "latest_evidence_at": "2026-12-04",
       "name": "IBM",
       "priority": "high",
-      "source_count": 3,
+      "source_count": 4,
       "stage": "planning",
       "stage_label": "Planning",
       "stage_rank": 3,
@@ -1147,6 +1147,21 @@
           "source": "Quantum Computing Report",
           "title": "IBM Details Three-Wave Post-Quantum Cryptography Migration Roadmap Targeting 2029 Enterprise Resilience",
           "url": "https://quantumcomputingreport.com/ibm-details-three-wave-post-quantum-cryptography-migration-roadmap-targeting-2029-enterprise-resilience"
+        },
+        {
+          "date": "2026-12-04",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "The Quantum Insider",
+          "title": "IBM Supports NSA Call to Accelerate Post-Quantum Cryptography Migration",
+          "url": "https://thequantuminsider.com/2026/12/04/ibm-supports-nsa-call-accelerate-post-quantum-cryptography-migration"
         },
         {
           "date": "2026-12-01",
@@ -1487,12 +1502,12 @@
     },
     {
       "confidence": "medium",
-      "evidence_count": 2,
+      "evidence_count": 3,
       "historical_evidence_count": 0,
-      "latest_evidence_at": "2026-12-03",
+      "latest_evidence_at": "2026-12-04",
       "name": "NSA",
       "priority": "high",
-      "source_count": 2,
+      "source_count": 3,
       "stage": "planning",
       "stage_label": "Planning",
       "stage_rank": 3,
@@ -1511,6 +1526,21 @@
           "source": "QuSecure Press Releases",
           "title": "Upgrade to Post-Quantum Cryptography and Crypto-Agility Today: QuSecure Responds to NSA's Call for Immediate Transition",
           "url": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition"
+        },
+        {
+          "date": "2026-12-04",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "The Quantum Insider",
+          "title": "IBM Supports NSA Call to Accelerate Post-Quantum Cryptography Migration",
+          "url": "https://thequantuminsider.com/2026/12/04/ibm-supports-nsa-call-accelerate-post-quantum-cryptography-migration"
         },
         {
           "date": "2026-12-03",
@@ -2366,6 +2396,6 @@
     "not_assessed": 18,
     "organizations": 43
   },
-  "updated_at": "2026-12-04T01:16:55.075087+00:00",
+  "updated_at": "2026-12-05T05:37:31.967433+00:00",
   "version": 1
 }

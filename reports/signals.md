@@ -4,21 +4,32 @@
 
 [Report Index](README.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-04 01:16 UTC_
+_Updated 2026-12-05 05:37 UTC_
 
 Signals are deduplicated across retained reports and preserved in `signals.json` as the durable evidence ledger.
 
 | Signal | Momentum | Importance | Confidence | Status | First seen | Latest seen | Evidence |
 |---|---|---|---|---|---|---|---:|
+| PQC / Crypto Agility | ↗️ rising (33 vs 20) | 🔴 critical | high | 🎯 actionable | 2026-06-21 | 2026-12-04 | 439 |
 | Patent Intelligence | ↗️ rising (8 vs 0) | 🔴 critical | high | 🎯 actionable | 2026-12-02 | 2026-12-02 | 8 |
 | Quantum Sensing | ↗️ rising (3 vs 0) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-01 | 59 |
 | Quantum Software / Tooling | ↗️ rising (9 vs 4) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-03 | 138 |
 | Standards / Government | ↗️ rising (5 vs 2) | 🔴 critical | high | 🎯 actionable | 2026-07-21 | 2026-12-01 | 95 |
 | AI Security | ↘️ declining (3 vs 7) | 🔴 critical | high | 👁️ watching | 2026-07-01 | 2026-11-30 | 41 |
-| PQC / Crypto Agility | ➡️ stable (28 vs 19) | 🔴 critical | high | 👁️ watching | 2026-06-21 | 2026-12-03 | 431 |
 | QEC / Fault Tolerance | ➡️ stable (12 vs 14) | 🔴 critical | high | 👁️ watching | 2026-06-23 | 2026-12-02 | 151 |
-| Quantum Hardware | ↘️ declining (10 vs 22) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-03 | 457 |
-| Quantum Networking | ➡️ stable (16 vs 17) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-03 | 225 |
+| Quantum Hardware | ↘️ declining (8 vs 21) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-04 | 458 |
+| Quantum Networking | ➡️ stable (14 vs 18) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-04 | 229 |
+
+## PQC / Crypto Agility
+
+- Organizations/sources: The Quantum Insider, Quantum Zeitgeist, QuantumNews.ai, Quantum Computing Report, IACR ePrint
+- Recommended follow-up: Validate standards alignment and look for concrete migration, inventory, and deployment evidence.
+- Recent supporting evidence:
+  - 2026-12-04 — [IBM Supports NSA Call to Accelerate Post-Quantum Cryptography Migration](https://thequantuminsider.com/2026/12/04/ibm-supports-nsa-call-accelerate-post-quantum-cryptography-migration) (The Quantum Insider, score 133)
+  - 2026-12-04 — [Abu Dhabi Launches Government Post-Quantum Security Readiness Programme](https://thequantuminsider.com/2026/12/04/abu-dhabi-government-post-quantum-security-readiness-programme) (The Quantum Insider, score 100)
+  - 2026-12-04 — [Bitget launches lab to shield Bitcoin from quantum threats](https://quantumzeitgeist.com/bitget-lab-shield-bitcoin-quantum) (Quantum Zeitgeist, score 100)
+  - 2026-12-04 — [Data Theorem elevates post-quantum findings to highest security level](https://quantumzeitgeist.com/data-theorem-elevates-post-quantum-security) (Quantum Zeitgeist, score 100)
+  - 2026-12-04 — [QuantumGenie’s tool impresses at Amsterdam PQC conference](https://quantumzeitgeist.com/quantumgenie-tool-impresses-amsterdam-pqc-conference) (Quantum Zeitgeist, score 75)
 
 ## Patent Intelligence
 
@@ -75,17 +86,6 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
   - 2026-11-23 — [Introducing API and AI security on AWS, from discovery to protection](https://aws.amazon.com/blogs/security/introducing-api-and-ai-security-on-aws-from-discovery-to-protection) (AWS Security Blog, score 56)
   - 2026-11-22 — [Extracting Next Generation Access Control Policies from Natural Language Using LLMs: An Intermediate-Representation Approach with Back-Translation Verification](https://arxiv.org/abs/2611.26941) (arXiv RSS cs.CR, score 85)
 
-## PQC / Crypto Agility
-
-- Organizations/sources: The Quantum Insider, Quantum Zeitgeist, QuantumNews.ai, Quantum Computing Report, IACR ePrint
-- Recommended follow-up: Validate standards alignment and look for concrete migration, inventory, and deployment evidence.
-- Recent supporting evidence:
-  - 2026-12-03 — [Cisco says don’t pause your quantum-safe upgrade yet](https://quantumzeitgeist.com/quantum-safe-upgrade-cisco-dont-your) (Quantum Zeitgeist, score 220)
-  - 2026-12-03 — [TLS 1.3 is the first step to post-quantum security, QuSecure says](https://quantumzeitgeist.com/post-quantum-security-tls-1-3-qusecure) (Quantum Zeitgeist, score 175)
-  - 2026-12-03 — [Post-Quantum Cryptography Glossary, 118 Essential Terms Made Easy](https://quantumzeitgeist.com/post-quantum-cryptography-glossary) (Quantum Zeitgeist, score 148)
-  - 2026-12-03 — [Air Force tests quantum-safe crypto in four weeks with QuSecure](https://quantumzeitgeist.com/quantum-safe-crypto-air-force-qusecure) (Quantum Zeitgeist, score 135)
-  - 2026-12-03 — [NSA says buyers must demand quantum-safe systems](https://quantumzeitgeist.com/quantum-safe-systems-nsa-buyers-must) (Quantum Zeitgeist, score 115)
-
 ## QEC / Fault Tolerance
 
 - Organizations/sources: Quantum Zeitgeist, Quantum Computing Report, arXiv RSS quant-ph, The Quantum Insider, QuantumNews.ai
@@ -102,19 +102,19 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 - Organizations/sources: The Quantum Insider, Quantum Zeitgeist, QuantumNews.ai, Quantum Computing Report, arXiv RSS quant-ph
 - Recommended follow-up: Compare scaling claims with error rates, manufacturability, integration, and delivered systems.
 - Recent supporting evidence:
+  - 2026-12-04 — [VTT Launches €500 Million ($541.4 Million USD) Kvanttinova Chip and Quantum Hub in Espoo Alongside Finnish EU Semiconductor Push](https://quantumcomputingreport.com/vtt-launches-e500-million-541-4-million-usd-kvanttinova-chip-and-quantum-hub-in-espoo-alongside-finnish-eu-semiconductor-push) (Quantum Computing Report, score 19)
   - 2026-12-03 — [ParityQC And Partners Launch CoPaNA Project in Innsbruck](https://thequantuminsider.com/2026/12/03/parityqc-and-partners-launch-copana-project-in-innsbruck) (The Quantum Insider, score 51)
   - 2026-11-30 — [The continuous variable Clifford hierarchy](https://arxiv.org/abs/2611.38284) (arXiv RSS quant-ph, score 71)
   - 2026-11-29 — [Michigan Team finds helical twist alters qubit coherence rates](https://quantumzeitgeist.com/qubit-coherence-rates-helical-twist-impact) (Quantum Zeitgeist, score 26)
   - 2026-11-28 — [Duke, Virginia Tech, IonQ, BlueQubit, and Caltech Probe Holographic Backreaction and Wormhole Signatures on Trapped-Ion Hardware](https://quantumcomputingreport.com/duke-virginia-tech-ionq-bluequbit-and-caltech-probe-holographic-backreaction-and-wormhole-signatures-on-trapped-ion-hardware) (Quantum Computing Report, score 69)
-  - 2026-11-28 — [Qedma, IBM, RIKEN, and BlueQubit Resolve Prethermal Floquet Dynamics on 74 Qubits Beyond Classical Convergence Limits](https://quantumcomputingreport.com/qedma-ibm-riken-and-bluequbit-resolve-prethermal-floquet-dynamics-on-74-qubits-beyond-classical-convergence-limits) (Quantum Computing Report, score 45)
 
 ## Quantum Networking
 
 - Organizations/sources: Quantum Zeitgeist, The Quantum Insider, QuantumNews.ai, Quantum Computing Report, arXiv RSS quant-ph
 - Recommended follow-up: Watch for measured entanglement distance, fidelity, repeater progress, and deployed links.
 - Recent supporting evidence:
+  - 2026-12-04 — [Logical qubits routed in batches boost quantum network capacity tenfold](https://quantumzeitgeist.com/chicago-logical-qubits-routed-batches-boost) (Quantum Zeitgeist, score 92)
+  - 2026-12-04 — [Florida State University Opens Quantum Networking Testbed](https://thequantuminsider.com/2026/12/04/fsu-quantum-communications-research-testbed) (The Quantum Insider, score 83)
+  - 2026-12-04 — [Hybrid Entanglement Based Long Distance Quantum Communication using Thin Film Lithium Niobate Photonic Chip](https://quantumzeitgeist.com/tfln-chip-suits-large-scale-networks) (Quantum Zeitgeist, score 79)
+  - 2026-12-04 — [Creotech Quantum Secures PLN 11 Million for Next-Generation QKD system Development](https://thequantuminsider.com/2026/12/04/creotech-quantum-pln-11-million-qkd-pqc-development) (The Quantum Insider, score 71)
   - 2026-12-03 — [Colt Technology Services Launches Commercial Layer 1 Quantum-Safe Optical Encryption Services Across 10G–400G Networks](https://quantumcomputingreport.com/colt-technology-services-launches-commercial-layer-1-quantum-safe-optical-encryption-services-across-10g-400g-networks) (Quantum Computing Report, score 87)
-  - 2026-12-03 — [Heriot-Watt, ICFO, and Strathclyde Researchers Extend Single-Photon QKD Reach to 227 km Using Dynamic Decoy States](https://quantumcomputingreport.com/heriot-watt-icfo-and-strathclyde-researchers-extend-single-photon-qkd-reach-to-227-km-using-dynamic-decoy-states) (Quantum Computing Report, score 55)
-  - 2026-12-03 — [Falqon Systems Launches Falqon 5000 Series MDI-QKD Infrastructure with Forschungszentrum Jülich as Launch Customer](https://quantumcomputingreport.com/falqon-systems-launches-falqon-5000-series-mdi-qkd-infrastructure-with-forschungszentrum-julich-as-launch-customer) (Quantum Computing Report, score 52)
-  - 2026-12-01 — [Guest Post: Could Anthropic's Lattice Research Be the Start of QKD's ChatGPT Moment?](https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment) (The Quantum Insider, score 130)
-  - 2026-12-01 — [Quantized Technologies Raises $5.5 Million for Quantum Networking](https://thequantuminsider.com/2026/12/01/quantized-technologies-raises-5-5-million-seed-funding) (The Quantum Insider, score 60)
