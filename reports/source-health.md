@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-05 03:15 UTC_
+_Updated 2026-12-05 04:18 UTC_
 
 Rolling health is inferred from **29** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -23,7 +23,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | arXiv Quantum Networking and Sensing | arxiv | 62% | 3 | 0 | 2026-11-10 | 2026-10-29 | standby | ⚪ standby |
 | arXiv RSS cs.CR | arxiv_rss | 95% | 1 | 11 | 2026-12-05 | 2026-12-04 | fresh | 🟠 partial |
 | arXiv RSS quant-ph | arxiv_rss | 95% | 1 | 11 | 2026-12-05 | 2026-12-04 | fresh | 🟠 partial |
-| NIST CSRC News | url | 100% | 1 | 1 | 2026-12-05 | 2026-12-01 | fresh | 🟢 healthy |
+| NIST CSRC News | url | 100% | 1 | 1 | 2026-12-05 | 2026-12-01 | fresh | 🟠 partial |
 | DOE Office of Science Updates | watch | 97% | 1 | 0 | 2026-12-05 | 2026-11-10 | stale | 🟢 healthy |
 | Quantum Networking and Sensing Patents | patent | 98% | 1 | 0 | 2026-12-04 | 2026-12-03 | fresh | 🟢 healthy |
 | ENISA Cryptography and PQC | watch | 100% | 0 | 9 | 2026-12-04 | 2024-03-12 | reference | 🟢 healthy |
@@ -65,7 +65,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Grants.gov · Quantum Technologies | grant_opportunity | 100% | 0 | 0 | 2026-12-04 | 2026-10-28 | stale | 🟢 healthy |
 | Grants.gov · QuantumEAGLe | grant_opportunity | 100% | 0 | 0 | 2026-12-04 | — | unknown | 🟢 healthy |
 | Hugging Face Technical Blog | rss | 100% | 0 | 0 | 2026-12-05 | 2026-12-04 | fresh | 🟢 healthy |
-| IACR ePrint | iacr_eprint | 98% | 0 | 0 | 2026-12-05 | 2026-12-01 | fresh | 🟢 healthy |
+| IACR ePrint | iacr_eprint | 98% | 0 | 0 | 2026-12-05 | 2026-12-01 | fresh | 🔴 failing |
 | IBM Quantum Blog | url | 100% | 0 | 0 | 2026-12-05 | 2026-12-02 | fresh | 🟢 healthy |
 | IBM Research Quantum and Cryptography | watch | 100% | 0 | 0 | 2026-12-05 | 2026-12-02 | fresh | 🟢 healthy |
 | IETF PQUIP | watch | 100% | 0 | 0 | 2026-12-04 | — | reference | 🟢 healthy |
@@ -90,7 +90,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | PQCA Blog and News | rss | 100% | 0 | 0 | 2026-12-05 | 2026-12-02 | fresh | 🟢 healthy |
 | PQCA Readiness Tracking | rss | 100% | 0 | 0 | 2026-12-05 | 2026-12-01 | fresh | 🟢 healthy |
 | PQShield | rss | 100% | 0 | 0 | 2026-12-05 | 2026-12-02 | fresh | 🟢 healthy |
-| Palo Alto Networks LIVEcommunity Blogs | watch | 100% | 0 | 0 | 2026-12-05 | 2026-12-04 | fresh | 🟢 healthy |
+| Palo Alto Networks LIVEcommunity Blogs | watch | 100% | 0 | 0 | 2026-12-05 | 2026-12-05 | fresh | 🟢 healthy |
 | Post-Quantum Cryptography Patents | patent | 99% | 0 | 0 | 2026-12-04 | 2026-11-26 | fresh | 🟢 healthy |
 | PsiQuantum News | watch | 100% | 0 | 0 | 2026-12-05 | 2026-11-12 | stale | 🟢 healthy |
 | QCi Press Releases | watch | 100% | 0 | 0 | 2026-12-05 | 2026-11-17 | stale | 🟢 healthy |
@@ -134,10 +134,10 @@ RSS and API are measured separately. Standby means no API request was made; work
 ## Operational Coverage
 
 - Coverage status: **WATCH**
-- Healthy sources: **102** of **108**
-- Partial-coverage sources: **2**
+- Healthy sources: **100** of **108**
+- Partial-coverage sources: **3**
 - Critical sources failing: **0**
-- Partial coverage: arXiv RSS cs.CR, arXiv RSS quant-ph
+- Partial coverage: NIST CSRC News, arXiv RSS cs.CR, arXiv RSS quant-ph
 
 ## Disabled Sources
 
