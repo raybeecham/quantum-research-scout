@@ -4,7 +4,7 @@
 
 [Entity Watch](entity-watch.md) · [Historical Evidence](historical-evidence.md) · [Standards Timeline](standards-timeline.md)
 
-_Updated 2026-12-06 05:18 UTC_
+_Updated 2026-12-06 11:17 UTC_
 
 Public evidence indicates observed activity, not an audit of an organization's internal cryptographic posture.
 
@@ -13,25 +13,25 @@ Assessed **25 of 43** configured organizations.
 | Organization | Observed stage | Confidence | PQC evidence | Sources | Historical | Latest dated evidence |
 |---|---|---|---:|---:|---:|---|
 | NIST | Production | high | 14 | 7 | 1 | 2026-12-02 |
-| Cisco | Pilot / Testing | high | 25 | 3 | 12 | 2026-12-04 |
+| Cisco | Pilot / Testing | high | 13 | 3 | 0 | 2026-12-04 |
 | IonQ | Pilot / Testing | high | 6 | 2 | 5 | 2026-11-23 |
 | PQShield | Pilot / Testing | high | 12 | 2 | 0 | 2026-12-04 |
-| QuSecure | Pilot / Testing | high | 23 | 4 | 16 | 2026-12-03 |
-| Fortanix | Pilot / Testing | medium | 18 | 1 | 18 | 2026-11-12 |
-| Wiz | Pilot / Testing | medium | 4 | 1 | 4 | 2026-07-02 |
+| QuSecure | Pilot / Testing | high | 27 | 4 | 20 | 2026-12-03 |
+| Fortanix | Pilot / Testing | medium | 18 | 1 | 18 | 2026-12-03 |
+| Wiz | Pilot / Testing | medium | 5 | 1 | 5 | 2026-12-03 |
 | Accenture / Accenture Federal Services | Planning | high | 4 | 2 | 4 | 2026-08-27 |
 | DigiCert | Planning | high | 7 | 4 | 0 | 2026-12-03 |
-| IBM | Planning | high | 7 | 4 | 0 | 2026-12-04 |
-| Keyfactor | Planning | high | 13 | 3 | 5 | 2026-10-29 |
+| IBM | Planning | high | 8 | 4 | 1 | 2026-12-04 |
+| Keyfactor | Planning | high | 10 | 3 | 2 | 2026-12-03 |
+| NSA | Planning | high | 6 | 4 | 3 | 2026-12-04 |
 | Thales | Planning | high | 4 | 3 | 0 | 2026-11-24 |
 | CISA | Planning | medium | 2 | 1 | 0 | 2026-11-05 |
-| NSA | Planning | medium | 3 | 3 | 0 | 2026-12-04 |
 | PQCA | Inventory | medium | 2 | 1 | 0 | 2026-10-07 |
 | Deloitte | Inventory | low | 1 | 1 | 1 | Unknown |
-| AWS | Awareness | high | 4 | 3 | 1 | 2026-12-02 |
 | Cloudflare | Awareness | high | 12 | 4 | 0 | 2026-12-03 |
 | IETF | Awareness | high | 4 | 3 | 3 | 2026-11-12 |
 | ANSSI | Awareness | medium | 2 | 1 | 0 | 2026-09-03 |
+| AWS | Awareness | medium | 3 | 2 | 0 | 2026-12-02 |
 | ISO/IEC | Awareness | medium | 2 | 2 | 0 | 2026-07-15 |
 | Booz Allen Hamilton | Awareness | low | 1 | 1 | 1 | 2025-02-06 |
 | ETSI | Awareness | low | 1 | 1 | 0 | 2026-11-30 |
