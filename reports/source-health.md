@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-06 06:15 UTC_
+_Updated 2026-12-06 07:16 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -15,13 +15,13 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Source | Type | Success rate | Failure days | Advisory days | Last checked | Latest item | Freshness | Status |
 |---|---|---:|---:|---:|---|---|---|---|
 | ETSI Quantum Standards News | watch | 86% | 9 | 0 | 2026-12-06 | 2026-09-24 | stale | 🔴 failing |
-| Google Quantum AI | watch | 66% | 6 | 0 | 2026-12-06 | 2026-10-15 | fresh | 🟢 healthy |
+| Google Quantum AI | watch | 67% | 6 | 0 | 2026-12-06 | 2026-10-15 | fresh | 🟢 healthy |
 | Department of War Strategic Technology News | watch | 88% | 4 | 0 | 2026-12-06 | 2026-11-20 | stale | 🟢 healthy |
 | Quantum Computing Patents | patent | 91% | 4 | 0 | 2026-12-06 | 2026-12-03 | fresh | 🟢 healthy |
 | arXiv PQC and Quantum-Safe Cryptography | arxiv | 61% | 3 | 0 | 2026-11-10 | 2026-10-28 | standby | ⚪ standby |
 | arXiv Quantum Computing | arxiv | 61% | 3 | 0 | 2026-11-10 | 2026-10-29 | standby | ⚪ standby |
 | arXiv Quantum Networking and Sensing | arxiv | 62% | 3 | 0 | 2026-11-10 | 2026-10-29 | standby | ⚪ standby |
-| NIST CSRC News | url | 100% | 2 | 1 | 2026-12-06 | 2026-12-01 | fresh | 🟢 healthy |
+| NIST CSRC News | url | 99% | 2 | 1 | 2026-12-06 | 2026-12-01 | fresh | 🔴 failing |
 | arXiv RSS cs.CR | arxiv_rss | 95% | 1 | 11 | 2026-12-06 | 2026-12-04 | fresh | 🟢 healthy |
 | arXiv RSS quant-ph | arxiv_rss | 95% | 1 | 11 | 2026-12-06 | 2026-12-04 | fresh | 🟢 healthy |
 | DOE Office of Science Updates | watch | 97% | 1 | 0 | 2026-12-06 | 2026-11-10 | stale | 🟢 healthy |
@@ -98,7 +98,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | QuSecure Press Releases | watch | 100% | 0 | 0 | 2026-12-06 | 2026-12-03 | fresh | 🟢 healthy |
 | Quantinuum News | url | 100% | 0 | 0 | 2026-12-06 | 2026-12-05 | fresh | 🟢 healthy |
 | Quantum Computing Report | rss | 96% | 0 | 0 | 2026-12-06 | 2026-12-06 | fresh | 🟢 healthy |
-| Quantum Journal | rss | 98% | 0 | 0 | 2026-12-06 | 2026-11-27 | fresh | 🟢 healthy |
+| Quantum Journal | rss | 97% | 0 | 0 | 2026-12-06 | 2026-11-27 | fresh | 🔴 failing |
 | Quantum Zeitgeist | rss | 99% | 0 | 0 | 2026-12-06 | 2026-12-05 | fresh | 🟢 healthy |
 | SandboxAQ Blog | url | 100% | 0 | 0 | 2026-12-06 | 2026-12-04 | fresh | 🟢 healthy |
 | Strategic AI Systems Patents | patent | 99% | 0 | 0 | 2026-12-06 | 2026-12-03 | fresh | 🟢 healthy |
@@ -134,7 +134,7 @@ RSS and API are measured separately. Standby means no API request was made; work
 ## Operational Coverage
 
 - Coverage status: **WATCH**
-- Healthy sources: **104** of **108**
+- Healthy sources: **102** of **108**
 - Partial-coverage sources: **0**
 - Critical sources failing: **0**
 
