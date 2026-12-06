@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T12:14:54.285044+00:00",
+  "updated_at": "2026-12-06T13:15:19.727158+00:00",
   "records": {
     "https://thequantuminsider.com/2026/12/04/ibm-supports-nsa-call-accelerate-post-quantum-cryptography-migration": {
       "image_url": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-04_18-09.png",
@@ -34,20 +34,20 @@
       "fetched_at": "2026-12-05T17:14:57.405844+00:00",
       "status": "ok"
     },
-    "https://quantumcomputingreport.com/uk-government-and-10-enterprise-partners-publish-quantum-growth-alliance-statement-of-intent": {
-      "image_url": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-93.png",
-      "page_url": "https://quantumcomputingreport.com/uk-government-and-10-enterprise-partners-publish-quantum-growth-alliance-statement-of-intent",
-      "publisher": "Quantum Computing Report",
-      "provenance": "og:image",
-      "fetched_at": "2026-12-06T05:18:47.571813+00:00",
-      "status": "ok"
-    },
     "https://thequantuminsider.com/2026/12/05/diraq-expands-into-uk-with-14-million-quantum-computing-contract": {
       "image_url": "https://thequantuminsider.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-10.16.31-AM.png",
       "page_url": "https://thequantuminsider.com/2026/12/05/diraq-expands-into-uk-with-14-million-quantum-computing-contract",
       "publisher": "The Quantum Insider",
       "provenance": "og:image",
       "fetched_at": "2026-12-05T16:15:53.908537+00:00",
+      "status": "ok"
+    },
+    "https://quantumcomputingreport.com/uk-government-and-10-enterprise-partners-publish-quantum-growth-alliance-statement-of-intent": {
+      "image_url": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-93.png",
+      "page_url": "https://quantumcomputingreport.com/uk-government-and-10-enterprise-partners-publish-quantum-growth-alliance-statement-of-intent",
+      "publisher": "Quantum Computing Report",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-06T05:18:47.571813+00:00",
       "status": "ok"
     },
     "https://quantumzeitgeist.com/york-quantum-memory-two-way-communication": {
@@ -605,11 +605,6 @@
       "status": "unavailable",
       "fetched_at": "2026-12-06T08:15:12.587423+00:00"
     },
-    "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why": {
-      "page_url": "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why",
-      "status": "unavailable",
-      "fetched_at": "2026-12-05T12:16:17.003454+00:00"
-    },
     "https://quantumzeitgeist.com/anthropic-cryptographic-quickly-networks-must-adapt": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/networks-must-adapt-cryptographic-quickly-1200x630.jpeg",
       "page_url": "https://quantumzeitgeist.com/anthropic-cryptographic-quickly-networks-must-adapt",
@@ -730,11 +725,6 @@
       "fetched_at": "2026-12-03T23:24:28.095003+00:00",
       "status": "ok"
     },
-    "https://arxiv.org/abs/2612.00403": {
-      "page_url": "https://arxiv.org/abs/2612.00403",
-      "status": "unavailable",
-      "fetched_at": "2026-12-05T12:16:17.003454+00:00"
-    },
     "https://data.uspto.gov/patent-file-wrapper/search/details/19765408/application-data": {
       "page_url": "https://data.uspto.gov/patent-file-wrapper/search/details/19765408/application-data",
       "status": "unavailable",
@@ -749,11 +739,6 @@
       "page_url": "https://data.uspto.gov/patent-file-wrapper/search/details/19775465/application-data",
       "status": "unavailable",
       "fetched_at": "2026-12-06T00:15:20.154741+00:00"
-    },
-    "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks": {
-      "page_url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-      "status": "unavailable",
-      "fetched_at": "2026-12-05T12:16:17.003454+00:00"
     },
     "https://quantumzeitgeist.com/quantum-resistant-cryptography-aws-plans-upgrades": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/aws-plans-quantum-resistant-cryptography-upgrades-for-users-1200x630.png",
@@ -1060,6 +1045,21 @@
       "page_url": "https://www.usaspending.gov/award/ASST_NON_N000142712054_097",
       "status": "unavailable",
       "fetched_at": "2026-12-05T22:17:40.136330+00:00"
+    },
+    "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why": {
+      "page_url": "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why",
+      "fetched_at": "2026-12-06T13:15:19.727158+00:00",
+      "status": "unavailable"
+    },
+    "https://arxiv.org/abs/2612.00403": {
+      "page_url": "https://arxiv.org/abs/2612.00403",
+      "fetched_at": "2026-12-06T13:15:19.727158+00:00",
+      "status": "unavailable"
+    },
+    "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks": {
+      "page_url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+      "fetched_at": "2026-12-06T13:15:19.727158+00:00",
+      "status": "unavailable"
     }
   }
 }
