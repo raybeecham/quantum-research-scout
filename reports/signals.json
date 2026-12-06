@@ -4342,12 +4342,30 @@
           "source": "The Quantum Insider",
           "title": "IBM Supports NSA Call to Accelerate Post-Quantum Cryptography Migration",
           "url": "https://thequantuminsider.com/2026/12/04/ibm-supports-nsa-call-accelerate-post-quantum-cryptography-migration"
+        },
+        {
+          "date": "2026-12-05",
+          "key": "https://quantumzeitgeist.com/quantum-threats-digital-virginia-tech-security",
+          "report": "2026-12/2026-12-05-digest.md",
+          "score": 59,
+          "source": "Quantum Zeitgeist",
+          "title": "Virginia Tech details quantum threats to digital security",
+          "url": "https://quantumzeitgeist.com/quantum-threats-digital-virginia-tech-security"
+        },
+        {
+          "date": "2026-12-05",
+          "key": "https://lists.pqca.org/g/wg-readiness-tracking/message/19",
+          "report": "2026-12/2026-12-05-digest.md",
+          "score": 109,
+          "source": "PQCA Readiness Tracking",
+          "title": "Proposal: tracker for ML-KEM detection in TLS scanning tools",
+          "url": "https://lists.pqca.org/g/wg-readiness-tracking/message/19"
         }
       ],
       "first_seen": "2026-06-21",
       "follow_up": "Validate standards alignment and look for concrete migration, inventory, and deployment evidence.",
       "importance": "critical",
-      "latest_seen": "2026-12-04",
+      "latest_seen": "2026-12-05",
       "momentum": "rising",
       "organizations": [
         "The Quantum Insider",
@@ -4357,7 +4375,7 @@
         "IACR ePrint"
       ],
       "prior_count": 20,
-      "recent_count": 33,
+      "recent_count": 35,
       "status": "actionable"
     },
     "Patent Intelligence": {
@@ -5812,22 +5830,40 @@
           "source": "Quantum Computing Report",
           "title": "Qarakal Quantum Demonstrates Unconditional 68 ns Superconducting Qubit Reset, Cutting QEC Reset Time 45\u00d7",
           "url": "https://quantumcomputingreport.com/qarakal-quantum-demonstrates-unconditional-68-ns-superconducting-qubit-reset-cutting-qec-reset-time-45x"
+        },
+        {
+          "date": "2026-12-05",
+          "key": "https://quantumzeitgeist.com/two-qubit-code-distills-quantum-states",
+          "report": "2026-12/2026-12-05-digest.md",
+          "score": 61,
+          "source": "Quantum Zeitgeist",
+          "title": "Two-qubit code distills quantum states with fewer gates than before",
+          "url": "https://quantumzeitgeist.com/two-qubit-code-distills-quantum-states"
+        },
+        {
+          "date": "2026-12-05",
+          "key": "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms",
+          "report": "2026-12/2026-12-05-digest.md",
+          "score": 100,
+          "source": "The Quantum Insider",
+          "title": "OQC Wins ProQure Contract to Test Quantum Error Correction and Algorithms",
+          "url": "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms"
         }
       ],
       "first_seen": "2026-06-23",
       "follow_up": "Track logical error rates, code overhead, decoder performance, and hardware demonstrations.",
       "importance": "critical",
-      "latest_seen": "2026-12-02",
+      "latest_seen": "2026-12-05",
       "momentum": "stable",
       "organizations": [
         "Quantum Zeitgeist",
         "Quantum Computing Report",
-        "arXiv RSS quant-ph",
         "The Quantum Insider",
+        "arXiv RSS quant-ph",
         "QuantumNews.ai"
       ],
-      "prior_count": 14,
-      "recent_count": 12,
+      "prior_count": 12,
+      "recent_count": 11,
       "status": "watching"
     },
     "Quantum Hardware": {
@@ -9954,22 +9990,76 @@
           "source": "Quantum Computing Report",
           "title": "VTT Launches \u20ac500 Million ($541.4 Million USD) Kvanttinova Chip and Quantum Hub in Espoo Alongside Finnish EU Semiconductor Push",
           "url": "https://quantumcomputingreport.com/vtt-launches-e500-million-541-4-million-usd-kvanttinova-chip-and-quantum-hub-in-espoo-alongside-finnish-eu-semiconductor-push"
+        },
+        {
+          "date": "2026-12-05",
+          "key": "https://quantumzeitgeist.com/ibm-research-factor-960-bit-numbers",
+          "report": "2026-12/2026-12-05-digest.md",
+          "score": 63,
+          "source": "Quantum Zeitgeist",
+          "title": "New algorithm may factor 960-bit numbers in under a day",
+          "url": "https://quantumzeitgeist.com/ibm-research-factor-960-bit-numbers"
+        },
+        {
+          "date": "2026-12-05",
+          "key": "https://quantumzeitgeist.com/york-quantum-memory-two-way-communication",
+          "report": "2026-12/2026-12-05-digest.md",
+          "score": 68,
+          "source": "Quantum Zeitgeist",
+          "title": "Two-way communication could improve quantum memory efficiency",
+          "url": "https://quantumzeitgeist.com/york-quantum-memory-two-way-communication"
+        },
+        {
+          "date": "2026-12-05",
+          "key": "https://quantumcomputingreport.com/quantinuum-awarded-uk-proqure-contract-to-build-trapped-ion-development-testbed-with-nu-quantum-and-riverlane",
+          "report": "2026-12/2026-12-05-digest.md",
+          "score": 97,
+          "source": "Quantum Computing Report",
+          "title": "Quantinuum Awarded UK ProQure Contract to Build Trapped-Ion Development Testbed with Nu Quantum and Riverlane",
+          "url": "https://quantumcomputingreport.com/quantinuum-awarded-uk-proqure-contract-to-build-trapped-ion-development-testbed-with-nu-quantum-and-riverlane"
+        },
+        {
+          "date": "2026-12-05",
+          "key": "https://quantumcomputingreport.com/iqm-selected-to-lead-14-million-18-2-million-usd-uk-proqure-consortium-for-superconducting-quantum-testbed",
+          "report": "2026-12/2026-12-05-digest.md",
+          "score": 100,
+          "source": "Quantum Computing Report",
+          "title": "IQM Selected to Lead \u00a314 Million ($18.2 Million USD) UK ProQure Consortium for Superconducting Quantum Testbed",
+          "url": "https://quantumcomputingreport.com/iqm-selected-to-lead-14-million-18-2-million-usd-uk-proqure-consortium-for-superconducting-quantum-testbed"
+        },
+        {
+          "date": "2026-12-05",
+          "key": "https://quantumcomputingreport.com/rigetti-secures-8-5-million-11-04-million-usd-uk-proqure-contract-to-deploy-108-qubit-chiplet-testbed",
+          "report": "2026-12/2026-12-05-digest.md",
+          "score": 100,
+          "source": "Quantum Computing Report",
+          "title": "Rigetti Secures \u00a38.5 Million ($11.04 Million USD) UK ProQure Contract to Deploy 108-Qubit Chiplet Testbed",
+          "url": "https://quantumcomputingreport.com/rigetti-secures-8-5-million-11-04-million-usd-uk-proqure-contract-to-deploy-108-qubit-chiplet-testbed"
+        },
+        {
+          "date": "2026-12-05",
+          "key": "https://quantumcomputingreport.com/uk-government-awards-over-140-million-181-8-million-usd-across-11-quantum-computing-firms-under-proqure-phase-1",
+          "report": "2026-12/2026-12-05-digest.md",
+          "score": 100,
+          "source": "Quantum Computing Report",
+          "title": "UK Government Awards Over \u00a3140 Million ($181.8 Million USD) Across 11 Quantum Computing Firms Under ProQure Phase 1",
+          "url": "https://quantumcomputingreport.com/uk-government-awards-over-140-million-181-8-million-usd-across-11-quantum-computing-firms-under-proqure-phase-1"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Compare scaling claims with error rates, manufacturability, integration, and delivered systems.",
       "importance": "critical",
-      "latest_seen": "2026-12-04",
+      "latest_seen": "2026-12-05",
       "momentum": "declining",
       "organizations": [
-        "The Quantum Insider",
         "Quantum Zeitgeist",
+        "The Quantum Insider",
         "QuantumNews.ai",
         "Quantum Computing Report",
         "arXiv RSS quant-ph"
       ],
-      "prior_count": 21,
-      "recent_count": 8,
+      "prior_count": 22,
+      "recent_count": 10,
       "status": "watching"
     },
     "Quantum Networking": {
@@ -12586,12 +12676,21 @@
           "source": "arXiv RSS quant-ph",
           "title": "Probing Rydberg-state energy shifts beyond the standard quantum limit using a one-step entanglement protocol",
           "url": "https://arxiv.org/abs/2612.00139"
+        },
+        {
+          "date": "2026-12-05",
+          "key": "https://quantumcomputingreport.com/uk-government-and-10-enterprise-partners-publish-quantum-growth-alliance-statement-of-intent",
+          "report": "2026-12/2026-12-05-digest.md",
+          "score": 100,
+          "source": "Quantum Computing Report",
+          "title": "UK Government and 10 Enterprise Partners Publish Quantum Growth Alliance Statement of Intent",
+          "url": "https://quantumcomputingreport.com/uk-government-and-10-enterprise-partners-publish-quantum-growth-alliance-statement-of-intent"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Prioritize quantified sensitivity, field trials, integration milestones, and customer adoption.",
       "importance": "critical",
-      "latest_seen": "2026-12-01",
+      "latest_seen": "2026-12-05",
       "momentum": "rising",
       "organizations": [
         "QuantumNews.ai",
@@ -12601,7 +12700,7 @@
         "USAspending \u00b7 Quantum Technologies"
       ],
       "prior_count": 0,
-      "recent_count": 3,
+      "recent_count": 4,
       "status": "actionable"
     },
     "Quantum Software / Tooling": {
@@ -14723,12 +14822,48 @@
           "source": "arXiv RSS cs.CR",
           "title": "Post-AI Cryptography: Is Cryptographic Security Ready for AI-Driven Cryptanalysis?",
           "url": "https://arxiv.org/abs/2612.00760"
+        },
+        {
+          "date": "2026-12-05",
+          "key": "https://thequantuminsider.com/2026/12/05/diraq-expands-into-uk-with-14-million-quantum-computing-contract",
+          "report": "2026-12/2026-12-05-digest.md",
+          "score": 100,
+          "source": "The Quantum Insider",
+          "title": "Diraq Expands Into UK With \u00a314 Million Quantum Computing Contract",
+          "url": "https://thequantuminsider.com/2026/12/05/diraq-expands-into-uk-with-14-million-quantum-computing-contract"
+        },
+        {
+          "date": "2026-12-05",
+          "key": "https://thequantuminsider.com/2026/12/05/ionq-selected-for-uks-proqure-national-quantum-computing-program",
+          "report": "2026-12/2026-12-05-digest.md",
+          "score": 100,
+          "source": "The Quantum Insider",
+          "title": "IonQ Selected for UK\u2019s ProQure National Quantum Computing Program",
+          "url": "https://thequantuminsider.com/2026/12/05/ionq-selected-for-uks-proqure-national-quantum-computing-program"
+        },
+        {
+          "date": "2026-12-05",
+          "key": "https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million",
+          "report": "2026-12/2026-12-05-digest.md",
+          "score": 100,
+          "source": "The Quantum Insider",
+          "title": "Rigetti Wins UK Quantum Computing Contract Worth Up to \u00a38.4 Million",
+          "url": "https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million"
+        },
+        {
+          "date": "2026-12-05",
+          "key": "https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers",
+          "report": "2026-12/2026-12-05-digest.md",
+          "score": 100,
+          "source": "The Quantum Insider",
+          "title": "UK Backs 11 Firms With \u00a3140 Million to Build and Test Quantum Computers",
+          "url": "https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers"
         }
       ],
       "first_seen": "2026-07-21",
       "follow_up": "Monitor deadlines, procurement language, final standards, and implementation guidance.",
       "importance": "critical",
-      "latest_seen": "2026-12-01",
+      "latest_seen": "2026-12-05",
       "momentum": "rising",
       "organizations": [
         "The Quantum Insider",
@@ -14738,10 +14873,10 @@
         "Quantum Computing Report"
       ],
       "prior_count": 2,
-      "recent_count": 5,
+      "recent_count": 7,
       "status": "actionable"
     }
   },
-  "updated_at": "2026-12-05T05:37:31.129275+00:00",
+  "updated_at": "2026-12-06T05:18:07.287011+00:00",
   "version": 1
 }

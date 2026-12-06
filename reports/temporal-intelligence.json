@@ -1,265 +1,11 @@
 {
-  "added": [
-    {
-      "authority": "authoritative",
-      "change_type": "added",
-      "claim_id": "claim-00bb66df8f015fa9",
-      "confidence": "high",
-      "effective_date": "2026-12-02",
-      "evidence_title": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
-      "evidence_url": "https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050",
-      "first_observed_at": "2026-12-05T05:33:57.292237+00:00",
-      "last_observed_at": "2026-12-05T05:33:57.292237+00:00",
-      "object": null,
-      "predicate": "awarding_agency",
-      "sources": [
-        {
-          "authority": "authoritative",
-          "content_hash": null,
-          "controlling_status": "not_asserted",
-          "evidence_id": "evidence-2b0f42877fa6f745",
-          "locator": "awarding_agency:department of the treasury",
-          "title": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
-          "url": "https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050",
-          "verification_status": "source_reported"
-        }
-      ],
-      "subject": {
-        "identifier": "usaspending:2032H527F00009",
-        "label": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
-        "node_id": "award:usaspending:2032H527F00009",
-        "node_type": "award"
-      },
-      "temporal": {
-        "classification": "recent_event",
-        "date_basis": "USAspending action date",
-        "effective_date": null,
-        "event_date": "2026-12-02",
-        "explanation": "A recent source-reported event was newly incorporated into the ledger.",
-        "first_observed_at": "2026-12-05T05:33:57.292237+00:00",
-        "historical": false,
-        "label": "Occurred 3 days ago",
-        "last_changed_at": null,
-        "last_observed_at": "2026-12-05T05:33:57.292237+00:00",
-        "primary_date": "2026-12-02",
-        "primary_date_role": "event_date",
-        "publication_date": null
-      },
-      "value": "Department of the Treasury"
-    },
-    {
-      "authority": "authoritative",
-      "change_type": "added",
-      "claim_id": "claim-c1023ade68be675c",
-      "confidence": "high",
-      "effective_date": "2026-12-02",
-      "evidence_title": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
-      "evidence_url": "https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050",
-      "first_observed_at": "2026-12-05T05:33:57.292237+00:00",
-      "last_observed_at": "2026-12-05T05:33:57.292237+00:00",
-      "object": null,
-      "predicate": "opportunity_status",
-      "sources": [
-        {
-          "authority": "authoritative",
-          "content_hash": null,
-          "controlling_status": "not_asserted",
-          "evidence_id": "evidence-10e7ce924b997808",
-          "locator": "opportunity_status:awarded",
-          "title": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
-          "url": "https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050",
-          "verification_status": "source_reported"
-        }
-      ],
-      "subject": {
-        "identifier": "usaspending:2032H527F00009",
-        "label": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
-        "node_id": "award:usaspending:2032H527F00009",
-        "node_type": "award"
-      },
-      "temporal": {
-        "classification": "recent_event",
-        "date_basis": "USAspending action date",
-        "effective_date": null,
-        "event_date": "2026-12-02",
-        "explanation": "A recent source-reported event was newly incorporated into the ledger.",
-        "first_observed_at": "2026-12-05T05:33:57.292237+00:00",
-        "historical": false,
-        "label": "Occurred 3 days ago",
-        "last_changed_at": null,
-        "last_observed_at": "2026-12-05T05:33:57.292237+00:00",
-        "primary_date": "2026-12-02",
-        "primary_date_role": "event_date",
-        "publication_date": null
-      },
-      "value": "awarded"
-    },
-    {
-      "authority": "authoritative",
-      "change_type": "added",
-      "claim_id": "claim-dcd22dc67c7f2d5f",
-      "confidence": "high",
-      "effective_date": "2026-12-02",
-      "evidence_title": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
-      "evidence_url": "https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050",
-      "first_observed_at": "2026-12-05T05:33:57.292237+00:00",
-      "last_observed_at": "2026-12-05T05:33:57.292237+00:00",
-      "object": null,
-      "predicate": "reported_amount",
-      "sources": [
-        {
-          "authority": "authoritative",
-          "content_hash": null,
-          "controlling_status": "not_asserted",
-          "evidence_id": "evidence-29ea308c49ec50a5",
-          "locator": "reported_amount:282790.0",
-          "title": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
-          "url": "https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050",
-          "verification_status": "source_reported"
-        }
-      ],
-      "subject": {
-        "identifier": "usaspending:2032H527F00009",
-        "label": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
-        "node_id": "award:usaspending:2032H527F00009",
-        "node_type": "award"
-      },
-      "temporal": {
-        "classification": "recent_event",
-        "date_basis": "USAspending action date",
-        "effective_date": null,
-        "event_date": "2026-12-02",
-        "explanation": "A recent source-reported event was newly incorporated into the ledger.",
-        "first_observed_at": "2026-12-05T05:33:57.292237+00:00",
-        "historical": false,
-        "label": "Occurred 3 days ago",
-        "last_changed_at": null,
-        "last_observed_at": "2026-12-05T05:33:57.292237+00:00",
-        "primary_date": "2026-12-02",
-        "primary_date_role": "event_date",
-        "publication_date": null
-      },
-      "value": 282790.0
-    },
-    {
-      "authority": "authoritative",
-      "change_type": "added",
-      "claim_id": "claim-83e6cef6638ab0e6",
-      "confidence": "high",
-      "effective_date": "2026-12-02",
-      "evidence_title": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
-      "evidence_url": "https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050",
-      "first_observed_at": "2026-12-05T05:33:57.292237+00:00",
-      "last_observed_at": "2026-12-05T05:33:57.292237+00:00",
-      "object": {
-        "identifier": "uei:ML65Z3L75MQ1",
-        "label": "ZERMOUNT, INC.",
-        "node_id": "recipient_or_contractor:uei:ML65Z3L75MQ1",
-        "node_type": "recipient_or_contractor"
-      },
-      "predicate": "reported_recipient",
-      "sources": [
-        {
-          "authority": "authoritative",
-          "content_hash": null,
-          "controlling_status": "not_asserted",
-          "evidence_id": "evidence-178abae2fa190abe",
-          "locator": "reported_recipient:recipient_or_contractor:uei:ML65Z3L75MQ1",
-          "title": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
-          "url": "https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050",
-          "verification_status": "source_reported"
-        }
-      ],
-      "subject": {
-        "identifier": "usaspending:2032H527F00009",
-        "label": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
-        "node_id": "award:usaspending:2032H527F00009",
-        "node_type": "award"
-      },
-      "temporal": {
-        "classification": "recent_event",
-        "date_basis": "USAspending action date",
-        "effective_date": null,
-        "event_date": "2026-12-02",
-        "explanation": "A recent source-reported event was newly incorporated into the ledger.",
-        "first_observed_at": "2026-12-05T05:33:57.292237+00:00",
-        "historical": false,
-        "label": "Occurred 3 days ago",
-        "last_changed_at": null,
-        "last_observed_at": "2026-12-05T05:33:57.292237+00:00",
-        "primary_date": "2026-12-02",
-        "primary_date_role": "event_date",
-        "publication_date": null
-      },
-      "value": null
-    }
-  ],
+  "added": [],
   "changed": [],
-  "comparison_ended_at": "2026-12-05T05:33:57.292237+00:00",
-  "comparison_started_at": "2026-12-04T01:09:53.843942+00:00",
+  "comparison_ended_at": "2026-12-06T05:13:14.933314+00:00",
+  "comparison_started_at": "2026-12-05T05:33:57.292237+00:00",
   "conflict_opened": [],
   "conflict_resolved": [],
   "priority_events": [
-    {
-      "authority": "authoritative",
-      "change_type": "added",
-      "claim_id": "claim-00bb66df8f015fa9",
-      "claim_ids": [
-        "claim-00bb66df8f015fa9",
-        "claim-83e6cef6638ab0e6",
-        "claim-c1023ade68be675c",
-        "claim-dcd22dc67c7f2d5f"
-      ],
-      "confidence": "high",
-      "effective_date": "2026-12-02",
-      "evidence_title": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
-      "evidence_url": "https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050",
-      "first_observed_at": "2026-12-05T05:33:57.292237+00:00",
-      "grouped_event_count": 4,
-      "last_observed_at": "2026-12-05T05:33:57.292237+00:00",
-      "object": null,
-      "predicate": "awarding_agency",
-      "predicates": [
-        "awarding_agency",
-        "opportunity_status",
-        "reported_amount",
-        "reported_recipient"
-      ],
-      "sources": [
-        {
-          "authority": "authoritative",
-          "content_hash": null,
-          "controlling_status": "not_asserted",
-          "evidence_id": "evidence-2b0f42877fa6f745",
-          "locator": "awarding_agency:department of the treasury",
-          "title": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
-          "url": "https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050",
-          "verification_status": "source_reported"
-        }
-      ],
-      "subject": {
-        "identifier": "usaspending:2032H527F00009",
-        "label": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
-        "node_id": "award:usaspending:2032H527F00009",
-        "node_type": "award"
-      },
-      "temporal": {
-        "classification": "recent_event",
-        "date_basis": "USAspending action date",
-        "effective_date": null,
-        "event_date": "2026-12-02",
-        "explanation": "A recent source-reported event was newly incorporated into the ledger.",
-        "first_observed_at": "2026-12-05T05:33:57.292237+00:00",
-        "historical": false,
-        "label": "Occurred 3 days ago",
-        "last_changed_at": null,
-        "last_observed_at": "2026-12-05T05:33:57.292237+00:00",
-        "primary_date": "2026-12-02",
-        "primary_date_role": "event_date",
-        "publication_date": null
-      },
-      "value": "Department of the Treasury"
-    },
     {
       "authority": "authoritative",
       "change_type": "resolved",
@@ -2704,14 +2450,13 @@
   ],
   "scope_note": "Dates are assigned explicit roles. Event, publication, effective, and observation times are not treated as interchangeable; newly discovered historical evidence is labeled separately from a newly occurring event.",
   "summary": {
-    "actual_or_recent_changes": 4,
+    "actual_or_recent_changes": 0,
     "classifications": {
-      "recent_event": 4,
       "resolved": 27
     },
     "evidence_trace_changes": 0,
     "historical_discoveries": 0,
-    "material_events": 31,
+    "material_events": 27,
     "newly_observed_undated": 0,
     "upcoming": 11
   },
@@ -2719,7 +2464,7 @@
   "upcoming": [
     {
       "date": "2026-11-14",
-      "days_remaining": -21,
+      "days_remaining": -22,
       "kind": "mission_milestone",
       "status": "overdue",
       "subject": "DARPA Quantum Benchmarking Initiative",
@@ -2728,7 +2473,7 @@
     },
     {
       "date": "2026-11-24",
-      "days_remaining": -11,
+      "days_remaining": -12,
       "kind": "mission_milestone",
       "status": "awaiting_confirmation",
       "subject": "Genesis Mission",
@@ -2737,7 +2482,7 @@
     },
     {
       "date": "2026-12-07",
-      "days_remaining": 2,
+      "days_remaining": 1,
       "kind": "opportunity_deadline",
       "status": "closing_soon",
       "subject": "GENERAL SERVICES ADMINISTRATION.FEDERAL ACQUISITION SERVICE.FC ACQUISITION SOLUTIONS DEV/IDV ACQ MANAGEMENT",
@@ -2746,7 +2491,7 @@
     },
     {
       "date": "2026-12-17",
-      "days_remaining": 12,
+      "days_remaining": 11,
       "kind": "opportunity_deadline",
       "status": "closing_this_month",
       "subject": "PAMS-SC",
@@ -2755,7 +2500,7 @@
     },
     {
       "date": "2026-12-19",
-      "days_remaining": 14,
+      "days_remaining": 13,
       "kind": "mission_milestone",
       "status": "due_soon",
       "subject": "QC-ADDS",
@@ -2764,7 +2509,7 @@
     },
     {
       "date": "2026-12-19",
-      "days_remaining": 14,
+      "days_remaining": 13,
       "kind": "mission_milestone",
       "status": "due_soon",
       "subject": "QC-ADDS",
@@ -2773,7 +2518,7 @@
     },
     {
       "date": "2026-12-19",
-      "days_remaining": 14,
+      "days_remaining": 13,
       "kind": "mission_milestone",
       "status": "due_soon",
       "subject": "Federal Post-Quantum Cryptography Transition",
@@ -2782,7 +2527,7 @@
     },
     {
       "date": "2026-12-31",
-      "days_remaining": 26,
+      "days_remaining": 25,
       "kind": "mission_milestone",
       "status": "estimated",
       "subject": "Project Triad",
@@ -2791,7 +2536,7 @@
     },
     {
       "date": "2027-01-12",
-      "days_remaining": 38,
+      "days_remaining": 37,
       "kind": "opportunity_deadline",
       "status": "open_window",
       "subject": "PAMS-SC",
@@ -2800,7 +2545,7 @@
     },
     {
       "date": "2027-03-19",
-      "days_remaining": 104,
+      "days_remaining": 103,
       "kind": "mission_milestone",
       "status": "upcoming",
       "subject": "Federal Post-Quantum Cryptography Transition",
@@ -2809,7 +2554,7 @@
     },
     {
       "date": "2027-06-22",
-      "days_remaining": 199,
+      "days_remaining": 198,
       "kind": "mission_milestone",
       "status": "upcoming",
       "subject": "QC-ADDS",
@@ -2817,6 +2562,6 @@
       "url": "https://www.whitehouse.gov/presidential-actions/2026/06/ushering-in-the-next-frontier-of-quantum-innovation/"
     }
   ],
-  "updated_at": "2026-12-05T05:33:57.292237+00:00",
+  "updated_at": "2026-12-06T05:13:14.933314+00:00",
   "version": 1
 }

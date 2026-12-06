@@ -2,12 +2,12 @@
 
 [Report Index](README.md) · [Claim Ledger](claim-ledger.md)
 
-_Updated 2026-12-05T05:33:57.292237+00:00_
+_Updated 2026-12-06T05:13:14.933314+00:00_
 
 Material claim-level changes observed since the prior ledger build. The initial build establishes a baseline and does not label every existing claim as new.
 
-- Material changes: **31**
-- Added / changed / resolved: **4 / 0 / 27**
+- Material changes: **27**
+- Added / changed / resolved: **0 / 0 / 27**
 - Newly superseded: **0**
 - Active conflicts: **18**
 - Conflicts opened / resolved: **0 / 0**
@@ -18,10 +18,7 @@ Material claim-level changes observed since the prior ledger build. The initial 
 
 ## New claims
 
-- **FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)…** — opportunity status: awarded ([evidence](https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050))
-- **FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)…** — awarding agency: Department of the Treasury ([evidence](https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050))
-- **FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)…** — reported amount: 282790.0 ([evidence](https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050))
-- **FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)…** — reported recipient: — ([evidence](https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050))
+- None.
 
 ## Superseded claims
 

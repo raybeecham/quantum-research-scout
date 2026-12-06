@@ -2,19 +2,17 @@
 
 [Report Index](README.md) · [What Changed](intelligence-changes.md) · [Strategic Forecasts](strategic-forecasts.md)
 
-_Updated 2026-12-05T05:33:57.292237+00:00_
+_Updated 2026-12-06T05:13:14.933314+00:00_
 
 Dates are assigned explicit roles. Event, publication, effective, and observation times are not treated as interchangeable; newly discovered historical evidence is labeled separately from a newly occurring event.
 
-- Actual or recent changes: **4**
+- Actual or recent changes: **0**
 - Newly discovered historical evidence: **0**
 - Newly observed with no reliable source date: **0**
 - Upcoming dated events: **11**
 
 ## Priority timeline
 
-- **Occurred 3 days ago** · FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)… — awarding agency ([evidence](https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050))
-  - A recent source-reported event was newly incorporated into the ledger.
 - **Resolved since prior run** · DOW Combat Readiness – Medical Research Program Translational Research Award — awarding agency ([evidence](https://www.grants.gov/search-results-detail/362961))
   - The assertion moved out of the active set after comparison.
 - **Resolved since prior run** · F26AS00085 Aquatic Invasive Species Interjurisdictional Grants to the Great Lakes States and Tribes - Fiscal Year 2026 Great Lakes Restoration Initiative — awarding agency ([evidence](https://www.grants.gov/search-results-detail/362498))

@@ -59,7 +59,7 @@
           "type": "rss"
         }
       ],
-      "evidence_count": 8,
+      "evidence_count": 10,
       "first_party_evidence_count": 0,
       "name": "Rigetti",
       "priority": "medium",
@@ -426,7 +426,7 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 49,
+      "evidence_count": 50,
       "first_party_evidence_count": 10,
       "name": "IonQ",
       "priority": "high",
@@ -517,8 +517,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 5,
-      "first_party_evidence_count": 5,
+      "evidence_count": 6,
+      "first_party_evidence_count": 6,
       "name": "PQCA",
       "priority": "high",
       "status": "covered",
@@ -597,7 +597,7 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 16,
+      "evidence_count": 17,
       "first_party_evidence_count": 1,
       "name": "Quantinuum",
       "priority": "high",
@@ -1646,9 +1646,9 @@
       "latest_seen": "2026-12-04",
       "momentum": "rising",
       "name": "IBM",
-      "prior_count": 0,
+      "prior_count": 1,
       "priority": "high",
-      "recent_count": 5,
+      "recent_count": 4,
       "status": "active",
       "themes": [
         "AI Security",
@@ -1664,8 +1664,20 @@
     {
       "aliases": [],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 37,
+      "current_evidence_count": 38,
       "evidence": [
+        {
+          "date": "2026-12-05",
+          "key": "https://thequantuminsider.com/2026/12/05/ionq-selected-for-uks-proqure-national-quantum-computing-program",
+          "report": "2026-12/2026-12-05-digest.md",
+          "score": 100,
+          "source": "The Quantum Insider",
+          "themes": [
+            "Standards / Government"
+          ],
+          "title": "IonQ Selected for UK\u2019s ProQure National Quantum Computing Program",
+          "url": "https://thequantuminsider.com/2026/12/05/ionq-selected-for-uks-proqure-national-quantum-computing-program"
+        },
         {
           "date": "2026-11-28",
           "key": "https://quantumcomputingreport.com/duke-virginia-tech-ionq-bluequbit-and-caltech-probe-holographic-backreaction-and-wormhole-signatures-on-trapped-ion-hardware",
@@ -2217,27 +2229,15 @@
           ],
           "title": "IonQ and Sandia National Laboratories Partner on Quantum Technology Research",
           "url": "https://thequantuminsider.com/2026/08/05/ionq-sandia-quantum-technology-research-partnership"
-        },
-        {
-          "date": "2026-08-04",
-          "key": "https://quantumzeitgeist.com/post-quantum-crypto-migration-ionq-orders",
-          "report": "2026-08/2026-08-04-digest.md",
-          "score": 100,
-          "source": "QuantumNews.ai",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "IonQ says orders set 2030 deadline for post-quantum crypto migration",
-          "url": "https://quantumzeitgeist.com/post-quantum-crypto-migration-ionq-orders"
         }
       ],
-      "evidence_count": 49,
+      "evidence_count": 50,
       "first_seen": "2026-01-08",
       "historical_evidence_count": 12,
-      "latest_seen": "2026-11-28",
+      "latest_seen": "2026-12-05",
       "momentum": "declining",
       "name": "IonQ",
-      "prior_count": 3,
+      "prior_count": 4,
       "priority": "high",
       "recent_count": 1,
       "status": "active",
@@ -4786,8 +4786,20 @@
     {
       "aliases": [],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 16,
+      "current_evidence_count": 17,
       "evidence": [
+        {
+          "date": "2026-12-05",
+          "key": "https://quantumcomputingreport.com/quantinuum-awarded-uk-proqure-contract-to-build-trapped-ion-development-testbed-with-nu-quantum-and-riverlane",
+          "report": "2026-12/2026-12-05-digest.md",
+          "score": 97,
+          "source": "Quantum Computing Report",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "Quantinuum Awarded UK ProQure Contract to Build Trapped-Ion Development Testbed with Nu Quantum and Riverlane",
+          "url": "https://quantumcomputingreport.com/quantinuum-awarded-uk-proqure-contract-to-build-trapped-ion-development-testbed-with-nu-quantum-and-riverlane"
+        },
         {
           "date": "2026-12-01",
           "key": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding",
@@ -4981,15 +4993,15 @@
           "url": "https://quantumzeitgeist.com/quantinuum-qnt"
         }
       ],
-      "evidence_count": 16,
+      "evidence_count": 17,
       "first_seen": "2026-06-22",
       "historical_evidence_count": 0,
-      "latest_seen": "2026-12-01",
+      "latest_seen": "2026-12-05",
       "momentum": "rising",
       "name": "Quantinuum",
       "prior_count": 0,
       "priority": "high",
-      "recent_count": 1,
+      "recent_count": 2,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -5192,7 +5204,7 @@
       "latest_seen": "2026-11-24",
       "momentum": "declining",
       "name": "QuEra",
-      "prior_count": 7,
+      "prior_count": 2,
       "priority": "high",
       "recent_count": 0,
       "status": "quiet",
@@ -6068,8 +6080,20 @@
         "Post-Quantum Cryptography Alliance"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 5,
+      "current_evidence_count": 6,
       "evidence": [
+        {
+          "date": "2026-12-05",
+          "key": "https://lists.pqca.org/g/wg-readiness-tracking/message/19",
+          "report": "2026-12/2026-12-05-digest.md",
+          "score": 109,
+          "source": "PQCA Readiness Tracking",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Proposal: tracker for ML-KEM detection in TLS scanning tools",
+          "url": "https://lists.pqca.org/g/wg-readiness-tracking/message/19"
+        },
         {
           "date": "2026-10-14",
           "key": "https://pqca.org/blog/2026/lfx-mentorship-adding-c-c-javascript-typescript-cryptographic-detection-to-sonar-cryptography",
@@ -6131,16 +6155,16 @@
           "url": "https://pqca.org/blog/2026/member-spotlight-in-africa-pqcas-tools-meet-a-continents-backbone"
         }
       ],
-      "evidence_count": 5,
+      "evidence_count": 6,
       "first_seen": "2026-07-27",
       "historical_evidence_count": 0,
-      "latest_seen": "2026-10-14",
-      "momentum": "stable",
+      "latest_seen": "2026-12-05",
+      "momentum": "rising",
       "name": "PQCA",
       "prior_count": 0,
       "priority": "high",
-      "recent_count": 0,
-      "status": "dormant",
+      "recent_count": 1,
+      "status": "active",
       "themes": [
         "PQC / Crypto Agility"
       ],
@@ -8277,8 +8301,32 @@
     {
       "aliases": [],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 8,
+      "current_evidence_count": 10,
       "evidence": [
+        {
+          "date": "2026-12-05",
+          "key": "https://quantumcomputingreport.com/rigetti-secures-8-5-million-11-04-million-usd-uk-proqure-contract-to-deploy-108-qubit-chiplet-testbed",
+          "report": "2026-12/2026-12-05-digest.md",
+          "score": 100,
+          "source": "Quantum Computing Report",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "Rigetti Secures \u00a38.5 Million ($11.04 Million USD) UK ProQure Contract to Deploy 108-Qubit Chiplet Testbed",
+          "url": "https://quantumcomputingreport.com/rigetti-secures-8-5-million-11-04-million-usd-uk-proqure-contract-to-deploy-108-qubit-chiplet-testbed"
+        },
+        {
+          "date": "2026-12-05",
+          "key": "https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million",
+          "report": "2026-12/2026-12-05-digest.md",
+          "score": 100,
+          "source": "The Quantum Insider",
+          "themes": [
+            "Standards / Government"
+          ],
+          "title": "Rigetti Wins UK Quantum Computing Contract Worth Up to \u00a38.4 Million",
+          "url": "https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million"
+        },
         {
           "date": "2026-11-13",
           "key": "https://quantumcomputingreport.com/rigetti-computing-integrates-quantum-elements-constellation-platform-into-error-correction-pipeline",
@@ -8376,20 +8424,21 @@
           "url": "https://quantumzeitgeist.com/rigetti-computing-superconducting-qubit-temperature-bridges"
         }
       ],
-      "evidence_count": 8,
+      "evidence_count": 10,
       "first_seen": "2026-07-29",
       "historical_evidence_count": 0,
-      "latest_seen": "2026-11-13",
-      "momentum": "stable",
+      "latest_seen": "2026-12-05",
+      "momentum": "rising",
       "name": "Rigetti",
       "prior_count": 0,
       "priority": "medium",
-      "recent_count": 0,
-      "status": "quiet",
+      "recent_count": 2,
+      "status": "active",
       "themes": [
         "QEC / Fault Tolerance",
         "Quantum Hardware",
-        "Quantum Software / Tooling"
+        "Quantum Software / Tooling",
+        "Standards / Government"
       ],
       "type": "company"
     },
@@ -8508,8 +8557,20 @@
         "quantum LDPC"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 66,
+      "current_evidence_count": 67,
       "evidence": [
+        {
+          "date": "2026-12-05",
+          "key": "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms",
+          "report": "2026-12/2026-12-05-digest.md",
+          "score": 100,
+          "source": "The Quantum Insider",
+          "themes": [
+            "QEC / Fault Tolerance"
+          ],
+          "title": "OQC Wins ProQure Contract to Test Quantum Error Correction and Algorithms",
+          "url": "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms"
+        },
         {
           "date": "2026-12-02",
           "key": "https://quantumcomputingreport.com/qarakal-quantum-demonstrates-unconditional-68-ns-superconducting-qubit-reset-cutting-qec-reset-time-45x",
@@ -8989,29 +9050,17 @@
           ],
           "title": "USC and Quantum Elements Demonstrate Surface Code Scaling on IBM Heavy-Hex Processors",
           "url": "https://quantumcomputingreport.com/usc-and-quantum-elements-demonstrate-surface-code-scaling-on-ibm-heavy-hex-processors"
-        },
-        {
-          "date": "2026-09-15",
-          "key": "https://thequantuminsider.com/2026/09/15/qc-design-plaquette-nvidia-cuda-q-logical-qec-simulation",
-          "report": "2026-09/2026-09-15-digest.md",
-          "score": 90,
-          "source": "The Quantum Insider",
-          "themes": [
-            "QEC / Fault Tolerance"
-          ],
-          "title": "QC Design Integrates Plaquette With NVIDIA CUDA-Q Logical for Hardware-Realistic QEC Simulation",
-          "url": "https://thequantuminsider.com/2026/09/15/qc-design-plaquette-nvidia-cuda-q-logical-qec-simulation"
         }
       ],
-      "evidence_count": 68,
+      "evidence_count": 69,
       "first_seen": "2026-01-08",
       "historical_evidence_count": 2,
-      "latest_seen": "2026-12-02",
-      "momentum": "stable",
+      "latest_seen": "2026-12-05",
+      "momentum": "rising",
       "name": "Quantum error correction",
-      "prior_count": 4,
+      "prior_count": 3,
       "priority": "critical",
-      "recent_count": 4,
+      "recent_count": 5,
       "status": "active",
       "themes": [
         "AI Security",
@@ -10485,8 +10534,20 @@
         "Kyber"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 3,
+      "current_evidence_count": 4,
       "evidence": [
+        {
+          "date": "2026-12-05",
+          "key": "https://lists.pqca.org/g/wg-readiness-tracking/message/19",
+          "report": "2026-12/2026-12-05-digest.md",
+          "score": 109,
+          "source": "PQCA Readiness Tracking",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Proposal: tracker for ML-KEM detection in TLS scanning tools",
+          "url": "https://lists.pqca.org/g/wg-readiness-tracking/message/19"
+        },
         {
           "date": "2026-12-01",
           "key": "https://arxiv.org/abs/2612.00403",
@@ -10644,15 +10705,15 @@
           "url": "https://blogs.cisco.com/cisco-devnet/watch-a-hybrid-post-quantum-handshake-on-the-wire-ipsec-series-part-4"
         }
       ],
-      "evidence_count": 8,
+      "evidence_count": 9,
       "first_seen": "2026-07-27",
       "historical_evidence_count": 5,
-      "latest_seen": "2026-12-01",
+      "latest_seen": "2026-12-05",
       "momentum": "rising",
       "name": "ML-KEM",
       "prior_count": 0,
       "priority": "critical",
-      "recent_count": 1,
+      "recent_count": 2,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility"
@@ -11203,7 +11264,7 @@
       "latest_seen": "2026-12-04",
       "momentum": "stable",
       "name": "Quantum key distribution",
-      "prior_count": 7,
+      "prior_count": 5,
       "priority": "high",
       "recent_count": 5,
       "status": "active",
@@ -11864,9 +11925,9 @@
       "first_seen": "2026-06-24",
       "historical_evidence_count": 1,
       "latest_seen": "2026-11-30",
-      "momentum": "stable",
+      "momentum": "rising",
       "name": "Quantum sensing",
-      "prior_count": 1,
+      "prior_count": 0,
       "priority": "medium",
       "recent_count": 1,
       "status": "active",
@@ -11941,6 +12002,6 @@
       "type": "technology"
     }
   ],
-  "updated_at": "2026-12-05T05:37:31.144519+00:00",
+  "updated_at": "2026-12-06T05:18:07.306229+00:00",
   "version": 2
 }

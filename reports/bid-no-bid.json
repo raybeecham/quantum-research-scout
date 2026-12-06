@@ -13,7 +13,7 @@
           "type": "primary"
         }
       ],
-      "days_to_close": 1578,
+      "days_to_close": 1577,
       "deadline": "2031-04-01T23:59:00-04:00",
       "decision_freshness": {
         "current_gate": "qualify",
@@ -196,7 +196,7 @@
       "amount": null,
       "analytical_caveat": "This is a provisional qualification gate, not an authorized bid/no-bid decision. Market participants and teaming candidates are analytical matches.",
       "contacts": [],
-      "days_to_close": 12,
+      "days_to_close": 11,
       "deadline": "12/17/2026",
       "decision_freshness": {
         "current_gate": "qualify",
@@ -301,7 +301,7 @@
       "amount": null,
       "analytical_caveat": "This is a provisional qualification gate, not an authorized bid/no-bid decision. Market participants and teaming candidates are analytical matches.",
       "contacts": [],
-      "days_to_close": 38,
+      "days_to_close": 37,
       "deadline": "01/12/2027",
       "decision_freshness": {
         "current_gate": "targeted review",
@@ -416,7 +416,7 @@
           "type": "secondary"
         }
       ],
-      "days_to_close": 2,
+      "days_to_close": 1,
       "deadline": "2026-12-07T17:00:00-05:00",
       "decision_freshness": {
         "current_gate": "hold",
@@ -462,7 +462,7 @@
           },
           {
             "basis": [
-              "Compressed response window: 2 day(s)"
+              "Compressed response window: 1 day(s)"
             ],
             "code": "deadline_and_evidence_risk",
             "evidence_urls": [
@@ -485,7 +485,7 @@
           "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=d247265a2d5f49ef9b3c87f370016fd5",
           "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=584d9822a413468ba6f859a7452c6710"
         ],
-        "trace_hash": "b2a4d8c1d35532eb"
+        "trace_hash": "b195b5700986fc41"
       },
       "eligibility": [],
       "evaluation_criteria": [],
@@ -670,7 +670,7 @@
       ],
       "requirements": [],
       "risks": [
-        "Compressed response window: 2 day(s) remaining",
+        "Compressed response window: 1 day(s) remaining",
         "Document evidence is incomplete; review the controlling files manually",
         "A high amendment impact makes prior qualification assumptions stale",
         "Response deadline extended from 2026-12-07 to 2026-12-07.",
@@ -711,6 +711,6 @@
     "qualify": 2,
     "targeted_review": 1
   },
-  "updated_at": "2026-12-05T05:33:57.292237+00:00",
+  "updated_at": "2026-12-06T05:13:14.933314+00:00",
   "version": 1
 }

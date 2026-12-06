@@ -298,138 +298,12 @@
       ]
     }
   ],
-  "added": [
-    {
-      "authority": "authoritative",
-      "change_type": "added",
-      "claim_id": "claim-c1023ade68be675c",
-      "confidence": "high",
-      "effective_date": "2026-12-02",
-      "first_observed_at": "2026-12-05T05:33:57.292237+00:00",
-      "last_observed_at": "2026-12-05T05:33:57.292237+00:00",
-      "object": null,
-      "predicate": "opportunity_status",
-      "sources": [
-        {
-          "authority": "authoritative",
-          "content_hash": null,
-          "controlling_status": "not_asserted",
-          "evidence_id": "evidence-10e7ce924b997808",
-          "locator": "opportunity_status:awarded",
-          "title": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
-          "url": "https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050",
-          "verification_status": "source_reported"
-        }
-      ],
-      "subject": {
-        "identifier": "usaspending:2032H527F00009",
-        "label": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
-        "node_id": "award:usaspending:2032H527F00009",
-        "node_type": "award"
-      },
-      "value": "awarded"
-    },
-    {
-      "authority": "authoritative",
-      "change_type": "added",
-      "claim_id": "claim-00bb66df8f015fa9",
-      "confidence": "high",
-      "effective_date": "2026-12-02",
-      "first_observed_at": "2026-12-05T05:33:57.292237+00:00",
-      "last_observed_at": "2026-12-05T05:33:57.292237+00:00",
-      "object": null,
-      "predicate": "awarding_agency",
-      "sources": [
-        {
-          "authority": "authoritative",
-          "content_hash": null,
-          "controlling_status": "not_asserted",
-          "evidence_id": "evidence-2b0f42877fa6f745",
-          "locator": "awarding_agency:department of the treasury",
-          "title": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
-          "url": "https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050",
-          "verification_status": "source_reported"
-        }
-      ],
-      "subject": {
-        "identifier": "usaspending:2032H527F00009",
-        "label": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
-        "node_id": "award:usaspending:2032H527F00009",
-        "node_type": "award"
-      },
-      "value": "Department of the Treasury"
-    },
-    {
-      "authority": "authoritative",
-      "change_type": "added",
-      "claim_id": "claim-dcd22dc67c7f2d5f",
-      "confidence": "high",
-      "effective_date": "2026-12-02",
-      "first_observed_at": "2026-12-05T05:33:57.292237+00:00",
-      "last_observed_at": "2026-12-05T05:33:57.292237+00:00",
-      "object": null,
-      "predicate": "reported_amount",
-      "sources": [
-        {
-          "authority": "authoritative",
-          "content_hash": null,
-          "controlling_status": "not_asserted",
-          "evidence_id": "evidence-29ea308c49ec50a5",
-          "locator": "reported_amount:282790.0",
-          "title": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
-          "url": "https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050",
-          "verification_status": "source_reported"
-        }
-      ],
-      "subject": {
-        "identifier": "usaspending:2032H527F00009",
-        "label": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
-        "node_id": "award:usaspending:2032H527F00009",
-        "node_type": "award"
-      },
-      "value": 282790.0
-    },
-    {
-      "authority": "authoritative",
-      "change_type": "added",
-      "claim_id": "claim-83e6cef6638ab0e6",
-      "confidence": "high",
-      "effective_date": "2026-12-02",
-      "first_observed_at": "2026-12-05T05:33:57.292237+00:00",
-      "last_observed_at": "2026-12-05T05:33:57.292237+00:00",
-      "object": {
-        "identifier": "uei:ML65Z3L75MQ1",
-        "label": "ZERMOUNT, INC.",
-        "node_id": "recipient_or_contractor:uei:ML65Z3L75MQ1",
-        "node_type": "recipient_or_contractor"
-      },
-      "predicate": "reported_recipient",
-      "sources": [
-        {
-          "authority": "authoritative",
-          "content_hash": null,
-          "controlling_status": "not_asserted",
-          "evidence_id": "evidence-178abae2fa190abe",
-          "locator": "reported_recipient:recipient_or_contractor:uei:ML65Z3L75MQ1",
-          "title": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
-          "url": "https://www.usaspending.gov/award/CONT_AWD_2032H527F00009_2050_2032H525A00011_2050",
-          "verification_status": "source_reported"
-        }
-      ],
-      "subject": {
-        "identifier": "usaspending:2032H527F00009",
-        "label": "FY27 PROVIDING TREASURY ENTERPRISE CYBERSECURITY TECHNOLOGY & SERVICES (PROTECTS) IRS CYBER THREAT FUSION CENTER (CTFC) / COMPUTER SECURITY INCIDENT RESPONSE CENTER (CSIRC)\u2026",
-        "node_id": "award:usaspending:2032H527F00009",
-        "node_type": "award"
-      },
-      "value": null
-    }
-  ],
+  "added": [],
   "baseline_initialized": false,
   "changed": [],
   "comparison_basis": "prior_successful_ledger_build",
-  "comparison_ended_at": "2026-12-05T05:33:57.292237+00:00",
-  "comparison_started_at": "2026-12-04T01:09:53.843942+00:00",
+  "comparison_ended_at": "2026-12-06T05:13:14.933314+00:00",
+  "comparison_started_at": "2026-12-05T05:33:57.292237+00:00",
   "conflict_opened": [],
   "conflict_resolved": [],
   "conflicts": [],
@@ -1345,19 +1219,19 @@
     }
   ],
   "scope_note": "Material claim-level changes observed since the prior ledger build. The initial build establishes a baseline and does not label every existing claim as new.",
-  "since": "2026-12-04T01:09:53.843942+00:00",
+  "since": "2026-12-05T05:33:57.292237+00:00",
   "summary": {
     "active_claims": 5239,
-    "added": 4,
+    "added": 0,
     "changed": 0,
     "conflicts": 18,
     "conflicts_opened": 0,
     "conflicts_resolved": 0,
-    "material_changes": 31,
+    "material_changes": 27,
     "resolved": 27,
     "superseded": 0
   },
   "superseded": [],
-  "updated_at": "2026-12-05T05:33:57.292237+00:00",
+  "updated_at": "2026-12-06T05:13:14.933314+00:00",
   "version": 1
 }

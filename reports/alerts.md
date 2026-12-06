@@ -4,11 +4,19 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-05 05:37 UTC_
+_Updated 2026-12-06 05:18 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 50 | 3 | 11 | 13 | 26 |
+| 50 | 3 | 11 | 11 | 28 |
+
+## 🔴 Contract: Quantinuum 🆕
+
+- Severity: **critical**
+- Status: **contract**
+- Quantinuum matched a contract event: Quantinuum Awarded UK ProQure Contract to Build Trapped-Ion Development Testbed with Nu Quantum and Riverlane
+- [Open direct evidence](https://quantumcomputingreport.com/quantinuum-awarded-uk-proqure-contract-to-build-trapped-ion-development-testbed-with-nu-quantum-and-riverlane)
+- [Open supporting view](entity-watch.md)
 
 ## 🔴 Critical theme: AI Security
 
@@ -77,17 +85,10 @@ _Updated 2026-12-05 05:37 UTC_
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 88.4% reliability with 8 warning day(s).
+- 🔴 86.2% reliability with 9 warning day(s).
 - [Open supporting view](source-health.md)
 
-## 🔴 Source failing: NIST CSRC News 🆕
-
-- Severity: **critical**
-- Status: **failing**
-- 🔴 99.7% reliability with 2 warning day(s).
-- [Open supporting view](source-health.md)
-
-## 🟠 Actionable signal: PQC / Crypto Agility 🆕
+## 🟠 Actionable signal: PQC / Crypto Agility
 
 - Severity: **high**
 - Status: **actionable**
@@ -126,15 +127,15 @@ _Updated 2026-12-05 05:37 UTC_
 
 - Severity: **high**
 - Status: **closing-soon**
-- 2 day(s) remain · radar score 42 · Review requirements and make a bid/no-bid decision immediately.
+- 1 day(s) remain · radar score 42 · Review requirements and make a bid/no-bid decision immediately.
 - [Open direct evidence](https://sam.gov/workspace/contract/opp/92c1221a05ca49eb87cd904fc87d7d7b/view)
 - [Open supporting view](federal-funding.md)
 
-## 🟠 Rising momentum: PQC / Crypto Agility 🆕
+## 🟠 Rising momentum: PQC / Crypto Agility
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 33 versus 20 in the prior period.
+- ↗️ Recent evidence is 35 versus 20 in the prior period.
 - [Open supporting view](signals.md)
 
 ## 🟠 Rising momentum: Patent Intelligence
@@ -148,7 +149,7 @@ _Updated 2026-12-05 05:37 UTC_
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 3 versus 0 in the prior period.
+- ↗️ Recent evidence is 4 versus 0 in the prior period.
 - [Open supporting view](signals.md)
 
 ## 🟠 Rising momentum: Quantum Software / Tooling
@@ -162,24 +163,8 @@ _Updated 2026-12-05 05:37 UTC_
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 5 versus 2 in the prior period.
+- ↗️ Recent evidence is 7 versus 2 in the prior period.
 - [Open supporting view](signals.md)
-
-## 🟠 Standard: IBM
-
-- Severity: **high**
-- Status: **standard**
-- IBM matched a standard event: IBM Details Three-Wave Post-Quantum Cryptography Migration Roadmap Targeting 2029 Enterprise Resilience
-- [Open direct evidence](https://quantumcomputingreport.com/ibm-details-three-wave-post-quantum-cryptography-migration-roadmap-targeting-2029-enterprise-resilience)
-- [Open supporting view](entity-watch.md)
-
-## 🟠 Standard: NIST
-
-- Severity: **high**
-- Status: **standard**
-- NIST matched a standard event: PQCImplement-Bench: Evaluating LLMs on Implementing NIST Post-Quantum Standards in Production Cryptographic Libraries
-- [Open direct evidence](https://arxiv.org/abs/2612.03088)
-- [Open supporting view](entity-watch.md)
 
 ## 🟡 Source stale: Accenture Quantum and PQC News
 
@@ -214,6 +199,13 @@ _Updated 2026-12-05 05:37 UTC_
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-11-10; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: Department of War Strategic Technology News 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-11-20; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
 ## 🟡 Source stale: Distributed Sensing and Smart Dust Patents
@@ -361,4 +353,11 @@ _Updated 2026-12-05 05:37 UTC_
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-05-19; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: USAspending · Golden Dome 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-08-10; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
