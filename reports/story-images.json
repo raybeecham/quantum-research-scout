@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T16:15:11.367099+00:00",
+  "updated_at": "2026-12-07T17:15:27.829837+00:00",
   "records": {
     "https://quantumzeitgeist.com/jellyfish-post-quantum-network-tls-large": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/large-public-keys-slow-post-quantum-1200x630.jpeg",
@@ -58,6 +58,19 @@
       "fetched_at": "2026-12-06T11:15:28.123206+00:00",
       "status": "ok"
     },
+    "https://quantumzeitgeist.com/qkd-post-quantum-cryptography-european-firms": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/european-firms-back-qkd-alongside-post-quantum-cryptography-1200x630.jpg",
+      "page_url": "https://quantumzeitgeist.com/qkd-post-quantum-cryptography-european-firms",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-07T16:15:11.367099+00:00",
+      "status": "ok"
+    },
+    "https://ionq.com/blog/the-post-quantum-perimeter-and-how-ionq-and-elisity-use-zero-trust-to-strengthen-enterprise-cybersecurity": {
+      "page_url": "https://ionq.com/blog/the-post-quantum-perimeter-and-how-ionq-and-elisity-use-zero-trust-to-strengthen-enterprise-cybersecurity",
+      "status": "unavailable",
+      "fetched_at": "2026-12-07T16:15:11.367099+00:00"
+    },
     "https://arxiv.org/abs/2612.07544": {
       "page_url": "https://arxiv.org/abs/2612.07544",
       "status": "unavailable",
@@ -81,14 +94,6 @@
       "fetched_at": "2026-12-07T14:15:22.580688+00:00",
       "status": "ok"
     },
-    "https://quantumzeitgeist.com/iqm-quantum-computing-consortium-innovate-awards": {
-      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/innovate-uk-awards-14mn-iqm-led-1200x630.jpg",
-      "page_url": "https://quantumzeitgeist.com/iqm-quantum-computing-consortium-innovate-awards",
-      "publisher": "Quantum Zeitgeist",
-      "provenance": "og:image",
-      "fetched_at": "2026-12-07T12:15:41.489992+00:00",
-      "status": "ok"
-    },
     "https://quantumcomputingreport.com/ionq-wins-12-9-million-16-7-million-usd-uk-proqure-contract-to-build-256-qubit-octet-system-at-nqcc": {
       "image_url": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-97.png",
       "page_url": "https://quantumcomputingreport.com/ionq-wins-12-9-million-16-7-million-usd-uk-proqure-contract-to-build-256-qubit-octet-system-at-nqcc",
@@ -97,20 +102,28 @@
       "fetched_at": "2026-12-07T02:15:20.832642+00:00",
       "status": "ok"
     },
-    "https://quantumcomputingreport.com/iqm-selected-to-lead-14-million-18-2-million-usd-uk-proqure-consortium-for-superconducting-quantum-testbed": {
-      "image_url": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-90.png",
-      "page_url": "https://quantumcomputingreport.com/iqm-selected-to-lead-14-million-18-2-million-usd-uk-proqure-consortium-for-superconducting-quantum-testbed",
-      "publisher": "Quantum Computing Report",
-      "provenance": "og:image",
-      "fetched_at": "2026-12-06T04:15:15.334262+00:00",
-      "status": "ok"
-    },
     "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing": {
       "image_url": "https://thequantuminsider.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-4.27.57-AM.png",
       "page_url": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing",
       "publisher": "The Quantum Insider",
       "provenance": "og:image",
       "fetched_at": "2026-12-06T10:15:12.960790+00:00",
+      "status": "ok"
+    },
+    "https://quantumzeitgeist.com/iqm-quantum-computing-consortium-innovate-awards": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/innovate-uk-awards-14mn-iqm-led-1200x630.jpg",
+      "page_url": "https://quantumzeitgeist.com/iqm-quantum-computing-consortium-innovate-awards",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-07T12:15:41.489992+00:00",
+      "status": "ok"
+    },
+    "https://quantumcomputingreport.com/iqm-selected-to-lead-14-million-18-2-million-usd-uk-proqure-consortium-for-superconducting-quantum-testbed": {
+      "image_url": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-90.png",
+      "page_url": "https://quantumcomputingreport.com/iqm-selected-to-lead-14-million-18-2-million-usd-uk-proqure-consortium-for-superconducting-quantum-testbed",
+      "publisher": "Quantum Computing Report",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-06T04:15:15.334262+00:00",
       "status": "ok"
     },
     "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms": {
@@ -145,12 +158,28 @@
       "fetched_at": "2026-12-06T02:15:11.414446+00:00",
       "status": "ok"
     },
+    "https://quantumcomputingreport.com/infleqtion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-build-1000-qubit-dual-species-neutral-atom-system": {
+      "image_url": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-96.png",
+      "page_url": "https://quantumcomputingreport.com/infleqtion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-build-1000-qubit-dual-species-neutral-atom-system",
+      "publisher": "Quantum Computing Report",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-07T05:45:47.386277+00:00",
+      "status": "ok"
+    },
     "https://quantumzeitgeist.com/quantum-safe-data-asd-urges-plan": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/asd-urges-firms-plan-quantum-safe-1200x630.png",
       "page_url": "https://quantumzeitgeist.com/quantum-safe-data-asd-urges-plan",
       "publisher": "Quantum Zeitgeist",
       "provenance": "og:image",
       "fetched_at": "2026-12-06T11:15:28.123206+00:00",
+      "status": "ok"
+    },
+    "https://quantumzeitgeist.com/post-quantum-move-digicert-responds-nsa": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/digicert-responds-nsa-call-faster-post-1200x630.jpg",
+      "page_url": "https://quantumzeitgeist.com/post-quantum-move-digicert-responds-nsa",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-07T16:15:11.367099+00:00",
       "status": "ok"
     },
     "https://www.qusecure.com/full-stack-crypto-agility": {
@@ -232,14 +261,6 @@
       "publisher": "Quantinuum News",
       "provenance": "og:image",
       "fetched_at": "2026-12-05T18:15:15.190329+00:00",
-      "status": "ok"
-    },
-    "https://quantumcomputingreport.com/infleqtion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-build-1000-qubit-dual-species-neutral-atom-system": {
-      "image_url": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-96.png",
-      "page_url": "https://quantumcomputingreport.com/infleqtion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-build-1000-qubit-dual-species-neutral-atom-system",
-      "publisher": "Quantum Computing Report",
-      "provenance": "og:image",
-      "fetched_at": "2026-12-07T05:45:47.386277+00:00",
       "status": "ok"
     },
     "https://quantumcomputingreport.com/oxford-quantum-circuits-selected-for-uk-proqure-program-to-deploy-dual-rail-superconducting-testbed-at-nqcc": {
@@ -1035,27 +1056,6 @@
       "page_url": "https://arxiv.org/abs/2611.38468",
       "status": "unavailable",
       "fetched_at": "2026-12-06T22:15:28.150941+00:00"
-    },
-    "https://quantumzeitgeist.com/qkd-post-quantum-cryptography-european-firms": {
-      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/european-firms-back-qkd-alongside-post-quantum-cryptography-1200x630.jpg",
-      "page_url": "https://quantumzeitgeist.com/qkd-post-quantum-cryptography-european-firms",
-      "publisher": "Quantum Zeitgeist",
-      "provenance": "og:image",
-      "fetched_at": "2026-12-07T16:15:11.367099+00:00",
-      "status": "ok"
-    },
-    "https://ionq.com/blog/the-post-quantum-perimeter-and-how-ionq-and-elisity-use-zero-trust-to-strengthen-enterprise-cybersecurity": {
-      "page_url": "https://ionq.com/blog/the-post-quantum-perimeter-and-how-ionq-and-elisity-use-zero-trust-to-strengthen-enterprise-cybersecurity",
-      "fetched_at": "2026-12-07T16:15:11.367099+00:00",
-      "status": "unavailable"
-    },
-    "https://quantumzeitgeist.com/post-quantum-move-digicert-responds-nsa": {
-      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/digicert-responds-nsa-call-faster-post-1200x630.jpg",
-      "page_url": "https://quantumzeitgeist.com/post-quantum-move-digicert-responds-nsa",
-      "publisher": "Quantum Zeitgeist",
-      "provenance": "og:image",
-      "fetched_at": "2026-12-07T16:15:11.367099+00:00",
-      "status": "ok"
     }
   }
 }
