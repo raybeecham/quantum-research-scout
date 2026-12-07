@@ -1881,7 +1881,9 @@ def _quantinuum_reprint_accounts():
             source_kind="industry",
             date="2026-12-05",
             key_points=[
-                "Quantinuum announced a UK government contract to develop a quantum computing development platform."
+                "Quantinuum a leading full-stack quantum computing company, today announced that "
+                "the UK government has awarded it a contract to develop a quantum computing development "
+                "platform in the UK market"
             ],
         ),
         story(
@@ -1890,7 +1892,8 @@ def _quantinuum_reprint_accounts():
             source="The Quantum Insider",
             date="2026-12-06",
             key_points=[
-                "Quantinuum announced a UK government contract to develop a quantum computing development platform."
+                "The UK government awarded Quantinuum a contract under its ProQure program to build "
+                "a test platform toward a quantum computer in the UK"
             ],
         ),
     )
@@ -1898,6 +1901,7 @@ def _quantinuum_reprint_accounts():
 
 def test_reviewed_quantinuum_reprint_groups_and_preserves_provenance():
     release, reprint = _quantinuum_reprint_accounts()
+    assert release["key_points"] != reprint["key_points"]
     for inputs in [(release, reprint), (reprint, release)]:
         result = build_news_intelligence({"edition_date": "2026-12-06", "stories": list(inputs)})
         (card,) = result["stories"]
@@ -1915,6 +1919,17 @@ def test_reviewed_quantinuum_reprint_groups_and_preserves_provenance():
         {"key_points": []},
         {"key_points": ["Details of a different research initiative."]},
         {"source_kind": "preprint"},
+        {"title": "UK Government Announces Another Quantinuum Development"},
+        {
+            "key_points": [
+                "The UK government awarded Quantinuum a contract for an unrelated training program."
+            ]
+        },
+        {
+            "key_points": [
+                "The UK government has not awarded Quantinuum a contract to build a quantum platform."
+            ]
+        },
     ],
 )
 def test_reviewed_quantinuum_exception_requires_reviewed_urls_and_matching_evidence(change):

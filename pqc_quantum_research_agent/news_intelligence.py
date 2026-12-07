@@ -1319,13 +1319,37 @@ _REVIEWED_NEWS_REPRINT = frozenset(
 )
 
 
+_REVIEWED_NEWS_REPRINT_HEADLINE = (
+    "uk government selects quantinuum to advance fault-tolerant quantum computing"
+)
+_REVIEWED_NEWS_REPRINT_FACTS = (
+    re.compile(r"\bquantinuum\b", re.I),
+    re.compile(r"\buk government\b", re.I),
+    re.compile(r"\bawarded\b[^.!?]{0,140}\bcontract\b", re.I),
+    re.compile(r"\b(?:build|develop)\b[^.!?]{0,100}\bplatform\b", re.I),
+    re.compile(r"\bquantum (?:computing|computer)\b", re.I),
+)
+
+
 def _reviewed_news_reprint(left, right):
-    if "preprint" in {left.get("source_kind"), right.get("source_kind")}:
+    accounts = (left, right)
+    if any(row.get("source_kind") == "preprint" for row in accounts):
         return False
-    if frozenset(_canonical(row.get("url")) for row in (left, right)) != _REVIEWED_NEWS_REPRINT:
+    if frozenset(_canonical(row.get("url")) for row in accounts) != _REVIEWED_NEWS_REPRINT:
         return False
-    a, b = (_editorial_segments(row) for row in (left, right))
-    return len(a) >= 2 and a == b
+    for row in accounts:
+        headline, *excerpts = _editorial_segments(row) or [""]
+        if headline.casefold() != _REVIEWED_NEWS_REPRINT_HEADLINE:
+            return False
+        # The collector may summarize the same awarded contract differently.
+        # The headline or attached related links cannot supply the event facts.
+        if not any(
+            not _NEGATED.search(excerpt)
+            and all(fact.search(excerpt) for fact in _REVIEWED_NEWS_REPRINT_FACTS)
+            for excerpt in excerpts
+        ):
+            return False
+    return True
 
 
 def _event_match(left, right, left_features, right_features):
