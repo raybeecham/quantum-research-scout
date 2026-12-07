@@ -15898,6 +15898,26 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/jellyfish-post-quantum-network-tls-large": {
+      "captures": [
+        {
+          "excerpts": [
+            "The study benchmarks post-quantum TLS 1.3 handshake traffic on fat-tree and Jellyfish networks, using NIST-standardised ML-KEM and ML-DSA, with Classic McEliece providing a modelled stress case for transmitting...",
+            "Migrating to post-quantum cryptography can increase the processing and network resources required for secure connection establishment, as benchmarks of individual operations do not establish how these costs affect..."
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-07",
+              "report_date": "2026-12-07",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/jellyfish-post-quantum-network-tls-large"
+            }
+          ],
+          "title": "Large public keys slow post-quantum network TLS handshakes, study finds"
+        }
+      ]
+    },
     "https://quantumzeitgeist.com/jpmorganchase-quantum-position-checks-analysis-strengthens": {
       "captures": [
         {
@@ -26322,6 +26342,21 @@
               "published_date": "2026-12-06",
               "report_date": "2026-12-07",
               "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing"
+            }
+          ],
+          "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing"
+        },
+        {
+          "excerpts": [
+            "The UK government awarded Quantinuum a contract under its ProQure program to build a test platform toward a quantum computer in the UK"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-06",
+              "report_date": "2026-12-07",
+              "sequence": 1,
               "source": "The Quantum Insider",
               "url": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing"
             }
