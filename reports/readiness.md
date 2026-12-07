@@ -4,7 +4,7 @@
 
 [Entity Watch](entity-watch.md) · [Historical Evidence](historical-evidence.md) · [Standards Timeline](standards-timeline.md)
 
-_Updated 2026-12-06 11:17 UTC_
+_Updated 2026-12-07 05:45 UTC_
 
 Public evidence indicates observed activity, not an audit of an organization's internal cryptographic posture.
 
@@ -16,7 +16,7 @@ Assessed **25 of 43** configured organizations.
 | Cisco | Pilot / Testing | high | 13 | 3 | 0 | 2026-12-04 |
 | IonQ | Pilot / Testing | high | 6 | 2 | 5 | 2026-11-23 |
 | PQShield | Pilot / Testing | high | 12 | 2 | 0 | 2026-12-04 |
-| QuSecure | Pilot / Testing | high | 27 | 4 | 20 | 2026-12-03 |
+| QuSecure | Pilot / Testing | high | 28 | 4 | 20 | 2026-12-06 |
 | Fortanix | Pilot / Testing | medium | 18 | 1 | 18 | 2026-12-03 |
 | Wiz | Pilot / Testing | medium | 5 | 1 | 5 | 2026-12-03 |
 | Accenture / Accenture Federal Services | Planning | high | 4 | 2 | 4 | 2026-08-27 |

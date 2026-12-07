@@ -4360,22 +4360,76 @@
           "source": "PQCA Readiness Tracking",
           "title": "Proposal: tracker for ML-KEM detection in TLS scanning tools",
           "url": "https://lists.pqca.org/g/wg-readiness-tracking/message/19"
+        },
+        {
+          "date": "2026-12-06",
+          "key": "https://arxiv.org/abs/2612.06728",
+          "report": "2026-12/2026-12-06-digest.md",
+          "score": 58,
+          "source": "arXiv RSS cs.CR",
+          "title": "Benchmarking Stateful Post-Quantum Signatures Under Failover in Redundant Industrial Controllers",
+          "url": "https://arxiv.org/abs/2612.06728"
+        },
+        {
+          "date": "2026-12-06",
+          "key": "https://arxiv.org/abs/2612.06716",
+          "report": "2026-12/2026-12-06-digest.md",
+          "score": 58,
+          "source": "arXiv RSS cs.CR",
+          "title": "Beyond Signature Speed:Post-Quantum Attestation for Large-Scale PLC Deployments",
+          "url": "https://arxiv.org/abs/2612.06716"
+        },
+        {
+          "date": "2026-12-06",
+          "key": "https://www.qusecure.com/full-stack-crypto-agility",
+          "report": "2026-12/2026-12-06-digest.md",
+          "score": 76,
+          "source": "QuSecure Press Releases",
+          "title": "Full Stack Crypto-Agility Explained",
+          "url": "https://www.qusecure.com/full-stack-crypto-agility"
+        },
+        {
+          "date": "2026-12-06",
+          "key": "https://quantumzeitgeist.com/quantum-safe-data-asd-urges-plan",
+          "report": "2026-12/2026-12-06-digest.md",
+          "score": 83,
+          "source": "Quantum Zeitgeist",
+          "title": "ASD urges firms to plan for quantum-safe data now",
+          "url": "https://quantumzeitgeist.com/quantum-safe-data-asd-urges-plan"
+        },
+        {
+          "date": "2026-12-06",
+          "key": "https://quantumzeitgeist.com/openai-anthropic-quantum-flaws-internet-cryptography",
+          "report": "2026-12/2026-12-06-digest.md",
+          "score": 100,
+          "source": "Quantum Zeitgeist",
+          "title": "OpenAI & Anthropic find quantum flaws in internet cryptography",
+          "url": "https://quantumzeitgeist.com/openai-anthropic-quantum-flaws-internet-cryptography"
+        },
+        {
+          "date": "2026-12-06",
+          "key": "https://arxiv.org/abs/2612.07544",
+          "report": "2026-12/2026-12-06-digest.md",
+          "score": 103,
+          "source": "arXiv RSS cs.CR",
+          "title": "Exploring The Industry Transition To Post-Quantum Cryptography",
+          "url": "https://arxiv.org/abs/2612.07544"
         }
       ],
       "first_seen": "2026-06-21",
       "follow_up": "Validate standards alignment and look for concrete migration, inventory, and deployment evidence.",
       "importance": "critical",
-      "latest_seen": "2026-12-05",
+      "latest_seen": "2026-12-06",
       "momentum": "rising",
       "organizations": [
         "The Quantum Insider",
         "Quantum Zeitgeist",
         "QuantumNews.ai",
         "Quantum Computing Report",
-        "IACR ePrint"
+        "arXiv RSS cs.CR"
       ],
-      "prior_count": 20,
-      "recent_count": 35,
+      "prior_count": 18,
+      "recent_count": 40,
       "status": "actionable"
     },
     "Patent Intelligence": {
@@ -5848,22 +5902,49 @@
           "source": "The Quantum Insider",
           "title": "OQC Wins ProQure Contract to Test Quantum Error Correction and Algorithms",
           "url": "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms"
+        },
+        {
+          "date": "2026-12-06",
+          "key": "https://arxiv.org/abs/2612.06457",
+          "report": "2026-12/2026-12-06-digest.md",
+          "score": 61,
+          "source": "arXiv RSS quant-ph",
+          "title": "Stochastic Decoding of Quantum LDPC Codes",
+          "url": "https://arxiv.org/abs/2612.06457"
+        },
+        {
+          "date": "2026-12-06",
+          "key": "https://arxiv.org/abs/2612.07034",
+          "report": "2026-12/2026-12-06-digest.md",
+          "score": 64,
+          "source": "arXiv RSS quant-ph",
+          "title": "SynQBench: Hardware-Grounded Synthetic Benchmarks for Neural Quantum Error Correction Decoders",
+          "url": "https://arxiv.org/abs/2612.07034"
+        },
+        {
+          "date": "2026-12-06",
+          "key": "https://arxiv.org/abs/2612.06400",
+          "report": "2026-12/2026-12-06-digest.md",
+          "score": 73,
+          "source": "arXiv RSS quant-ph",
+          "title": "Cluster Decoders Part I: Near-Optimality on the Surface Code",
+          "url": "https://arxiv.org/abs/2612.06400"
         }
       ],
       "first_seen": "2026-06-23",
       "follow_up": "Track logical error rates, code overhead, decoder performance, and hardware demonstrations.",
       "importance": "critical",
-      "latest_seen": "2026-12-05",
+      "latest_seen": "2026-12-06",
       "momentum": "stable",
       "organizations": [
         "Quantum Zeitgeist",
         "Quantum Computing Report",
-        "The Quantum Insider",
         "arXiv RSS quant-ph",
+        "The Quantum Insider",
         "QuantumNews.ai"
       ],
       "prior_count": 12,
-      "recent_count": 11,
+      "recent_count": 13,
       "status": "watching"
     },
     "Quantum Hardware": {
@@ -10044,12 +10125,39 @@
           "source": "Quantum Computing Report",
           "title": "UK Government Awards Over \u00a3140 Million ($181.8 Million USD) Across 11 Quantum Computing Firms Under ProQure Phase 1",
           "url": "https://quantumcomputingreport.com/uk-government-awards-over-140-million-181-8-million-usd-across-11-quantum-computing-firms-under-proqure-phase-1"
+        },
+        {
+          "date": "2026-12-06",
+          "key": "https://arxiv.org/abs/2612.06657",
+          "report": "2026-12/2026-12-06-digest.md",
+          "score": 71,
+          "source": "arXiv RSS quant-ph",
+          "title": "SNAP: a global synthesis protocol for quantum circuits",
+          "url": "https://arxiv.org/abs/2612.06657"
+        },
+        {
+          "date": "2026-12-06",
+          "key": "https://quantumcomputingreport.com/infleqtion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-build-1000-qubit-dual-species-neutral-atom-system",
+          "report": "2026-12/2026-12-06-digest.md",
+          "score": 90,
+          "source": "Quantum Computing Report",
+          "title": "Infleqtion Wins \u00a314 Million ($18.2 Million USD) UK ProQure Contract to Build 1,000-Qubit Dual-Species Neutral-Atom System",
+          "url": "https://quantumcomputingreport.com/infleqtion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-build-1000-qubit-dual-species-neutral-atom-system"
+        },
+        {
+          "date": "2026-12-06",
+          "key": "https://quantumcomputingreport.com/ionq-wins-12-9-million-16-7-million-usd-uk-proqure-contract-to-build-256-qubit-octet-system-at-nqcc",
+          "report": "2026-12/2026-12-06-digest.md",
+          "score": 100,
+          "source": "Quantum Computing Report",
+          "title": "IonQ Wins \u00a312.9 Million ($16.7 Million USD) UK ProQure Contract to Build 256-Qubit OCTET System at NQCC",
+          "url": "https://quantumcomputingreport.com/ionq-wins-12-9-million-16-7-million-usd-uk-proqure-contract-to-build-256-qubit-octet-system-at-nqcc"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Compare scaling claims with error rates, manufacturability, integration, and delivered systems.",
       "importance": "critical",
-      "latest_seen": "2026-12-05",
+      "latest_seen": "2026-12-06",
       "momentum": "declining",
       "organizations": [
         "Quantum Zeitgeist",
@@ -10059,7 +10167,7 @@
         "arXiv RSS quant-ph"
       ],
       "prior_count": 22,
-      "recent_count": 10,
+      "recent_count": 12,
       "status": "watching"
     },
     "Quantum Networking": {
@@ -13947,12 +14055,21 @@
           "source": "The Quantum Insider",
           "title": "Classiq and Carahsoft Partner to Expand Quantum Application Development Across U.S. Public Sector",
           "url": "https://thequantuminsider.com/2026/12/03/classiq-carahsoft-quantum-software-government"
+        },
+        {
+          "date": "2026-12-06",
+          "key": "https://arxiv.org/abs/2612.06368",
+          "report": "2026-12/2026-12-06-digest.md",
+          "score": 62,
+          "source": "arXiv RSS cs.CR",
+          "title": "Succinct Post-Quantum Zero-Knowledge Proofs of Floating-Point Language-Model Inference",
+          "url": "https://arxiv.org/abs/2612.06368"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Look for reproducible benchmarks, hardware targets, adoption, and production use.",
       "importance": "critical",
-      "latest_seen": "2026-12-03",
+      "latest_seen": "2026-12-06",
       "momentum": "rising",
       "organizations": [
         "Quantum Zeitgeist",
@@ -13961,8 +14078,8 @@
         "Quantum Computing Report",
         "Quantum Journal"
       ],
-      "prior_count": 4,
-      "recent_count": 9,
+      "prior_count": 5,
+      "recent_count": 8,
       "status": "actionable"
     },
     "Standards / Government": {
@@ -14858,12 +14975,21 @@
           "source": "The Quantum Insider",
           "title": "UK Backs 11 Firms With \u00a3140 Million to Build and Test Quantum Computers",
           "url": "https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers"
+        },
+        {
+          "date": "2026-12-06",
+          "key": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing",
+          "report": "2026-12/2026-12-06-digest.md",
+          "score": 100,
+          "source": "The Quantum Insider",
+          "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
+          "url": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing"
         }
       ],
       "first_seen": "2026-07-21",
       "follow_up": "Monitor deadlines, procurement language, final standards, and implementation guidance.",
       "importance": "critical",
-      "latest_seen": "2026-12-05",
+      "latest_seen": "2026-12-06",
       "momentum": "rising",
       "organizations": [
         "The Quantum Insider",
@@ -14872,11 +14998,11 @@
         "Quantum Zeitgeist",
         "Quantum Computing Report"
       ],
-      "prior_count": 2,
+      "prior_count": 3,
       "recent_count": 7,
       "status": "actionable"
     }
   },
-  "updated_at": "2026-12-06T05:18:07.287011+00:00",
+  "updated_at": "2026-12-07T05:45:09.888459+00:00",
   "version": 1
 }

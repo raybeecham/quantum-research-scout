@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Alerts](alerts.md)
 
-_Updated 2026-12-06 11:17 UTC_
+_Updated 2026-12-07 05:45 UTC_
 
 ## Organizations
 
@@ -12,14 +12,14 @@ _Updated 2026-12-06 11:17 UTC_
 |---|---|---|---|---|---|---:|---:|
 | NIST | ↗️ rising (1 vs 0) | 🔴 critical | active | 2025-06-12 | 2026-12-02 | 26 | 3 |
 | IBM | ↗️ rising (5 vs 1) | 🟠 high | active | 2026-06-23 | 2026-12-04 | 66 | 4 |
-| IonQ | ↘️ declining (2 vs 4) | 🟠 high | active | 2026-04-22 | 2026-12-05 | 48 | 10 |
-| QuSecure | ↗️ rising (10 vs 0) | 🟠 high | active | 2026-07-07 | 2026-12-03 | 36 | 22 |
+| IonQ | ➡️ stable (3 vs 4) | 🟠 high | active | 2026-04-22 | 2026-12-06 | 49 | 10 |
+| QuSecure | ↗️ rising (11 vs 0) | 🟠 high | active | 2026-07-07 | 2026-12-06 | 37 | 22 |
 | Cisco | ↗️ rising (4 vs 0) | 🟠 high | active | 2026-03-25 | 2026-12-04 | 25 | 1 |
 | Cloudflare | ↗️ rising (1 vs 0) | 🟠 high | active | 2026-06-23 | 2026-12-03 | 18 | 0 |
 | Fortanix | ↗️ rising (1 vs 0) | 🟠 high | active | 2024-12-16 | 2026-12-03 | 18 | 18 |
 | Keyfactor | ↗️ rising (2 vs 0) | 🟠 high | active | 2026-07-06 | 2026-12-03 | 18 | 3 |
 | PQShield | ↗️ rising (3 vs 0) | 🟠 high | active | 2026-07-03 | 2026-12-04 | 18 | 0 |
-| Quantinuum | ↗️ rising (2 vs 0) | 🟠 high | active | 2026-06-22 | 2026-12-05 | 17 | 0 |
+| Quantinuum | ↗️ rising (3 vs 0) | 🟠 high | active | 2026-06-22 | 2026-12-06 | 18 | 0 |
 | QuEra | ↘️ declining (0 vs 2) | 🟠 high | quiet | 2026-07-22 | 2026-11-24 | 15 | 0 |
 | DigiCert | ↗️ rising (1 vs 0) | 🟠 high | active | 2026-08-03 | 2026-12-03 | 12 | 0 |
 | Atom Computing | ➡️ stable (0 vs 0) | 🟠 high | quiet | 2025-04-03 | 2026-11-14 | 8 | 4 |
@@ -42,7 +42,7 @@ _Updated 2026-12-06 11:17 UTC_
 | Microsoft Quantum | ➡️ stable (0 vs 0) | 🟠 high | dormant | 2026-09-22 | 2026-09-22 | 2 | 1 |
 | Open Quantum Safe | ↗️ rising (1 vs 0) | 🟠 high | active | 2026-07-27 | 2026-12-01 | 2 | 0 |
 | Deloitte | ➡️ stable (0 vs 0) | 🟠 high | documented | Unknown | Unknown | 1 | 1 |
-| Infleqtion | ➡️ stable (0 vs 0) | 🟡 medium | quiet | 2026-06-22 | 2026-11-20 | 35 | 0 |
+| Infleqtion | ↗️ rising (1 vs 0) | 🟡 medium | active | 2026-06-22 | 2026-12-06 | 36 | 0 |
 | Pasqal | ↘️ declining (0 vs 1) | 🟡 medium | quiet | 2026-06-29 | 2026-11-24 | 27 | 0 |
 | AWS | ↘️ declining (1 vs 2) | 🟡 medium | active | 2026-06-24 | 2026-12-02 | 11 | 0 |
 | Rigetti | ↗️ rising (2 vs 0) | 🟡 medium | active | 2026-07-29 | 2026-12-05 | 10 | 0 |
@@ -55,12 +55,12 @@ _Updated 2026-12-06 11:17 UTC_
 
 | Watch item | Momentum | Priority | Status | First seen | Latest seen | Evidence | Historical |
 |---|---|---|---|---|---|---:|---:|
-| Quantum error correction | ↗️ rising (5 vs 3) | 🔴 critical | active | 2026-06-23 | 2026-12-05 | 68 | 1 |
-| Logical qubits | ↗️ rising (3 vs 1) | 🔴 critical | active | 2026-03-16 | 2026-12-04 | 44 | 4 |
-| Crypto-agility | ↗️ rising (8 vs 0) | 🔴 critical | active | 2025-08-06 | 2026-12-03 | 42 | 22 |
+| Quantum error correction | ↗️ rising (7 vs 4) | 🔴 critical | active | 2026-06-23 | 2026-12-06 | 71 | 1 |
+| Logical qubits | ↗️ rising (4 vs 1) | 🔴 critical | active | 2026-03-16 | 2026-12-06 | 45 | 4 |
+| Crypto-agility | ↗️ rising (9 vs 0) | 🔴 critical | active | 2025-08-06 | 2026-12-06 | 43 | 22 |
 | ML-DSA | ↗️ rising (2 vs 0) | 🔴 critical | active | 2026-06-29 | 2026-12-03 | 9 | 2 |
 | ML-KEM | ↗️ rising (5 vs 0) | 🔴 critical | active | 2026-09-21 | 2026-12-05 | 7 | 3 |
-| Quantum key distribution | ➡️ stable (5 vs 5) | 🟠 high | active | 2026-06-29 | 2026-12-04 | 40 | 4 |
+| Quantum key distribution | ➡️ stable (5 vs 4) | 🟠 high | active | 2026-06-29 | 2026-12-04 | 40 | 4 |
 | Quantum networking | ↗️ rising (3 vs 1) | 🟠 high | active | 2026-07-16 | 2026-12-04 | 24 | 0 |
 | Hybrid TLS | ➡️ stable (0 vs 0) | 🟠 high | dormant | 2026-10-08 | 2026-10-08 | 1 | 0 |
 | Quantum sensing | ↗️ rising (1 vs 0) | 🟡 medium | active | 2026-06-24 | 2026-11-30 | 19 | 1 |
@@ -78,7 +78,7 @@ _Updated 2026-12-06 11:17 UTC_
 | ANSSI | third-party | 0 | 2 |
 | D-Wave | third-party | 0 | 7 |
 | ISO/IEC | third-party | 0 | 4 |
-| Infleqtion | third-party | 0 | 35 |
+| Infleqtion | third-party | 0 | 36 |
 | Pasqal | third-party | 0 | 27 |
 | NIST | covered | 4 | 26 |
 | Accenture / Accenture Federal Services | covered | 2 | 6 |
@@ -96,7 +96,7 @@ _Updated 2026-12-06 11:17 UTC_
 | Google Quantum AI | covered | 2 | 7 |
 | IBM | covered | 2 | 66 |
 | IETF | covered | 2 | 4 |
-| IonQ | covered | 2 | 48 |
+| IonQ | covered | 2 | 49 |
 | Keyfactor | covered | 1 | 18 |
 | Lockheed Martin | covered | 1 | 4 |
 | Microsoft Quantum | covered | 1 | 2 |
@@ -105,8 +105,8 @@ _Updated 2026-12-06 11:17 UTC_
 | PQShield | covered | 1 | 18 |
 | PsiQuantum | covered | 1 | 5 |
 | QuEra | covered | 1 | 15 |
-| QuSecure | covered | 1 | 36 |
-| Quantinuum | covered | 1 | 17 |
+| QuSecure | covered | 1 | 37 |
+| Quantinuum | covered | 1 | 18 |
 | Quantum Computing Inc. (QCi) | covered | 1 | 3 |
 | SandboxAQ | covered | 1 | 0 |
 | Thales | covered | 1 | 7 |

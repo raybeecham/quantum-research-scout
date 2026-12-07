@@ -2,19 +2,19 @@
 
 [Report Index](README.md) · [Claim Ledger](claim-ledger.md)
 
-_Updated 2026-12-06T11:17:42.648949+00:00_
+_Updated 2026-12-07T05:38:16.870633+00:00_
 
 Material claim-level changes observed since the prior ledger build. The initial build establishes a baseline and does not label every existing claim as new.
 
-- Material changes: **27**
-- Added / changed / resolved: **0 / 0 / 27**
+- Material changes: **28**
+- Added / changed / resolved: **0 / 1 / 27**
 - Newly superseded: **0**
 - Active conflicts: **18**
 - Conflicts opened / resolved: **0 / 0**
 
 ## Changed claims
 
-- None.
+- **THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING…** — reported amount: 5583968.0 ([evidence](https://www.usaspending.gov/award/ASST_NON_NA26OARX432C0081_013))
 
 ## New claims
 

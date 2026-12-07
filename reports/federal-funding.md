@@ -4,16 +4,16 @@
 
 [Report Index](README.md) · [Federal Missions](federal-missions.md) · [Patent Intelligence](patents.md)
 
-_Updated 2026-12-06 11:17 UTC_
+_Updated 2026-12-07 05:38 UTC_
 
 Official federal awards and opportunities admitted through explicit mission-name or in-scope technology evidence. Weak query and agency/domain inferences are quarantined.
 
 USAspending records describe reported awards; Grants.gov and SAM.gov records describe opportunities or notices. Analytical mission and patent links are not evidence that a patent was funded by, used by, or formally associated with a mission.
 
 - Tracked records: **500**
-- Awards / grant opportunities / procurement opportunities: **490 / 3 / 4**
-- Open opportunities: **4** (including 0 BAA and 3 RFI records)
-- Opportunity radar: **3 mission-linked**, **2 closing within 30 days**, **0 new since yesterday**
+- Awards / grant opportunities / procurement opportunities: **491 / 3 / 3**
+- Open opportunities: **3** (including 0 BAA and 2 RFI records)
+- Opportunity radar: **3 mission-linked**, **1 closing within 30 days**, **0 new since yesterday**
 - Mission-linked records: **23**
 - Missions with activity: **5 of 10**
 - Named recipients and contractors: **329**
@@ -28,7 +28,6 @@ Open grants, BAAs, RFIs, and procurement notices ranked by mission fit, deadline
 | 1 | [The Genesis Mission: Transforming Science and Energy with AI](https://www.grants.gov/search-results-detail/361526) | GRANT_OPPORTUNITY | 12/17/2026 | Genesis Mission | quantum | **76 · HIGH PRIORITY** | Qualify fit, identify partners, and prepare the response. |
 | 2 | [Genesis Mission Graduate Fellowship Pilot](https://www.grants.gov/search-results-detail/364033) | GRANT_OPPORTUNITY | 01/12/2027 | Genesis Mission | General | **65 · HIGH PRIORITY** | Review technical fit, eligibility, and submission requirements. |
 | 3 | [Golden Dome for America Commercial Solutions Opening](https://sam.gov/workspace/contract/opp/6150c7f02584434a9ea90adeb8260b15/view) | PROCUREMENT_OPPORTUNITY | 2031-04-01T23:59:00-04:00 | Golden Dome for America | General | **63 · HIGH PRIORITY** | Review technical fit, eligibility, and submission requirements. |
-| 4 | [Post Quantum Cryptography (PQC) Readiness and Validation Status](https://sam.gov/workspace/contract/opp/92c1221a05ca49eb87cd904fc87d7d7b/view) | RFI | 2026-12-07T17:00:00-05:00 | Not linked | quantum, post-quantum cryptography, cybersecurity | **42 · QUALIFY** | Review requirements and make a bid/no-bid decision immediately. |
 
 ## Mission Funding Portfolios
 
@@ -52,7 +51,6 @@ Open grants, BAAs, RFIs, and procurement notices ranked by mission fit, deadline
 | [The Genesis Mission: Transforming Science and Energy with AI](https://www.grants.gov/search-results-detail/361526) | GRANT_OPPORTUNITY | PAMS-SC | 12/17/2026 | Genesis Mission (high) | **54 · NOTABLE** |
 | [Genesis Mission Graduate Fellowship Pilot](https://www.grants.gov/search-results-detail/364033) | GRANT_OPPORTUNITY | PAMS-SC | 01/12/2027 | Genesis Mission (high) | **49 · NOTABLE** |
 | [Golden Dome for America Commercial Solutions Opening](https://sam.gov/workspace/contract/opp/6150c7f02584434a9ea90adeb8260b15/view) | PROCUREMENT_OPPORTUNITY | DEPT OF DEFENSE.IMMEDIATE OFFICE OF THE SECRETARY OF DEFENSE.DIRECTOR OF GOLDEN DOME | 2031-04-01T23:59:00-04:00 | Golden Dome for America (high) | **47 · NOTABLE** |
-| [Post Quantum Cryptography (PQC) Readiness and Validation Status](https://sam.gov/workspace/contract/opp/92c1221a05ca49eb87cd904fc87d7d7b/view) | RFI | GENERAL SERVICES ADMINISTRATION.FEDERAL ACQUISITION SERVICE.FC ACQUISITION SOLUTIONS DEV/IDV ACQ MANAGEMENT | 2026-12-07T17:00:00-05:00 | Not linked | **27 · MONITOR** |
 
 ## Awards and Funding Announcements
 
@@ -124,6 +122,7 @@ Momentum compares collected awards in the latest 365 days with the preceding 365
 | UNIVERSITY OF TEXAS AT AUSTIN | UEI V6AFQPN18437 | **38 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $5.7M | National Science Foundation | Not linked | 0 |
 | UNIVERSITY OF ALABAMA | UEI RCNJEHZ83EV6 | **38 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $2.1M | National Science Foundation | Not linked | 0 |
 | SCIENCE APPLICATIONS INTERNATIONAL CORPORATION | UEI MMLKPW9JLX64 | **37 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $10.6M | Department of Commerce, Department of Homeland Security | Not linked | 0 |
+| OREGON STATE UNIVERSITY | UEI MZ4DYXE1SL98 | **37 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $8.4M | Department of Commerce, National Science Foundation | Not linked | 0 |
 | KEAN UNIVERSITY | UEI SQ62WM5KNSV8 | **37 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $3.4M | National Aeronautics and Space Administration, National Science Foundation | Not linked | 0 |
 | V3GATE, LLC | UEI J4KHM5JY79E3 | **37 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $3.0M | Department of Justice, Department of Veterans Affairs, VETERANS AFFAIRS, DEPARTMENT OF.VETERANS AFFAIRS, DEPARTMENT OF.241-NETWORK CONTRACT OFFICE 01 (36C241) | Not linked | 0 |
 | UNIVERSITY OF UTAH | UEI LL8GLEVH6MG3 | **37 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $2.7M | Department of Commerce, National Science Foundation | Not linked | 0 |
@@ -134,7 +133,6 @@ Momentum compares collected awards in the latest 365 days with the preceding 365
 | ACCENTURE FEDERAL SERVICES LLC | UEI C47BNA8GM833 | **33 · DEVELOPING** | Emerging Entrant | New Entrant | 2 | $28.7M | Department of Energy, General Services Administration | Not linked | 0 |
 | DELOITTE & TOUCHE LLP | UEI F9KSDU7L9VP6 | **33 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $2.8M | Department of the Treasury, Social Security Administration | Not linked | 0 |
 | NORTH CAROLINA STATE UNIVERSITY | UEI U3NVH931QJJ3 | **33 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $1.2M | National Science Foundation | Not linked | 0 |
-| GENERAL ELECTRIC COMPANY | Name-resolved | **32 · DEVELOPING** | Emerging Entrant | New Entrant | 2 | $48.5M | DEPT OF DEFENSE.DEFENSE LOGISTICS AGENCY.DLA AVIATION.DLA AVIATION OKLAHOMA CITY.DLA AVIATION AT OKLAHOMA CITY, OK | Not linked | 0 |
 
 ## Recipient and Contractor Patent Connections
 

@@ -4,13 +4,21 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-06 05:18 UTC_
+_Updated 2026-12-07 05:45 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 50 | 3 | 11 | 11 | 28 |
+| 50 | 2 | 12 | 11 | 27 |
 
-## 🔴 Contract: Quantinuum 🆕
+## 🔴 Contract: IonQ 🆕
+
+- Severity: **critical**
+- Status: **contract**
+- IonQ matched a contract event: IonQ Wins £12.9 Million ($16.7 Million USD) UK ProQure Contract to Build 256-Qubit OCTET System at NQCC
+- [Open direct evidence](https://quantumcomputingreport.com/ionq-wins-12-9-million-16-7-million-usd-uk-proqure-contract-to-build-256-qubit-octet-system-at-nqcc)
+- [Open supporting view](entity-watch.md)
+
+## 🔴 Contract: Quantinuum
 
 - Severity: **critical**
 - Status: **contract**
@@ -85,7 +93,7 @@ _Updated 2026-12-06 05:18 UTC_
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 86.2% reliability with 9 warning day(s).
+- 🔴 83.9% reliability with 10 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🟠 Actionable signal: PQC / Crypto Agility
@@ -123,19 +131,19 @@ _Updated 2026-12-06 05:18 UTC_
 - 🎯 Standards / Government is actionable with high confidence.
 - [Open supporting view](signals.md)
 
-## 🟠 Federal opportunity closing soon: Post Quantum Cryptography (PQC) Readiness and Validation Status
+## 🟠 Changed: THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING… 🆕
 
 - Severity: **high**
-- Status: **closing-soon**
-- 1 day(s) remain · radar score 42 · Review requirements and make a bid/no-bid decision immediately.
-- [Open direct evidence](https://sam.gov/workspace/contract/opp/92c1221a05ca49eb87cd904fc87d7d7b/view)
-- [Open supporting view](federal-funding.md)
+- Status: **changed**
+- reported amount · authority authoritative · 5583968.0
+- [Open direct evidence](https://www.usaspending.gov/award/ASST_NON_NA26OARX432C0081_013)
+- [Open supporting view](intelligence-changes.md)
 
 ## 🟠 Rising momentum: PQC / Crypto Agility
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 35 versus 20 in the prior period.
+- ↗️ Recent evidence is 40 versus 18 in the prior period.
 - [Open supporting view](signals.md)
 
 ## 🟠 Rising momentum: Patent Intelligence
@@ -156,14 +164,14 @@ _Updated 2026-12-06 05:18 UTC_
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 9 versus 4 in the prior period.
+- ↗️ Recent evidence is 8 versus 5 in the prior period.
 - [Open supporting view](signals.md)
 
 ## 🟠 Rising momentum: Standards / Government
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 7 versus 2 in the prior period.
+- ↗️ Recent evidence is 7 versus 3 in the prior period.
 - [Open supporting view](signals.md)
 
 ## 🟡 Source stale: Accenture Quantum and PQC News
@@ -201,7 +209,7 @@ _Updated 2026-12-06 05:18 UTC_
 - The latest dated item is from 2026-11-10; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: Department of War Strategic Technology News 🆕
+## 🟡 Source stale: Department of War Strategic Technology News
 
 - Severity: **medium**
 - Status: **stale**
@@ -353,11 +361,4 @@ _Updated 2026-12-06 05:18 UTC_
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-05-19; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: USAspending · Golden Dome 🆕
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-08-10; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)

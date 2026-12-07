@@ -553,9 +553,9 @@
     },
     {
       "confidence": "high",
-      "evidence_count": 27,
+      "evidence_count": 28,
       "historical_evidence_count": 20,
-      "latest_evidence_at": "2026-12-03",
+      "latest_evidence_at": "2026-12-06",
       "name": "QuSecure",
       "priority": "high",
       "source_count": 4,
@@ -608,6 +608,21 @@
           "source": "QuSecure Press Releases",
           "title": "Case Study: Oil and Gas Operator Validates Post-Quantum Encryption on Systems With No Migration Path",
           "url": "https://www.qusecure.com/oil-gas-critical-infrastructure-post-quantum-case-study/"
+        },
+        {
+          "date": "2026-12-06",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "crypto-agility"
+          ],
+          "observed_stage": "planning",
+          "observed_stage_label": "Planning",
+          "rank": 3,
+          "source": "QuSecure Press Releases",
+          "title": "Full Stack Crypto-Agility Explained",
+          "url": "https://www.qusecure.com/full-stack-crypto-agility"
         },
         {
           "date": "2026-12-03",
@@ -669,21 +684,6 @@
           "source": "QuSecure Press Releases",
           "title": "QuSecure Delivers Field-Ready Post-Quantum Cryptography and Crypto-Agility for U.S. Army at Project Convergence Capstone 6",
           "url": "https://www.qusecure.com/qusecure-army-project-convergence-capstone-6-trl-7/"
-        },
-        {
-          "date": "2026-07-31",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "historical": true,
-          "matched_patterns": [
-            "crypto-agility"
-          ],
-          "observed_stage": "planning",
-          "observed_stage_label": "Planning",
-          "rank": 3,
-          "source": "QuSecure Press Releases",
-          "title": "QuSecure Recognized as a Sample Vendor for Crypto-Agility in Three Separate Gartner\u00ae Hype Cycle\u2122 Reports",
-          "url": "https://www.qusecure.com/qusecure-gartner-hype-cycle-crypto-agility/"
         }
       ],
       "type": "company"
@@ -2441,6 +2441,6 @@
     "not_assessed": 18,
     "organizations": 43
   },
-  "updated_at": "2026-12-06T11:17:42.648949+00:00",
+  "updated_at": "2026-12-07T05:45:10.642326+00:00",
   "version": 1
 }

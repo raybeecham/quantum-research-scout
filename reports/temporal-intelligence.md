@@ -2,17 +2,19 @@
 
 [Report Index](README.md) · [What Changed](intelligence-changes.md) · [Strategic Forecasts](strategic-forecasts.md)
 
-_Updated 2026-12-06T05:13:14.933314+00:00_
+_Updated 2026-12-07T05:38:16.870633+00:00_
 
 Dates are assigned explicit roles. Event, publication, effective, and observation times are not treated as interchangeable; newly discovered historical evidence is labeled separately from a newly occurring event.
 
-- Actual or recent changes: **0**
+- Actual or recent changes: **1**
 - Newly discovered historical evidence: **0**
 - Newly observed with no reliable source date: **0**
-- Upcoming dated events: **11**
+- Upcoming dated events: **10**
 
 ## Priority timeline
 
+- **Changed since prior run** · THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING… — reported amount ([evidence](https://www.usaspending.gov/award/ASST_NON_NA26OARX432C0081_013))
+  - The assertion changed relative to the prior successful ledger build.
 - **Resolved since prior run** · DOW Combat Readiness – Medical Research Program Translational Research Award — awarding agency ([evidence](https://www.grants.gov/search-results-detail/362961))
   - The assertion moved out of the active set after comparison.
 - **Resolved since prior run** · F26AS00085 Aquatic Invasive Species Interjurisdictional Grants to the Great Lakes States and Tribes - Fiscal Year 2026 Great Lakes Restoration Initiative — awarding agency ([evidence](https://www.grants.gov/search-results-detail/362498))
@@ -54,7 +56,6 @@ Dates are assigned explicit roles. Event, publication, effective, and observatio
 
 - **2026-11-14** · Close the umbrella QBI 2026 announcement — overdue ([source](https://www.darpa.mil/research/programs/quantum-benchmarking-initiative))
 - **2026-11-24** · Submit the first annual Genesis Mission progress report — awaiting_confirmation ([source](https://www.whitehouse.gov/presidential-actions/2025/11/launching-the-genesis-mission/))
-- **2026-12-07** · Post Quantum Cryptography (PQC) Readiness and Validation Status — closing_soon ([source](https://sam.gov/workspace/contract/opp/92c1221a05ca49eb87cd904fc87d7d7b/view))
 - **2026-12-17** · The Genesis Mission: Transforming Science and Energy with AI — closing_this_month ([source](https://www.grants.gov/search-results-detail/361526))
 - **2026-12-19** · Establish a national quantum-computing assessment center — due_soon ([source](https://www.whitehouse.gov/presidential-actions/2026/06/ushering-in-the-next-frontier-of-quantum-innovation/))
 - **2026-12-19** · Explore private-sector partnership models and commercial contribution plans — due_soon ([source](https://www.whitehouse.gov/presidential-actions/2026/06/ushering-in-the-next-frontier-of-quantum-innovation/))

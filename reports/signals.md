@@ -4,32 +4,32 @@
 
 [Report Index](README.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-06 05:18 UTC_
+_Updated 2026-12-07 05:45 UTC_
 
 Signals are deduplicated across retained reports and preserved in `signals.json` as the durable evidence ledger.
 
 | Signal | Momentum | Importance | Confidence | Status | First seen | Latest seen | Evidence |
 |---|---|---|---|---|---|---|---:|
-| PQC / Crypto Agility | ↗️ rising (35 vs 20) | 🔴 critical | high | 🎯 actionable | 2026-06-21 | 2026-12-05 | 441 |
+| PQC / Crypto Agility | ↗️ rising (40 vs 18) | 🔴 critical | high | 🎯 actionable | 2026-06-21 | 2026-12-06 | 447 |
 | Patent Intelligence | ↗️ rising (8 vs 0) | 🔴 critical | high | 🎯 actionable | 2026-12-02 | 2026-12-02 | 8 |
 | Quantum Sensing | ↗️ rising (4 vs 0) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-05 | 60 |
-| Quantum Software / Tooling | ↗️ rising (9 vs 4) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-03 | 138 |
-| Standards / Government | ↗️ rising (7 vs 2) | 🔴 critical | high | 🎯 actionable | 2026-07-21 | 2026-12-05 | 99 |
+| Quantum Software / Tooling | ↗️ rising (8 vs 5) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-06 | 139 |
+| Standards / Government | ↗️ rising (7 vs 3) | 🔴 critical | high | 🎯 actionable | 2026-07-21 | 2026-12-06 | 100 |
 | AI Security | ↘️ declining (3 vs 7) | 🔴 critical | high | 👁️ watching | 2026-07-01 | 2026-11-30 | 41 |
-| QEC / Fault Tolerance | ➡️ stable (11 vs 12) | 🔴 critical | high | 👁️ watching | 2026-06-23 | 2026-12-05 | 153 |
-| Quantum Hardware | ↘️ declining (10 vs 22) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-05 | 464 |
+| QEC / Fault Tolerance | ➡️ stable (13 vs 12) | 🔴 critical | high | 👁️ watching | 2026-06-23 | 2026-12-06 | 156 |
+| Quantum Hardware | ↘️ declining (12 vs 22) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-06 | 467 |
 | Quantum Networking | ➡️ stable (14 vs 18) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-04 | 229 |
 
 ## PQC / Crypto Agility
 
-- Organizations/sources: The Quantum Insider, Quantum Zeitgeist, QuantumNews.ai, Quantum Computing Report, IACR ePrint
+- Organizations/sources: The Quantum Insider, Quantum Zeitgeist, QuantumNews.ai, Quantum Computing Report, arXiv RSS cs.CR
 - Recommended follow-up: Validate standards alignment and look for concrete migration, inventory, and deployment evidence.
 - Recent supporting evidence:
-  - 2026-12-05 — [Proposal: tracker for ML-KEM detection in TLS scanning tools](https://lists.pqca.org/g/wg-readiness-tracking/message/19) (PQCA Readiness Tracking, score 109)
-  - 2026-12-05 — [Virginia Tech details quantum threats to digital security](https://quantumzeitgeist.com/quantum-threats-digital-virginia-tech-security) (Quantum Zeitgeist, score 59)
-  - 2026-12-04 — [IBM Supports NSA Call to Accelerate Post-Quantum Cryptography Migration](https://thequantuminsider.com/2026/12/04/ibm-supports-nsa-call-accelerate-post-quantum-cryptography-migration) (The Quantum Insider, score 133)
-  - 2026-12-04 — [Abu Dhabi Launches Government Post-Quantum Security Readiness Programme](https://thequantuminsider.com/2026/12/04/abu-dhabi-government-post-quantum-security-readiness-programme) (The Quantum Insider, score 100)
-  - 2026-12-04 — [Bitget launches lab to shield Bitcoin from quantum threats](https://quantumzeitgeist.com/bitget-lab-shield-bitcoin-quantum) (Quantum Zeitgeist, score 100)
+  - 2026-12-06 — [Exploring The Industry Transition To Post-Quantum Cryptography](https://arxiv.org/abs/2612.07544) (arXiv RSS cs.CR, score 103)
+  - 2026-12-06 — [OpenAI & Anthropic find quantum flaws in internet cryptography](https://quantumzeitgeist.com/openai-anthropic-quantum-flaws-internet-cryptography) (Quantum Zeitgeist, score 100)
+  - 2026-12-06 — [ASD urges firms to plan for quantum-safe data now](https://quantumzeitgeist.com/quantum-safe-data-asd-urges-plan) (Quantum Zeitgeist, score 83)
+  - 2026-12-06 — [Full Stack Crypto-Agility Explained](https://www.qusecure.com/full-stack-crypto-agility) (QuSecure Press Releases, score 76)
+  - 2026-12-06 — [Benchmarking Stateful Post-Quantum Signatures Under Failover in Redundant Industrial Controllers](https://arxiv.org/abs/2612.06728) (arXiv RSS cs.CR, score 58)
 
 ## Patent Intelligence
 
@@ -58,22 +58,22 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 - Organizations/sources: Quantum Zeitgeist, The Quantum Insider, QuantumNews.ai, Quantum Computing Report, Quantum Journal
 - Recommended follow-up: Look for reproducible benchmarks, hardware targets, adoption, and production use.
 - Recent supporting evidence:
+  - 2026-12-06 — [Succinct Post-Quantum Zero-Knowledge Proofs of Floating-Point Language-Model Inference](https://arxiv.org/abs/2612.06368) (arXiv RSS cs.CR, score 62)
   - 2026-12-03 — [Classiq and Carahsoft Partner to Expand Quantum Application Development Across U.S. Public Sector](https://thequantuminsider.com/2026/12/03/classiq-carahsoft-quantum-software-government) (The Quantum Insider, score 100)
   - 2026-12-02 — [PQCImplement-Bench: Evaluating LLMs on Implementing NIST Post-Quantum Standards in Production Cryptographic Libraries](https://arxiv.org/abs/2612.03088) (arXiv RSS cs.CR, score 286)
   - 2026-12-01 — [Q-CTRL Details Bottom-Up Fault-Tolerant Software Stack and Heterogeneous Q-NEXUS Architecture](https://quantumcomputingreport.com/q-ctrl-details-bottom-up-fault-tolerant-software-stack-and-heterogeneous-q-nexus-architecture) (Quantum Computing Report, score 87)
   - 2026-12-01 — [Q-CTRL Launches Fire Opal FTQC Software Suite and Releases Open-Source Clifford+T Synthesizer for Qiskit and NVIDIA CUDA-Q](https://quantumcomputingreport.com/q-ctrl-launches-fire-opal-ftqc-software-suite-and-releases-open-source-cliffordt-synthesizer-for-qiskit-and-nvidia-cuda-q) (Quantum Computing Report, score 77)
-  - 2026-12-01 — [Classiq and Diraq Partner on Fault-Tolerant Silicon Quantum Computing](https://thequantuminsider.com/2026/12/01/classiq-diraq-fault-tolerant-silicon-quantum-computing) (The Quantum Insider, score 75)
 
 ## Standards / Government
 
 - Organizations/sources: The Quantum Insider, USAspending · Quantum Technologies, QuantumNews.ai, Quantum Zeitgeist, Quantum Computing Report
 - Recommended follow-up: Monitor deadlines, procurement language, final standards, and implementation guidance.
 - Recent supporting evidence:
+  - 2026-12-06 — [UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing](https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing) (The Quantum Insider, score 100)
   - 2026-12-05 — [Diraq Expands Into UK With £14 Million Quantum Computing Contract](https://thequantuminsider.com/2026/12/05/diraq-expands-into-uk-with-14-million-quantum-computing-contract) (The Quantum Insider, score 100)
   - 2026-12-05 — [IonQ Selected for UK’s ProQure National Quantum Computing Program](https://thequantuminsider.com/2026/12/05/ionq-selected-for-uks-proqure-national-quantum-computing-program) (The Quantum Insider, score 100)
   - 2026-12-05 — [Rigetti Wins UK Quantum Computing Contract Worth Up to £8.4 Million](https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million) (The Quantum Insider, score 100)
   - 2026-12-05 — [UK Backs 11 Firms With £140 Million to Build and Test Quantum Computers](https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers) (The Quantum Insider, score 100)
-  - 2026-12-01 — [Post-AI Cryptography: Is Cryptographic Security Ready for AI-Driven Cryptanalysis?](https://arxiv.org/abs/2612.00760) (arXiv RSS cs.CR, score 59)
 
 ## AI Security
 
@@ -88,25 +88,25 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 
 ## QEC / Fault Tolerance
 
-- Organizations/sources: Quantum Zeitgeist, Quantum Computing Report, The Quantum Insider, arXiv RSS quant-ph, QuantumNews.ai
+- Organizations/sources: Quantum Zeitgeist, Quantum Computing Report, arXiv RSS quant-ph, The Quantum Insider, QuantumNews.ai
 - Recommended follow-up: Track logical error rates, code overhead, decoder performance, and hardware demonstrations.
 - Recent supporting evidence:
+  - 2026-12-06 — [Cluster Decoders Part I: Near-Optimality on the Surface Code](https://arxiv.org/abs/2612.06400) (arXiv RSS quant-ph, score 73)
+  - 2026-12-06 — [SynQBench: Hardware-Grounded Synthetic Benchmarks for Neural Quantum Error Correction Decoders](https://arxiv.org/abs/2612.07034) (arXiv RSS quant-ph, score 64)
+  - 2026-12-06 — [Stochastic Decoding of Quantum LDPC Codes](https://arxiv.org/abs/2612.06457) (arXiv RSS quant-ph, score 61)
   - 2026-12-05 — [OQC Wins ProQure Contract to Test Quantum Error Correction and Algorithms](https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms) (The Quantum Insider, score 100)
   - 2026-12-05 — [Two-qubit code distills quantum states with fewer gates than before](https://quantumzeitgeist.com/two-qubit-code-distills-quantum-states) (Quantum Zeitgeist, score 61)
-  - 2026-12-02 — [Qarakal Quantum Demonstrates Unconditional 68 ns Superconducting Qubit Reset, Cutting QEC Reset Time 45×](https://quantumcomputingreport.com/qarakal-quantum-demonstrates-unconditional-68-ns-superconducting-qubit-reset-cutting-qec-reset-time-45x) (Quantum Computing Report, score 74)
-  - 2026-12-01 — [Quantinuum Demonstrates First Fault-Tolerant Quantum Computation Enabled by Real-Time GPU Decoding](https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding) (Quantinuum News, score 93)
-  - 2026-12-01 — [Quantum Machines Releases End-to-End Latency Telemetry for OPX1000 and NVIDIA CUDA-Q QEC Decoding Over NVQLink](https://quantumcomputingreport.com/quantum-machines-releases-end-to-end-latency-telemetry-for-opx1000-and-nvidia-cuda-q-qec-decoding-over-nvqlink) (Quantum Computing Report, score 66)
 
 ## Quantum Hardware
 
 - Organizations/sources: Quantum Zeitgeist, The Quantum Insider, QuantumNews.ai, Quantum Computing Report, arXiv RSS quant-ph
 - Recommended follow-up: Compare scaling claims with error rates, manufacturability, integration, and delivered systems.
 - Recent supporting evidence:
+  - 2026-12-06 — [IonQ Wins £12.9 Million ($16.7 Million USD) UK ProQure Contract to Build 256-Qubit OCTET System at NQCC](https://quantumcomputingreport.com/ionq-wins-12-9-million-16-7-million-usd-uk-proqure-contract-to-build-256-qubit-octet-system-at-nqcc) (Quantum Computing Report, score 100)
+  - 2026-12-06 — [Infleqtion Wins £14 Million ($18.2 Million USD) UK ProQure Contract to Build 1,000-Qubit Dual-Species Neutral-Atom System](https://quantumcomputingreport.com/infleqtion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-build-1000-qubit-dual-species-neutral-atom-system) (Quantum Computing Report, score 90)
+  - 2026-12-06 — [SNAP: a global synthesis protocol for quantum circuits](https://arxiv.org/abs/2612.06657) (arXiv RSS quant-ph, score 71)
   - 2026-12-05 — [IQM Selected to Lead £14 Million ($18.2 Million USD) UK ProQure Consortium for Superconducting Quantum Testbed](https://quantumcomputingreport.com/iqm-selected-to-lead-14-million-18-2-million-usd-uk-proqure-consortium-for-superconducting-quantum-testbed) (Quantum Computing Report, score 100)
   - 2026-12-05 — [Rigetti Secures £8.5 Million ($11.04 Million USD) UK ProQure Contract to Deploy 108-Qubit Chiplet Testbed](https://quantumcomputingreport.com/rigetti-secures-8-5-million-11-04-million-usd-uk-proqure-contract-to-deploy-108-qubit-chiplet-testbed) (Quantum Computing Report, score 100)
-  - 2026-12-05 — [UK Government Awards Over £140 Million ($181.8 Million USD) Across 11 Quantum Computing Firms Under ProQure Phase 1](https://quantumcomputingreport.com/uk-government-awards-over-140-million-181-8-million-usd-across-11-quantum-computing-firms-under-proqure-phase-1) (Quantum Computing Report, score 100)
-  - 2026-12-05 — [Quantinuum Awarded UK ProQure Contract to Build Trapped-Ion Development Testbed with Nu Quantum and Riverlane](https://quantumcomputingreport.com/quantinuum-awarded-uk-proqure-contract-to-build-trapped-ion-development-testbed-with-nu-quantum-and-riverlane) (Quantum Computing Report, score 97)
-  - 2026-12-05 — [Two-way communication could improve quantum memory efficiency](https://quantumzeitgeist.com/york-quantum-memory-two-way-communication) (Quantum Zeitgeist, score 68)
 
 ## Quantum Networking
 

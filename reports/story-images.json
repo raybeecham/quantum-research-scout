@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T05:15:51.165090+00:00",
+  "updated_at": "2026-12-07T05:45:47.386277+00:00",
   "records": {
     "https://thequantuminsider.com/2026/12/04/ibm-supports-nsa-call-accelerate-post-quantum-cryptography-migration": {
       "image_url": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-04_18-09.png",
@@ -66,18 +66,15 @@
       "fetched_at": "2026-12-06T11:15:28.123206+00:00",
       "status": "ok"
     },
+    "https://arxiv.org/abs/2612.07544": {
+      "page_url": "https://arxiv.org/abs/2612.07544",
+      "status": "unavailable",
+      "fetched_at": "2026-12-07T05:15:51.165090+00:00"
+    },
     "https://lists.pqca.org/g/wg-readiness-tracking/message/19": {
       "page_url": "https://lists.pqca.org/g/wg-readiness-tracking/message/19",
       "status": "unavailable",
       "fetched_at": "2026-12-06T17:15:42.051923+00:00"
-    },
-    "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms": {
-      "image_url": "https://thequantuminsider.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-10.24.53-AM.png",
-      "page_url": "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms",
-      "publisher": "The Quantum Insider",
-      "provenance": "og:image",
-      "fetched_at": "2026-12-05T16:15:53.908537+00:00",
-      "status": "ok"
     },
     "https://quantumcomputingreport.com/ionq-wins-12-9-million-16-7-million-usd-uk-proqure-contract-to-build-256-qubit-octet-system-at-nqcc": {
       "image_url": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-97.png",
@@ -87,20 +84,28 @@
       "fetched_at": "2026-12-07T02:15:20.832642+00:00",
       "status": "ok"
     },
-    "https://quantumcomputingreport.com/iqm-selected-to-lead-14-million-18-2-million-usd-uk-proqure-consortium-for-superconducting-quantum-testbed": {
-      "image_url": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-90.png",
-      "page_url": "https://quantumcomputingreport.com/iqm-selected-to-lead-14-million-18-2-million-usd-uk-proqure-consortium-for-superconducting-quantum-testbed",
-      "publisher": "Quantum Computing Report",
-      "provenance": "og:image",
-      "fetched_at": "2026-12-06T04:15:15.334262+00:00",
-      "status": "ok"
-    },
     "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing": {
       "image_url": "https://thequantuminsider.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-4.27.57-AM.png",
       "page_url": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing",
       "publisher": "The Quantum Insider",
       "provenance": "og:image",
       "fetched_at": "2026-12-06T10:15:12.960790+00:00",
+      "status": "ok"
+    },
+    "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms": {
+      "image_url": "https://thequantuminsider.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-10.24.53-AM.png",
+      "page_url": "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms",
+      "publisher": "The Quantum Insider",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-05T16:15:53.908537+00:00",
+      "status": "ok"
+    },
+    "https://quantumcomputingreport.com/iqm-selected-to-lead-14-million-18-2-million-usd-uk-proqure-consortium-for-superconducting-quantum-testbed": {
+      "image_url": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-90.png",
+      "page_url": "https://quantumcomputingreport.com/iqm-selected-to-lead-14-million-18-2-million-usd-uk-proqure-consortium-for-superconducting-quantum-testbed",
+      "publisher": "Quantum Computing Report",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-06T04:15:15.334262+00:00",
       "status": "ok"
     },
     "https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million": {
@@ -149,6 +154,14 @@
       "publisher": "Quantum Computing Report",
       "provenance": "og:image",
       "fetched_at": "2026-12-06T01:15:25.804556+00:00",
+      "status": "ok"
+    },
+    "https://www.qusecure.com/full-stack-crypto-agility": {
+      "image_url": "https://www.qusecure.com/og/full-stack-crypto-agility.jpg",
+      "page_url": "https://www.qusecure.com/full-stack-crypto-agility",
+      "publisher": "QuSecure Press Releases",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-07T05:15:51.165090+00:00",
       "status": "ok"
     },
     "https://quantumzeitgeist.com/ibm-research-factor-960-bit-numbers": {
@@ -1069,18 +1082,48 @@
       "status": "unavailable",
       "fetched_at": "2026-12-06T23:15:27.147935+00:00"
     },
-    "https://arxiv.org/abs/2612.07544": {
-      "page_url": "https://arxiv.org/abs/2612.07544",
-      "fetched_at": "2026-12-07T05:15:51.165090+00:00",
+    "https://arxiv.org/abs/2612.06400": {
+      "page_url": "https://arxiv.org/abs/2612.06400",
+      "fetched_at": "2026-12-07T05:45:47.386277+00:00",
       "status": "unavailable"
     },
-    "https://www.qusecure.com/full-stack-crypto-agility": {
-      "image_url": "https://www.qusecure.com/og/full-stack-crypto-agility.jpg",
-      "page_url": "https://www.qusecure.com/full-stack-crypto-agility",
-      "publisher": "QuSecure Press Releases",
+    "https://arxiv.org/abs/2612.06657": {
+      "page_url": "https://arxiv.org/abs/2612.06657",
+      "fetched_at": "2026-12-07T05:45:47.386277+00:00",
+      "status": "unavailable"
+    },
+    "https://arxiv.org/abs/2612.07034": {
+      "page_url": "https://arxiv.org/abs/2612.07034",
+      "fetched_at": "2026-12-07T05:45:47.386277+00:00",
+      "status": "unavailable"
+    },
+    "https://arxiv.org/abs/2612.06368": {
+      "page_url": "https://arxiv.org/abs/2612.06368",
+      "fetched_at": "2026-12-07T05:45:47.386277+00:00",
+      "status": "unavailable"
+    },
+    "https://arxiv.org/abs/2612.06716": {
+      "page_url": "https://arxiv.org/abs/2612.06716",
+      "fetched_at": "2026-12-07T05:45:47.386277+00:00",
+      "status": "unavailable"
+    },
+    "https://arxiv.org/abs/2612.06728": {
+      "page_url": "https://arxiv.org/abs/2612.06728",
+      "fetched_at": "2026-12-07T05:45:47.386277+00:00",
+      "status": "unavailable"
+    },
+    "https://quantumcomputingreport.com/infleqtion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-build-1000-qubit-dual-species-neutral-atom-system": {
+      "image_url": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-96.png",
+      "page_url": "https://quantumcomputingreport.com/infleqtion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-build-1000-qubit-dual-species-neutral-atom-system",
+      "publisher": "Quantum Computing Report",
       "provenance": "og:image",
-      "fetched_at": "2026-12-07T05:15:51.165090+00:00",
+      "fetched_at": "2026-12-07T05:45:47.386277+00:00",
       "status": "ok"
+    },
+    "https://arxiv.org/abs/2612.06457": {
+      "page_url": "https://arxiv.org/abs/2612.06457",
+      "fetched_at": "2026-12-07T05:45:47.386277+00:00",
+      "status": "unavailable"
     }
   }
 }

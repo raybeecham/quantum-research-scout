@@ -1,5 +1,5 @@
 {
-  "as_of_date": "2026-12-06",
+  "as_of_date": "2026-12-07",
   "claims": [
     {
       "authority": "authoritative",
@@ -18,9 +18,9 @@
       "first_seen_at": "2026-11-21T05:05:06.630011+00:00",
       "history": [],
       "last_seen_at": "2026-11-21T05:05:06.630011+00:00",
-      "missing_observations": 0,
+      "missing_observations": 1,
       "object": null,
-      "observation_status": "observed",
+      "observation_status": "not_observed",
       "predicate": "deadline",
       "sources": [
         {
@@ -2112,6 +2112,222 @@
     {
       "authority": "authoritative",
       "basis": "Reported status in the federal record",
+      "claim_id": "claim-f221c8b8aff115c8",
+      "confidence": "high",
+      "controlling_status": "not_asserted",
+      "derivation": {
+        "input_claim_ids": [],
+        "rule": "direct-source assertion"
+      },
+      "effective_date": "2026-10-01",
+      "evidence_ids": [
+        "evidence-681833e6514235e5"
+      ],
+      "first_seen_at": "2026-08-07T02:18:23.710417+00:00",
+      "history": [],
+      "last_seen_at": "2026-12-07T05:38:16.870633+00:00",
+      "missing_observations": 0,
+      "object": null,
+      "observation_status": "observed",
+      "predicate": "opportunity_status",
+      "sources": [
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-681833e6514235e5",
+          "locator": "opportunity_status:awarded",
+          "title": "THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING\u2026",
+          "url": "https://www.usaspending.gov/award/ASST_NON_NA26OARX432C0081_013",
+          "verification_status": "source_reported"
+        }
+      ],
+      "status": "active",
+      "subject": {
+        "identifier": "usaspending:NA26OARX432C0081",
+        "label": "THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING\u2026",
+        "node_id": "award:usaspending:NA26OARX432C0081",
+        "node_type": "award"
+      },
+      "value": "awarded",
+      "verification_status": "source_reported",
+      "version": 1,
+      "version_hash": "e2ecea3ec953a54d"
+    },
+    {
+      "authority": "authoritative",
+      "basis": "Reported awarding agency in the federal record",
+      "claim_id": "claim-85a9efa623908441",
+      "confidence": "high",
+      "controlling_status": "not_asserted",
+      "derivation": {
+        "input_claim_ids": [],
+        "rule": "direct-source assertion"
+      },
+      "effective_date": "2026-10-01",
+      "evidence_ids": [
+        "evidence-39cf64ecf0fa8325"
+      ],
+      "first_seen_at": "2026-08-07T02:18:23.710417+00:00",
+      "history": [],
+      "last_seen_at": "2026-12-07T05:38:16.870633+00:00",
+      "missing_observations": 0,
+      "object": null,
+      "observation_status": "observed",
+      "predicate": "awarding_agency",
+      "sources": [
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-39cf64ecf0fa8325",
+          "locator": "awarding_agency:department of commerce",
+          "title": "THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING\u2026",
+          "url": "https://www.usaspending.gov/award/ASST_NON_NA26OARX432C0081_013",
+          "verification_status": "source_reported"
+        }
+      ],
+      "status": "active",
+      "subject": {
+        "identifier": "usaspending:NA26OARX432C0081",
+        "label": "THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING\u2026",
+        "node_id": "award:usaspending:NA26OARX432C0081",
+        "node_type": "award"
+      },
+      "value": "Department of Commerce",
+      "verification_status": "source_reported",
+      "version": 1,
+      "version_hash": "ab04b3203b862f40"
+    },
+    {
+      "authority": "authoritative",
+      "basis": "Reported amount in the federal record",
+      "claim_id": "claim-3460f66b2436681b",
+      "confidence": "high",
+      "controlling_status": "not_asserted",
+      "derivation": {
+        "input_claim_ids": [],
+        "rule": "direct-source assertion"
+      },
+      "effective_date": "2026-10-01",
+      "evidence_ids": [
+        "evidence-1ed6995f2597f6b4"
+      ],
+      "first_seen_at": "2026-08-07T02:18:23.710417+00:00",
+      "history": [
+        {
+          "authority": "authoritative",
+          "basis": "Reported amount in the federal record",
+          "confidence": "high",
+          "evidence_ids": [
+            "evidence-ce54af8caabc5ca0"
+          ],
+          "first_seen_at": "2026-08-07T02:18:23.710417+00:00",
+          "last_seen_at": "2026-08-07T02:18:23.710417+00:00",
+          "object": null,
+          "status": "active",
+          "value": 100.0,
+          "version": 1,
+          "version_hash": "deae4f9f4e41050a"
+        },
+        {
+          "authority": "authoritative",
+          "basis": "Reported amount in the federal record",
+          "confidence": "high",
+          "evidence_ids": [
+            "evidence-c9c8eabf7975709d"
+          ],
+          "first_seen_at": "2026-08-07T02:18:23.710417+00:00",
+          "last_seen_at": "2026-08-23T00:54:11.501661+00:00",
+          "object": null,
+          "status": "active",
+          "value": 201507.0,
+          "version": 2,
+          "version_hash": "ba002a6ab765bb1e"
+        }
+      ],
+      "last_seen_at": "2026-12-07T05:38:16.870633+00:00",
+      "missing_observations": 0,
+      "object": null,
+      "observation_status": "observed",
+      "predicate": "reported_amount",
+      "sources": [
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-1ed6995f2597f6b4",
+          "locator": "reported_amount:5583968.0",
+          "title": "THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING\u2026",
+          "url": "https://www.usaspending.gov/award/ASST_NON_NA26OARX432C0081_013",
+          "verification_status": "source_reported"
+        }
+      ],
+      "status": "active",
+      "subject": {
+        "identifier": "usaspending:NA26OARX432C0081",
+        "label": "THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING\u2026",
+        "node_id": "award:usaspending:NA26OARX432C0081",
+        "node_type": "award"
+      },
+      "value": 5583968.0,
+      "verification_status": "source_reported",
+      "version": 3,
+      "version_hash": "19983c230119bf44"
+    },
+    {
+      "authority": "authoritative",
+      "basis": "Reported recipient or awardee in the federal record",
+      "claim_id": "claim-7f9f9113f5934066",
+      "confidence": "high",
+      "controlling_status": "not_asserted",
+      "derivation": {
+        "input_claim_ids": [],
+        "rule": "direct-source assertion"
+      },
+      "effective_date": "2026-10-01",
+      "evidence_ids": [
+        "evidence-2da21d141d0224cf"
+      ],
+      "first_seen_at": "2026-08-07T02:18:23.710417+00:00",
+      "history": [],
+      "last_seen_at": "2026-12-07T05:38:16.870633+00:00",
+      "missing_observations": 0,
+      "object": {
+        "identifier": "uei:MZ4DYXE1SL98",
+        "label": "OREGON STATE UNIVERSITY",
+        "node_id": "recipient_or_contractor:uei:MZ4DYXE1SL98",
+        "node_type": "recipient_or_contractor"
+      },
+      "observation_status": "observed",
+      "predicate": "reported_recipient",
+      "sources": [
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-2da21d141d0224cf",
+          "locator": "reported_recipient:recipient_or_contractor:uei:MZ4DYXE1SL98",
+          "title": "THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING\u2026",
+          "url": "https://www.usaspending.gov/award/ASST_NON_NA26OARX432C0081_013",
+          "verification_status": "source_reported"
+        }
+      ],
+      "status": "active",
+      "subject": {
+        "identifier": "usaspending:NA26OARX432C0081",
+        "label": "THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING\u2026",
+        "node_id": "award:usaspending:NA26OARX432C0081",
+        "node_type": "award"
+      },
+      "value": null,
+      "verification_status": "source_reported",
+      "version": 1,
+      "version_hash": "5e0861362f972b4b"
+    },
+    {
+      "authority": "authoritative",
+      "basis": "Reported status in the federal record",
       "claim_id": "claim-c1023ade68be675c",
       "confidence": "high",
       "controlling_status": "not_asserted",
@@ -3716,96 +3932,6 @@
     },
     {
       "authority": "authoritative",
-      "basis": "Reported status in the federal record",
-      "claim_id": "claim-63ad3b619e2e7a1e",
-      "confidence": "high",
-      "controlling_status": "not_asserted",
-      "derivation": {
-        "input_claim_ids": [],
-        "rule": "direct-source assertion"
-      },
-      "effective_date": "2026-11-20",
-      "evidence_ids": [
-        "evidence-de9ad45ff4c65717"
-      ],
-      "first_seen_at": "2026-11-21T05:05:06.630011+00:00",
-      "history": [],
-      "last_seen_at": "2026-11-21T05:05:06.630011+00:00",
-      "missing_observations": 0,
-      "object": null,
-      "observation_status": "observed",
-      "predicate": "opportunity_status",
-      "sources": [
-        {
-          "authority": "authoritative",
-          "content_hash": null,
-          "controlling_status": "not_asserted",
-          "evidence_id": "evidence-de9ad45ff4c65717",
-          "locator": "opportunity_status:open",
-          "title": "Post Quantum Cryptography (PQC) Readiness and Validation Status",
-          "url": "https://sam.gov/workspace/contract/opp/92c1221a05ca49eb87cd904fc87d7d7b/view",
-          "verification_status": "source_reported"
-        }
-      ],
-      "status": "active",
-      "subject": {
-        "identifier": "sam_gov:1106202612072026",
-        "label": "Post Quantum Cryptography (PQC) Readiness and Validation Status",
-        "node_id": "opportunity:sam_gov:1106202612072026",
-        "node_type": "opportunity"
-      },
-      "value": "open",
-      "verification_status": "source_reported",
-      "version": 1,
-      "version_hash": "b356dbbbe63c1dc4"
-    },
-    {
-      "authority": "authoritative",
-      "basis": "Reported awarding agency in the federal record",
-      "claim_id": "claim-76bd0c3c2d9bf079",
-      "confidence": "high",
-      "controlling_status": "not_asserted",
-      "derivation": {
-        "input_claim_ids": [],
-        "rule": "direct-source assertion"
-      },
-      "effective_date": "2026-11-20",
-      "evidence_ids": [
-        "evidence-d7ec09b9072263dc"
-      ],
-      "first_seen_at": "2026-11-21T05:05:06.630011+00:00",
-      "history": [],
-      "last_seen_at": "2026-11-21T05:05:06.630011+00:00",
-      "missing_observations": 0,
-      "object": null,
-      "observation_status": "observed",
-      "predicate": "awarding_agency",
-      "sources": [
-        {
-          "authority": "authoritative",
-          "content_hash": null,
-          "controlling_status": "not_asserted",
-          "evidence_id": "evidence-d7ec09b9072263dc",
-          "locator": "awarding_agency:general services administration.federal acquisition service.fc acquisition solutions dev/idv acq management",
-          "title": "Post Quantum Cryptography (PQC) Readiness and Validation Status",
-          "url": "https://sam.gov/workspace/contract/opp/92c1221a05ca49eb87cd904fc87d7d7b/view",
-          "verification_status": "source_reported"
-        }
-      ],
-      "status": "active",
-      "subject": {
-        "identifier": "sam_gov:1106202612072026",
-        "label": "Post Quantum Cryptography (PQC) Readiness and Validation Status",
-        "node_id": "opportunity:sam_gov:1106202612072026",
-        "node_type": "opportunity"
-      },
-      "value": "GENERAL SERVICES ADMINISTRATION.FEDERAL ACQUISITION SERVICE.FC ACQUISITION SOLUTIONS DEV/IDV ACQ MANAGEMENT",
-      "verification_status": "source_reported",
-      "version": 1,
-      "version_hash": "4ddf666fe441f22f"
-    },
-    {
-      "authority": "authoritative",
       "basis": "Public SAM.gov entity legal business name",
       "claim_id": "claim-7f1324bf0bfd8d78",
       "confidence": "high",
@@ -3983,6 +4109,96 @@
       "verification_status": "source_reported",
       "version": 1,
       "version_hash": "5312483d39bb473e"
+    },
+    {
+      "authority": "authoritative",
+      "basis": "Reported status in the federal record",
+      "claim_id": "claim-63ad3b619e2e7a1e",
+      "confidence": "high",
+      "controlling_status": "not_asserted",
+      "derivation": {
+        "input_claim_ids": [],
+        "rule": "direct-source assertion"
+      },
+      "effective_date": "2026-11-20",
+      "evidence_ids": [
+        "evidence-de9ad45ff4c65717"
+      ],
+      "first_seen_at": "2026-11-21T05:05:06.630011+00:00",
+      "history": [],
+      "last_seen_at": "2026-11-21T05:05:06.630011+00:00",
+      "missing_observations": 1,
+      "object": null,
+      "observation_status": "not_observed",
+      "predicate": "opportunity_status",
+      "sources": [
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-de9ad45ff4c65717",
+          "locator": "opportunity_status:open",
+          "title": "Post Quantum Cryptography (PQC) Readiness and Validation Status",
+          "url": "https://sam.gov/workspace/contract/opp/92c1221a05ca49eb87cd904fc87d7d7b/view",
+          "verification_status": "source_reported"
+        }
+      ],
+      "status": "active",
+      "subject": {
+        "identifier": "sam_gov:1106202612072026",
+        "label": "Post Quantum Cryptography (PQC) Readiness and Validation Status",
+        "node_id": "opportunity:sam_gov:1106202612072026",
+        "node_type": "opportunity"
+      },
+      "value": "open",
+      "verification_status": "source_reported",
+      "version": 1,
+      "version_hash": "b356dbbbe63c1dc4"
+    },
+    {
+      "authority": "authoritative",
+      "basis": "Reported awarding agency in the federal record",
+      "claim_id": "claim-76bd0c3c2d9bf079",
+      "confidence": "high",
+      "controlling_status": "not_asserted",
+      "derivation": {
+        "input_claim_ids": [],
+        "rule": "direct-source assertion"
+      },
+      "effective_date": "2026-11-20",
+      "evidence_ids": [
+        "evidence-d7ec09b9072263dc"
+      ],
+      "first_seen_at": "2026-11-21T05:05:06.630011+00:00",
+      "history": [],
+      "last_seen_at": "2026-11-21T05:05:06.630011+00:00",
+      "missing_observations": 1,
+      "object": null,
+      "observation_status": "not_observed",
+      "predicate": "awarding_agency",
+      "sources": [
+        {
+          "authority": "authoritative",
+          "content_hash": null,
+          "controlling_status": "not_asserted",
+          "evidence_id": "evidence-d7ec09b9072263dc",
+          "locator": "awarding_agency:general services administration.federal acquisition service.fc acquisition solutions dev/idv acq management",
+          "title": "Post Quantum Cryptography (PQC) Readiness and Validation Status",
+          "url": "https://sam.gov/workspace/contract/opp/92c1221a05ca49eb87cd904fc87d7d7b/view",
+          "verification_status": "source_reported"
+        }
+      ],
+      "status": "active",
+      "subject": {
+        "identifier": "sam_gov:1106202612072026",
+        "label": "Post Quantum Cryptography (PQC) Readiness and Validation Status",
+        "node_id": "opportunity:sam_gov:1106202612072026",
+        "node_type": "opportunity"
+      },
+      "value": "GENERAL SERVICES ADMINISTRATION.FEDERAL ACQUISITION SERVICE.FC ACQUISITION SOLUTIONS DEV/IDV ACQ MANAGEMENT",
+      "verification_status": "source_reported",
+      "version": 1,
+      "version_hash": "4ddf666fe441f22f"
     },
     {
       "authority": "authoritative",
@@ -93469,67 +93685,6 @@
     },
     {
       "authority": "authoritative",
-      "basis": "Reported amount in the federal record",
-      "claim_id": "claim-3460f66b2436681b",
-      "confidence": "high",
-      "controlling_status": "not_asserted",
-      "derivation": {
-        "input_claim_ids": [],
-        "rule": "direct-source assertion"
-      },
-      "effective_date": "2026-10-01",
-      "evidence_ids": [
-        "evidence-c9c8eabf7975709d"
-      ],
-      "first_seen_at": "2026-08-07T02:18:23.710417+00:00",
-      "history": [
-        {
-          "authority": "authoritative",
-          "basis": "Reported amount in the federal record",
-          "confidence": "high",
-          "evidence_ids": [
-            "evidence-ce54af8caabc5ca0"
-          ],
-          "first_seen_at": "2026-08-07T02:18:23.710417+00:00",
-          "last_seen_at": "2026-08-07T02:18:23.710417+00:00",
-          "object": null,
-          "status": "active",
-          "value": 100.0,
-          "version": 1,
-          "version_hash": "deae4f9f4e41050a"
-        }
-      ],
-      "last_seen_at": "2026-08-23T00:54:11.501661+00:00",
-      "missing_observations": 1,
-      "object": null,
-      "observation_status": "not_observed",
-      "predicate": "reported_amount",
-      "sources": [
-        {
-          "authority": "authoritative",
-          "content_hash": null,
-          "controlling_status": "not_asserted",
-          "evidence_id": "evidence-c9c8eabf7975709d",
-          "locator": "reported_amount:201507.0",
-          "title": "THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING WATERFRON...",
-          "url": "https://www.usaspending.gov/award/ASST_NON_NA26OARX432C0081_013",
-          "verification_status": "source_reported"
-        }
-      ],
-      "status": "active",
-      "subject": {
-        "identifier": "usaspending:NA26OARX432C0081",
-        "label": "THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING WATERFRON...",
-        "node_id": "award:usaspending:NA26OARX432C0081",
-        "node_type": "award"
-      },
-      "value": 201507.0,
-      "verification_status": "source_reported",
-      "version": 2,
-      "version_hash": "ba002a6ab765bb1e"
-    },
-    {
-      "authority": "authoritative",
       "basis": "Reported status in the federal record",
       "claim_id": "claim-91b367bbd32ab6fd",
       "confidence": "high",
@@ -129835,146 +129990,6 @@
       "verification_status": "source_reported",
       "version": 1,
       "version_hash": "1a290d0ad4a4d10c"
-    },
-    {
-      "authority": "authoritative",
-      "basis": "Reported status in the federal record",
-      "claim_id": "claim-f221c8b8aff115c8",
-      "confidence": "high",
-      "controlling_status": "not_asserted",
-      "derivation": {
-        "input_claim_ids": [],
-        "rule": "direct-source assertion"
-      },
-      "effective_date": "2026-10-01",
-      "evidence_ids": [
-        "evidence-681833e6514235e5"
-      ],
-      "first_seen_at": "2026-08-07T02:18:23.710417+00:00",
-      "history": [],
-      "last_seen_at": "2026-08-07T02:18:23.710417+00:00",
-      "missing_observations": 1,
-      "object": null,
-      "observation_status": "not_observed",
-      "predicate": "opportunity_status",
-      "sources": [
-        {
-          "authority": "authoritative",
-          "content_hash": null,
-          "controlling_status": "not_asserted",
-          "evidence_id": "evidence-681833e6514235e5",
-          "locator": "opportunity_status:awarded",
-          "title": "THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING WATERFRON...",
-          "url": "https://www.usaspending.gov/award/ASST_NON_NA26OARX432C0081_013",
-          "verification_status": "source_reported"
-        }
-      ],
-      "status": "active",
-      "subject": {
-        "identifier": "usaspending:NA26OARX432C0081",
-        "label": "THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING WATERFRON...",
-        "node_id": "award:usaspending:NA26OARX432C0081",
-        "node_type": "award"
-      },
-      "value": "awarded",
-      "verification_status": "source_reported",
-      "version": 1,
-      "version_hash": "e2ecea3ec953a54d"
-    },
-    {
-      "authority": "authoritative",
-      "basis": "Reported awarding agency in the federal record",
-      "claim_id": "claim-85a9efa623908441",
-      "confidence": "high",
-      "controlling_status": "not_asserted",
-      "derivation": {
-        "input_claim_ids": [],
-        "rule": "direct-source assertion"
-      },
-      "effective_date": "2026-10-01",
-      "evidence_ids": [
-        "evidence-39cf64ecf0fa8325"
-      ],
-      "first_seen_at": "2026-08-07T02:18:23.710417+00:00",
-      "history": [],
-      "last_seen_at": "2026-08-07T02:18:23.710417+00:00",
-      "missing_observations": 1,
-      "object": null,
-      "observation_status": "not_observed",
-      "predicate": "awarding_agency",
-      "sources": [
-        {
-          "authority": "authoritative",
-          "content_hash": null,
-          "controlling_status": "not_asserted",
-          "evidence_id": "evidence-39cf64ecf0fa8325",
-          "locator": "awarding_agency:department of commerce",
-          "title": "THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING WATERFRON...",
-          "url": "https://www.usaspending.gov/award/ASST_NON_NA26OARX432C0081_013",
-          "verification_status": "source_reported"
-        }
-      ],
-      "status": "active",
-      "subject": {
-        "identifier": "usaspending:NA26OARX432C0081",
-        "label": "THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING WATERFRON...",
-        "node_id": "award:usaspending:NA26OARX432C0081",
-        "node_type": "award"
-      },
-      "value": "Department of Commerce",
-      "verification_status": "source_reported",
-      "version": 1,
-      "version_hash": "ab04b3203b862f40"
-    },
-    {
-      "authority": "authoritative",
-      "basis": "Reported recipient or awardee in the federal record",
-      "claim_id": "claim-7f9f9113f5934066",
-      "confidence": "high",
-      "controlling_status": "not_asserted",
-      "derivation": {
-        "input_claim_ids": [],
-        "rule": "direct-source assertion"
-      },
-      "effective_date": "2026-10-01",
-      "evidence_ids": [
-        "evidence-2da21d141d0224cf"
-      ],
-      "first_seen_at": "2026-08-07T02:18:23.710417+00:00",
-      "history": [],
-      "last_seen_at": "2026-08-07T02:18:23.710417+00:00",
-      "missing_observations": 1,
-      "object": {
-        "identifier": "uei:MZ4DYXE1SL98",
-        "label": "OREGON STATE UNIVERSITY",
-        "node_id": "recipient_or_contractor:uei:MZ4DYXE1SL98",
-        "node_type": "recipient_or_contractor"
-      },
-      "observation_status": "not_observed",
-      "predicate": "reported_recipient",
-      "sources": [
-        {
-          "authority": "authoritative",
-          "content_hash": null,
-          "controlling_status": "not_asserted",
-          "evidence_id": "evidence-2da21d141d0224cf",
-          "locator": "reported_recipient:recipient_or_contractor:uei:MZ4DYXE1SL98",
-          "title": "THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING WATERFRON...",
-          "url": "https://www.usaspending.gov/award/ASST_NON_NA26OARX432C0081_013",
-          "verification_status": "source_reported"
-        }
-      ],
-      "status": "active",
-      "subject": {
-        "identifier": "usaspending:NA26OARX432C0081",
-        "label": "THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING WATERFRON...",
-        "node_id": "award:usaspending:NA26OARX432C0081",
-        "node_type": "award"
-      },
-      "value": null,
-      "verification_status": "source_reported",
-      "version": 1,
-      "version_hash": "5e0861362f972b4b"
     },
     {
       "authority": "authoritative",
@@ -234870,9 +234885,9 @@
         }
       ],
       "last_seen_at": "2026-12-04T01:09:53.843942+00:00",
-      "missing_observations": 0,
+      "missing_observations": 1,
       "object": null,
-      "observation_status": "observed",
+      "observation_status": "not_observed",
       "predicate": "qualification_gate",
       "sources": [
         {
@@ -260709,7 +260724,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "opportunity_status",
-      "retracted_at": "2026-12-06T11:17:42.648949+00:00",
+      "retracted_at": "2026-12-07T05:38:16.870633+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -260756,7 +260771,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "awarding_agency",
-      "retracted_at": "2026-12-06T11:17:42.648949+00:00",
+      "retracted_at": "2026-12-07T05:38:16.870633+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -260803,7 +260818,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "opportunity_status",
-      "retracted_at": "2026-12-06T11:17:42.648949+00:00",
+      "retracted_at": "2026-12-07T05:38:16.870633+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -260850,7 +260865,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "awarding_agency",
-      "retracted_at": "2026-12-06T11:17:42.648949+00:00",
+      "retracted_at": "2026-12-07T05:38:16.870633+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -260897,7 +260912,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "opportunity_status",
-      "retracted_at": "2026-12-06T11:17:42.648949+00:00",
+      "retracted_at": "2026-12-07T05:38:16.870633+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -260944,7 +260959,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "awarding_agency",
-      "retracted_at": "2026-12-06T11:17:42.648949+00:00",
+      "retracted_at": "2026-12-07T05:38:16.870633+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -260991,7 +261006,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "opportunity_status",
-      "retracted_at": "2026-12-06T11:17:42.648949+00:00",
+      "retracted_at": "2026-12-07T05:38:16.870633+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261038,7 +261053,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "awarding_agency",
-      "retracted_at": "2026-12-06T11:17:42.648949+00:00",
+      "retracted_at": "2026-12-07T05:38:16.870633+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261085,7 +261100,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "opportunity_status",
-      "retracted_at": "2026-12-06T11:17:42.648949+00:00",
+      "retracted_at": "2026-12-07T05:38:16.870633+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261132,7 +261147,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "awarding_agency",
-      "retracted_at": "2026-12-06T11:17:42.648949+00:00",
+      "retracted_at": "2026-12-07T05:38:16.870633+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261179,7 +261194,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "opportunity_status",
-      "retracted_at": "2026-12-06T11:17:42.648949+00:00",
+      "retracted_at": "2026-12-07T05:38:16.870633+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261226,7 +261241,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "awarding_agency",
-      "retracted_at": "2026-12-06T11:17:42.648949+00:00",
+      "retracted_at": "2026-12-07T05:38:16.870633+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261273,7 +261288,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "opportunity_status",
-      "retracted_at": "2026-12-06T11:17:42.648949+00:00",
+      "retracted_at": "2026-12-07T05:38:16.870633+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261320,7 +261335,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "awarding_agency",
-      "retracted_at": "2026-12-06T11:17:42.648949+00:00",
+      "retracted_at": "2026-12-07T05:38:16.870633+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261367,7 +261382,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "opportunity_status",
-      "retracted_at": "2026-12-06T11:17:42.648949+00:00",
+      "retracted_at": "2026-12-07T05:38:16.870633+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261414,7 +261429,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "awarding_agency",
-      "retracted_at": "2026-12-06T11:17:42.648949+00:00",
+      "retracted_at": "2026-12-07T05:38:16.870633+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261461,7 +261476,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "opportunity_status",
-      "retracted_at": "2026-12-06T11:17:42.648949+00:00",
+      "retracted_at": "2026-12-07T05:38:16.870633+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261508,7 +261523,7 @@
       "object": null,
       "observation_status": "retracted",
       "predicate": "awarding_agency",
-      "retracted_at": "2026-12-06T11:17:42.648949+00:00",
+      "retracted_at": "2026-12-07T05:38:16.870633+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261560,7 +261575,7 @@
       },
       "observation_status": "retracted",
       "predicate": "executes_through",
-      "retracted_at": "2026-12-06T11:17:42.648949+00:00",
+      "retracted_at": "2026-12-07T05:38:16.870633+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261612,7 +261627,7 @@
       },
       "observation_status": "retracted",
       "predicate": "executes_through",
-      "retracted_at": "2026-12-06T11:17:42.648949+00:00",
+      "retracted_at": "2026-12-07T05:38:16.870633+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261664,7 +261679,7 @@
       },
       "observation_status": "retracted",
       "predicate": "executes_through",
-      "retracted_at": "2026-12-06T11:17:42.648949+00:00",
+      "retracted_at": "2026-12-07T05:38:16.870633+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261716,7 +261731,7 @@
       },
       "observation_status": "retracted",
       "predicate": "executes_through",
-      "retracted_at": "2026-12-06T11:17:42.648949+00:00",
+      "retracted_at": "2026-12-07T05:38:16.870633+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261768,7 +261783,7 @@
       },
       "observation_status": "retracted",
       "predicate": "executes_through",
-      "retracted_at": "2026-12-06T11:17:42.648949+00:00",
+      "retracted_at": "2026-12-07T05:38:16.870633+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261820,7 +261835,7 @@
       },
       "observation_status": "retracted",
       "predicate": "executes_through",
-      "retracted_at": "2026-12-06T11:17:42.648949+00:00",
+      "retracted_at": "2026-12-07T05:38:16.870633+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261872,7 +261887,7 @@
       },
       "observation_status": "retracted",
       "predicate": "executes_through",
-      "retracted_at": "2026-12-06T11:17:42.648949+00:00",
+      "retracted_at": "2026-12-07T05:38:16.870633+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261924,7 +261939,7 @@
       },
       "observation_status": "retracted",
       "predicate": "executes_through",
-      "retracted_at": "2026-12-06T11:17:42.648949+00:00",
+      "retracted_at": "2026-12-07T05:38:16.870633+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -261976,7 +261991,7 @@
       },
       "observation_status": "retracted",
       "predicate": "executes_through",
-      "retracted_at": "2026-12-06T11:17:42.648949+00:00",
+      "retracted_at": "2026-12-07T05:38:16.870633+00:00",
       "retraction_reason": "The deterministically derived mission-tracker record is no longer present after upstream evidence validation.",
       "sources": [
         {
@@ -268528,6 +268543,16 @@
       "authority": "authoritative",
       "content_hash": null,
       "controlling_status": "not_asserted",
+      "evidence_id": "evidence-1ed6995f2597f6b4",
+      "locator": "reported_amount:5583968.0",
+      "title": "THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING\u2026",
+      "url": "https://www.usaspending.gov/award/ASST_NON_NA26OARX432C0081_013",
+      "verification_status": "source_reported"
+    },
+    {
+      "authority": "authoritative",
+      "content_hash": null,
+      "controlling_status": "not_asserted",
       "evidence_id": "evidence-1eecd5ee611d792f",
       "locator": "reported_recipient:recipient_or_contractor:uei:LQ48B9A9QJC8",
       "title": "GENISIS HIGH-PERFORMANCE COMPUTING (HPC) HARDWARE TECHNICAL REFRESH",
@@ -271651,7 +271676,7 @@
       "controlling_status": "not_asserted",
       "evidence_id": "evidence-2da21d141d0224cf",
       "locator": "reported_recipient:recipient_or_contractor:uei:MZ4DYXE1SL98",
-      "title": "THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING WATERFRON...",
+      "title": "THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING\u2026",
       "url": "https://www.usaspending.gov/award/ASST_NON_NA26OARX432C0081_013",
       "verification_status": "source_reported"
     },
@@ -274231,7 +274256,7 @@
       "controlling_status": "not_asserted",
       "evidence_id": "evidence-39cf64ecf0fa8325",
       "locator": "awarding_agency:department of commerce",
-      "title": "THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING WATERFRON...",
+      "title": "THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING\u2026",
       "url": "https://www.usaspending.gov/award/ASST_NON_NA26OARX432C0081_013",
       "verification_status": "source_reported"
     },
@@ -283611,7 +283636,7 @@
       "controlling_status": "not_asserted",
       "evidence_id": "evidence-681833e6514235e5",
       "locator": "opportunity_status:awarded",
-      "title": "THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING WATERFRON...",
+      "title": "THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING\u2026",
       "url": "https://www.usaspending.gov/award/ASST_NON_NA26OARX432C0081_013",
       "verification_status": "source_reported"
     },
@@ -303709,16 +303734,6 @@
       "authority": "authoritative",
       "content_hash": null,
       "controlling_status": "not_asserted",
-      "evidence_id": "evidence-c9c8eabf7975709d",
-      "locator": "reported_amount:201507.0",
-      "title": "THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING WATERFRON...",
-      "url": "https://www.usaspending.gov/award/ASST_NON_NA26OARX432C0081_013",
-      "verification_status": "source_reported"
-    },
-    {
-      "authority": "authoritative",
-      "content_hash": null,
-      "controlling_status": "not_asserted",
       "evidence_id": "evidence-c9da5aea02b1b866",
       "locator": "awarding_agency:national science foundation",
       "title": "HADRON SPECTROSCOPY WITH AI/ML AND FIRST-PRINCIPLES QCD METHODS -MOST OF THE VISIBLE MATTER IN THE UNIVERSE, FROM ATOMIC NUCLEI TO STARS, IS MADE OF HADRONS: PARTICLES SUCH AS PRO...",
@@ -315459,6 +315474,6 @@
     "superseded_claims": 0,
     "total_claims": 5266
   },
-  "updated_at": "2026-12-06T11:17:42.648949+00:00",
+  "updated_at": "2026-12-07T05:38:16.870633+00:00",
   "version": 1
 }

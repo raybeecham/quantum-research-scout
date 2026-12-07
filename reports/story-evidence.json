@@ -4739,6 +4739,128 @@
         }
       ]
     },
+    "https://arxiv.org/abs/2612.06368": {
+      "captures": [
+        {
+          "excerpts": [
+            "Large language models are usually served through interfaces that keep their weights secret, and a user cannot check that an answer was really computed by the advertised model and not by a cheaper substitute",
+            "The provider can settle this with a zero-knowledge proof: it commits to the weights and proves that the committed model produced the answer, while the proof reveals nothing else about the weights"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-06",
+              "report_date": "2026-12-06",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.06368"
+            }
+          ],
+          "title": "Succinct Post-Quantum Zero-Knowledge Proofs of Floating-Point Language-Model Inference"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.06400": {
+      "captures": [
+        {
+          "excerpts": [
+            "We introduce a family of decoders for quantum error correction built directly from the statistical mechanics of the decoding problem",
+            "Starting from an exact identity, valid for any stabilizer code and any circuit-level noise model described by a detector error model, the partition function of each logical sector is rewritten as a cluster expansion..."
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-06",
+              "report_date": "2026-12-06",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.06400"
+            }
+          ],
+          "title": "Cluster Decoders Part I: Near-Optimality on the Surface Code"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.06657": {
+      "captures": [
+        {
+          "excerpts": [
+            "In fault-tolerant quantum computation, one often needs to synthesize arbitrary single-qubit rotations into a discrete gate set such as Clifford+T",
+            "It is commonly stated in the literature that these rotations are costly, especially when they need to be approximated to high precision"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-06",
+              "report_date": "2026-12-06",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.06657"
+            }
+          ],
+          "title": "SNAP: a global synthesis protocol for quantum circuits"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.06716": {
+      "captures": [
+        {
+          "excerpts": [
+            "We present a controller-mediated post-quantum attestation system for OpenPLC and evaluate how protocol security, signature performance, state management, and concurrency affect multi-PLC deployments",
+            "Programmable logic controllers (PLCs) often remain in service for decades, which complicates the migration from quantum-vulnerable signatures"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-06",
+              "report_date": "2026-12-06",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.06716"
+            }
+          ],
+          "title": "Beyond Signature Speed:Post-Quantum Attestation for Large-Scale PLC Deployments"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.06728": {
+      "captures": [
+        {
+          "excerpts": [
+            "This work examines stateful post-quantum signing as a redundancy, availability, and recovery problem in industrial controllers",
+            "Stateful hash-based signature (HBS) schemes such as LMS and XMSS require each one-time-signature (OTS) leaf to sign at most one message",
+            "Redundant industrial controllers complicate this requirement because failover and recovery can transfer signing authority to a controller with stale or overlapping state"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-06",
+              "report_date": "2026-12-06",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.06728"
+            }
+          ],
+          "title": "Benchmarking Stateful Post-Quantum Signatures Under Failover in Redundant Industrial Controllers"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.07034": {
+      "captures": [
+        {
+          "excerpts": [
+            "Neural decoders for quantum error correction (QEC) rely heavily on synthetic data for both training and evaluation",
+            "However, the field currently lacks standardized, hardware-grounded benchmarks",
+            "Consequently, existing studies commonly depend on custom datasets with simplified noise assumptions, compromising the data quality and limiting the hardware relevance of resulting conclusions"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-06",
+              "report_date": "2026-12-06",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.07034"
+            }
+          ],
+          "title": "SynQBench: Hardware-Grounded Synthetic Benchmarks for Neural Quantum Error Correction Decoders"
+        }
+      ]
+    },
     "https://arxiv.org/abs/2612.07544": {
       "captures": [
         {
@@ -9778,6 +9900,26 @@
             }
           ],
           "title": "IIT Jodhpur Researcher Introduces Physics-Based Zero-Day Attack Monitor for Quantum Key Distribution"
+        }
+      ]
+    },
+    "https://quantumcomputingreport.com/infleqtion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-build-1000-qubit-dual-species-neutral-atom-system": {
+      "captures": [
+        {
+          "excerpts": [
+            "Infleqtion secured a £14 million (US$18.2 million) contract from Innovate UK to build a 1,000-qubit neutral-atom quantum computer in the UK, expanding on their previous 100-qubit system",
+            "This project, which involves collaborations with academic and industry partners, aims to accelerate mid-circuit readout and quantum error correction"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-06",
+              "report_date": "2026-12-06",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/infleqtion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-build-1000-qubit-dual-species-neutral-atom-system"
+            }
+          ],
+          "title": "Infleqtion Wins £14 Million ($18.2 Million USD) UK ProQure Contract to Build 1,000-Qubit Dual-Species Neutral-Atom System"
         }
       ]
     },
@@ -18432,6 +18574,22 @@
               "published_date": "2026-12-06",
               "report_date": "2026-12-06",
               "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/quantum-safe-data-asd-urges-plan"
+            }
+          ],
+          "title": "ASD urges firms to plan for quantum-safe data now"
+        },
+        {
+          "excerpts": [
+            "ASD urges firms to prepare for the impact of AI & potential quantum computers on data, accelerating the transition to post-quantum cryptography",
+            "Full Stack Crypto-Agility Explained — already featured in Strategic Signals. [Open item](https://www.qusecure.com/full-stack-crypto-agility)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-06",
+              "report_date": "2026-12-06",
+              "sequence": 1,
               "source": "Quantum Zeitgeist",
               "url": "https://quantumzeitgeist.com/quantum-safe-data-asd-urges-plan"
             }

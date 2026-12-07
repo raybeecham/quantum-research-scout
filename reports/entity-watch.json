@@ -99,7 +99,7 @@
     {
       "active_sources": [],
       "disabled_sources": [],
-      "evidence_count": 35,
+      "evidence_count": 36,
       "first_party_evidence_count": 0,
       "name": "Infleqtion",
       "priority": "medium",
@@ -426,7 +426,7 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 48,
+      "evidence_count": 49,
       "first_party_evidence_count": 11,
       "name": "IonQ",
       "priority": "high",
@@ -581,8 +581,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 36,
-      "first_party_evidence_count": 23,
+      "evidence_count": 37,
+      "first_party_evidence_count": 24,
       "name": "QuSecure",
       "priority": "high",
       "status": "covered",
@@ -597,7 +597,7 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 17,
+      "evidence_count": 18,
       "first_party_evidence_count": 1,
       "name": "Quantinuum",
       "priority": "high",
@@ -1664,8 +1664,20 @@
     {
       "aliases": [],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 38,
+      "current_evidence_count": 39,
       "evidence": [
+        {
+          "date": "2026-12-06",
+          "key": "https://quantumcomputingreport.com/ionq-wins-12-9-million-16-7-million-usd-uk-proqure-contract-to-build-256-qubit-octet-system-at-nqcc",
+          "report": "2026-12/2026-12-06-digest.md",
+          "score": 100,
+          "source": "Quantum Computing Report",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "IonQ Wins \u00a312.9 Million ($16.7 Million USD) UK ProQure Contract to Build 256-Qubit OCTET System at NQCC",
+          "url": "https://quantumcomputingreport.com/ionq-wins-12-9-million-16-7-million-usd-uk-proqure-contract-to-build-256-qubit-octet-system-at-nqcc"
+        },
         {
           "date": "2026-12-05",
           "key": "https://thequantuminsider.com/2026/12/05/ionq-selected-for-uks-proqure-national-quantum-computing-program",
@@ -2229,29 +2241,17 @@
           ],
           "title": "IonQ\u2019s quantum plan builds 125 atomic clocks for U.S. government use",
           "url": "https://quantumzeitgeist.com/ionqs-quantum-plan-atomic-clocks"
-        },
-        {
-          "date": "2026-08-06",
-          "key": "https://quantumcomputingreport.com/ionq-awarded-28m-darpa-contract-extension-for-atomic-clocks-secures-nro-radar-satellite-award",
-          "report": "2026-08/2026-08-06-digest.md",
-          "score": 22,
-          "source": "QuantumNews.ai",
-          "themes": [
-            "Quantum Sensing"
-          ],
-          "title": "IonQ Awarded $28M DARPA Contract Extension for Atomic Clocks; Secures NRO Radar Satellite Award",
-          "url": "https://quantumcomputingreport.com/ionq-awarded-28m-darpa-contract-extension-for-atomic-clocks-secures-nro-radar-satellite-award"
         }
       ],
-      "evidence_count": 48,
+      "evidence_count": 49,
       "first_seen": "2026-04-22",
       "historical_evidence_count": 10,
-      "latest_seen": "2026-12-05",
-      "momentum": "declining",
+      "latest_seen": "2026-12-06",
+      "momentum": "stable",
       "name": "IonQ",
       "prior_count": 4,
       "priority": "high",
-      "recent_count": 2,
+      "recent_count": 3,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -2269,8 +2269,20 @@
         "QuProtect"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 14,
+      "current_evidence_count": 15,
       "evidence": [
+        {
+          "date": "2026-12-06",
+          "key": "https://www.qusecure.com/full-stack-crypto-agility",
+          "report": "2026-12/2026-12-06-digest.md",
+          "score": 76,
+          "source": "QuSecure Press Releases",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Full Stack Crypto-Agility Explained",
+          "url": "https://www.qusecure.com/full-stack-crypto-agility"
+        },
         {
           "date": "2026-12-03",
           "key": "https://quantumzeitgeist.com/post-quantum-security-tls-1-3-qusecure",
@@ -2968,15 +2980,15 @@
           "url": "https://newsroom.accenture.com/news/2025/accenture-invests-in-qusecure-to-protect-against-future-quantum-threats-with-crypto-agility"
         }
       ],
-      "evidence_count": 36,
+      "evidence_count": 37,
       "first_seen": "2026-07-07",
       "historical_evidence_count": 22,
-      "latest_seen": "2026-12-03",
+      "latest_seen": "2026-12-06",
       "momentum": "rising",
       "name": "QuSecure",
       "prior_count": 0,
       "priority": "high",
-      "recent_count": 10,
+      "recent_count": 11,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -4533,8 +4545,20 @@
     {
       "aliases": [],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 17,
+      "current_evidence_count": 18,
       "evidence": [
+        {
+          "date": "2026-12-06",
+          "key": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing",
+          "report": "2026-12/2026-12-06-digest.md",
+          "score": 100,
+          "source": "The Quantum Insider",
+          "themes": [
+            "Standards / Government"
+          ],
+          "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
+          "url": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing"
+        },
         {
           "date": "2026-12-05",
           "key": "https://quantumcomputingreport.com/quantinuum-awarded-uk-proqure-contract-to-build-trapped-ion-development-testbed-with-nu-quantum-and-riverlane",
@@ -4740,20 +4764,21 @@
           "url": "https://quantumzeitgeist.com/quantinuum-qnt"
         }
       ],
-      "evidence_count": 17,
+      "evidence_count": 18,
       "first_seen": "2026-06-22",
       "historical_evidence_count": 0,
-      "latest_seen": "2026-12-05",
+      "latest_seen": "2026-12-06",
       "momentum": "rising",
       "name": "Quantinuum",
       "prior_count": 0,
       "priority": "high",
-      "recent_count": 2,
+      "recent_count": 3,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
         "QEC / Fault Tolerance",
-        "Quantum Hardware"
+        "Quantum Hardware",
+        "Standards / Government"
       ],
       "type": "company"
     },
@@ -7142,8 +7167,20 @@
         "ColdQuanta"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 35,
+      "current_evidence_count": 36,
       "evidence": [
+        {
+          "date": "2026-12-06",
+          "key": "https://quantumcomputingreport.com/infleqtion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-build-1000-qubit-dual-species-neutral-atom-system",
+          "report": "2026-12/2026-12-06-digest.md",
+          "score": 90,
+          "source": "Quantum Computing Report",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "Infleqtion Wins \u00a314 Million ($18.2 Million USD) UK ProQure Contract to Build 1,000-Qubit Dual-Species Neutral-Atom System",
+          "url": "https://quantumcomputingreport.com/infleqtion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-build-1000-qubit-dual-species-neutral-atom-system"
+        },
         {
           "date": "2026-11-20",
           "key": "https://quantumzeitgeist.com/infleqtion-sqale-entangles-logical-qubits-atoms",
@@ -7565,16 +7602,16 @@
           "url": "https://quantumcomputingreport.com/infleqtion-launches-americas-quantum-space-initiative-to-develop-orbital-technology-infrastructure"
         }
       ],
-      "evidence_count": 35,
+      "evidence_count": 36,
       "first_seen": "2026-06-22",
       "historical_evidence_count": 0,
-      "latest_seen": "2026-11-20",
-      "momentum": "stable",
+      "latest_seen": "2026-12-06",
+      "momentum": "rising",
       "name": "Infleqtion",
       "prior_count": 0,
       "priority": "medium",
-      "recent_count": 0,
-      "status": "quiet",
+      "recent_count": 1,
+      "status": "active",
       "themes": [
         "QEC / Fault Tolerance",
         "Quantum Hardware",
@@ -8351,8 +8388,44 @@
         "quantum LDPC"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 67,
+      "current_evidence_count": 70,
       "evidence": [
+        {
+          "date": "2026-12-06",
+          "key": "https://arxiv.org/abs/2612.06400",
+          "report": "2026-12/2026-12-06-digest.md",
+          "score": 73,
+          "source": "arXiv RSS quant-ph",
+          "themes": [
+            "QEC / Fault Tolerance"
+          ],
+          "title": "Cluster Decoders Part I: Near-Optimality on the Surface Code",
+          "url": "https://arxiv.org/abs/2612.06400"
+        },
+        {
+          "date": "2026-12-06",
+          "key": "https://arxiv.org/abs/2612.07034",
+          "report": "2026-12/2026-12-06-digest.md",
+          "score": 64,
+          "source": "arXiv RSS quant-ph",
+          "themes": [
+            "QEC / Fault Tolerance"
+          ],
+          "title": "SynQBench: Hardware-Grounded Synthetic Benchmarks for Neural Quantum Error Correction Decoders",
+          "url": "https://arxiv.org/abs/2612.07034"
+        },
+        {
+          "date": "2026-12-06",
+          "key": "https://arxiv.org/abs/2612.06457",
+          "report": "2026-12/2026-12-06-digest.md",
+          "score": 61,
+          "source": "arXiv RSS quant-ph",
+          "themes": [
+            "QEC / Fault Tolerance"
+          ],
+          "title": "Stochastic Decoding of Quantum LDPC Codes",
+          "url": "https://arxiv.org/abs/2612.06457"
+        },
         {
           "date": "2026-12-05",
           "key": "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms",
@@ -8808,53 +8881,17 @@
           ],
           "title": "Patenting Quantum Computing Innovations \u2013 Part 3: Implementing a Logical Qubit in a Surface Code",
           "url": "https://quantumcomputingreport.com/patenting-quantum-computing-innovations-part-3-implementing-a-logical-qubit-in-a-surface-code"
-        },
-        {
-          "date": "2026-09-22",
-          "key": "https://quantumcomputingreport.com/ionq-demonstrates-real-time-qec-decoding-at-megaquop-scale-on-single-commodity-cpu",
-          "report": "2026-09/2026-09-22-digest.md",
-          "score": 125,
-          "source": "Quantum Computing Report",
-          "themes": [
-            "QEC / Fault Tolerance"
-          ],
-          "title": "IonQ Demonstrates Real-Time QEC Decoding at MegaQuOp Scale on Single Commodity CPU",
-          "url": "https://quantumcomputingreport.com/ionq-demonstrates-real-time-qec-decoding-at-megaquop-scale-on-single-commodity-cpu"
-        },
-        {
-          "date": "2026-09-18",
-          "key": "https://quantumcomputingreport.com/riverlane-establishes-u-s-headquarters-in-marylands-discovery-district-to-scale-real-time-qec-deployments",
-          "report": "2026-09/2026-09-18-digest.md",
-          "score": 100,
-          "source": "Quantum Computing Report",
-          "themes": [
-            "QEC / Fault Tolerance"
-          ],
-          "title": "Riverlane Establishes U.S. Headquarters in Maryland\u2019s Discovery District to Scale Real-Time QEC Deployments",
-          "url": "https://quantumcomputingreport.com/riverlane-establishes-u-s-headquarters-in-marylands-discovery-district-to-scale-real-time-qec-deployments"
-        },
-        {
-          "date": "2026-09-18",
-          "key": "https://quantumcomputingreport.com/usc-and-quantum-elements-demonstrate-surface-code-scaling-on-ibm-heavy-hex-processors",
-          "report": "2026-09/2026-09-18-digest.md",
-          "score": 46,
-          "source": "Quantum Computing Report",
-          "themes": [
-            "QEC / Fault Tolerance"
-          ],
-          "title": "USC and Quantum Elements Demonstrate Surface Code Scaling on IBM Heavy-Hex Processors",
-          "url": "https://quantumcomputingreport.com/usc-and-quantum-elements-demonstrate-surface-code-scaling-on-ibm-heavy-hex-processors"
         }
       ],
-      "evidence_count": 68,
+      "evidence_count": 71,
       "first_seen": "2026-06-23",
       "historical_evidence_count": 1,
-      "latest_seen": "2026-12-05",
+      "latest_seen": "2026-12-06",
       "momentum": "rising",
       "name": "Quantum error correction",
-      "prior_count": 3,
+      "prior_count": 4,
       "priority": "critical",
-      "recent_count": 5,
+      "recent_count": 7,
       "status": "active",
       "themes": [
         "AI Security",
@@ -8869,8 +8906,20 @@
         "fault-tolerant quantum"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 40,
+      "current_evidence_count": 41,
       "evidence": [
+        {
+          "date": "2026-12-06",
+          "key": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing",
+          "report": "2026-12/2026-12-06-digest.md",
+          "score": 100,
+          "source": "The Quantum Insider",
+          "themes": [
+            "Standards / Government"
+          ],
+          "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
+          "url": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing"
+        },
         {
           "date": "2026-12-04",
           "key": "https://quantumzeitgeist.com/chicago-logical-qubits-routed-batches-boost",
@@ -9362,36 +9411,25 @@
           ],
           "title": "D-Wave Targets 100 Logical Qubits With Million-Operation Fault Tolerance",
           "url": "https://quantumzeitgeist.com/d-wave-fault-tolerance-100-logical"
-        },
-        {
-          "date": "2026-06-30",
-          "key": "https://thequantuminsider.com/2026/06/30/quix-quantum-unveils-path-to-universal-photonic-quantum-computing-with-logical-qubits",
-          "report": "2026-06/2026-06-30-digest.md",
-          "score": 136,
-          "source": "The Quantum Insider",
-          "themes": [
-            "QEC / Fault Tolerance"
-          ],
-          "title": "QuiX Quantum Unveils Path to Universal Photonic Quantum Computing with Logical Qubits",
-          "url": "https://thequantuminsider.com/2026/06/30/quix-quantum-unveils-path-to-universal-photonic-quantum-computing-with-logical-qubits"
         }
       ],
-      "evidence_count": 44,
+      "evidence_count": 45,
       "first_seen": "2026-03-16",
       "historical_evidence_count": 4,
-      "latest_seen": "2026-12-04",
+      "latest_seen": "2026-12-06",
       "momentum": "rising",
       "name": "Logical qubits",
       "prior_count": 1,
       "priority": "critical",
-      "recent_count": 3,
+      "recent_count": 4,
       "status": "active",
       "themes": [
         "QEC / Fault Tolerance",
         "Quantum Hardware",
         "Quantum Networking",
         "Quantum Sensing",
-        "Quantum Software / Tooling"
+        "Quantum Software / Tooling",
+        "Standards / Government"
       ],
       "type": "technology"
     },
@@ -9403,8 +9441,20 @@
         "cryptographic inventory"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 20,
+      "current_evidence_count": 21,
       "evidence": [
+        {
+          "date": "2026-12-06",
+          "key": "https://www.qusecure.com/full-stack-crypto-agility",
+          "report": "2026-12/2026-12-06-digest.md",
+          "score": 76,
+          "source": "QuSecure Press Releases",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Full Stack Crypto-Agility Explained",
+          "url": "https://www.qusecure.com/full-stack-crypto-agility"
+        },
         {
           "alert_eligible": false,
           "category": "Crypto Agility",
@@ -10100,41 +10150,17 @@
           ],
           "title": "Quantum Key Encryption in a Post-Quantum World",
           "url": "https://www.fortanix.com/blog/quantum-key-encryption-in-a-post-quantum-world"
-        },
-        {
-          "alert_eligible": false,
-          "category": "Crypto Agility",
-          "date": null,
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "date_source": "",
-          "entities": [
-            "Accenture / Accenture Federal Services"
-          ],
-          "historical": true,
-          "key": "https://newsroom.accenture.com/news/2023/qusecure-and-accenture-team-in-first-successful-multi-orbit-communications-link-showcasing-post-quantum-crypto-modernization",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": null,
-          "score": 100,
-          "source": "Accenture Quantum and PQC News",
-          "source_type": "watch",
-          "summary": "The companies demonstrate that crypto-agility, successfully rotating to a less vulnerable algorithm, is real and possible",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "QuSecure and Accenture Team in First Successful Multi-Orbit Communications Link Showcasing Post-Quantum Crypto Modernization",
-          "url": "https://newsroom.accenture.com/news/2023/qusecure-and-accenture-team-in-first-successful-multi-orbit-communications-link-showcasing-post-quantum-crypto-modernization"
         }
       ],
-      "evidence_count": 42,
+      "evidence_count": 43,
       "first_seen": "2025-08-06",
       "historical_evidence_count": 22,
-      "latest_seen": "2026-12-03",
+      "latest_seen": "2026-12-06",
       "momentum": "rising",
       "name": "Crypto-agility",
       "prior_count": 0,
       "priority": "critical",
-      "recent_count": 8,
+      "recent_count": 9,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -10986,7 +11012,7 @@
       "latest_seen": "2026-12-04",
       "momentum": "stable",
       "name": "Quantum key distribution",
-      "prior_count": 5,
+      "prior_count": 4,
       "priority": "high",
       "recent_count": 5,
       "status": "active",
@@ -11686,6 +11712,6 @@
       "type": "technology"
     }
   ],
-  "updated_at": "2026-12-06T11:17:42.648949+00:00",
+  "updated_at": "2026-12-07T05:45:09.901748+00:00",
   "version": 2
 }
