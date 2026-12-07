@@ -1869,3 +1869,57 @@ def test_progression_is_bounded_and_does_not_duplicate_timelines_for_same_source
     result = build(*rows, historical=archive)
     assert len(result["progression"]["timelines"]) == 3
     assert all(2 <= len(timeline["events"]) <= 4 for timeline in result["progression"]["timelines"])
+
+
+def _quantinuum_reprint_accounts():
+    headline = "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing"
+    return (
+        story(
+            headline,
+            "https://www.quantinuum.com/press-releases/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing",
+            source="Quantinuum",
+            source_kind="industry",
+            date="2026-12-05",
+            key_points=[
+                "Quantinuum announced a UK government contract to develop a quantum computing development platform."
+            ],
+        ),
+        story(
+            headline,
+            "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing/",
+            source="The Quantum Insider",
+            date="2026-12-06",
+            key_points=[
+                "Quantinuum announced a UK government contract to develop a quantum computing development platform."
+            ],
+        ),
+    )
+
+
+def test_reviewed_quantinuum_reprint_groups_and_preserves_provenance():
+    release, reprint = _quantinuum_reprint_accounts()
+    for inputs in [(release, reprint), (reprint, release)]:
+        result = build_news_intelligence({"edition_date": "2026-12-06", "stories": list(inputs)})
+        (card,) = result["stories"]
+        assert card["url"] == release["url"]
+        assert "not independent corroboration" in card["news_event"]["basis"][0]
+        assert {r["url"]: r["date"] for r in card["news_event"]["accounts"]} == {
+            row["url"]: row["date"] for row in inputs
+        }
+
+
+@pytest.mark.parametrize(
+    "change",
+    [
+        {"url": "https://unrelated.test/identical-headline"},
+        {"key_points": []},
+        {"key_points": ["Details of a different research initiative."]},
+        {"source_kind": "preprint"},
+    ],
+)
+def test_reviewed_quantinuum_exception_requires_reviewed_urls_and_matching_evidence(change):
+    release, reprint = _quantinuum_reprint_accounts()
+    result = build_news_intelligence(
+        {"edition_date": "2026-12-06", "stories": [release, {**reprint, **change}]}
+    )
+    assert len(result["stories"]) == 2

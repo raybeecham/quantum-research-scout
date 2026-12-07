@@ -1309,7 +1309,30 @@ def _event_features(item, registry, names, identifiers):
     }
 
 
+# Quantinuum's Dec. 5 release was republished by The Quantum Insider on Dec. 6.
+# Keep this reviewed exception narrow; a shared headline alone is not enough.
+_REVIEWED_NEWS_REPRINT = frozenset(
+    {
+        "https://www.quantinuum.com/press-releases/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing",
+        "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing",
+    }
+)
+
+
+def _reviewed_news_reprint(left, right):
+    if "preprint" in {left.get("source_kind"), right.get("source_kind")}:
+        return False
+    if frozenset(_canonical(row.get("url")) for row in (left, right)) != _REVIEWED_NEWS_REPRINT:
+        return False
+    a, b = (_editorial_segments(row) for row in (left, right))
+    return len(a) >= 2 and a == b
+
+
 def _event_match(left, right, left_features, right_features):
+    if _reviewed_news_reprint(left, right):
+        return [
+            "Reviewed republication of the same Quantinuum announcement; not independent corroboration."
+        ]
     if basis := _preprint_crosspost_basis(left, right):
         return [basis]
     if _near_duplicate(left, right):
