@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T20:47:51.936475+00:00",
+  "updated_at": "2026-12-07T21:45:25.227513+00:00",
   "records": {
     "https://quantumzeitgeist.com/jellyfish-post-quantum-network-tls-large": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/large-public-keys-slow-post-quantum-1200x630.jpeg",
@@ -156,6 +156,14 @@
       "publisher": "The Quantum Insider",
       "provenance": "og:image",
       "fetched_at": "2026-12-05T16:15:53.908537+00:00",
+      "status": "ok"
+    },
+    "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption": {
+      "image_url": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/11/27/QuantumComputerShieldAndLatticev2-1260x630.png",
+      "page_url": "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption",
+      "publisher": "AWS Security Blog",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-07T20:47:51.936475+00:00",
       "status": "ok"
     },
     "https://quantumcomputingreport.com/quantinuum-awarded-uk-proqure-contract-to-build-trapped-ion-development-testbed-with-nu-quantum-and-riverlane": {
@@ -569,11 +577,6 @@
       "status": "unavailable",
       "fetched_at": "2026-12-07T08:17:52.999451+00:00"
     },
-    "https://arxiv.org/abs/2612.05522": {
-      "page_url": "https://arxiv.org/abs/2612.05522",
-      "status": "unavailable",
-      "fetched_at": "2026-12-06T21:15:15.608448+00:00"
-    },
     "https://www.fortanix.com/blog/post-quantum-cryptography-migration-accelerates-amid-cryptanalytic-findings": {
       "image_url": "https://cdn.aglty.io/fortanix/blog/post-quantum-cryptography-migration-accelerates-amid-cryptanalytic-findings/post-quantum-cryptography-migration-accelerates-amid-cryptanalytic-findings-og.webp",
       "page_url": "https://www.fortanix.com/blog/post-quantum-cryptography-migration-accelerates-amid-cryptanalytic-findings",
@@ -650,11 +653,6 @@
       "provenance": "og:image",
       "fetched_at": "2026-12-05T05:38:13.203589+00:00",
       "status": "ok"
-    },
-    "https://arxiv.org/abs/2612.04847": {
-      "page_url": "https://arxiv.org/abs/2612.04847",
-      "status": "unavailable",
-      "fetched_at": "2026-12-06T21:15:15.608448+00:00"
     },
     "https://quantumzeitgeist.com/quantum-resistant-encryption-anthropic-flaw": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/anthropics-ai-flaw-quantum-resistant-encryption-1200x630.jpeg",
@@ -1065,13 +1063,39 @@
       "status": "unavailable",
       "fetched_at": "2026-12-06T22:15:28.150941+00:00"
     },
-    "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption": {
-      "image_url": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/11/27/QuantumComputerShieldAndLatticev2-1260x630.png",
-      "page_url": "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption",
-      "publisher": "AWS Security Blog",
+    "https://quantumzeitgeist.com/arctic-wolf-quantum-readiness-review-cryptography": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/arctic-wolf-launches-quantum-readiness-review-for-post-1200x474.png",
+      "page_url": "https://quantumzeitgeist.com/arctic-wolf-quantum-readiness-review-cryptography",
+      "publisher": "Quantum Zeitgeist",
       "provenance": "og:image",
-      "fetched_at": "2026-12-07T20:47:51.936475+00:00",
+      "fetched_at": "2026-12-07T21:45:25.227513+00:00",
       "status": "ok"
+    },
+    "https://quantumzeitgeist.com/btq-pqc-tool-free-tools-check": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/the-pqc-tool-btq-launches-free-tools-to-1200x630.png",
+      "page_url": "https://quantumzeitgeist.com/btq-pqc-tool-free-tools-check",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-07T21:45:25.227513+00:00",
+      "status": "ok"
+    },
+    "https://quantumzeitgeist.com/scaling-superconducting-qubits-harder-quantinuum": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/scaling-superconducting-qubits-harder-quantinuum-analysis-1200x630.png",
+      "page_url": "https://quantumzeitgeist.com/scaling-superconducting-qubits-harder-quantinuum",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-07T21:45:25.227513+00:00",
+      "status": "ok"
+    },
+    "https://arxiv.org/abs/2612.05522": {
+      "page_url": "https://arxiv.org/abs/2612.05522",
+      "fetched_at": "2026-12-07T21:45:25.227513+00:00",
+      "status": "unavailable"
+    },
+    "https://arxiv.org/abs/2612.04847": {
+      "page_url": "https://arxiv.org/abs/2612.04847",
+      "fetched_at": "2026-12-07T21:45:25.227513+00:00",
+      "status": "unavailable"
     }
   }
 }
