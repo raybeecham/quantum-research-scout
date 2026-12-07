@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-07 22:46 UTC_
+_Updated 2026-12-07 23:45 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -14,7 +14,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 
 | Source | Type | Success rate | Failure days | Advisory days | Last checked | Latest item | Freshness | Status |
 |---|---|---:|---:|---:|---|---|---|---|
-| ETSI Quantum Standards News | watch | 83% | 10 | 0 | 2026-12-07 | 2026-09-24 | stale | 🔴 failing |
+| ETSI Quantum Standards News | watch | 82% | 10 | 0 | 2026-12-07 | 2026-09-24 | stale | 🔴 failing |
 | Google Quantum AI | watch | 68% | 5 | 0 | 2026-12-07 | 2026-10-15 | fresh | 🟢 healthy |
 | Department of War Strategic Technology News | watch | 88% | 4 | 0 | 2026-12-07 | 2026-11-20 | stale | 🟢 healthy |
 | Quantum Computing Patents | patent | 91% | 3 | 0 | 2026-12-07 | 2026-12-03 | fresh | 🟢 healthy |
@@ -65,7 +65,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Grants.gov · Quantum Technologies | grant_opportunity | 100% | 0 | 0 | 2026-12-07 | 2026-10-28 | stale | 🟢 healthy |
 | Grants.gov · QuantumEAGLe | grant_opportunity | 100% | 0 | 0 | 2026-12-07 | — | unknown | 🟢 healthy |
 | Hugging Face Technical Blog | rss | 100% | 0 | 0 | 2026-12-07 | 2026-12-07 | fresh | 🟢 healthy |
-| IACR ePrint | iacr_eprint | 98% | 0 | 0 | 2026-12-07 | 2026-12-03 | fresh | 🟢 healthy |
+| IACR ePrint | iacr_eprint | 97% | 0 | 0 | 2026-12-07 | 2026-12-03 | fresh | 🔴 failing |
 | IBM Quantum Blog | url | 100% | 0 | 0 | 2026-12-07 | 2026-12-02 | fresh | 🟢 healthy |
 | IBM Research Quantum and Cryptography | watch | 100% | 0 | 0 | 2026-12-07 | 2026-12-02 | fresh | 🟢 healthy |
 | IETF PQUIP | watch | 100% | 0 | 0 | 2026-12-07 | — | reference | 🟢 healthy |
@@ -98,7 +98,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | QuSecure Press Releases | watch | 100% | 0 | 0 | 2026-12-07 | 2026-12-06 | fresh | 🟢 healthy |
 | Quantinuum News | url | 100% | 0 | 0 | 2026-12-07 | 2026-12-05 | fresh | 🟢 healthy |
 | Quantum Computing Report | rss | 96% | 0 | 0 | 2026-12-07 | 2026-12-07 | fresh | 🟢 healthy |
-| Quantum Journal | rss | 97% | 0 | 0 | 2026-12-07 | 2026-11-27 | fresh | 🔴 failing |
+| Quantum Journal | rss | 97% | 0 | 0 | 2026-12-07 | 2026-11-27 | fresh | 🟢 healthy |
 | Quantum Zeitgeist | rss | 99% | 0 | 0 | 2026-12-07 | 2026-12-07 | fresh | 🟢 healthy |
 | SandboxAQ Blog | url | 100% | 0 | 0 | 2026-12-07 | 2026-12-04 | fresh | 🟢 healthy |
 | Strategic AI Systems Patents | patent | 99% | 0 | 0 | 2026-12-07 | 2026-12-03 | fresh | 🟢 healthy |
