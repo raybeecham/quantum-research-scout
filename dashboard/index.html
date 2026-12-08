@@ -209,6 +209,28 @@
             <div id="news-roundup-stories"></div>
           </aside>
         </div>
+        <details id="news-practical-check" class="news-practical-check">
+          <summary>
+            <span class="news-section-kicker">ONE THING TO CHECK</span>
+            <strong>Does Chrome trust your public TLS chain?</strong>
+          </summary>
+          <p>
+            Chrome plans to stop trusting ECDSA P-256 certification authority (CA) keys by default
+            on <time datetime="2027-03-15">March 15, 2027</time>.
+          </p>
+          <ol>
+            <li>Open a representative public endpoint in Chrome and inspect the certificate path Chrome builds.</li>
+            <li>Check the key on each CA in that path, including the issuing intermediate and root.</li>
+            <li>If a CA uses ECDSA P-256, ask your CA or hosting provider for a replacement chain and retest it.</li>
+          </ol>
+          <p>
+            Record the hostname, browser version, check date and CA key types. A P-256 leaf
+            certificate alone is not in scope. Negotiating hybrid TLS does not verify certificate trust.
+          </p>
+          <p>
+            <a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/">Read Google's announcement</a>
+          </p>
+        </details>
         <p id="news-editorial-note" class="news-editorial-note"></p>
         <section
           id="news-topic-chapters"

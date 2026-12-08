@@ -337,6 +337,23 @@
   color: var(--accent);
   letter-spacing: 0.1em;
 }
+.news-practical-check {
+  border-block: 1px solid var(--line);
+  padding: 14px 0;
+  margin-block: 20px;
+}
+.news-practical-check > summary {
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+.news-practical-check > summary > strong {
+  display: block;
+  padding-inline-start: 1.25rem;
+  margin-top: 4px;
+}
+.news-practical-check > :not(summary) {
+  max-width: 70ch;
+}
 .news-roundup-heading h2 {
   font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
   font-size: 23px;
