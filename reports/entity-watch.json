@@ -140,7 +140,7 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 26,
+      "evidence_count": 27,
       "first_party_evidence_count": 4,
       "name": "NIST",
       "priority": "critical",
@@ -294,8 +294,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 12,
-      "first_party_evidence_count": 9,
+      "evidence_count": 13,
+      "first_party_evidence_count": 10,
       "name": "DigiCert",
       "priority": "high",
       "status": "covered",
@@ -517,8 +517,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 6,
-      "first_party_evidence_count": 6,
+      "evidence_count": 7,
+      "first_party_evidence_count": 7,
       "name": "PQCA",
       "priority": "high",
       "status": "covered",
@@ -597,7 +597,7 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 18,
+      "evidence_count": 20,
       "first_party_evidence_count": 1,
       "name": "Quantinuum",
       "priority": "high",
@@ -708,8 +708,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 11,
-      "first_party_evidence_count": 8,
+      "evidence_count": 12,
+      "first_party_evidence_count": 9,
       "name": "AWS",
       "priority": "medium",
       "status": "covered",
@@ -744,8 +744,20 @@
         "National Institute of Standards and Technology"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 23,
+      "current_evidence_count": 24,
       "evidence": [
+        {
+          "date": "2026-12-07",
+          "key": "https://quantumcomputingreport.com/epb-secures-4-2-million-nist-grant-to-expand-quantum-computing-fellowship-and-grid-optimization-program",
+          "report": "2026-12/2026-12-07-digest.md",
+          "score": 66,
+          "source": "Quantum Computing Report",
+          "themes": [
+            "Standards / Government"
+          ],
+          "title": "EPB Secures $4.2 Million NIST Grant to Expand Quantum Computing Fellowship and Grid Optimization Program",
+          "url": "https://quantumcomputingreport.com/epb-secures-4-2-million-nist-grant-to-expand-quantum-computing-fellowship-and-grid-optimization-program"
+        },
         {
           "date": "2026-12-02",
           "key": "https://arxiv.org/abs/2612.03088",
@@ -1095,15 +1107,15 @@
           "url": "https://www.nist.gov/blogs/cybersecurity-insights/impact-artificial-intelligence-cybersecurity-workforce"
         }
       ],
-      "evidence_count": 26,
+      "evidence_count": 27,
       "first_seen": "2025-06-12",
       "historical_evidence_count": 3,
-      "latest_seen": "2026-12-02",
+      "latest_seen": "2026-12-07",
       "momentum": "rising",
       "name": "NIST",
       "prior_count": 0,
       "priority": "critical",
-      "recent_count": 1,
+      "recent_count": 2,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -1646,9 +1658,9 @@
       "latest_seen": "2026-12-04",
       "momentum": "rising",
       "name": "IBM",
-      "prior_count": 1,
+      "prior_count": 2,
       "priority": "high",
-      "recent_count": 5,
+      "recent_count": 4,
       "status": "active",
       "themes": [
         "AI Security",
@@ -2249,7 +2261,7 @@
       "latest_seen": "2026-12-06",
       "momentum": "stable",
       "name": "IonQ",
-      "prior_count": 4,
+      "prior_count": 3,
       "priority": "high",
       "recent_count": 3,
       "status": "active",
@@ -2986,9 +2998,9 @@
       "latest_seen": "2026-12-06",
       "momentum": "rising",
       "name": "QuSecure",
-      "prior_count": 0,
+      "prior_count": 2,
       "priority": "high",
-      "recent_count": 11,
+      "recent_count": 9,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -3331,6 +3343,270 @@
         "PQC / Crypto Agility",
         "Quantum Hardware",
         "Quantum Networking"
+      ],
+      "type": "company"
+    },
+    {
+      "aliases": [],
+      "case_sensitive_aliases": [],
+      "current_evidence_count": 20,
+      "evidence": [
+        {
+          "date": "2026-12-07",
+          "key": "https://quantumzeitgeist.com/trapped-ion-quantum-platform-government-quantinuum",
+          "report": "2026-12/2026-12-07-digest.md",
+          "score": 100,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "UK government backs Quantinuum\u2019s trapped-ion quantum platform",
+          "url": "https://quantumzeitgeist.com/trapped-ion-quantum-platform-government-quantinuum"
+        },
+        {
+          "date": "2026-12-07",
+          "key": "https://quantumzeitgeist.com/scaling-superconducting-qubits-harder-quantinuum",
+          "report": "2026-12/2026-12-07-digest.md",
+          "score": 81,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "Scaling superconducting qubits is harder, Quantinuum analysis shows",
+          "url": "https://quantumzeitgeist.com/scaling-superconducting-qubits-harder-quantinuum"
+        },
+        {
+          "date": "2026-12-06",
+          "key": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing",
+          "report": "2026-12/2026-12-06-digest.md",
+          "score": 100,
+          "source": "The Quantum Insider",
+          "themes": [
+            "Standards / Government"
+          ],
+          "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
+          "url": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing"
+        },
+        {
+          "date": "2026-12-05",
+          "key": "https://quantumcomputingreport.com/quantinuum-awarded-uk-proqure-contract-to-build-trapped-ion-development-testbed-with-nu-quantum-and-riverlane",
+          "report": "2026-12/2026-12-05-digest.md",
+          "score": 97,
+          "source": "Quantum Computing Report",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "Quantinuum Awarded UK ProQure Contract to Build Trapped-Ion Development Testbed with Nu Quantum and Riverlane",
+          "url": "https://quantumcomputingreport.com/quantinuum-awarded-uk-proqure-contract-to-build-trapped-ion-development-testbed-with-nu-quantum-and-riverlane"
+        },
+        {
+          "date": "2026-12-01",
+          "key": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding",
+          "report": "2026-12/2026-12-01-digest.md",
+          "score": 93,
+          "source": "Quantinuum News",
+          "themes": [
+            "QEC / Fault Tolerance"
+          ],
+          "title": "Quantinuum Demonstrates First Fault-Tolerant Quantum Computation Enabled by Real-Time GPU Decoding",
+          "url": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding"
+        },
+        {
+          "date": "2026-11-10",
+          "key": "https://quantumcomputingreport.com/riken-and-quantinuum-demonstrate-heterogeneous-multi-qpu-workflows-on-fugaku",
+          "report": "2026-11/2026-11-10-digest.md",
+          "score": 63,
+          "source": "Quantum Computing Report",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "RIKEN and Quantinuum Demonstrate Heterogeneous Multi-QPU Workflows on Fugaku",
+          "url": "https://quantumcomputingreport.com/riken-and-quantinuum-demonstrate-heterogeneous-multi-qpu-workflows-on-fugaku"
+        },
+        {
+          "date": "2026-11-05",
+          "key": "https://quantumcomputingreport.com/quantinuum-unveils-nexus-roadmap-to-automate-fault-tolerant-application-deployment-through-2029",
+          "report": "2026-11/2026-11-05-digest.md",
+          "score": 103,
+          "source": "Quantum Computing Report",
+          "themes": [
+            "QEC / Fault Tolerance"
+          ],
+          "title": "Quantinuum Unveils Nexus Roadmap to Automate Fault-Tolerant Application Deployment Through 2029",
+          "url": "https://quantumcomputingreport.com/quantinuum-unveils-nexus-roadmap-to-automate-fault-tolerant-application-deployment-through-2029"
+        },
+        {
+          "date": "2026-10-19",
+          "key": "https://quantumcomputingreport.com/quantinuum-demonstrates-99-9995-logical-memory-fidelity-on-helios-trapped-ion-processor",
+          "report": "2026-10/2026-10-19-digest.md",
+          "score": 100,
+          "source": "Quantum Computing Report",
+          "themes": [
+            "QEC / Fault Tolerance"
+          ],
+          "title": "Quantinuum Demonstrates 99.9995% Logical Memory Fidelity on Helios Trapped-Ion Processor",
+          "url": "https://quantumcomputingreport.com/quantinuum-demonstrates-99-9995-logical-memory-fidelity-on-helios-trapped-ion-processor"
+        },
+        {
+          "date": "2026-10-19",
+          "key": "https://thequantuminsider.com/2026/10/19/quantinuum-reports-a-10x-reduction-in-logical-error-rate-on-helios",
+          "report": "2026-10/2026-10-19-digest.md",
+          "score": 57,
+          "source": "The Quantum Insider",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "Quantinuum Reports a 10x Reduction in Logical Error Rate on Helios",
+          "url": "https://thequantuminsider.com/2026/10/19/quantinuum-reports-a-10x-reduction-in-logical-error-rate-on-helios"
+        },
+        {
+          "date": "2026-10-05",
+          "key": "https://quantumcomputingreport.com/quantinuum-and-the-university-of-western-australia-partner-to-advance-australias-hybrid-quantum-ai-hpc-ecosystem",
+          "report": "2026-10/2026-10-05-digest.md",
+          "score": 52,
+          "source": "Quantum Computing Report",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "Quantinuum and The University of Western Australia Partner to Advance Australia\u2019s Hybrid Quantum-AI-HPC Ecosystem",
+          "url": "https://quantumcomputingreport.com/quantinuum-and-the-university-of-western-australia-partner-to-advance-australias-hybrid-quantum-ai-hpc-ecosystem"
+        },
+        {
+          "date": "2026-09-15",
+          "key": "https://quantumzeitgeist.com/quops-quantum-benchmark-quantinuum-sandia-labs",
+          "report": "2026-09/2026-09-15-digest.md",
+          "score": 50,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "Quantinuum and Sandia Labs launch QUOPS, a new quantum benchmark",
+          "url": "https://quantumzeitgeist.com/quops-quantum-benchmark-quantinuum-sandia-labs"
+        },
+        {
+          "date": "2026-09-14",
+          "key": "https://quantumnews.ai/hardware/evaluating-quantinuum-h2-s-trapped-ion-platform-in-2026",
+          "report": "2026-09/2026-09-14-digest.md",
+          "score": 38,
+          "source": "QuantumNews.ai",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "Evaluating Quantinuum H2's Trapped Ion Platform in 2026",
+          "url": "https://quantumnews.ai/hardware/evaluating-quantinuum-h2-s-trapped-ion-platform-in-2026"
+        },
+        {
+          "date": "2026-09-13",
+          "key": "https://quantumzeitgeist.com/helix-heterogenous-qec-codes-boost-efficiency",
+          "report": "2026-09/2026-09-13-digest.md",
+          "score": 95,
+          "source": "QuantumNews.ai",
+          "themes": [
+            "QEC / Fault Tolerance"
+          ],
+          "title": "Heterogenous QEC codes boost efficiency in Quantinuum\u2019s Helix architecture",
+          "url": "https://quantumzeitgeist.com/helix-heterogenous-qec-codes-boost-efficiency"
+        },
+        {
+          "date": "2026-09-09",
+          "key": "https://quantumcomputingreport.com/quantinuum-finalizes-100-million-chips-act-rd-award-to-accelerate-trapped-ion-manufacturing",
+          "report": "2026-09/2026-09-09-digest.md",
+          "score": 92,
+          "source": "QuantumNews.ai",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "Quantinuum Finalizes $100 Million CHIPS Act R&D Award to Accelerate Trapped-Ion Manufacturing",
+          "url": "https://quantumcomputingreport.com/quantinuum-finalizes-100-million-chips-act-rd-award-to-accelerate-trapped-ion-manufacturing"
+        },
+        {
+          "date": "2026-08-12",
+          "key": "https://quantumcomputingreport.com/quantinuum-and-oracle-partner-to-bring-helios-quantum-computer-to-oracle-cloud-infrastructure",
+          "report": "2026-08/2026-08-12-digest.md",
+          "score": 47,
+          "source": "QuantumNews.ai",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "Quantinuum and Oracle Partner to Bring Helios Quantum Computer to Oracle Cloud Infrastructure",
+          "url": "https://quantumcomputingreport.com/quantinuum-and-oracle-partner-to-bring-helios-quantum-computer-to-oracle-cloud-infrastructure"
+        },
+        {
+          "date": "2026-08-12",
+          "key": "https://thequantuminsider.com/2026/08/12/quantinuum-and-oracle-partner-to-accelerate-hybrid-quantum-compute-adoption-on-oracle-cloud-infrastructure",
+          "report": "2026-08/2026-08-12-digest.md",
+          "score": 40,
+          "source": "The Quantum Insider",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "Quantinuum and Oracle Partner to Accelerate Hybrid Quantum Compute Adoption on Oracle Cloud Infrastructure",
+          "url": "https://thequantuminsider.com/2026/08/12/quantinuum-and-oracle-partner-to-accelerate-hybrid-quantum-compute-adoption-on-oracle-cloud-infrastructure"
+        },
+        {
+          "date": "2026-08-04",
+          "key": "https://quantumzeitgeist.com/quantinuum-partnership-run-98-qubit-qft",
+          "report": "2026-08/2026-08-04-digest.md",
+          "score": 36,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "Quantinuum & Partners Run 98-Qubit Quantum Fourier Transform",
+          "url": "https://quantumzeitgeist.com/quantinuum-partnership-run-98-qubit-qft"
+        },
+        {
+          "date": "2026-07-29",
+          "key": "https://quantumnews.ai/cryptography/ibm-heron-vs-quantinuum-h2-evaluating-post-quantum-cryptography",
+          "report": "2026-07/2026-07-29-digest.md",
+          "score": 60,
+          "source": "QuantumNews.ai",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "IBM Heron vs Quantinuum H2: Evaluating Post-Quantum Cryptography",
+          "url": "https://quantumnews.ai/cryptography/ibm-heron-vs-quantinuum-h2-evaluating-post-quantum-cryptography"
+        },
+        {
+          "date": "2026-07-20",
+          "key": "https://quantumnews.ai/hardware/quantinuum-h2-vs-ibm-heron-cost-effective-quantum-fabrication",
+          "report": "2026-07/2026-07-20-digest.md",
+          "score": 14,
+          "source": "QuantumNews.ai",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "Quantinuum H2 vs. IBM Heron: Cost-Effective Quantum Fabrication",
+          "url": "https://quantumnews.ai/hardware/quantinuum-h2-vs-ibm-heron-cost-effective-quantum-fabrication"
+        },
+        {
+          "date": "2026-06-22",
+          "key": "https://quantumzeitgeist.com/quantinuum-qnt",
+          "report": "2026-06/2026-06-22-digest.md",
+          "score": 45,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "Quantinuum (QNT): A Commercial History",
+          "url": "https://quantumzeitgeist.com/quantinuum-qnt"
+        }
+      ],
+      "evidence_count": 20,
+      "first_seen": "2026-06-22",
+      "historical_evidence_count": 0,
+      "latest_seen": "2026-12-07",
+      "momentum": "rising",
+      "name": "Quantinuum",
+      "prior_count": 0,
+      "priority": "high",
+      "recent_count": 5,
+      "status": "active",
+      "themes": [
+        "PQC / Crypto Agility",
+        "QEC / Fault Tolerance",
+        "Quantum Hardware",
+        "Standards / Government"
       ],
       "type": "company"
     },
@@ -4543,246 +4819,6 @@
       "type": "company"
     },
     {
-      "aliases": [],
-      "case_sensitive_aliases": [],
-      "current_evidence_count": 18,
-      "evidence": [
-        {
-          "date": "2026-12-06",
-          "key": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing",
-          "report": "2026-12/2026-12-06-digest.md",
-          "score": 100,
-          "source": "The Quantum Insider",
-          "themes": [
-            "Standards / Government"
-          ],
-          "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
-          "url": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing"
-        },
-        {
-          "date": "2026-12-05",
-          "key": "https://quantumcomputingreport.com/quantinuum-awarded-uk-proqure-contract-to-build-trapped-ion-development-testbed-with-nu-quantum-and-riverlane",
-          "report": "2026-12/2026-12-05-digest.md",
-          "score": 97,
-          "source": "Quantum Computing Report",
-          "themes": [
-            "Quantum Hardware"
-          ],
-          "title": "Quantinuum Awarded UK ProQure Contract to Build Trapped-Ion Development Testbed with Nu Quantum and Riverlane",
-          "url": "https://quantumcomputingreport.com/quantinuum-awarded-uk-proqure-contract-to-build-trapped-ion-development-testbed-with-nu-quantum-and-riverlane"
-        },
-        {
-          "date": "2026-12-01",
-          "key": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding",
-          "report": "2026-12/2026-12-01-digest.md",
-          "score": 93,
-          "source": "Quantinuum News",
-          "themes": [
-            "QEC / Fault Tolerance"
-          ],
-          "title": "Quantinuum Demonstrates First Fault-Tolerant Quantum Computation Enabled by Real-Time GPU Decoding",
-          "url": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding"
-        },
-        {
-          "date": "2026-11-10",
-          "key": "https://quantumcomputingreport.com/riken-and-quantinuum-demonstrate-heterogeneous-multi-qpu-workflows-on-fugaku",
-          "report": "2026-11/2026-11-10-digest.md",
-          "score": 63,
-          "source": "Quantum Computing Report",
-          "themes": [
-            "Quantum Hardware"
-          ],
-          "title": "RIKEN and Quantinuum Demonstrate Heterogeneous Multi-QPU Workflows on Fugaku",
-          "url": "https://quantumcomputingreport.com/riken-and-quantinuum-demonstrate-heterogeneous-multi-qpu-workflows-on-fugaku"
-        },
-        {
-          "date": "2026-11-05",
-          "key": "https://quantumcomputingreport.com/quantinuum-unveils-nexus-roadmap-to-automate-fault-tolerant-application-deployment-through-2029",
-          "report": "2026-11/2026-11-05-digest.md",
-          "score": 103,
-          "source": "Quantum Computing Report",
-          "themes": [
-            "QEC / Fault Tolerance"
-          ],
-          "title": "Quantinuum Unveils Nexus Roadmap to Automate Fault-Tolerant Application Deployment Through 2029",
-          "url": "https://quantumcomputingreport.com/quantinuum-unveils-nexus-roadmap-to-automate-fault-tolerant-application-deployment-through-2029"
-        },
-        {
-          "date": "2026-10-19",
-          "key": "https://quantumcomputingreport.com/quantinuum-demonstrates-99-9995-logical-memory-fidelity-on-helios-trapped-ion-processor",
-          "report": "2026-10/2026-10-19-digest.md",
-          "score": 100,
-          "source": "Quantum Computing Report",
-          "themes": [
-            "QEC / Fault Tolerance"
-          ],
-          "title": "Quantinuum Demonstrates 99.9995% Logical Memory Fidelity on Helios Trapped-Ion Processor",
-          "url": "https://quantumcomputingreport.com/quantinuum-demonstrates-99-9995-logical-memory-fidelity-on-helios-trapped-ion-processor"
-        },
-        {
-          "date": "2026-10-19",
-          "key": "https://thequantuminsider.com/2026/10/19/quantinuum-reports-a-10x-reduction-in-logical-error-rate-on-helios",
-          "report": "2026-10/2026-10-19-digest.md",
-          "score": 57,
-          "source": "The Quantum Insider",
-          "themes": [
-            "Quantum Hardware"
-          ],
-          "title": "Quantinuum Reports a 10x Reduction in Logical Error Rate on Helios",
-          "url": "https://thequantuminsider.com/2026/10/19/quantinuum-reports-a-10x-reduction-in-logical-error-rate-on-helios"
-        },
-        {
-          "date": "2026-10-05",
-          "key": "https://quantumcomputingreport.com/quantinuum-and-the-university-of-western-australia-partner-to-advance-australias-hybrid-quantum-ai-hpc-ecosystem",
-          "report": "2026-10/2026-10-05-digest.md",
-          "score": 52,
-          "source": "Quantum Computing Report",
-          "themes": [
-            "Quantum Hardware"
-          ],
-          "title": "Quantinuum and The University of Western Australia Partner to Advance Australia\u2019s Hybrid Quantum-AI-HPC Ecosystem",
-          "url": "https://quantumcomputingreport.com/quantinuum-and-the-university-of-western-australia-partner-to-advance-australias-hybrid-quantum-ai-hpc-ecosystem"
-        },
-        {
-          "date": "2026-09-15",
-          "key": "https://quantumzeitgeist.com/quops-quantum-benchmark-quantinuum-sandia-labs",
-          "report": "2026-09/2026-09-15-digest.md",
-          "score": 50,
-          "source": "Quantum Zeitgeist",
-          "themes": [
-            "Quantum Hardware"
-          ],
-          "title": "Quantinuum and Sandia Labs launch QUOPS, a new quantum benchmark",
-          "url": "https://quantumzeitgeist.com/quops-quantum-benchmark-quantinuum-sandia-labs"
-        },
-        {
-          "date": "2026-09-14",
-          "key": "https://quantumnews.ai/hardware/evaluating-quantinuum-h2-s-trapped-ion-platform-in-2026",
-          "report": "2026-09/2026-09-14-digest.md",
-          "score": 38,
-          "source": "QuantumNews.ai",
-          "themes": [
-            "Quantum Hardware"
-          ],
-          "title": "Evaluating Quantinuum H2's Trapped Ion Platform in 2026",
-          "url": "https://quantumnews.ai/hardware/evaluating-quantinuum-h2-s-trapped-ion-platform-in-2026"
-        },
-        {
-          "date": "2026-09-13",
-          "key": "https://quantumzeitgeist.com/helix-heterogenous-qec-codes-boost-efficiency",
-          "report": "2026-09/2026-09-13-digest.md",
-          "score": 95,
-          "source": "QuantumNews.ai",
-          "themes": [
-            "QEC / Fault Tolerance"
-          ],
-          "title": "Heterogenous QEC codes boost efficiency in Quantinuum\u2019s Helix architecture",
-          "url": "https://quantumzeitgeist.com/helix-heterogenous-qec-codes-boost-efficiency"
-        },
-        {
-          "date": "2026-09-09",
-          "key": "https://quantumcomputingreport.com/quantinuum-finalizes-100-million-chips-act-rd-award-to-accelerate-trapped-ion-manufacturing",
-          "report": "2026-09/2026-09-09-digest.md",
-          "score": 92,
-          "source": "QuantumNews.ai",
-          "themes": [
-            "Quantum Hardware"
-          ],
-          "title": "Quantinuum Finalizes $100 Million CHIPS Act R&D Award to Accelerate Trapped-Ion Manufacturing",
-          "url": "https://quantumcomputingreport.com/quantinuum-finalizes-100-million-chips-act-rd-award-to-accelerate-trapped-ion-manufacturing"
-        },
-        {
-          "date": "2026-08-12",
-          "key": "https://quantumcomputingreport.com/quantinuum-and-oracle-partner-to-bring-helios-quantum-computer-to-oracle-cloud-infrastructure",
-          "report": "2026-08/2026-08-12-digest.md",
-          "score": 47,
-          "source": "QuantumNews.ai",
-          "themes": [
-            "Quantum Hardware"
-          ],
-          "title": "Quantinuum and Oracle Partner to Bring Helios Quantum Computer to Oracle Cloud Infrastructure",
-          "url": "https://quantumcomputingreport.com/quantinuum-and-oracle-partner-to-bring-helios-quantum-computer-to-oracle-cloud-infrastructure"
-        },
-        {
-          "date": "2026-08-12",
-          "key": "https://thequantuminsider.com/2026/08/12/quantinuum-and-oracle-partner-to-accelerate-hybrid-quantum-compute-adoption-on-oracle-cloud-infrastructure",
-          "report": "2026-08/2026-08-12-digest.md",
-          "score": 40,
-          "source": "The Quantum Insider",
-          "themes": [
-            "Quantum Hardware"
-          ],
-          "title": "Quantinuum and Oracle Partner to Accelerate Hybrid Quantum Compute Adoption on Oracle Cloud Infrastructure",
-          "url": "https://thequantuminsider.com/2026/08/12/quantinuum-and-oracle-partner-to-accelerate-hybrid-quantum-compute-adoption-on-oracle-cloud-infrastructure"
-        },
-        {
-          "date": "2026-08-04",
-          "key": "https://quantumzeitgeist.com/quantinuum-partnership-run-98-qubit-qft",
-          "report": "2026-08/2026-08-04-digest.md",
-          "score": 36,
-          "source": "Quantum Zeitgeist",
-          "themes": [
-            "Quantum Hardware"
-          ],
-          "title": "Quantinuum & Partners Run 98-Qubit Quantum Fourier Transform",
-          "url": "https://quantumzeitgeist.com/quantinuum-partnership-run-98-qubit-qft"
-        },
-        {
-          "date": "2026-07-29",
-          "key": "https://quantumnews.ai/cryptography/ibm-heron-vs-quantinuum-h2-evaluating-post-quantum-cryptography",
-          "report": "2026-07/2026-07-29-digest.md",
-          "score": 60,
-          "source": "QuantumNews.ai",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "IBM Heron vs Quantinuum H2: Evaluating Post-Quantum Cryptography",
-          "url": "https://quantumnews.ai/cryptography/ibm-heron-vs-quantinuum-h2-evaluating-post-quantum-cryptography"
-        },
-        {
-          "date": "2026-07-20",
-          "key": "https://quantumnews.ai/hardware/quantinuum-h2-vs-ibm-heron-cost-effective-quantum-fabrication",
-          "report": "2026-07/2026-07-20-digest.md",
-          "score": 14,
-          "source": "QuantumNews.ai",
-          "themes": [
-            "Quantum Hardware"
-          ],
-          "title": "Quantinuum H2 vs. IBM Heron: Cost-Effective Quantum Fabrication",
-          "url": "https://quantumnews.ai/hardware/quantinuum-h2-vs-ibm-heron-cost-effective-quantum-fabrication"
-        },
-        {
-          "date": "2026-06-22",
-          "key": "https://quantumzeitgeist.com/quantinuum-qnt",
-          "report": "2026-06/2026-06-22-digest.md",
-          "score": 45,
-          "source": "Quantum Zeitgeist",
-          "themes": [
-            "Quantum Hardware"
-          ],
-          "title": "Quantinuum (QNT): A Commercial History",
-          "url": "https://quantumzeitgeist.com/quantinuum-qnt"
-        }
-      ],
-      "evidence_count": 18,
-      "first_seen": "2026-06-22",
-      "historical_evidence_count": 0,
-      "latest_seen": "2026-12-06",
-      "momentum": "rising",
-      "name": "Quantinuum",
-      "prior_count": 0,
-      "priority": "high",
-      "recent_count": 3,
-      "status": "active",
-      "themes": [
-        "PQC / Crypto Agility",
-        "QEC / Fault Tolerance",
-        "Quantum Hardware",
-        "Standards / Government"
-      ],
-      "type": "company"
-    },
-    {
       "aliases": [
         "QuEra Computing"
       ],
@@ -4976,7 +5012,7 @@
       "latest_seen": "2026-11-24",
       "momentum": "declining",
       "name": "QuEra",
-      "prior_count": 2,
+      "prior_count": 1,
       "priority": "high",
       "recent_count": 0,
       "status": "quiet",
@@ -4992,8 +5028,20 @@
     {
       "aliases": [],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 12,
+      "current_evidence_count": 13,
       "evidence": [
+        {
+          "date": "2026-12-07",
+          "key": "https://www.digicert.com/blog/digicert-is-quantum-ready",
+          "report": "2026-12/2026-12-07-digest.md",
+          "score": 59,
+          "source": "DigiCert Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "DigiCert is quantum ready. Use our playbook. | DigiCert",
+          "url": "https://www.digicert.com/blog/digicert-is-quantum-ready"
+        },
         {
           "date": "2026-12-03",
           "key": "https://www.digicert.com/blog/before-you-promise-post-quantum-security",
@@ -5139,15 +5187,15 @@
           "url": "https://quantumzeitgeist.com/post-quantum-cryptography-digicerts-edition-simplifies"
         }
       ],
-      "evidence_count": 12,
+      "evidence_count": 13,
       "first_seen": "2026-08-03",
       "historical_evidence_count": 0,
-      "latest_seen": "2026-12-03",
+      "latest_seen": "2026-12-07",
       "momentum": "rising",
       "name": "DigiCert",
       "prior_count": 0,
       "priority": "high",
-      "recent_count": 1,
+      "recent_count": 2,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility"
@@ -5568,6 +5616,113 @@
     },
     {
       "aliases": [
+        "Post-Quantum Cryptography Alliance"
+      ],
+      "case_sensitive_aliases": [],
+      "current_evidence_count": 7,
+      "evidence": [
+        {
+          "date": "2026-12-07",
+          "key": "https://pqca.org/blog/2026/post-quantum-cryptography-migration-explained-and-how-pqca-helps",
+          "report": "2026-12/2026-12-07-digest.md",
+          "score": 65,
+          "source": "PQCA Blog and News",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Post-Quantum Cryptography Migration Explained\u2014and How PQCA Helps",
+          "url": "https://pqca.org/blog/2026/post-quantum-cryptography-migration-explained-and-how-pqca-helps"
+        },
+        {
+          "date": "2026-12-05",
+          "key": "https://lists.pqca.org/g/wg-readiness-tracking/message/19",
+          "report": "2026-12/2026-12-05-digest.md",
+          "score": 109,
+          "source": "PQCA Readiness Tracking",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Proposal: tracker for ML-KEM detection in TLS scanning tools",
+          "url": "https://lists.pqca.org/g/wg-readiness-tracking/message/19"
+        },
+        {
+          "date": "2026-10-14",
+          "key": "https://pqca.org/blog/2026/lfx-mentorship-adding-c-c-javascript-typescript-cryptographic-detection-to-sonar-cryptography",
+          "report": "2026-10/2026-10-14-digest.md",
+          "score": 52,
+          "source": "PQCA Blog and News",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "LFX Mentorship: Adding C/C++, Javascript/Typescript Cryptographic Detection to Sonar Cryptography",
+          "url": "https://pqca.org/blog/2026/lfx-mentorship-adding-c-c-javascript-typescript-cryptographic-detection-to-sonar-cryptography"
+        },
+        {
+          "date": "2026-10-07",
+          "key": "https://pqca.org/webinars/2026/from-discovery-to-remediation-operationalizing-cbom-for-quantum-safe-transformation",
+          "report": "2026-10/2026-10-07-digest.md",
+          "score": 138,
+          "source": "PQCA Blog and News",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "From Discovery to Remediation: Operationalizing CBOM for Quantum-Safe Transformation",
+          "url": "https://pqca.org/webinars/2026/from-discovery-to-remediation-operationalizing-cbom-for-quantum-safe-transformation"
+        },
+        {
+          "date": "2026-09-08",
+          "key": "https://pqca.org/blog/2026/sonar-cryptography-plugin",
+          "report": "2026-09/2026-09-08-digest.md",
+          "score": 52,
+          "source": "PQCA Blog and News",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Sonar Cryptography Plugin",
+          "url": "https://pqca.org/blog/2026/sonar-cryptography-plugin"
+        },
+        {
+          "date": "2026-07-27",
+          "key": "https://pqca.org/blog/2026/leadership-spotlight-qa-with-rodrigo-martin-sanchez-ledesma-oqs-tsc-co-chair",
+          "report": "2026-07/2026-07-27-digest.md",
+          "score": 63,
+          "source": "PQCA Blog and News",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Leadership Spotlight: Q&A With Rodrigo Mart\u00edn S\u00e1nchez-Ledesma, OQS TSC Co-Chair",
+          "url": "https://pqca.org/blog/2026/leadership-spotlight-qa-with-rodrigo-martin-sanchez-ledesma-oqs-tsc-co-chair"
+        },
+        {
+          "date": "2026-07-27",
+          "key": "https://pqca.org/blog/2026/member-spotlight-in-africa-pqcas-tools-meet-a-continents-backbone",
+          "report": "2026-07/2026-07-27-digest.md",
+          "score": 57,
+          "source": "PQCA Blog and News",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Member Spotlight: In Africa, PQCA\u2019s Tools Meet a Continent\u2019s Backbone",
+          "url": "https://pqca.org/blog/2026/member-spotlight-in-africa-pqcas-tools-meet-a-continents-backbone"
+        }
+      ],
+      "evidence_count": 7,
+      "first_seen": "2026-07-27",
+      "historical_evidence_count": 0,
+      "latest_seen": "2026-12-07",
+      "momentum": "rising",
+      "name": "PQCA",
+      "prior_count": 0,
+      "priority": "high",
+      "recent_count": 2,
+      "status": "active",
+      "themes": [
+        "PQC / Crypto Agility"
+      ],
+      "type": "consortium"
+    },
+    {
+      "aliases": [
         "Thales Group"
       ],
       "case_sensitive_aliases": [],
@@ -5979,101 +6134,6 @@
       "type": "government"
     },
     {
-      "aliases": [
-        "Post-Quantum Cryptography Alliance"
-      ],
-      "case_sensitive_aliases": [],
-      "current_evidence_count": 6,
-      "evidence": [
-        {
-          "date": "2026-12-05",
-          "key": "https://lists.pqca.org/g/wg-readiness-tracking/message/19",
-          "report": "2026-12/2026-12-05-digest.md",
-          "score": 109,
-          "source": "PQCA Readiness Tracking",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Proposal: tracker for ML-KEM detection in TLS scanning tools",
-          "url": "https://lists.pqca.org/g/wg-readiness-tracking/message/19"
-        },
-        {
-          "date": "2026-10-14",
-          "key": "https://pqca.org/blog/2026/lfx-mentorship-adding-c-c-javascript-typescript-cryptographic-detection-to-sonar-cryptography",
-          "report": "2026-10/2026-10-14-digest.md",
-          "score": 52,
-          "source": "PQCA Blog and News",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "LFX Mentorship: Adding C/C++, Javascript/Typescript Cryptographic Detection to Sonar Cryptography",
-          "url": "https://pqca.org/blog/2026/lfx-mentorship-adding-c-c-javascript-typescript-cryptographic-detection-to-sonar-cryptography"
-        },
-        {
-          "date": "2026-10-07",
-          "key": "https://pqca.org/webinars/2026/from-discovery-to-remediation-operationalizing-cbom-for-quantum-safe-transformation",
-          "report": "2026-10/2026-10-07-digest.md",
-          "score": 138,
-          "source": "PQCA Blog and News",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "From Discovery to Remediation: Operationalizing CBOM for Quantum-Safe Transformation",
-          "url": "https://pqca.org/webinars/2026/from-discovery-to-remediation-operationalizing-cbom-for-quantum-safe-transformation"
-        },
-        {
-          "date": "2026-09-08",
-          "key": "https://pqca.org/blog/2026/sonar-cryptography-plugin",
-          "report": "2026-09/2026-09-08-digest.md",
-          "score": 52,
-          "source": "PQCA Blog and News",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Sonar Cryptography Plugin",
-          "url": "https://pqca.org/blog/2026/sonar-cryptography-plugin"
-        },
-        {
-          "date": "2026-07-27",
-          "key": "https://pqca.org/blog/2026/leadership-spotlight-qa-with-rodrigo-martin-sanchez-ledesma-oqs-tsc-co-chair",
-          "report": "2026-07/2026-07-27-digest.md",
-          "score": 63,
-          "source": "PQCA Blog and News",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Leadership Spotlight: Q&A With Rodrigo Mart\u00edn S\u00e1nchez-Ledesma, OQS TSC Co-Chair",
-          "url": "https://pqca.org/blog/2026/leadership-spotlight-qa-with-rodrigo-martin-sanchez-ledesma-oqs-tsc-co-chair"
-        },
-        {
-          "date": "2026-07-27",
-          "key": "https://pqca.org/blog/2026/member-spotlight-in-africa-pqcas-tools-meet-a-continents-backbone",
-          "report": "2026-07/2026-07-27-digest.md",
-          "score": 57,
-          "source": "PQCA Blog and News",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Member Spotlight: In Africa, PQCA\u2019s Tools Meet a Continent\u2019s Backbone",
-          "url": "https://pqca.org/blog/2026/member-spotlight-in-africa-pqcas-tools-meet-a-continents-backbone"
-        }
-      ],
-      "evidence_count": 6,
-      "first_seen": "2026-07-27",
-      "historical_evidence_count": 0,
-      "latest_seen": "2026-12-05",
-      "momentum": "rising",
-      "name": "PQCA",
-      "prior_count": 0,
-      "priority": "high",
-      "recent_count": 1,
-      "status": "active",
-      "themes": [
-        "PQC / Crypto Agility"
-      ],
-      "type": "consortium"
-    },
-    {
       "aliases": [],
       "case_sensitive_aliases": [],
       "current_evidence_count": 1,
@@ -6407,12 +6467,12 @@
       "first_seen": "2026-09-03",
       "historical_evidence_count": 0,
       "latest_seen": "2026-11-30",
-      "momentum": "rising",
+      "momentum": "declining",
       "name": "CISA",
-      "prior_count": 0,
+      "prior_count": 1,
       "priority": "high",
-      "recent_count": 1,
-      "status": "active",
+      "recent_count": 0,
+      "status": "quiet",
       "themes": [
         "AI Security",
         "PQC / Crypto Agility"
@@ -6844,12 +6904,12 @@
       "first_seen": "2026-09-24",
       "historical_evidence_count": 1,
       "latest_seen": "2026-11-30",
-      "momentum": "rising",
+      "momentum": "declining",
       "name": "ETSI",
-      "prior_count": 0,
+      "prior_count": 1,
       "priority": "high",
-      "recent_count": 1,
-      "status": "active",
+      "recent_count": 0,
+      "status": "quiet",
       "themes": [
         "Quantum Networking",
         "Quantum Software / Tooling",
@@ -7975,8 +8035,20 @@
         "AWS Braket"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 11,
+      "current_evidence_count": 12,
       "evidence": [
+        {
+          "date": "2026-12-07",
+          "key": "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption",
+          "report": "2026-12/2026-12-07-digest.md",
+          "score": 97,
+          "source": "AWS Security Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Using ML-KEM keys in AWS KMS to replace RSA encryption",
+          "url": "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption"
+        },
         {
           "date": "2026-12-02",
           "key": "https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography",
@@ -8110,15 +8182,15 @@
           "url": "https://thequantuminsider.com/2026/06/24/classiq-and-hatch-advance-quantum-chemistry-in-singapore-running-on-aws"
         }
       ],
-      "evidence_count": 11,
+      "evidence_count": 12,
       "first_seen": "2026-06-24",
       "historical_evidence_count": 0,
-      "latest_seen": "2026-12-02",
-      "momentum": "declining",
+      "latest_seen": "2026-12-07",
+      "momentum": "rising",
       "name": "AWS",
-      "prior_count": 2,
+      "prior_count": 1,
       "priority": "medium",
-      "recent_count": 1,
+      "recent_count": 2,
       "status": "active",
       "themes": [
         "AI Security",
@@ -8891,7 +8963,7 @@
       "name": "Quantum error correction",
       "prior_count": 4,
       "priority": "critical",
-      "recent_count": 7,
+      "recent_count": 6,
       "status": "active",
       "themes": [
         "AI Security",
@@ -9419,9 +9491,9 @@
       "latest_seen": "2026-12-06",
       "momentum": "rising",
       "name": "Logical qubits",
-      "prior_count": 1,
+      "prior_count": 2,
       "priority": "critical",
-      "recent_count": 4,
+      "recent_count": 3,
       "status": "active",
       "themes": [
         "QEC / Fault Tolerance",
@@ -10158,9 +10230,9 @@
       "latest_seen": "2026-12-06",
       "momentum": "rising",
       "name": "Crypto-agility",
-      "prior_count": 0,
+      "prior_count": 1,
       "priority": "critical",
-      "recent_count": 9,
+      "recent_count": 8,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -10330,8 +10402,20 @@
         "Kyber"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 4,
+      "current_evidence_count": 5,
       "evidence": [
+        {
+          "date": "2026-12-07",
+          "key": "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption",
+          "report": "2026-12/2026-12-07-digest.md",
+          "score": 97,
+          "source": "AWS Security Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Using ML-KEM keys in AWS KMS to replace RSA encryption",
+          "url": "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption"
+        },
         {
           "date": "2026-12-05",
           "key": "https://lists.pqca.org/g/wg-readiness-tracking/message/19",
@@ -10453,15 +10537,15 @@
           "url": "https://eprint.iacr.org/2026/2137"
         }
       ],
-      "evidence_count": 7,
+      "evidence_count": 8,
       "first_seen": "2026-09-21",
       "historical_evidence_count": 3,
-      "latest_seen": "2026-12-05",
+      "latest_seen": "2026-12-07",
       "momentum": "rising",
       "name": "ML-KEM",
       "prior_count": 0,
       "priority": "critical",
-      "recent_count": 5,
+      "recent_count": 6,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility"
@@ -11012,9 +11096,9 @@
       "latest_seen": "2026-12-04",
       "momentum": "stable",
       "name": "Quantum key distribution",
-      "prior_count": 4,
+      "prior_count": 3,
       "priority": "high",
-      "recent_count": 5,
+      "recent_count": 4,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -11625,12 +11709,12 @@
       "first_seen": "2026-06-24",
       "historical_evidence_count": 1,
       "latest_seen": "2026-11-30",
-      "momentum": "rising",
+      "momentum": "declining",
       "name": "Quantum sensing",
-      "prior_count": 0,
+      "prior_count": 1,
       "priority": "medium",
-      "recent_count": 1,
-      "status": "active",
+      "recent_count": 0,
+      "status": "quiet",
       "themes": [
         "Quantum Hardware",
         "Quantum Networking",
@@ -11712,6 +11796,6 @@
       "type": "technology"
     }
   ],
-  "updated_at": "2026-12-07T05:45:09.901748+00:00",
+  "updated_at": "2026-12-08T09:26:36.664056+00:00",
   "version": 2
 }

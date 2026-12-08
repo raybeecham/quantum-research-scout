@@ -1622,9 +1622,9 @@
     },
     {
       "confidence": "medium",
-      "evidence_count": 2,
+      "evidence_count": 3,
       "historical_evidence_count": 0,
-      "latest_evidence_at": "2026-10-07",
+      "latest_evidence_at": "2026-12-07",
       "name": "PQCA",
       "priority": "high",
       "source_count": 1,
@@ -1646,6 +1646,22 @@
           "source": "PQCA Blog and News",
           "title": "From Discovery to Remediation: Operationalizing CBOM for Quantum-Safe Transformation",
           "url": "https://pqca.org/webinars/2026/from-discovery-to-remediation-operationalizing-cbom-for-quantum-safe-transformation"
+        },
+        {
+          "date": "2026-12-07",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum",
+            "pqc"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "PQCA Blog and News",
+          "title": "Post-Quantum Cryptography Migration Explained\u2014and How PQCA Helps",
+          "url": "https://pqca.org/blog/2026/post-quantum-cryptography-migration-explained-and-how-pqca-helps"
         },
         {
           "date": "2026-07-27",
@@ -2441,6 +2457,6 @@
     "not_assessed": 18,
     "organizations": 43
   },
-  "updated_at": "2026-12-07T05:45:10.642326+00:00",
+  "updated_at": "2026-12-08T09:26:37.768070+00:00",
   "version": 1
 }

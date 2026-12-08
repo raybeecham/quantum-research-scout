@@ -300,43 +300,10 @@
   ],
   "added": [],
   "baseline_initialized": false,
-  "changed": [
-    {
-      "authority": "authoritative",
-      "change_type": "changed",
-      "claim_id": "claim-3460f66b2436681b",
-      "confidence": "high",
-      "effective_date": "2026-10-01",
-      "first_observed_at": "2026-08-07T02:18:23.710417+00:00",
-      "last_observed_at": "2026-12-07T05:38:16.870633+00:00",
-      "object": null,
-      "predicate": "reported_amount",
-      "previous_object": null,
-      "previous_value": 201507.0,
-      "sources": [
-        {
-          "authority": "authoritative",
-          "content_hash": null,
-          "controlling_status": "not_asserted",
-          "evidence_id": "evidence-1ed6995f2597f6b4",
-          "locator": "reported_amount:5583968.0",
-          "title": "THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING\u2026",
-          "url": "https://www.usaspending.gov/award/ASST_NON_NA26OARX432C0081_013",
-          "verification_status": "source_reported"
-        }
-      ],
-      "subject": {
-        "identifier": "usaspending:NA26OARX432C0081",
-        "label": "THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING\u2026",
-        "node_id": "award:usaspending:NA26OARX432C0081",
-        "node_type": "award"
-      },
-      "value": 5583968.0
-    }
-  ],
+  "changed": [],
   "comparison_basis": "prior_successful_ledger_build",
-  "comparison_ended_at": "2026-12-07T05:38:16.870633+00:00",
-  "comparison_started_at": "2026-12-06T11:17:42.648949+00:00",
+  "comparison_ended_at": "2026-12-08T09:19:21.138841+00:00",
+  "comparison_started_at": "2026-12-07T05:38:16.870633+00:00",
   "conflict_opened": [],
   "conflict_resolved": [],
   "conflicts": [],
@@ -1252,19 +1219,19 @@
     }
   ],
   "scope_note": "Material claim-level changes observed since the prior ledger build. The initial build establishes a baseline and does not label every existing claim as new.",
-  "since": "2026-12-06T11:17:42.648949+00:00",
+  "since": "2026-12-07T05:38:16.870633+00:00",
   "summary": {
     "active_claims": 5239,
     "added": 0,
-    "changed": 1,
+    "changed": 0,
     "conflicts": 18,
     "conflicts_opened": 0,
     "conflicts_resolved": 0,
-    "material_changes": 28,
+    "material_changes": 27,
     "resolved": 27,
     "superseded": 0
   },
   "superseded": [],
-  "updated_at": "2026-12-07T05:38:16.870633+00:00",
+  "updated_at": "2026-12-08T09:19:21.138841+00:00",
   "version": 1
 }

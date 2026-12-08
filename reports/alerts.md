@@ -4,13 +4,13 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-07 05:45 UTC_
+_Updated 2026-12-08 09:26 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 50 | 2 | 12 | 11 | 27 |
+| 50 | 2 | 12 | 10 | 28 |
 
-## 🔴 Contract: IonQ 🆕
+## 🔴 Contract: IonQ
 
 - Severity: **critical**
 - Status: **contract**
@@ -51,14 +51,14 @@ _Updated 2026-12-07 05:45 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 QEC / Fault Tolerance has critical strategic importance and stable momentum.
+- 🔴 QEC / Fault Tolerance has critical strategic importance and declining momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Quantum Hardware
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Quantum Hardware has critical strategic importance and declining momentum.
+- 🔴 Quantum Hardware has critical strategic importance and stable momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Quantum Networking
@@ -93,7 +93,7 @@ _Updated 2026-12-07 05:45 UTC_
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 83.9% reliability with 10 warning day(s).
+- 🔴 81.6% reliability with 11 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🟠 Actionable signal: PQC / Crypto Agility
@@ -131,19 +131,11 @@ _Updated 2026-12-07 05:45 UTC_
 - 🎯 Standards / Government is actionable with high confidence.
 - [Open supporting view](signals.md)
 
-## 🟠 Changed: THE COOPERATIVE INSTITUTE FOR MARINE ECOSYSTEM AND RESOURCES STUDIES (CIMERS) IS HEADQUARTERED AT OREGON STATE UNIVERSITY'S HATFIELD MARINE SCIENCE CENTER ON THE WORKING… 🆕
-
-- Severity: **high**
-- Status: **changed**
-- reported amount · authority authoritative · 5583968.0
-- [Open direct evidence](https://www.usaspending.gov/award/ASST_NON_NA26OARX432C0081_013)
-- [Open supporting view](intelligence-changes.md)
-
 ## 🟠 Rising momentum: PQC / Crypto Agility
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 40 versus 18 in the prior period.
+- ↗️ Recent evidence is 43 versus 20 in the prior period.
 - [Open supporting view](signals.md)
 
 ## 🟠 Rising momentum: Patent Intelligence
@@ -171,7 +163,7 @@ _Updated 2026-12-07 05:45 UTC_
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 7 versus 3 in the prior period.
+- ↗️ Recent evidence is 7 versus 4 in the prior period.
 - [Open supporting view](signals.md)
 
 ## 🟡 Source stale: Accenture Quantum and PQC News
@@ -328,13 +320,6 @@ _Updated 2026-12-07 05:45 UTC_
 - The latest dated item is from 2026-11-12; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: QCi Press Releases
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-11-17; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
 ## 🟡 Source stale: QuEra Press Releases
 
 - Severity: **medium**
@@ -361,4 +346,18 @@ _Updated 2026-12-07 05:45 UTC_
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-05-19; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: USAspending · Golden Dome 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-08-10; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: USAspending · Post-Quantum Cybersecurity 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-11-01; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)

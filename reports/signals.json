@@ -4414,12 +4414,75 @@
           "source": "arXiv RSS cs.CR",
           "title": "Exploring The Industry Transition To Post-Quantum Cryptography",
           "url": "https://arxiv.org/abs/2612.07544"
+        },
+        {
+          "date": "2026-12-07",
+          "key": "https://quantumcomputingreport.com/binance-commits-10-million-to-post-quantum-blockchain-security-program-and-cold-wallet-migration",
+          "report": "2026-12/2026-12-07-digest.md",
+          "score": 55,
+          "source": "Quantum Computing Report",
+          "title": "Binance Commits $10 Million to Post-Quantum Blockchain Security Program and Cold Wallet Migration",
+          "url": "https://quantumcomputingreport.com/binance-commits-10-million-to-post-quantum-blockchain-security-program-and-cold-wallet-migration"
+        },
+        {
+          "date": "2026-12-07",
+          "key": "https://huggingface.co/blog/ssh-post-quantum",
+          "report": "2026-12/2026-12-07-digest.md",
+          "score": 55,
+          "source": "Hugging Face Technical Blog",
+          "title": "Post-quantum SSH on the Hub",
+          "url": "https://huggingface.co/blog/ssh-post-quantum"
+        },
+        {
+          "date": "2026-12-07",
+          "key": "https://www.digicert.com/blog/digicert-is-quantum-ready",
+          "report": "2026-12/2026-12-07-digest.md",
+          "score": 59,
+          "source": "DigiCert Blog",
+          "title": "DigiCert is quantum ready. Use our playbook. | DigiCert",
+          "url": "https://www.digicert.com/blog/digicert-is-quantum-ready"
+        },
+        {
+          "date": "2026-12-07",
+          "key": "https://pqca.org/blog/2026/post-quantum-cryptography-migration-explained-and-how-pqca-helps",
+          "report": "2026-12/2026-12-07-digest.md",
+          "score": 65,
+          "source": "PQCA Blog and News",
+          "title": "Post-Quantum Cryptography Migration Explained\u2014and How PQCA Helps",
+          "url": "https://pqca.org/blog/2026/post-quantum-cryptography-migration-explained-and-how-pqca-helps"
+        },
+        {
+          "date": "2026-12-07",
+          "key": "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption",
+          "report": "2026-12/2026-12-07-digest.md",
+          "score": 97,
+          "source": "AWS Security Blog",
+          "title": "Using ML-KEM keys in AWS KMS to replace RSA encryption",
+          "url": "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption"
+        },
+        {
+          "date": "2026-12-07",
+          "key": "https://quantumzeitgeist.com/btq-pqc-tool-free-tools-check",
+          "report": "2026-12/2026-12-07-digest.md",
+          "score": 104,
+          "source": "Quantum Zeitgeist",
+          "title": "The pqc tool BTQ launches free tools to check post-quantum host security",
+          "url": "https://quantumzeitgeist.com/btq-pqc-tool-free-tools-check"
+        },
+        {
+          "date": "2026-12-07",
+          "key": "https://quantumzeitgeist.com/arctic-wolf-quantum-readiness-review-cryptography",
+          "report": "2026-12/2026-12-07-digest.md",
+          "score": 114,
+          "source": "Quantum Zeitgeist",
+          "title": "Arctic Wolf launches quantum readiness review for post-quantum cryptography",
+          "url": "https://quantumzeitgeist.com/arctic-wolf-quantum-readiness-review-cryptography"
         }
       ],
       "first_seen": "2026-06-21",
       "follow_up": "Validate standards alignment and look for concrete migration, inventory, and deployment evidence.",
       "importance": "critical",
-      "latest_seen": "2026-12-06",
+      "latest_seen": "2026-12-07",
       "momentum": "rising",
       "organizations": [
         "The Quantum Insider",
@@ -4428,8 +4491,8 @@
         "Quantum Computing Report",
         "arXiv RSS cs.CR"
       ],
-      "prior_count": 18,
-      "recent_count": 40,
+      "prior_count": 20,
+      "recent_count": 43,
       "status": "actionable"
     },
     "Patent Intelligence": {
@@ -5929,13 +5992,22 @@
           "source": "arXiv RSS quant-ph",
           "title": "Cluster Decoders Part I: Near-Optimality on the Surface Code",
           "url": "https://arxiv.org/abs/2612.06400"
+        },
+        {
+          "date": "2026-12-07",
+          "key": "https://quantumzeitgeist.com/error-correction-riverlane-spans-six-quantum",
+          "report": "2026-12/2026-12-07-digest.md",
+          "score": 122,
+          "source": "Quantum Zeitgeist",
+          "title": "Riverlane\u2019s error correction spans six UK quantum hardware projects",
+          "url": "https://quantumzeitgeist.com/error-correction-riverlane-spans-six-quantum"
         }
       ],
       "first_seen": "2026-06-23",
       "follow_up": "Track logical error rates, code overhead, decoder performance, and hardware demonstrations.",
       "importance": "critical",
-      "latest_seen": "2026-12-06",
-      "momentum": "stable",
+      "latest_seen": "2026-12-07",
+      "momentum": "declining",
       "organizations": [
         "Quantum Zeitgeist",
         "Quantum Computing Report",
@@ -5943,8 +6015,8 @@
         "The Quantum Insider",
         "QuantumNews.ai"
       ],
-      "prior_count": 12,
-      "recent_count": 13,
+      "prior_count": 16,
+      "recent_count": 9,
       "status": "watching"
     },
     "Quantum Hardware": {
@@ -10152,13 +10224,40 @@
           "source": "Quantum Computing Report",
           "title": "IonQ Wins \u00a312.9 Million ($16.7 Million USD) UK ProQure Contract to Build 256-Qubit OCTET System at NQCC",
           "url": "https://quantumcomputingreport.com/ionq-wins-12-9-million-16-7-million-usd-uk-proqure-contract-to-build-256-qubit-octet-system-at-nqcc"
+        },
+        {
+          "date": "2026-12-07",
+          "key": "https://quantumcomputingreport.com/nord-quantique-expands-series-a-financing-to-us64-million-at-us1-4-billion-valuation",
+          "report": "2026-12/2026-12-07-digest.md",
+          "score": 70,
+          "source": "Quantum Computing Report",
+          "title": "Nord Quantique Expands Series A Financing to US$64 Million at US$1.4 Billion Valuation",
+          "url": "https://quantumcomputingreport.com/nord-quantique-expands-series-a-financing-to-us64-million-at-us1-4-billion-valuation"
+        },
+        {
+          "date": "2026-12-07",
+          "key": "https://quantumzeitgeist.com/scaling-superconducting-qubits-harder-quantinuum",
+          "report": "2026-12/2026-12-07-digest.md",
+          "score": 81,
+          "source": "Quantum Zeitgeist",
+          "title": "Scaling superconducting qubits is harder, Quantinuum analysis shows",
+          "url": "https://quantumzeitgeist.com/scaling-superconducting-qubits-harder-quantinuum"
+        },
+        {
+          "date": "2026-12-07",
+          "key": "https://quantumzeitgeist.com/trapped-ion-quantum-platform-government-quantinuum",
+          "report": "2026-12/2026-12-07-digest.md",
+          "score": 100,
+          "source": "Quantum Zeitgeist",
+          "title": "UK government backs Quantinuum\u2019s trapped-ion quantum platform",
+          "url": "https://quantumzeitgeist.com/trapped-ion-quantum-platform-government-quantinuum"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Compare scaling claims with error rates, manufacturability, integration, and delivered systems.",
       "importance": "critical",
-      "latest_seen": "2026-12-06",
-      "momentum": "declining",
+      "latest_seen": "2026-12-07",
+      "momentum": "stable",
       "organizations": [
         "Quantum Zeitgeist",
         "The Quantum Insider",
@@ -10166,8 +10265,8 @@
         "Quantum Computing Report",
         "arXiv RSS quant-ph"
       ],
-      "prior_count": 22,
-      "recent_count": 12,
+      "prior_count": 19,
+      "recent_count": 14,
       "status": "watching"
     },
     "Quantum Networking": {
@@ -12233,12 +12332,30 @@
           "source": "Quantum Zeitgeist",
           "title": "Logical qubits routed in batches boost quantum network capacity tenfold",
           "url": "https://quantumzeitgeist.com/chicago-logical-qubits-routed-batches-boost"
+        },
+        {
+          "date": "2026-12-07",
+          "key": "https://quantumcomputingreport.com/photonic-inc-and-maybell-quantum-partner-on-modular-cryogenic-cooling-for-distributed-quantum-systems",
+          "report": "2026-12/2026-12-07-digest.md",
+          "score": 58,
+          "source": "Quantum Computing Report",
+          "title": "Photonic Inc. and Maybell Quantum Partner on Modular Cryogenic Cooling for Distributed Quantum Systems",
+          "url": "https://quantumcomputingreport.com/photonic-inc-and-maybell-quantum-partner-on-modular-cryogenic-cooling-for-distributed-quantum-systems"
+        },
+        {
+          "date": "2026-12-07",
+          "key": "https://thequantuminsider.com/2026/12/07/photonic-maybell-quantum-modular-quantum-cooling",
+          "report": "2026-12/2026-12-07-digest.md",
+          "score": 62,
+          "source": "The Quantum Insider",
+          "title": "Photonic Inc. and Maybell Target Scalable Cooling for Distributed Quantum Computing",
+          "url": "https://thequantuminsider.com/2026/12/07/photonic-maybell-quantum-modular-quantum-cooling"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Watch for measured entanglement distance, fidelity, repeater progress, and deployed links.",
       "importance": "critical",
-      "latest_seen": "2026-12-04",
+      "latest_seen": "2026-12-07",
       "momentum": "stable",
       "organizations": [
         "Quantum Zeitgeist",
@@ -12247,8 +12364,8 @@
         "Quantum Computing Report",
         "arXiv RSS quant-ph"
       ],
-      "prior_count": 18,
-      "recent_count": 14,
+      "prior_count": 13,
+      "recent_count": 11,
       "status": "watching"
     },
     "Quantum Sensing": {
@@ -14984,12 +15101,21 @@
           "source": "The Quantum Insider",
           "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
           "url": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing"
+        },
+        {
+          "date": "2026-12-07",
+          "key": "https://quantumcomputingreport.com/epb-secures-4-2-million-nist-grant-to-expand-quantum-computing-fellowship-and-grid-optimization-program",
+          "report": "2026-12/2026-12-07-digest.md",
+          "score": 66,
+          "source": "Quantum Computing Report",
+          "title": "EPB Secures $4.2 Million NIST Grant to Expand Quantum Computing Fellowship and Grid Optimization Program",
+          "url": "https://quantumcomputingreport.com/epb-secures-4-2-million-nist-grant-to-expand-quantum-computing-fellowship-and-grid-optimization-program"
         }
       ],
       "first_seen": "2026-07-21",
       "follow_up": "Monitor deadlines, procurement language, final standards, and implementation guidance.",
       "importance": "critical",
-      "latest_seen": "2026-12-06",
+      "latest_seen": "2026-12-07",
       "momentum": "rising",
       "organizations": [
         "The Quantum Insider",
@@ -14998,11 +15124,11 @@
         "Quantum Zeitgeist",
         "Quantum Computing Report"
       ],
-      "prior_count": 3,
+      "prior_count": 4,
       "recent_count": 7,
       "status": "actionable"
     }
   },
-  "updated_at": "2026-12-07T05:45:09.888459+00:00",
+  "updated_at": "2026-12-08T09:26:36.644595+00:00",
   "version": 1
 }

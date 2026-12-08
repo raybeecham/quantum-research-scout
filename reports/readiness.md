@@ -4,7 +4,7 @@
 
 [Entity Watch](entity-watch.md) · [Historical Evidence](historical-evidence.md) · [Standards Timeline](standards-timeline.md)
 
-_Updated 2026-12-07 05:45 UTC_
+_Updated 2026-12-08 09:26 UTC_
 
 Public evidence indicates observed activity, not an audit of an organization's internal cryptographic posture.
 
@@ -26,7 +26,7 @@ Assessed **25 of 43** configured organizations.
 | NSA | Planning | high | 6 | 4 | 3 | 2026-12-04 |
 | Thales | Planning | high | 4 | 3 | 0 | 2026-11-24 |
 | CISA | Planning | medium | 2 | 1 | 0 | 2026-11-05 |
-| PQCA | Inventory | medium | 2 | 1 | 0 | 2026-10-07 |
+| PQCA | Inventory | medium | 3 | 1 | 0 | 2026-12-07 |
 | Deloitte | Inventory | low | 1 | 1 | 1 | Unknown |
 | Cloudflare | Awareness | high | 12 | 4 | 0 | 2026-12-03 |
 | IETF | Awareness | high | 4 | 3 | 3 | 2026-11-12 |
