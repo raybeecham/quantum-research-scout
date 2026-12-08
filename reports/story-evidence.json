@@ -4894,6 +4894,67 @@
         }
       ]
     },
+    "https://arxiv.org/abs/2612.08803": {
+      "captures": [
+        {
+          "excerpts": [
+            "ML-DSA-44 implementations can write a candidate signature to a caller-visible buffer before local verification finishes",
+            "We compare direct publication, private staging and key-bound masked publication on emulated RV32IMC and Cortex-M3 binaries",
+            "A signature can pass public verification while its response is inconsistent with the signer's mask"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-07",
+              "report_date": "2026-12-08",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.08803"
+            }
+          ],
+          "title": "Fault Limits of Key-Bound Masked Publication for ML-DSA-44: Cross-ISA Counterexamples, Key Recovery, and a Hardened Release Decision"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.09114": {
+      "captures": [
+        {
+          "excerpts": [
+            "Hamiltonian time evolution simulation is a leading application of fault-tolerant quantum computers, but the executed program is several approximations away from the domain physics",
+            "Existing compiler workflows typically assign a static unitary approximation error budget per compilation layer"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-07",
+              "report_date": "2026-12-08",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.09114"
+            }
+          ],
+          "title": "Concolic End-to-end Error Budgeting for Fault-Tolerant Quantum Hamiltonian Simulation"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.09313": {
+      "captures": [
+        {
+          "excerpts": [
+            "We propose an extension of the detector error model for designing universal fault-tolerant quantum circuits, which is a natural generalization of \\texttt{stim}'s detector error model in the presence of $T$-gates",
+            "For many magic state preparation protocols, the model lets us simulate the exact measurement statistics of detectors and logical observables purely from Pauli stabilizer operations"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-07",
+              "report_date": "2026-12-08",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.09313"
+            }
+          ],
+          "title": "Extended detector error model"
+        }
+      ]
+    },
     "https://aws.amazon.com/blogs/quantum-computing/combating-quantum-noise-with-aws-university-of-washington-capstone-project": {
       "captures": [
         {
@@ -8896,6 +8957,13 @@
             {
               "published_date": "2026-12-07",
               "report_date": "2026-12-07",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/epb-secures-4-2-million-nist-grant-to-expand-quantum-computing-fellowship-and-grid-optimization-program"
+            },
+            {
+              "published_date": "2026-12-07",
+              "report_date": "2026-12-08",
               "sequence": 0,
               "source": "Quantum Computing Report",
               "url": "https://quantumcomputingreport.com/epb-secures-4-2-million-nist-grant-to-expand-quantum-computing-fellowship-and-grid-optimization-program"
@@ -26915,6 +26983,25 @@
             }
           ],
           "title": "Photonic Inc. and Maybell Target Scalable Cooling for Distributed Quantum Computing"
+        }
+      ]
+    },
+    "https://thequantuminsider.com/2026/12/08/sparrow-quantum-and-singapores-cqt-team-up-on-quantum-networks": {
+      "captures": [
+        {
+          "excerpts": [
+            "Sparrow Quantum, a quantum computing company building the photonic platform for fault-tolerant processors and connected quantum systems, has kick-started a new collaboration with Singapore’s Centre for Quantum..."
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-08",
+              "report_date": "2026-12-08",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/08/sparrow-quantum-and-singapores-cqt-team-up-on-quantum-networks"
+            }
+          ],
+          "title": "Sparrow Quantum and Singapore’s CQT Team Up on Quantum Networks"
         }
       ]
     },
