@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T22:45:48.042162+00:00",
+  "updated_at": "2026-12-08T23:45:54.081943+00:00",
   "records": {
     "https://quantumzeitgeist.com/error-correction-riverlane-spans-six-quantum": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/riverlanes-error-correction-spans-six-uk-quantum-hardware-1200x630.png",
@@ -69,6 +69,16 @@
       "page_url": "https://arxiv.org/abs/2612.09313",
       "status": "unavailable",
       "fetched_at": "2026-12-08T09:46:05.004370+00:00"
+    },
+    "https://arxiv.org/abs/2612.08566": {
+      "page_url": "https://arxiv.org/abs/2612.08566",
+      "status": "unavailable",
+      "fetched_at": "2026-12-08T22:45:48.042162+00:00"
+    },
+    "https://arxiv.org/abs/2612.09245": {
+      "page_url": "https://arxiv.org/abs/2612.09245",
+      "status": "unavailable",
+      "fetched_at": "2026-12-08T22:45:48.042162+00:00"
     },
     "https://quantumcomputingreport.com/florida-state-university-launches-2-1-million-multi-node-quantum-networking-testbed": {
       "image_url": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-117.png",
@@ -166,6 +176,11 @@
       "fetched_at": "2026-12-08T19:46:17.251780+00:00",
       "status": "ok"
     },
+    "https://quantumzeitgeist.com/quera-computing-source-quantum-digital-framework": {
+      "page_url": "https://quantumzeitgeist.com/quera-computing-source-quantum-digital-framework",
+      "status": "failed",
+      "fetched_at": "2026-12-08T22:45:48.042162+00:00"
+    },
     "https://quantumzeitgeist.com/scaling-superconducting-qubits-harder-quantinuum": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/scaling-superconducting-qubits-harder-quantinuum-analysis-1200x630.png",
       "page_url": "https://quantumzeitgeist.com/scaling-superconducting-qubits-harder-quantinuum",
@@ -212,6 +227,14 @@
       "publisher": "PQCA Blog and News",
       "provenance": "og:image",
       "fetched_at": "2026-12-08T09:27:19.577782+00:00",
+      "status": "ok"
+    },
+    "https://thequantuminsider.com/2026/12/08/what-can-ai-actually-prove-about-quantum-resistant-signature": {
+      "image_url": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-08_17-41.png",
+      "page_url": "https://thequantuminsider.com/2026/12/08/what-can-ai-actually-prove-about-quantum-resistant-signature",
+      "publisher": "The Quantum Insider",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-08T22:45:48.042162+00:00",
       "status": "ok"
     },
     "https://quantumzeitgeist.com/davidson-technologies-d-wave-acquisition": {
@@ -813,11 +836,6 @@
       "fetched_at": "2026-12-03T13:15:35.476844+00:00",
       "status": "ok"
     },
-    "https://pqshield.com/events/we-are-attending-pkic": {
-      "page_url": "https://pqshield.com/events/we-are-attending-pkic",
-      "status": "unavailable",
-      "fetched_at": "2026-12-07T22:47:50.414555+00:00"
-    },
     "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography": {
       "image_url": "https://www.ncsc.gov.uk/sites/default/files/styles/uncropped_lg/public/images/alert-no-logo-night-purple%402x.png?itok=qfYztNKo",
       "page_url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
@@ -1171,29 +1189,34 @@
       "status": "unavailable",
       "fetched_at": "2026-12-08T00:45:59.043880+00:00"
     },
-    "https://arxiv.org/abs/2612.08566": {
-      "page_url": "https://arxiv.org/abs/2612.08566",
-      "fetched_at": "2026-12-08T22:45:48.042162+00:00",
-      "status": "unavailable"
-    },
-    "https://arxiv.org/abs/2612.09245": {
-      "page_url": "https://arxiv.org/abs/2612.09245",
-      "fetched_at": "2026-12-08T22:45:48.042162+00:00",
-      "status": "unavailable"
-    },
-    "https://quantumzeitgeist.com/quera-computing-source-quantum-digital-framework": {
-      "page_url": "https://quantumzeitgeist.com/quera-computing-source-quantum-digital-framework",
-      "fetched_at": "2026-12-08T22:45:48.042162+00:00",
-      "status": "failed",
-      "reason": "http_403"
-    },
-    "https://thequantuminsider.com/2026/12/08/what-can-ai-actually-prove-about-quantum-resistant-signature": {
-      "image_url": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-08_17-41.png",
-      "page_url": "https://thequantuminsider.com/2026/12/08/what-can-ai-actually-prove-about-quantum-resistant-signature",
-      "publisher": "The Quantum Insider",
+    "https://www.qusecure.com/how-to-evaluate-pqc-and-crypto-agility-platforms": {
+      "image_url": "https://www.qusecure.com/og/how-to-evaluate-pqc-and-crypto-agility-platforms.jpg",
+      "page_url": "https://www.qusecure.com/how-to-evaluate-pqc-and-crypto-agility-platforms",
+      "publisher": "QuSecure Press Releases",
       "provenance": "og:image",
-      "fetched_at": "2026-12-08T22:45:48.042162+00:00",
+      "fetched_at": "2026-12-08T23:45:54.081943+00:00",
       "status": "ok"
+    },
+    "https://quantumzeitgeist.com/wolftpm-firmware-tpm-wolfssl-implements": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/wolfssl-implements-firmware-tpm-1200x630.png",
+      "page_url": "https://quantumzeitgeist.com/wolftpm-firmware-tpm-wolfssl-implements",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-08T23:45:54.081943+00:00",
+      "status": "ok"
+    },
+    "https://www.qusecure.com/pqc-migration-without-replacing-infrastructure": {
+      "image_url": "https://www.qusecure.com/og/pqc-migration-without-replacing-infrastructure.jpg",
+      "page_url": "https://www.qusecure.com/pqc-migration-without-replacing-infrastructure",
+      "publisher": "QuSecure Press Releases",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-08T23:45:54.081943+00:00",
+      "status": "ok"
+    },
+    "https://pqshield.com/events/we-are-attending-pkic": {
+      "page_url": "https://pqshield.com/events/we-are-attending-pkic",
+      "fetched_at": "2026-12-08T23:45:54.081943+00:00",
+      "status": "unavailable"
     }
   }
 }
