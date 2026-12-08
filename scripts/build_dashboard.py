@@ -13,7 +13,7 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from pqc_quantum_research_agent.briefing import build_reading_brief  # noqa: E402
-from pqc_quantum_research_agent.conferences import validate_directory  # noqa: E402
+from pqc_quantum_research_agent.conferences import public_conference_directory  # noqa: E402
 from pqc_quantum_research_agent.config import load_config  # noqa: E402
 from pqc_quantum_research_agent.dashboard_data import (  # noqa: E402
     PACKS,
@@ -25,11 +25,15 @@ from pqc_quantum_research_agent.discovery import write_discovery  # noqa: E402
 from pqc_quantum_research_agent.evidence_review import build_evidence_review  # noqa: E402
 from pqc_quantum_research_agent.news_coverage import build_news_coverage  # noqa: E402
 from pqc_quantum_research_agent.news_intelligence import build_news_intelligence  # noqa: E402
+from pqc_quantum_research_agent.patents import normalize_patent_dashboard_snapshot  # noqa: E402
 from pqc_quantum_research_agent.primary_evidence import (  # noqa: E402
     load_primary_evidence,
     primary_evidence_for_story,
 )
-from pqc_quantum_research_agent.publication import write_publication_manifest  # noqa: E402
+from pqc_quantum_research_agent.publication import (  # noqa: E402
+    PRIVATE_DASHBOARD_FIELDS,
+    write_publication_manifest,
+)
 from pqc_quantum_research_agent.story_archive import (  # noqa: E402
     prepare_story_archive,
     write_story_archive,
@@ -44,6 +48,7 @@ def build_dashboard(
     output_dir: str | Path,
     *,
     repo_url: str = "https://github.com/raybeecham/quantum-research-scout",
+    public_only: bool = False,
 ) -> Path:
     root = Path(project_root)
     output = Path(output_dir)
@@ -51,8 +56,18 @@ def build_dashboard(
     conference_path = root / "reports/conferences.json"
     if not conference_path.exists():
         conference_path = assets / "conferences.json"
-    validate_directory(conference_path)
+    conference_json = (
+        json.dumps(
+            public_conference_directory(conference_path), ensure_ascii=False, separators=(",", ":")
+        )
+        + "\n"
+    )
     reports = root / "reports"
+
+    def private_report(name, default):
+        # A public build must not read any private inputs, even if present on disk.
+        return default if public_only else _read_json(reports / name, default)
+
     citations = _read_json(reports / "citations.json", {"records": {}})
     output.mkdir(parents=True, exist_ok=True)
     (output / "data").mkdir(parents=True, exist_ok=True)
@@ -78,6 +93,22 @@ def build_dashboard(
         {"summary": {}, "collector_metrics": [], "reason_counts": [], "quarantined_evidence": []},
     )
     alerts = _read_json(reports / "alerts.json", {"alerts": [], "active_count": 0, "new_count": 0})
+    if public_only:
+        # Alert generation also consumes the private-dependent claim change report.
+        # Retain only alerts built from public signals, entities and source health.
+        allowed_types = {
+            "entity_contract",
+            "signal_critical",
+            "signal_actionable",
+            "signal_rising",
+            "source_stale",
+            "source_failing",
+        }
+        alerts["alerts"] = [
+            row for row in alerts.get("alerts", []) if row.get("type") in allowed_types
+        ]
+        alerts["active_count"] = len(alerts["alerts"])
+        alerts["new_count"] = sum(bool(row.get("is_new")) for row in alerts["alerts"])
     entity_watch = _read_json(reports / "entity-watch.json", {"entities": [], "technologies": []})
     readiness = _read_json(reports / "readiness.json", {"organizations": [], "summary": {}})
     standards = _read_json(reports / "standards-timeline.json", {"milestones": [], "summary": {}})
@@ -98,32 +129,32 @@ def build_dashboard(
         reports / "contractor-enrichment.json",
         {"contractors": [], "summary": {}},
     )
-    procurement_intelligence = _read_json(
-        reports / "procurement-intelligence.json",
+    procurement_intelligence = private_report(
+        "procurement-intelligence.json",
         {"opportunities": [], "summary": {}},
     )
-    bid_no_bid = _read_json(
-        reports / "bid-no-bid.json",
+    bid_no_bid = private_report(
+        "bid-no-bid.json",
         {"briefs": [], "summary": {}},
     )
-    pursuits = _read_json(
-        reports / "pursuits.json",
+    pursuits = private_report(
+        "pursuits.json",
         {"pursuits": [], "summary": {}},
     )
-    claim_ledger = _read_json(
-        reports / "claim-ledger.json",
+    claim_ledger = private_report(
+        "claim-ledger.json",
         {"claims": [], "summary": {}},
     )
-    intelligence_changes = _read_json(
-        reports / "intelligence-changes.json",
+    intelligence_changes = private_report(
+        "intelligence-changes.json",
         {"summary": {}, "added": [], "changed": [], "resolved": [], "conflicts": []},
     )
-    temporal_intelligence = _read_json(
-        reports / "temporal-intelligence.json",
+    temporal_intelligence = private_report(
+        "temporal-intelligence.json",
         {"summary": {}, "priority_events": [], "upcoming": []},
     )
-    strategic_forecasts = _read_json(
-        reports / "strategic-forecasts.json",
+    strategic_forecasts = private_report(
+        "strategic-forecasts.json",
         {
             "summary": {},
             "calibration": {},
@@ -136,6 +167,7 @@ def build_dashboard(
         reports / "patents.json",
         {"patents": [], "summary": {"total": 0, "last_30_days": 0, "unique_assignees": 0}},
     )
+    patents = normalize_patent_dashboard_snapshot(patents)
     generated_at = datetime.now(timezone.utc).isoformat()
     payload = {
         "reading_brief": build_reading_brief(
@@ -147,6 +179,7 @@ def build_dashboard(
         ),
         "citation_records": citations.get("records", {}),
         "generated_at": generated_at,
+        "audience": "public" if public_only else "local",
         "repository_url": repo_url.rstrip("/"),
         "signals": _dashboard_signals(signals),
         "source_health": source_health,
@@ -247,9 +280,13 @@ def build_dashboard(
         "patents": _dashboard_patents(patents),
         "reports": _report_links(reports, repo_url.rstrip("/")),
     }
-    payload["evidence_review"] = build_evidence_review(
-        payload["reading_brief"], federal_missions, historical
-    )
+    if public_only:
+        for field in PRIVATE_DASHBOARD_FIELDS:
+            payload.pop(field, None)
+    else:
+        payload["evidence_review"] = build_evidence_review(
+            payload["reading_brief"], federal_missions, historical
+        )
     # Image enrichment is a separate, bounded collection step. The site build
     # stays offline and uses only previews tied to the exact source article.
     image_cache = _read_json(reports / "story-images.json", {"records": {}})
@@ -349,20 +386,17 @@ def build_dashboard(
         "patent-watch.js",
         "math.js",
     )
-    version_input = generated_at + "".join(
-        (conference_path if name == "conferences.json" else assets / name).read_text(
-            encoding="utf-8"
-        )
-        for name in asset_names
-    )
+
+    def asset_text(name: str) -> str:
+        if name == "conferences.json":
+            return conference_json
+        return (assets / name).read_text(encoding="utf-8")
+
+    version_input = generated_at + "".join(asset_text(name) for name in asset_names)
     asset_version = hashlib.sha256(version_input.encode("utf-8")).hexdigest()[:12]
     payload["build_id"] = asset_version
     for name in asset_names:
-        content = (
-            (conference_path if name == "conferences.json" else assets / name)
-            .read_text(encoding="utf-8")
-            .replace("__ASSET_VERSION__", asset_version)
-        )
+        content = asset_text(name).replace("__ASSET_VERSION__", asset_version)
         (output / name).write_text(content, encoding="utf-8")
 
     if (assets / "vendor").is_dir():
@@ -397,7 +431,7 @@ def build_dashboard(
             for file in (assets / folder).rglob("*")
             if file.is_file()
         )
-    write_publication_manifest(output, public_files, asset_version)
+    write_publication_manifest(output, public_files, asset_version, audience=payload["audience"])
     return data_path
 
 
@@ -706,8 +740,15 @@ def main() -> int:
     parser.add_argument(
         "--repo-url", default="https://github.com/raybeecham/quantum-research-scout"
     )
+    parser.add_argument(
+        "--public", action="store_true", help="Exclude private workbench inputs and output."
+    )
     args = parser.parse_args()
-    print(build_dashboard(args.project_root, args.output, repo_url=args.repo_url))
+    print(
+        build_dashboard(
+            args.project_root, args.output, repo_url=args.repo_url, public_only=args.public
+        )
+    )
     return 0
 
 

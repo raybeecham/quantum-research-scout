@@ -507,3 +507,38 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Public readers get the briefing; local research tools stay available on the local build. */
+html[data-audience="public"]
+  :is(
+    a[href="#questions"],
+    a[href="#investigations"],
+    a[href="#decisions"],
+    a[href="#decision-center"],
+    #pursuit-report-link,
+    #bid-report-link,
+    [data-briefing-question]
+  ) {
+  display: none !important;
+}
+.pqc-deadlines {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+.pqc-deadlines li {
+  border-top: 1px solid var(--line);
+  padding-block: 0.75rem;
+}
+.pqc-deadlines p {
+  margin-block: 0.5rem;
+}
+#sources .table-wrap {
+  max-width: 100%;
+}
+#sources table :is(th, td) {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}

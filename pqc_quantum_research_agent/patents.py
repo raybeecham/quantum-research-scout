@@ -10,6 +10,9 @@ from .models import ResearchItem
 from .report import is_report_relevant
 from .text import compact_summary
 
+US_APPLICATION_PUBLICATION = re.compile(r"US[0-9]{11}A[129]\Z")
+
+
 STRATEGIC_DOMAIN_RULES: tuple[tuple[str, int, re.Pattern[str]], ...] = (
     (
         "Post-quantum cryptography",
@@ -118,16 +121,7 @@ def write_patent_tracker(
         or str(item["publication_date"]) >= cutoff
     ]
     records, families = _enrich_patent_families(records, generated)
-    records.sort(
-        key=lambda item: (
-            int(item.get("strategic_significance_score") or 0),
-            int(item.get("strategic_relevance_score") or 0),
-            int(item.get("score") or 0),
-            str(item.get("publication_date") or ""),
-            str(item.get("title") or ""),
-        ),
-        reverse=True,
-    )
+    records.sort(key=_patent_rank_key, reverse=True)
     records = records[:max_items]
     recent_cutoff = (generated - timedelta(days=30)).date().isoformat()
     assignees = {str(item.get("assignee")) for item in records if item.get("assignee")}
@@ -302,6 +296,75 @@ def _merge_record(existing: dict, incoming: dict) -> dict:
     return merged
 
 
+def _is_us_application_publication(value: object) -> bool:
+    return bool(US_APPLICATION_PUBLICATION.fullmatch(_normalized_patent_identifier(value)))
+
+
+def _patent_rank_key(item: dict) -> tuple[int, int, int, str, str]:
+    return (
+        int(item.get("strategic_significance_score") or 0),
+        int(item.get("strategic_relevance_score") or 0),
+        int(item.get("score") or 0),
+        str(item.get("publication_date") or ""),
+        str(item.get("title") or ""),
+    )
+
+
+def normalize_patent_dashboard_snapshot(payload: dict) -> dict:
+    """Correct stale patent document stages without modifying the collected source ledger."""
+    items = payload.get("patents") or []
+    changed = [
+        item
+        for item in items
+        if item.get("document_type") != "application"
+        and _is_us_application_publication(item.get("publication_number"))
+    ]
+    if not changed:
+        return payload
+    try:
+        generated = datetime.fromisoformat(str(payload.get("updated_at")))
+    except ValueError:
+        generated = None
+    records = []
+    changed_ids = {id(item) for item in changed}
+    for item in items:
+        record = item
+        if id(item) in changed_ids:
+            record = _normalize_patent_enrichment(item)
+            significance, factors = _strategic_significance(record, generated)
+            record["strategic_significance_score"] = significance
+            record["significance_label"] = _significance_label(significance)
+            record["significance_factors"] = factors
+        members = record.get("family_members")
+        if isinstance(members, list) and any(
+            isinstance(ref, dict)
+            and ref.get("document_type") != "application"
+            and _is_us_application_publication(ref.get("publication_number"))
+            for ref in members
+        ):
+            record = {
+                **record,
+                "family_members": [
+                    {**ref, "document_type": "application"}
+                    if isinstance(ref, dict)
+                    and _is_us_application_publication(ref.get("publication_number"))
+                    else ref
+                    for ref in members
+                ],
+            }
+        records.append(record)
+    records.sort(key=_patent_rank_key, reverse=True)
+    return {
+        **payload,
+        "patents": records,
+        "summary": {
+            **(payload.get("summary") or {}),
+            "applications": sum(item.get("document_type") == "application" for item in records),
+            "grants": sum(item.get("document_type") == "grant" for item in records),
+        },
+    }
+
+
 def _normalize_patent_enrichment(item: dict) -> dict:
     record = dict(item)
     publication_number = _normalized_patent_identifier(record.get("publication_number"))
@@ -313,7 +376,13 @@ def _normalize_patent_enrichment(item: dict) -> dict:
     patent_number = _normalized_patent_identifier(record.get("patent_number"))
     kind_match = re.search(r"([A-Z]\d)$", publication_number)
     kind_code = kind_match.group(1) if kind_match else None
-    if record.get("grant_date") or patent_number or (kind_code and kind_code[0] in {"B", "E", "S"}):
+    if _is_us_application_publication(publication_number):
+        # A Patent File Wrapper case can include both a pre-grant publication and
+        # a later grant. The case metadata does not change this document's kind.
+        document_type = "application"
+    elif (
+        record.get("grant_date") or patent_number or (kind_code and kind_code[0] in {"B", "E", "S"})
+    ):
         document_type = "grant"
     elif publication_number or application_number:
         document_type = "application"
@@ -451,7 +520,7 @@ def _patent_family_key(item: dict) -> tuple[str, str]:
     return f"publication:{publication or item.get('key')}", "single publication"
 
 
-def _strategic_significance(item: dict, generated: datetime) -> tuple[int, list[str]]:
+def _strategic_significance(item: dict, generated: datetime | None) -> tuple[int, list[str]]:
     factors: list[str] = []
     relevance = int(item.get("strategic_relevance_score") or 0)
     score = min(55, round(relevance * 0.4))
@@ -462,7 +531,13 @@ def _strategic_significance(item: dict, generated: datetime) -> tuple[int, list[
     if document_points:
         factors.append(f"{item['document_type']} stage +{document_points}")
     status = str(item.get("legal_status_normalized") or "unknown")
-    status_points = 8 if status in {"active", "pending", "granted"} else 0
+    related_grant_status = item.get("document_type") == "application" and (
+        status == "granted"
+        or (status == "active" and (item.get("patent_number") or item.get("grant_date")))
+    )
+    status_points = (
+        8 if status in {"active", "pending", "granted"} and not related_grant_status else 0
+    )
     score += status_points
     if status_points:
         factors.append(f"{status} legal status +{status_points}")
@@ -476,7 +551,7 @@ def _strategic_significance(item: dict, generated: datetime) -> tuple[int, list[
     if family_points:
         factors.append(f"{item['family_size']}-member family +{family_points}")
     publication_date = _safe_date(item.get("publication_date"))
-    if publication_date:
+    if publication_date and generated is not None:
         age_days = max(0, (generated.date() - publication_date).days)
         recency_points = 5 if age_days <= 365 else 2 if age_days <= 730 else 0
         score += recency_points

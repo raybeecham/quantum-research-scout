@@ -95,4 +95,13 @@ def test_backfill_gates_publication_and_retains_only_sanitized_reports():
     artifact = next(step for step in steps if "upload-artifact" in step.get("uses", ""))
     assert steps.index(artifact) < guard
     assert artifact["if"] == "always() && steps.sanitize.outcome == 'success'"
-    assert artifact["with"]["path"] == "reports/"
+    paths = set(artifact["with"]["path"].splitlines())
+    assert "reports/" in paths
+    assert {
+        "!reports/pursuits.*",
+        "!reports/bid-no-bid.*",
+        "!reports/claim-ledger.*",
+        "!reports/intelligence-changes.*",
+    } <= paths
+    assert "git add reports/pursuits." not in commands[commit]
+    assert "git add reports/bid-no-bid." not in commands[commit]

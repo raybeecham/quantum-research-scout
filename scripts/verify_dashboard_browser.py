@@ -365,9 +365,8 @@ def main() -> None:
         )
         expect(public_page.locator("#lab-suggest")).to_be_disabled()
         expect(public_page.locator("#lab-backup")).to_be_disabled()
-        expect(public_page.locator("#lab-open-local")).to_have_attribute(
-            "href", "http://127.0.0.1:8765/#questions"
-        )
+        expect(public_page.locator("#lab-open-local")).to_be_hidden()
+        assert public_page.locator("#lab-open-local").get_attribute("href") is None
         public_page.locator("#lab-reconnect").click()
         public_page.get_by_text("Gemini unavailable? Use the backup", exact=True).click()
         public_page.locator("#lab-interest").fill(

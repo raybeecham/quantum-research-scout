@@ -62,7 +62,15 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: historical-backfill-${{ github.run_id }}-${{ github.run_attempt }}
-          path: reports/
+          path: |
+            reports/
+            !reports/procurement-intelligence.*
+            !reports/bid-no-bid.*
+            !reports/pursuits.*
+            !reports/claim-ledger.*
+            !reports/intelligence-changes.*
+            !reports/temporal-intelligence.*
+            !reports/strategic-forecasts.*
           retention-days: 7
           if-no-files-found: error
 
@@ -79,12 +87,7 @@ jobs:
           git add reports/standards-timeline.json reports/standards-timeline.md
           git add reports/federal-missions.json reports/federal-missions.md
           git add reports/federal-funding.json reports/federal-funding.md
-          git add reports/procurement-intelligence.json reports/procurement-intelligence.md
-          git add reports/bid-no-bid.json reports/bid-no-bid.md
           git add reports/contractor-enrichment.json reports/contractor-enrichment.md
-          git add reports/pursuits.json reports/pursuits.md
-          git add reports/claim-ledger.json reports/claim-ledger.md
-          git add reports/intelligence-changes.json reports/intelligence-changes.md
           if git diff --cached --quiet; then
             echo "No historical intelligence changes to commit"
           else

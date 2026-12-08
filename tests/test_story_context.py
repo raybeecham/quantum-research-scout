@@ -183,3 +183,52 @@ def test_qualified_results_keep_the_existing_caution():
     )
     assert result["analysis_specificity"] == "stage_only"
     assert result["analysis_limitation"] == "qualified_claim"
+
+
+@pytest.mark.parametrize(
+    ("title", "excerpt", "source_kind", "focus"),
+    [
+        (
+            "Nine European QKD Developers Issue Joint Statement Urging Hybrid QKD and PQC Deployment",
+            "The QKD companies urge public authorities to deploy hybrid QKD and PQC architectures.",
+            "press",
+            "Industry statement",
+        ),
+        (
+            "IonQ says orders set 2030 deadline for post-quantum crypto migration",
+            "The vendor discusses existing executive orders and its services for migration.",
+            "industry",
+            "Vendor commentary",
+        ),
+        (
+            "IonQ says orders set 2030 deadline for post-quantum crypto migration",
+            "The vendor describes existing executive orders and its services for migration.",
+            "other",
+            "Attributed policy recap",
+        ),
+        (
+            "Florida State University Opens Quantum Networking Testbed",
+            "A ribbon-cutting opens the multi-node testbed for quantum communications experiments.",
+            "press",
+            "Testbed opening",
+        ),
+    ],
+)
+def test_nonperformance_announcements_do_not_offer_mismatched_checks(
+    title, excerpt, source_kind, focus
+):
+    item = {
+        "title": title,
+        "url": "https://example.org/report",
+        "source": "Fixture publisher",
+        "source_kind": source_kind,
+        "date": "2026-12-08",
+        "date_label": "Published",
+        "key_points": [excerpt],
+    }
+    story = enrich_news_story(item, "2026-12-08")
+    assert story["decision_brief"]["next_step"] == ""
+    assert story["decision_brief"]["priority"] <= 1
+    assert story["news_detail"]["analysis_focus"] == focus
+    assert story["news_detail"]["next_step"] == ""
+    assert not any(row.get("next_check") for row in story["news_detail"]["analysis_evidence"])

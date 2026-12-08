@@ -12,6 +12,7 @@ from pqc_quantum_research_agent.conference_sources import (
     structured_events,
 )
 from pqc_quantum_research_agent.conferences import (
+    public_conference_directory,
     refresh_conferences,
     same_event,
     validate_directory,
@@ -92,6 +93,55 @@ def test_dedupe_requires_same_edition_and_city():
     assert same_event(a, {**b, "location": "Boston, Massachusetts, USA"})
     assert not same_event(a, event(city="Paris, France"))
     assert not same_event(a, {**a, "name": "Sample 2028", "start": "2028-02-01"})
+
+
+def test_public_directory_repairs_and_deduplicates_retained_events(tmp_path):
+    clean_row = {**event("Quantum Optics XI", "Mérida, Mexico"), "id": "clean"}
+    legacy_row = {
+        **clean_row,
+        "id": "legacy",
+        "location": "M&acuteerida, Mexico",
+        "retained": True,
+        "topics": ["Quantum"],
+        "verification": "directory",
+        "provenance": [
+            {"location": "M&acuteerida, Mexico", "source_url": "https://calendar.example/event"}
+        ],
+    }
+    elsewhere = {**clean_row, "id": "elsewhere", "location": "Boston, USA"}
+    another_date = {**clean_row, "id": "other-date", "start": "2027-03-01", "end": "2027-03-03"}
+    path = tmp_path / "conferences.json"
+    path.write_text(json.dumps({"events": [legacy_row, elsewhere, clean_row, another_date]}))
+    data = public_conference_directory(path)
+    assert [e["id"] for e in data["events"]] == ["clean", "elsewhere", "other-date"]
+    assert data["events"][0]["location"] == "Mérida, Mexico"
+    assert data["events"][0]["provenance"][0]["location"] == "Mérida, Mexico"
+    assert data["events"][0]["topics"] == ["AI", "Quantum"]
+    assert "M&acuteerida" in path.read_text()
+
+
+def test_public_directory_prefers_verified_it_tage_listing(tmp_path):
+    directory = {
+        **event("IT-Tage", "Frankfurt am Main, Germany"),
+        "id": "directory",
+        "verification": "directory",
+    }
+    organizer = {
+        **directory,
+        "id": "organizer",
+        "name": "IT-Tage 2027",
+        "url": "https://organizer.example/event",
+        "location": "Frankfurt Germany",
+        "verification": "organizer",
+    }
+    other_city = {**directory, "id": "other-city", "location": "Frankfurt an der Oder, Germany"}
+    path = tmp_path / "conferences.json"
+    path.write_text(json.dumps({"events": [directory, organizer, other_city]}))
+    assert same_event(directory, organizer)
+    assert [e["id"] for e in public_conference_directory(path)["events"]] == [
+        "organizer",
+        "other-city",
+    ]
 
 
 def test_structured_cancellation_preserves_local_dates():

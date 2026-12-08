@@ -253,3 +253,15 @@ def test_aliases_do_not_count_as_multiple_independent_parties():
 )
 def test_substantive_post_sentences_are_not_boilerplate(text):
     assert clean_source_excerpt(text) == text
+
+
+def test_public_title_repairs_only_recognized_mojibake():
+    data = {
+        "title": "Benchmarking Initiative\u00e2\u0080\u0099s final stage",
+        "url": "https://example.test/raw/â",
+        "nested": {"title": "Ações at Mérida"},
+    }
+    assert clean_public_excerpts(data) == {
+        **data,
+        "title": "Benchmarking Initiative’s final stage",
+    }

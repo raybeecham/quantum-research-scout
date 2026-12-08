@@ -176,7 +176,11 @@
     $("lab-sign-out").hidden = !hosted || !window.ScoutLab.signedIn();
     $("lab-hosted-note").hidden = !hosted;
     if (!ready) $("lab-usage").hidden = true;
-    $("lab-open-local").hidden = ready;
+    const localLink = $("lab-open-local");
+    const local = ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname);
+    localLink.hidden = ready || !local;
+    if (local) localLink.href = `${location.protocol}//${location.hostname}:8765/#questions`;
+    else localLink.removeAttribute("href");
   }
   async function labConfig() {
     try {

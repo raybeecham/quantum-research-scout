@@ -95,6 +95,44 @@ def _date(value):
         return None
 
 
+def nontechnical_announcement(title, excerpts, source_kind):
+    """Conservative negative cues: a described subject is not an observed result."""
+    title = str(title or "")
+    if re.search(r"\b(?:joint|coalition|industry) statement\b", title, re.I) and re.search(
+        r"\b(?:urg\w*|call\w* for|recommend\w*|advocat\w*|endorse\w*|support\w*)\b", title, re.I
+    ):
+        return "Industry statement"
+    if (
+        re.search(r"\b(?:testbed|test bed|test-bed)\b", title, re.I)
+        and re.search(
+            r"\b(?:open\w*|launch\w*|unveil\w*|ribbon.cutting|inaugurat\w*|announc\w*)\b",
+            title,
+            re.I,
+        )
+        and not re.search(r"\b(?:benchmark|demonstrat\w*|measured|results?)\b", title, re.I)
+    ):
+        return "Testbed opening"
+    policy_words = r"\b(?:guidance|regulation\w*|requirements?|executive orders?|orders?|mandates?|compliance|deadlines?)\b"
+    direct_commentary = (
+        source_kind == "industry"
+        and re.search(policy_words, title + " " + " ".join(excerpts), re.I)
+        and re.search(
+            r"^(?:how|what|why)\b|\b(?:explains?|discusses?|says?|guide|checklist|perspective)\b",
+            title,
+            re.I,
+        )
+    )
+    reported_recap = source_kind not in {"official", "preprint"} and re.search(
+        r"\b(?:says?|said)\b.{0,45}\b(?:orders?|rules?|mandates?|guidance|regulations?)"
+        r"\b.{0,25}\b(?:sets?|require\w*|impos\w*)\b",
+        title,
+        re.I,
+    )
+    if direct_commentary or reported_recap:
+        return "Vendor commentary" if direct_commentary else "Attributed policy recap"
+    return ""
+
+
 def decision_brief(item, edition_date):
     # Ignore administrative recipient and query labels; a company name containing
     # "Quantum" must not turn a routine award into an emerging-tech development.
@@ -175,7 +213,7 @@ def decision_brief(item, edition_date):
         "context": "Possible strategic context; the excerpt does not establish a direct link to the tracked technology areas.",
     }[area]
     action, action_label, horizon = "investigate", "Investigate", "Evaluate next"
-    next_step = "Read the original source and identify a concrete change relevant to your work before adding a task or changing a plan."
+    next_step = ""
     limit = "The title and collected excerpts do not independently establish the claim, readiness, or practical benefit."
     if kind == "policy":
         action, action_label, horizon = "prepare", "Check applicability", "Review this week"
@@ -230,7 +268,7 @@ def decision_brief(item, edition_date):
         limit = "Funding, revenue, and business announcements are not evidence of technical advantage or a recommendation to invest."
     if area == "context":
         action, action_label, horizon = "monitor", "Context only", "Monitor; relevance unconfirmed"
-        next_step = "Keep as background unless the original source establishes a relevant technology, requirement, or opportunity. No operational change is indicated by this excerpt alone."
+        next_step = ""
 
     priority = (
         0
@@ -282,6 +320,16 @@ def decision_brief(item, edition_date):
             "Only headline-level context is available; no substantive source excerpt was collected."
         )
         priority = min(priority, 1)
+    announcement = nontechnical_announcement(item.get("title"), excerpts, item.get("source_kind"))
+    if announcement:
+        kind = "context"
+        action, action_label, horizon = "monitor", "Context only", "Monitor for new evidence"
+        basis[1] = f"Signal cue: {announcement}."
+        limit = "The excerpt does not report a new requirement or a measured technical outcome."
+        priority = min(priority, 1)
+        next_step = ""
+    elif not any(point.strip() for point in excerpts):
+        next_step = ""
     return {
         "version": 1,
         "topics": topics,

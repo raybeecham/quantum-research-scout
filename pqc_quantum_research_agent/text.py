@@ -113,13 +113,16 @@ def clean_public_excerpts(value, field=""):
     """Clean feed-derived public projections without rewriting retained reports.
 
     Recurse through nested source accounts and evidence ledgers as well as cards.
-    Never alter identifiers, URLs, titles, dates, or non-text summary objects.
+    Preserve identities and dates; repair only recognized punctuation in titles.
     """
     if isinstance(value, dict):
         return {key: clean_public_excerpts(item, key) for key, item in value.items()}
     if isinstance(value, list):
         cleaned = [clean_public_excerpts(item, field) for item in value]
         return [item for item in cleaned if item != ""] if field in _EXCERPT_FIELDS else cleaned
+    if isinstance(value, str) and field == "title":
+        # Some feeds misdecode UTF-8 apostrophes using Latin-1 or Windows-1252.
+        return value.replace("\u00e2\u0080\u0099", "’").replace("â€™", "’")
     if isinstance(value, str) and field in _EXCERPT_FIELDS:
         return clean_source_excerpt(value)
     return value

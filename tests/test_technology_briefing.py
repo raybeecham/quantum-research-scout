@@ -116,3 +116,20 @@ def test_headline_only_is_not_high_confidence_actionable_evidence():
     result = assess("PQC security advisory", "official", points=[])
     assert result["priority"] == 1
     assert "Only headline-level" in result["basis"][-1]
+
+
+def test_testbed_performance_result_is_not_treated_as_an_opening():
+    result = assess(
+        "Quantum networking testbed benchmark demonstration",
+        "industry",
+        points=[
+            "In a controlled experiment the team measured results against its classical baseline."
+        ],
+    )
+    assert result["kind"] == "evaluation"
+    assert "classical" in result["next_step"]
+
+
+def test_background_and_headline_only_records_do_not_offer_a_check():
+    assert not assess("Quantum computing news roundup")["next_step"]
+    assert not assess("PQC security advisory", "official", points=[])["next_step"]
