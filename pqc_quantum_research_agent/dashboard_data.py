@@ -188,6 +188,7 @@ def write_section_data(payload, output):
         "refresh_contract": 1,
         "build_id": version,
         "generated_at": payload["generated_at"],
+        "audience": payload.get("audience", "local"),
         "collected_at": payload.get("collected_at"),
         "repository_url": payload["repository_url"],
         "packs": {name: f"{name}.json" for name in PACKS},

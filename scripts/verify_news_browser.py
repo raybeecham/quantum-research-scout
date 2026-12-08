@@ -316,6 +316,22 @@ def main() -> None:
         expect(page.locator("#news-loading")).to_be_hidden()
         expect(page.locator("#news-status")).to_have_attribute("data-freshness", "current")
 
+        check = page.locator("#news-practical-check")
+        expect(check).to_be_visible()
+        expect(check.locator("ol")).to_be_hidden()
+        summary = check.locator("summary")
+        summary.focus()
+        summary.press("Enter")
+        expect(check.locator("ol > li")).to_have_count(3)
+        expect(check.locator("ol")).to_be_visible()
+        expect(check.locator("time")).to_have_attribute("datetime", "2027-03-15")
+        expect(check).to_contain_text("A P-256 leaf certificate alone is not in scope")
+        expect(check.get_by_role("link")).to_have_attribute(
+            "href", "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+        )
+        summary.press("Enter")
+        expect(check.locator("ol")).to_be_hidden()
+
         initial = displayed_ids(page)
         assert "older-high" not in initial[:3], initial
         assert len(initial) == len(set(initial)), initial

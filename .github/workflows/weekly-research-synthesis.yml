@@ -143,7 +143,15 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A reports
+          # Private workbench reports must never be newly committed here.
+          git add -A -- reports \
+            ':(exclude)reports/procurement-intelligence.*' \
+            ':(exclude)reports/bid-no-bid.*' \
+            ':(exclude)reports/pursuits.*' \
+            ':(exclude)reports/claim-ledger.*' \
+            ':(exclude)reports/intelligence-changes.*' \
+            ':(exclude)reports/temporal-intelligence.*' \
+            ':(exclude)reports/strategic-forecasts.*'
           if git diff --cached --quiet; then
             echo "No weekly report changes to commit"
           else

@@ -119,6 +119,8 @@ def main():
             )
             if item["news_detail"]["next_step"]:
                 expect(lead.locator(".feature-next")).to_have_text(item["news_detail"]["next_step"])
+            else:
+                expect(lead.locator(".feature-next")).to_have_count(0)
             for width in (1440, 390):
                 page.set_viewport_size({"width": width, "height": 1000})
                 for theme in ("dark", "light"):

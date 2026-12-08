@@ -2083,10 +2083,14 @@ function renderSources(sources) {
   const rows = document.getElementById("source-table").rows;
   visible.forEach((item, index) => {
     if (!item.last_error) return;
-    const note = document.createElement("small");
+    const details = document.createElement("details");
+    const label = document.createElement("summary");
+    label.textContent = "Collection error details";
+    const note = document.createElement("p");
     note.className = "source-policy-note";
     note.textContent = `Most recent error${item.last_error_at ? ` (${formatShortDate(item.last_error_at)})` : ""}: ${item.last_error}`;
-    rows[index].cells[0].append(note);
+    details.append(label, note);
+    rows[index].cells[0].append(details);
   });
 }
 

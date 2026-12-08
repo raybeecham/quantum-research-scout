@@ -115,11 +115,21 @@ def test_grant_date_sort_uses_latest_valid_event_not_first_nonempty_date():
         run_js("console.log(JSON.stringify(p.eventDate(v)))", {"publication_date": "2026-02-30"})
         == ""
     )
-    # Case stage is not inferred from a publication kind code.
+
+
+def test_application_publication_stage_and_date_ignore_separate_grant_metadata():
+    stale = {
+        "document_type": "grant",
+        "publication_number": "US20260149567A1",
+        "publication_date": "2026-05-28",
+        "grant_date": "2026-06-23",
+    }
+    assert run_js("console.log(JSON.stringify(p.stage(v)))", stale) == "application"
+    assert run_js("console.log(JSON.stringify(p.eventDate(v)))", stale) == "2026-05-28"
     assert (
         run_js(
             "console.log(JSON.stringify(p.stage(v)))",
-            {"document_type": "grant", "publication_number": "US123A1"},
+            {"document_type": "grant", "publication_number": "US12665747B2"},
         )
         == "grant"
     )

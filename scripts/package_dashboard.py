@@ -13,4 +13,4 @@ if __name__ == "__main__":
     parser.add_argument("--site", type=Path, default=Path("site"))
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
-    print(json.dumps(package_publication(args.site, args.output)))
+    print(json.dumps(package_publication(args.site, args.output, require_public=True)))

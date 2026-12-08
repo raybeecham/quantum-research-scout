@@ -10,7 +10,10 @@ from unittest.mock import patch
 from pqc_quantum_research_agent.classifier import classify_item
 from pqc_quantum_research_agent.collectors import collect_patents
 from pqc_quantum_research_agent.config import load_config
-from pqc_quantum_research_agent.patents import write_patent_tracker
+from pqc_quantum_research_agent.patents import (
+    normalize_patent_dashboard_snapshot,
+    write_patent_tracker,
+)
 
 PATENT_RESPONSE = {
     "patentFileWrapperDataBag": [
@@ -221,6 +224,67 @@ class PatentIntelligenceTests(unittest.TestCase):
             payload["patents"][1]["strategic_relevance_score"],
         )
         self.assertEqual(payload["patents"][2]["strategic_domains"], [])
+
+    def test_us_application_publication_remains_an_application_after_related_grant(self) -> None:
+        application = {
+            "publication_number": "US20260149567A1",
+            "application_number": "19366133",
+            "patent_number": "12665747",
+            "publication_date": "2026-05-28",
+            "grant_date": "2026-06-23",
+            "legal_status": "Patented Case",
+            "title": "AI directed post-quantum protection",
+            "url": "https://data.uspto.gov/patent-file-wrapper/search/details/19366133/application-data",
+        }
+        grant = {
+            **application,
+            "publication_number": "US12665747B2",
+            "publication_date": "2026-06-23",
+        }
+        with tempfile.TemporaryDirectory() as temp_dir:
+            json_path, _ = write_patent_tracker(
+                temp_dir,
+                [],
+                curated_patents=[application, grant],
+                generated_at=datetime(2026, 12, 8, tzinfo=timezone.utc),
+            )
+            payload = json.loads(json_path.read_text(encoding="utf-8"))
+        rows = {item["publication_number"]: item for item in payload["patents"]}
+        pre_grant = rows[application["publication_number"]]
+        self.assertEqual(pre_grant["document_type"], "application")
+        self.assertEqual(pre_grant["legal_status_normalized"], "granted")
+        self.assertEqual(pre_grant["patent_number"], "12665747")
+        self.assertIn("application stage +5", pre_grant["significance_factors"])
+        self.assertNotIn("granted legal status +8", pre_grant["significance_factors"])
+        self.assertNotIn("grant stage +12", pre_grant["significance_factors"])
+        self.assertIn("grant stage +12", rows[grant["publication_number"]]["significance_factors"])
+        self.assertEqual(payload["families"][0]["grant_count"], 1)
+        self.assertEqual(payload["families"][0]["application_count"], 1)
+
+        legacy = {
+            **pre_grant,
+            "document_type": "grant",
+            "strategic_significance_score": 100,
+            "significance_factors": ["grant stage +12", "granted legal status +8"],
+            "family_members": [
+                {"publication_number": application["publication_number"], "document_type": "grant"}
+            ],
+        }
+        old_payload = {
+            "patents": [legacy, rows[grant["publication_number"]]],
+            "summary": {"applications": 0, "grants": 2},
+            "updated_at": payload["updated_at"],
+        }
+        normalized = normalize_patent_dashboard_snapshot(old_payload)
+        self.assertEqual(normalized["summary"], {"applications": 1, "grants": 1})
+        corrected = normalized["patents"][1]
+        self.assertEqual(corrected["publication_number"], application["publication_number"])
+        self.assertEqual(
+            corrected["strategic_significance_score"], pre_grant["strategic_significance_score"]
+        )
+        self.assertEqual(corrected["family_members"][0]["document_type"], "application")
+        self.assertEqual(legacy["document_type"], "grant")
+        self.assertEqual(normalize_patent_dashboard_snapshot(normalized), normalized)
 
     def test_tracker_groups_explicit_families_and_scores_stage_status_and_citations(self) -> None:
         curated = [

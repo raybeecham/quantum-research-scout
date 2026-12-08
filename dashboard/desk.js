@@ -200,7 +200,7 @@
     start: ["Start here", []],
     investigations: ["Investigations", []],
     briefing: ["Technology briefing", []],
-    federal: ["Federal landscape", ["funding", "missions"]],
+    federal: ["Federal landscape", ["pqc-deadlines", "funding", "missions"]],
     patents: ["Patent watch", ["patents"]],
     research: [
       "Tech landscape",
@@ -608,7 +608,7 @@
       <p class="decision-source">${esc(item.source)} · ${esc(item.date_label)} ${esc(day(item.date || item.report_date))}</p>
       ${editionBadge(item)}
       ${!compact ? `<div class="decision-reported"><span class="desk-kicker">${hasExcerpt ? "WHAT THE SOURCE REPORTS" : "SOURCE EXCERPT UNAVAILABLE"}</span><p class="story-summary">${hasExcerpt ? esc(item.summary) : "Only headline-level context was collected. Open the source before interpreting its significance."}</p></div>` : ""}
-      <dl class="decision-implications">${compact ? "" : `<div><dt>What it could affect</dt><dd>${esc(d?.impact || "This snapshot has no decision assessment. Open the source to establish relevance; no practical impact has been inferred.")}</dd></div>`}<div class="decision-next"><dt>Suggested next step</dt><dd>${esc(d?.next_step || "Read the original source and check the date, scope, and supporting evidence before acting.")}</dd></div></dl>
+      ${!compact || d?.next_step ? `<dl class="decision-implications">${compact ? "" : `<div><dt>What it could affect</dt><dd>${esc(d?.impact || "Practical relevance was not assessed.")}</dd></div>`}${d?.next_step ? `<div class="decision-next"><dt>Suggested next step</dt><dd>${esc(d.next_step)}</dd></div>` : ""}</dl>` : ""}
       <p class="decision-timing"><span>REVIEW TIMING</span>${esc(horizon)}</p>
       ${window.ScoutEvidenceReview.headlineMarkup(item)}
       <details class="story-evidence decision-reasoning"><summary>Why prioritized &amp; what to verify</summary><div>
@@ -657,7 +657,7 @@
           const path = /^stories\/[a-f0-9]{24}\/index\.html$/.test(item.story_url || "")
             ? item.story_url
             : link(item.url);
-          return `<article class="reading-card decision-card" data-story="${esc(item.id)}"><span class="decision-action ${esc(d.action)}">${esc(d.action_label || d.action)}</span><h3><a href="${esc(path)}">${esc(item.title)} →</a></h3><p><strong>Suggested check:</strong> ${esc(d.next_step || "Review the supporting evidence")}</p><small>${esc(d.horizon || "Review when relevant")}</small><div class="decision-card-actions">${readButton(item)}${saveButton(item)}</div></article>`;
+          return `<article class="reading-card decision-card" data-story="${esc(item.id)}"><span class="decision-action ${esc(d.action)}">${esc(d.action_label || d.action)}</span><h3><a href="${esc(path)}">${esc(item.title)} →</a></h3>${d.next_step ? `<p><strong>Suggested check:</strong> ${esc(d.next_step)}</p>` : ""}<small>${esc(d.horizon || "Review when relevant")}</small><div class="decision-card-actions">${readButton(item)}${saveButton(item)}</div></article>`;
         })
         .join("") ||
       '<p class="desk-empty">No specific prepare, investigate, or test actions in this edition. <a href="#news">Browse the latest coverage →</a></p>';
@@ -1038,6 +1038,7 @@
     persist();
     $("desk-loading").hidden = true;
     $("desk-overview").hidden = false;
+    document.documentElement.dataset.audience = data.audience || "local";
     const brief = data.reading_brief || {};
     $("edition-date").textContent = window.ScoutDisplay.collectionLabel(brief, data.collected_at);
     const elapsed =
@@ -1050,15 +1051,10 @@
       elapsed > (brief.news_refresh?.collected_at ? 3 : 36) * 3600000 ||
       elapsed < -5 * 60000;
     ui.collectionStale = stale;
-    const health = data.source_health?.operational_summary || {};
-    $("desk-health").textContent = stale
-      ? "Collection needs a refresh"
-      : health.status === "healthy"
-        ? "Collection current"
-        : "Coverage needs review";
-    $("desk-health").classList.toggle("needs-review", stale || health.status !== "healthy");
+    $("desk-health").textContent = stale ? "Collection needs a refresh" : "Collection current";
+    $("desk-health").classList.toggle("needs-review", stale);
     $("desk-health").title =
-      `Last collection: ${day(data.collected_at || brief.collected_at)}. ${health.healthy_sources || 0} healthy, ${health.partial_sources || 0} partial, ${health.failing_sources || 0} failing sources. Open Sources & methods for details.`;
+      `Last collection: ${day(data.collected_at || brief.collected_at)}. See Sources & methods for coverage and source-level checks.`;
     $("freshness-notice").hidden = !stale;
     $("freshness-notice").textContent =
       `Collection freshness needs verification. Last recorded collection: ${day(data.collected_at || brief.collected_at)}. Check source health before acting on deadlines or current status.`;

@@ -47,6 +47,10 @@
     if (!event.target.closest("#nav-explore")) $("nav-explore").open = false;
     if (!nav.contains(event.target) && !menu.contains(event.target)) closeMenu();
   });
+  window.addEventListener("hashchange", () => {
+    $("nav-explore").open = false;
+    closeMenu();
+  });
   mobile.addEventListener("change", () => closeMenu());
   $("start-topic-form").addEventListener("submit", event => {
     event.preventDefault();

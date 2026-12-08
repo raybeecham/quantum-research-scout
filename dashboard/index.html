@@ -209,7 +209,42 @@
             <div id="news-roundup-stories"></div>
           </aside>
         </div>
+        <details id="news-practical-check" class="news-practical-check">
+          <summary>
+            <span class="news-section-kicker">ONE THING TO CHECK</span>
+            <strong>Does Chrome trust your public TLS chain?</strong>
+          </summary>
+          <p>
+            Chrome plans to stop trusting ECDSA P-256 certification authority (CA) keys by default on
+            <time datetime="2027-03-15">March 15, 2027</time>
+            .
+          </p>
+          <ol>
+            <li>Open a representative public endpoint in Chrome and inspect the certificate path Chrome builds.</li>
+            <li>Check the key on each CA in that path, including the issuing intermediate and root.</li>
+            <li>If a CA uses ECDSA P-256, ask your CA or hosting provider for a replacement chain and retest it.</li>
+          </ol>
+          <p>
+            Record the hostname, browser version, check date and CA key types. A P-256 leaf certificate alone is not in
+            scope. Negotiating hybrid TLS does not verify certificate trust.
+          </p>
+          <p>
+            <a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/">
+              Read Google's announcement
+            </a>
+          </p>
+        </details>
         <p id="news-editorial-note" class="news-editorial-note"></p>
+        <section id="news-progression" class="news-progression" aria-labelledby="news-progression-title" hidden>
+          <div class="news-feed-heading">
+            <div>
+              <span class="news-section-kicker">FOLLOW THE DEVELOPMENT</span>
+              <h2 id="news-progression-title">Whatever happened to…?</h2>
+            </div>
+          </div>
+          <p id="news-progression-note"></p>
+          <div id="news-progression-list"></div>
+        </section>
         <section
           id="news-topic-chapters"
           class="news-topic-chapters"
@@ -217,16 +252,6 @@
           hidden
         ></section>
         <div id="news-empty" class="news-empty" hidden></div>
-        <section id="news-progression" class="news-progression" aria-labelledby="news-progression-title" hidden>
-          <div class="news-feed-heading">
-            <div>
-              <span class="news-section-kicker">FOLLOW THE DEVELOPMENT</span>
-              <h2 id="news-progression-title">What changed along the way</h2>
-            </div>
-          </div>
-          <p id="news-progression-note"></p>
-          <div id="news-progression-list"></div>
-        </section>
         <div class="news-feed-heading" id="news-latest-heading">
           <h2>Latest updates</h2>
           <p id="news-count" aria-live="polite"></p>
@@ -680,13 +705,7 @@
             <button id="lab-sign-in" class="desk-button" type="button" hidden>Sign in with GitHub</button>
             <button id="lab-sign-out" class="desk-button" type="button" hidden>Sign out</button>
             <button id="lab-reconnect" class="desk-button" type="button">Check connection again</button>
-            <a
-              id="lab-open-local"
-              class="desk-button"
-              href="http://127.0.0.1:8765/#questions"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+            <a id="lab-open-local" class="desk-button" hidden target="_blank" rel="noopener noreferrer">
               Open private lab ↗
             </a>
           </div>
@@ -1265,6 +1284,73 @@
           </span>
         </summary>
         <div class="advanced-content">
+          <section id="pqc-deadlines" class="section mission-section" aria-labelledby="pqc-deadlines-title">
+            <div class="section-heading">
+              <div>
+                <span class="desk-kicker">PQC MIGRATION</span>
+                <h2 id="pqc-deadlines-title">Mandates and deadlines</h2>
+              </div>
+            </div>
+            <p>
+              Verified December 8, 2026. Check the linked policy or profile for the scope that applies to your system.
+            </p>
+            <ul class="pqc-deadlines">
+              <li>
+                <strong>
+                  <time datetime="2027-01-01">Jan. 1, 2027</time>
+                  · NSS profile milestone
+                </strong>
+                <p>
+                  NSA expects new National Security Systems deployments to comply with CNSA 2.0 unless a profile
+                  explicitly says otherwise.
+                </p>
+                <a href="https://www.nsa.gov/Resources/CNSA-Suite/">NSA CNSA Suite and FAQ</a>
+              </li>
+              <li>
+                <strong>
+                  <time datetime="2027-03-15">Mar. 15, 2027</time>
+                  · Planned Chrome policy
+                </strong>
+                <p>
+                  Chrome plans to stop trusting public TLS chains with an ECDSA P-256 CA key by default. This is a
+                  browser policy, not a federal mandate, and does not apply to a P-256 leaf alone.
+                </p>
+                <a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/">
+                  Google Chrome announcement
+                </a>
+              </li>
+              <li>
+                <strong>
+                  <time datetime="2030-12-31">Dec. 31, 2030</time>
+                  · Federal key establishment
+                </strong>
+                <p>
+                  Executive Order 14412 directs OMB to require agencies to transition high-value assets and high-impact
+                  systems to PQC for key establishment by this date.
+                </p>
+                <a
+                  href="https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/"
+                >
+                  Executive Order 14412, section 3(b)
+                </a>
+              </li>
+              <li>
+                <strong>
+                  <time datetime="2031-12-31">Dec. 31, 2031</time>
+                  · Federal digital signatures
+                </strong>
+                <p>
+                  The same order sets a separate transition date for digital signatures on high-value assets and
+                  high-impact systems. These are agency milestones, not blanket contractor deadlines.
+                </p>
+                <a
+                  href="https://www.whitehouse.gov/wp-content/uploads/2026/06/m-26-15-execution-of-the-migration-to-post-quantum-cryptography.pdf#page=5"
+                >
+                  OMB M-26-15 migration guidance
+                </a>
+              </li>
+            </ul>
+          </section>
           <section id="missions" class="section mission-section">
             <div class="section-heading">
               <div>
@@ -1888,12 +1974,13 @@
               </div>
               <p id="source-summary" class="updated"></p>
             </div>
-            <p class="source-health-explainer">
-              Reliability measures collection attempts, not scientific credibility. Stale means no recent dated item was
-              observed, not that a source is broken. Reference sources contain long-lived guidance. Standby collectors
-              run only when their primary feed is empty. Unknown dates remain unknown; future dates do not count as
-              fresh evidence.
-            </p>
+            <details class="source-health-explainer">
+              <summary>How to interpret these checks</summary>
+              <p>
+                Reliability measures collection attempts, not scientific credibility. A stale source has no recent dated
+                item; it is not necessarily broken. Reference sources may carry valid, older guidance.
+              </p>
+            </details>
             <div class="source-controls">
               <label for="source-search">
                 Find a source

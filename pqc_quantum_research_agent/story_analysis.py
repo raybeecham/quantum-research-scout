@@ -11,6 +11,7 @@ import re
 from .redaction import redact_text
 from .story_context import supplemental_context
 from .story_facts import claim_brief
+from .technology_briefing import nontechnical_announcement
 
 _BACKGROUND = re.compile(
     r"\b(?:also|meanwhile|separately|previously|historically|formerly|in addition|alongside|elsewhere|other offerings|broader portfolio|technology portfolio|product portfolio|future universal|performance targets for)\b",
@@ -561,7 +562,18 @@ def analyze_story(item, editorial, segments):
     title = str(item.get("title") or "").strip()
     primary = [_primary(segment) for segment in segments]
     frame = _frame(title, primary)
-    result = _synthesize(title, primary, editorial, frame)
+    announcement = nontechnical_announcement(title, primary[1:], item.get("source_kind"))
+    if announcement:
+        explanation = {
+            "Industry statement": "This is a recommendation from an industry group, not an issued requirement or a shipped deployment.",
+            "Testbed opening": "Opening a testbed creates a place to conduct experiments; the opening does not establish a performance result.",
+            "Vendor commentary": "The vendor is discussing existing policy; the captured text does not establish a new requirement.",
+            "Attributed policy recap": "The headline attributes a claim about policy to a commentator; it is not a new action by the issuing authority.",
+        }
+        result = _result(announcement, explanation[announcement], "", r".", specific=False)
+    else:
+        result = _synthesize(title, primary, editorial, frame)
+    question = result["question"] if result["specific"] or result.get("guide") else ""
     pattern = result["pattern"]
     ranked = sorted(
         enumerate(segments),
@@ -586,7 +598,8 @@ def analyze_story(item, editorial, segments):
         }
         if not evidence:
             entry["interpretation"] = result["impact"]
-            entry["next_check"] = result["question"]
+            if question:
+                entry["next_check"] = question
         evidence.append(entry)
         if len(evidence) == 3:
             break
@@ -604,12 +617,12 @@ def analyze_story(item, editorial, segments):
     return {
         "why_it_matters": result["impact"],
         "claim_brief": claim_brief(item, segments),
-        "next_step": result["question"],
+        "next_step": question,
         "analysis_evidence": evidence,
         "evidence_gaps": [],
         "evidence_notes": notes,
         "interpretation_basis": [
-            "The stated result or promised scope determines one distinction and testable follow-up question. Secondary portfolio mentions do not determine it."
+            "The stated result or promised scope determines the interpretation. A follow-up is included only when the captured evidence supports one."
         ],
         "analysis_specificity": "reading_guide"
         if result.get("guide")
