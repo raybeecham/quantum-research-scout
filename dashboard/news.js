@@ -274,7 +274,6 @@
     const copy = `<div class="news-copy"><p class="news-category" data-news-category="${topic}">${variant === "lead" ? '<span class="news-lead-marker">' + (editorial?.eligible ? "IN FOCUS" : "FROM THE COLLECTION") + "</span> · " : ""}${esc(topic === "all" ? "Emerging technology" : TOPICS[topic])}</p><${heading}><a href="${esc(sourceUrl(item.url))}" target="_blank" rel="noopener noreferrer">${esc(item.title)}</a></${heading}>${metadata(item)}${status}<p class="news-summary${summary ? "" : " is-unavailable"}">${esc(summary || "Source excerpt unavailable. Open the original source to see what it reports.")}</p>${context || whyNow}${basis || selectionDetails}<div class="news-actions">${detail}<a class="news-source-link" href="${esc(sourceUrl(item.url))}" target="_blank" rel="noopener noreferrer">Read original <span aria-hidden="true">↗</span></a>${save}${readButton}</div></div>`;
     const image = visual(item, variant === "lead", usedImages);
     if (variant === "lead") {
-      const next = text(item.news_detail?.next_step);
       const assessment = context || whyNow;
       const assessmentTitle = context
         ? guide
@@ -287,7 +286,7 @@
         <div class="feature-stage"><p class="news-category" data-news-category="${topic}"><span class="news-lead-marker">${editorial?.eligible ? "IN FOCUS" : "FROM THE COLLECTION"}</span> · ${esc(TOPICS[topic] || "Emerging technology")}</p><h2><a href="${esc(sourceUrl(item.url))}" target="_blank" rel="noopener noreferrer">${esc(item.title)}</a></h2>${image}<span class="feature-scroll-cue" aria-hidden="true">THE STORY, IN CONTEXT <span>↓</span></span></div>
         <div class="news-copy feature-narrative"><section class="feature-chapter"><span class="feature-number" aria-hidden="true">01</span><h3>What happened.</h3>${metadata(item)}${status}<p class="news-summary${summary ? "" : " is-unavailable"}">${esc(summary || "Source excerpt unavailable. Open the original source to see what it reports.")}</p></section>
         ${assessment ? `<section class="feature-chapter"><span class="feature-number" aria-hidden="true">02</span><h3>${assessmentTitle}</h3>${assessment}</section>` : ""}
-        <section class="feature-chapter"><span class="feature-number" aria-hidden="true">${assessment ? "03" : "02"}</span><h3>What to watch.</h3><p class="feature-next">${esc(next || "Check the original source for supporting evidence and subsequent updates before drawing conclusions.")}</p><p class="feature-disclosure">A suggested follow-up, not a prediction or an independently verified conclusion.</p><div class="news-actions">${detail}<a class="news-source-link" href="${esc(sourceUrl(item.url))}" target="_blank" rel="noopener noreferrer">Read original ↗</a>${save}${readButton}</div>${basis}</section></div></article>`;
+        <section class="feature-chapter" aria-label="Sources and story actions"><div class="news-actions">${detail}<a class="news-source-link" href="${esc(sourceUrl(item.url))}" target="_blank" rel="noopener noreferrer">Read original ↗</a>${save}${readButton}</div>${basis}</section></div></article>`;
     }
     return `<article class="news-${variant} news-topic-${topic}${image ? "" : " news-text-only"}" data-news-id="${esc(item.id || canonicalUrl(item.url))}">${variant === "lead" ? copy + image : image + copy}</article>`;
   }
@@ -662,28 +661,37 @@
           day(b.report_date).localeCompare(day(a.report_date)) ||
           priority(b) - priority(a),
       );
-      const lead = selectFeatured(filtered);
+      const featured = selectFeatured(filtered);
+      const editorial = state.data?.news_intelligence?.editorial;
+      const lead = editorial?.strict_leads
+        ? featured.find(item => rankedIds.includes(item.id))
+        : featured[0];
+      const shortlist = featured.filter(item => item !== lead).slice(0, 3);
       renderTopicChapters(filtered);
-      const featuredIds = new Set(lead.map(item => item.id));
+      const featuredIds = new Set(
+        [...shortlist, ...(lead ? [lead] : [])].map(item => item.id),
+      );
       const remainder = filtered.filter(item => !featuredIds.has(item.id));
       const usedImages = new Set();
       $("news-featured").classList.add("news-featured-grid");
-      $("news-lead").innerHTML = lead.length ? card(lead[0], "lead", usedImages) : "";
-      $("news-roundup-stories").innerHTML = lead
-        .slice(1)
+      $("news-lead").hidden = !lead;
+      $("news-lead").innerHTML = lead ? card(lead, "lead", usedImages) : "";
+      $("news-roundup-stories").innerHTML = shortlist
         .map(item => card(item, "roundup-card", usedImages))
         .join("");
-      $("news-roundup").hidden = lead.length < 2;
-      $("news-featured").classList.toggle("news-single-feature", lead.length < 2);
+      $("news-roundup").hidden = shortlist.length === 0;
+      $("news-featured").classList.toggle("news-single-feature", !lead || shortlist.length === 0);
       $("news-roundup-title").textContent =
-        lead.length === 4 ? "Three developments worth knowing" : "More worth knowing";
+        shortlist.length === 3 ? "Three developments worth knowing" : "More worth knowing";
       $("news-editorial-note").textContent =
-        state.sort === "editorial" && state.data?.news_intelligence?.editorial
-          ? lead[0]?.news_editorial?.eligible
-            ? "Newest qualifying publication day first, with limited exceptions for urgent security and official policy news. Source-reported claims, not independent verification."
-            : text(state.data.news_intelligence.editorial.empty_reason) ||
-              "No dated development matches these filters. Showing background from this collection."
-          : "Showing your selected order. Dates and source claims have not been independently verified.";
+        editorial?.strict_leads && !lead
+          ? "No story with qualifying source evidence matches this view. Browse the shortlist or latest updates."
+          : state.sort === "editorial" && editorial
+            ? lead?.news_editorial?.eligible
+              ? "Newest qualifying publication day first, with limited exceptions for urgent security and official policy news. Source-reported claims, not independent verification."
+              : text(editorial.empty_reason) ||
+                "No dated development matches these filters. Showing background from this collection."
+            : "Showing your selected order. Dates and source claims have not been independently verified.";
       renderProgression(filtered);
       $("news-list").innerHTML = remainder
         .slice(0, state.limit)
@@ -694,7 +702,7 @@
         .forEach(image => {
           if (image.complete && !image.naturalWidth) imageFailed(image);
         });
-      const shown = lead.length + Math.min(remainder.length, state.limit);
+      const shown = featuredIds.size + Math.min(remainder.length, state.limit);
       $("news-count").textContent =
         `${shown} of ${filtered.length} ${filtered.length === 1 ? "story" : "stories"}${state.topic !== "all" ? ` · ${TOPICS[state.topic]}` : ""}`;
       $("news-active-filters").textContent = [
