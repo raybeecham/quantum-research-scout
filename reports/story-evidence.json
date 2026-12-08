@@ -4894,6 +4894,27 @@
         }
       ]
     },
+    "https://arxiv.org/abs/2612.08566": {
+      "captures": [
+        {
+          "excerpts": [
+            "Quantum computers need quantum error correction (QEC) to run long computations, yet QEC is hard to learn and its software hard to use",
+            "We present ChatQEC, an assistant that answers QEC questions only from evidence it can cite or from a tool it actually ran, and refuses when it has neither",
+            "General-purpose chat models do not close the gap: they quote wrong thresholds, confuse code parameters, and often cannot run the circuit they describe"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-07",
+              "report_date": "2026-12-08",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.08566"
+            }
+          ],
+          "title": "ChatQEC: An Assistant for Quantum Error Correction with Cited Answers, Simulations, and Hardware Runs"
+        }
+      ]
+    },
     "https://arxiv.org/abs/2612.08803": {
       "captures": [
         {
@@ -4932,6 +4953,27 @@
             }
           ],
           "title": "Concolic End-to-end Error Budgeting for Fault-Tolerant Quantum Hamiltonian Simulation"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.09245": {
+      "captures": [
+        {
+          "excerpts": [
+            "We present AbstractPQC, a human-centered framework for assessing readiness for post-quantum cryptography",
+            "Operators of cyber-physical systems must plan migration from quantum-vulnerable public-key cryptography with incomplete inventories and limited visibility into vendor-managed equipment",
+            "It proposes potentially missing assets and services and asks operators about deployment and use"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-07",
+              "report_date": "2026-12-08",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.09245"
+            }
+          ],
+          "title": "AdaptivePQC: Human-centered adaptive cryptographic discovery for trustworthy post-quantum readiness assessment in cyber-physical systems"
         }
       ]
     },
@@ -7532,6 +7574,13 @@
             {
               "published_date": "2026-12-07",
               "report_date": "2026-12-07",
+              "sequence": 0,
+              "source": "PQCA Blog and News",
+              "url": "https://pqca.org/blog/2026/post-quantum-cryptography-migration-explained-and-how-pqca-helps"
+            },
+            {
+              "published_date": "2026-12-07",
+              "report_date": "2026-12-08",
               "sequence": 0,
               "source": "PQCA Blog and News",
               "url": "https://pqca.org/blog/2026/post-quantum-cryptography-migration-explained-and-how-pqca-helps"
@@ -27165,6 +27214,21 @@
             }
           ],
           "title": "QuEra Releases Open-Source Framework for Quantum Processor Digital Twins"
+        },
+        {
+          "excerpts": [
+            "QuEra and NVIDIA have developed PPVM, an open-source, GPU-accelerated framework for simulating quantum processors and testing fault-tolerant architectures"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-08",
+              "report_date": "2026-12-08",
+              "sequence": 1,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/08/quera-open-source-quantum-processor-digital-twins"
+            }
+          ],
+          "title": "QuEra Releases Open-Source Framework for Quantum Processor Digital Twins"
         }
       ]
     },
@@ -27184,6 +27248,26 @@
             }
           ],
           "title": "Sparrow Quantum and Singapore’s CQT Team Up on Quantum Networks"
+        }
+      ]
+    },
+    "https://thequantuminsider.com/2026/12/08/what-can-ai-actually-prove-about-quantum-resistant-signature": {
+      "captures": [
+        {
+          "excerpts": [
+            "What can AI prove about post-quantum signatures?",
+            "The answer depends on formal proofs and whether banks can verify customer-approved payment instructions"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-08",
+              "report_date": "2026-12-08",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/08/what-can-ai-actually-prove-about-quantum-resistant-signature"
+            }
+          ],
+          "title": "Guest Post: What Can AI Actually Prove About a Quantum-Resistant Signature?"
         }
       ]
     },
