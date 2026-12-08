@@ -52,8 +52,10 @@ def main():
         page.locator(".news-method > summary").click()
         expect(page.locator("#news-scope")).to_contain_text("IP address")
         page.locator(".news-method > summary").click()
-        # Legacy cards without an assessment omit that chapter, not a repeated warning.
-        expect(feature.locator(".feature-chapter")).to_have_count(2)
+        # The legacy fixture has neither an assessment nor a source-backed check.
+        expect(feature.locator(".feature-chapter")).to_have_count(1)
+        expect(feature.locator(".feature-next")).to_have_count(0)
+        expect(feature.get_by_role("link", name="Read original")).to_be_visible()
         expect(feature).not_to_contain_text("There is not enough collected evidence")
         expect(feature.locator(".news-visual")).to_be_visible()
         stage = feature.locator(".feature-stage")
