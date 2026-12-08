@@ -12651,6 +12651,27 @@
         }
       ]
     },
+    "https://quantumcomputingreport.com/riverlane-selected-to-provide-quantum-error-correction-across-six-uk-proqure-phase-1-projects": {
+      "captures": [
+        {
+          "excerpts": [
+            "Riverlane has been chosen as a quantum error correction partner for six UK ProQure Phase 1 projects",
+            "The company will integrate its Deltaflow stack across five different qubit modalities in collaboration with major hardware providers",
+            "These deployments aim to validate real-time decoding and HPC interfaces to support the UK's future procurement of fault-tolerant quantum computers"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-07",
+              "report_date": "2026-12-08",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/riverlane-selected-to-provide-quantum-error-correction-across-six-uk-proqure-phase-1-projects"
+            }
+          ],
+          "title": "Riverlane Selected to Provide Quantum Error Correction Across Six UK ProQure Phase 1 Projects"
+        }
+      ]
+    },
     "https://quantumcomputingreport.com/sandia-and-quantinuum-introduce-logical-gate-set-tomography-to-map-fault-tolerant-qubit-noise": {
       "captures": [
         {
@@ -15721,6 +15742,26 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/hangzhou-matriq-surface-code-weight-8": {
+      "captures": [
+        {
+          "excerpts": [
+            "Bivariate bicycle codes can encode more logical qubits than the surface code, and allowing each stabilizer check to act on more qubits can improve both the encoding rate and the code distance",
+            "For example, the weight-14 [[360,64,30]] code has kd^2/n = 160, compared with kd^2/n = 1 for a surface-code patch"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-08",
+              "report_date": "2026-12-08",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/hangzhou-matriq-surface-code-weight-8"
+            }
+          ],
+          "title": "Weight-8 code beats surface code on qubit overhead"
+        }
+      ]
+    },
     "https://quantumzeitgeist.com/hefei-quantum-teleportation-works-surface-code": {
       "captures": [
         {
@@ -15924,6 +15965,26 @@
             }
           ],
           "title": "Intel chips speed up post-quantum encryption for IoT devices"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/ibm-quantum-chatqec-runs-circuits": {
+      "captures": [
+        {
+          "excerpts": [
+            "Quantum computers need quantum error correction (QEC) to run long computations, yet QEC is hard to learn and its software hard to use",
+            "ChatQEC combines a curated wiki and a typed source registry with tools for QEC simulation, decoding, fault-tolerant compilation, and running circuits on IBM Quantum and IQM hardware"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-08",
+              "report_date": "2026-12-08",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/ibm-quantum-chatqec-runs-circuits"
+            }
+          ],
+          "title": "ChatQEC runs circuits on IBM Quantum and IQM machines"
         }
       ]
     },
@@ -18434,6 +18495,27 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/quantum-compiler-simplifies-fault-tolerance-for-users": {
+      "captures": [
+        {
+          "excerpts": [
+            "This framework demonstrates improvements by showing both automated QEC cycle insertion and parallel preparation of resource states contributing to error suppression when run on Quantinuum’s Helios-1 computer",
+            "Previously, implementing complex quantum error correction required specialist knowledge, now, programs can be automatically encoded using independently developed architectures",
+            "Guppy FT lowers the barrier to entry for developers seeking practical fault tolerance in near-term devices"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-08",
+              "report_date": "2026-12-08",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/quantum-compiler-simplifies-fault-tolerance-for-users"
+            }
+          ],
+          "title": "Quantum compiler could simplify fault tolerance for users without expertise"
+        }
+      ]
+    },
     "https://quantumzeitgeist.com/quantum-computation-seven-qubit-verification-scheme": {
       "captures": [
         {
@@ -20374,6 +20456,26 @@
             }
           ],
           "title": "Researchers achieve 29.3kbps key rate at 100km using integrated CV-QKD"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/silicom-accelerated-crypto-adapter-card-post": {
+      "captures": [
+        {
+          "excerpts": [
+            "Silicom highlighted the immediate commercial availability of its Silicom Accelerated Crypto Adapter (SACA) as enterprises and infrastructure providers face mounting regulatory and security urgency to accelerate...",
+            "This push follows recent U.S. government advisories, including guidance from the National Security Agency (NSA), urging faster PQC migration"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-08",
+              "report_date": "2026-12-08",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/silicom-accelerated-crypto-adapter-card-post"
+            }
+          ],
+          "title": "Silicom’s Silicom Accelerated Crypto Adapter card offloads post-quantum crypto for faster TLS"
         }
       ]
     },
