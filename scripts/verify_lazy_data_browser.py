@@ -15,7 +15,10 @@ def main():
     parser.add_argument("--channel", default="chromium")
     args = parser.parse_args()
     origin = urlsplit(args.url).netloc
-    build = json.loads(Path("site/data/index.json").read_text(encoding="utf-8"))["build_id"]
+    index = json.loads(Path("site/data/index.json").read_text(encoding="utf-8"))
+    build = index["build_id"]
+    audience = index["audience"]
+    assert audience in {"local", "public"}, audience
     errors = []
     with sync_playwright() as p:
         browser = p.chromium.launch(channel=args.channel)
@@ -54,6 +57,11 @@ def main():
         # The compact wire representation must restore every story field, not
         # merely enough metadata to render a headline or satisfy the byte gate.
         complete = json.loads(Path("site/data/dashboard.json").read_text(encoding="utf-8"))
+        assert complete["audience"] == audience
+        if audience == "public":
+            federal = json.loads(Path("site/data/federal.json").read_text(encoding="utf-8"))
+            assert "claim_ledger" not in federal, "Private ledger shipped in Federal data"
+            assert "claim_ledger" not in complete, "Private ledger shipped in fallback data"
         for section in ("reading_brief", "news_intelligence"):
             assert (
                 page.evaluate("section => state.data[section].stories", section)
@@ -76,7 +84,11 @@ def main():
             )
             expect(page.locator("#" + element)).to_be_visible()
             if route == "federal":
-                assert page.evaluate("Boolean(state.data.claim_ledger?.summary?.active_claims)")
+                if audience == "public":
+                    assert not page.evaluate("Object.hasOwn(state.data, 'claim_ledger')")
+                    expect(page.locator("#pqc-deadlines li")).to_have_count(4)
+                else:
+                    assert page.evaluate("Boolean(state.data.claim_ledger?.summary?.active_claims)")
             if route == "research":
                 assert page.evaluate("state.data.federal_missions") == complete["federal_missions"]
                 for topic in ("security", "quantum", "ai", "cloud", "government"):
