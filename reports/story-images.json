@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T22:46:42.623102+00:00",
+  "updated_at": "2026-12-09T23:46:10.612349+00:00",
   "records": {
     "https://quantumzeitgeist.com/post-quantum-cybersecurity-zenatech-chips-drones": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/zenatech-announces-development-of-ai-chips-for-drones-1200x630.png",
@@ -8,6 +8,14 @@
       "publisher": "Quantum Zeitgeist",
       "provenance": "og:image",
       "fetched_at": "2026-12-09T14:45:38.633421+00:00",
+      "status": "ok"
+    },
+    "https://quantumcomputingreport.com/quantinuum-details-fault-tolerance-scaling-benchmarks-comparing-helios-trapped-ion-architecture-against-superconducting-and-neutral-atom-systems": {
+      "image_url": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-133.png",
+      "page_url": "https://quantumcomputingreport.com/quantinuum-details-fault-tolerance-scaling-benchmarks-comparing-helios-trapped-ion-architecture-against-superconducting-and-neutral-atom-systems",
+      "publisher": "Quantum Computing Report",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-09T22:46:42.623102+00:00",
       "status": "ok"
     },
     "https://quantumcomputingreport.com/abu-dhabi-launches-government-post-quantum-readiness-program-with-quantumgate-as-uae-transitions-over-15-of-critical-infrastructure": {
@@ -264,6 +272,16 @@
       "page_url": "https://arxiv.org/abs/2612.09313",
       "status": "unavailable",
       "fetched_at": "2026-12-09T10:53:28.615905+00:00"
+    },
+    "https://arxiv.org/abs/2612.08566": {
+      "page_url": "https://arxiv.org/abs/2612.08566",
+      "status": "unavailable",
+      "fetched_at": "2026-12-09T22:46:42.623102+00:00"
+    },
+    "https://arxiv.org/abs/2612.09245": {
+      "page_url": "https://arxiv.org/abs/2612.09245",
+      "status": "unavailable",
+      "fetched_at": "2026-12-09T22:46:42.623102+00:00"
     },
     "https://quantumzeitgeist.com/ibm-quantum-chatqec-runs-circuits": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/chatqec-runs-circuits-ibm-quantum-iqm-1200x630.png",
@@ -984,11 +1002,6 @@
       "fetched_at": "2026-12-03T13:15:35.476844+00:00",
       "status": "ok"
     },
-    "https://pqshield.com/events/we-are-attending-pkic": {
-      "page_url": "https://pqshield.com/events/we-are-attending-pkic",
-      "status": "unavailable",
-      "fetched_at": "2026-12-08T23:45:54.081943+00:00"
-    },
     "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography": {
       "image_url": "https://www.ncsc.gov.uk/sites/default/files/styles/uncropped_lg/public/images/alert-no-logo-night-purple%402x.png?itok=qfYztNKo",
       "page_url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
@@ -1201,22 +1214,17 @@
       "fetched_at": "2026-12-04T01:17:35.277543+00:00",
       "status": "ok"
     },
-    "https://quantumcomputingreport.com/quantinuum-details-fault-tolerance-scaling-benchmarks-comparing-helios-trapped-ion-architecture-against-superconducting-and-neutral-atom-systems": {
-      "image_url": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-133.png",
-      "page_url": "https://quantumcomputingreport.com/quantinuum-details-fault-tolerance-scaling-benchmarks-comparing-helios-trapped-ion-architecture-against-superconducting-and-neutral-atom-systems",
-      "publisher": "Quantum Computing Report",
+    "https://blogs.cisco.com/networking/understanding-quantum-risk-and-the-role-of-pqc-in-the-wan": {
+      "image_url": "https://blogs.cisco.com/gcs/ciscoblogs/1/2026/12/Rapid-response-PQC-Routing-blog-feature-Option-1.png",
+      "page_url": "https://blogs.cisco.com/networking/understanding-quantum-risk-and-the-role-of-pqc-in-the-wan",
+      "publisher": "Cisco Quantum-Safe Updates",
       "provenance": "og:image",
-      "fetched_at": "2026-12-09T22:46:42.623102+00:00",
+      "fetched_at": "2026-12-09T23:46:10.612349+00:00",
       "status": "ok"
     },
-    "https://arxiv.org/abs/2612.08566": {
-      "page_url": "https://arxiv.org/abs/2612.08566",
-      "fetched_at": "2026-12-09T22:46:42.623102+00:00",
-      "status": "unavailable"
-    },
-    "https://arxiv.org/abs/2612.09245": {
-      "page_url": "https://arxiv.org/abs/2612.09245",
-      "fetched_at": "2026-12-09T22:46:42.623102+00:00",
+    "https://pqshield.com/events/we-are-attending-pkic": {
+      "page_url": "https://pqshield.com/events/we-are-attending-pkic",
+      "fetched_at": "2026-12-09T23:46:10.612349+00:00",
       "status": "unavailable"
     }
   }
