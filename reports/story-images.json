@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T09:45:27.371953+00:00",
+  "updated_at": "2026-12-09T10:53:28.615905+00:00",
   "records": {
     "https://quantumcomputingreport.com/abu-dhabi-launches-government-post-quantum-readiness-program-with-quantumgate-as-uae-transitions-over-15-of-critical-infrastructure": {
       "image_url": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-118.png",
@@ -112,6 +112,11 @@
       "fetched_at": "2026-12-08T23:45:54.081943+00:00",
       "status": "ok"
     },
+    "https://arxiv.org/abs/2612.11944": {
+      "page_url": "https://arxiv.org/abs/2612.11944",
+      "status": "unavailable",
+      "fetched_at": "2026-12-09T09:45:27.371953+00:00"
+    },
     "https://quantumzeitgeist.com/error-correction-riverlane-spans-six-quantum": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/riverlanes-error-correction-spans-six-uk-quantum-hardware-1200x630.png",
       "page_url": "https://quantumzeitgeist.com/error-correction-riverlane-spans-six-quantum",
@@ -156,21 +161,6 @@
       "provenance": "og:image",
       "fetched_at": "2026-12-08T09:27:19.577782+00:00",
       "status": "ok"
-    },
-    "https://arxiv.org/abs/2612.08803": {
-      "page_url": "https://arxiv.org/abs/2612.08803",
-      "status": "unavailable",
-      "fetched_at": "2026-12-08T09:46:05.004370+00:00"
-    },
-    "https://arxiv.org/abs/2612.09114": {
-      "page_url": "https://arxiv.org/abs/2612.09114",
-      "status": "unavailable",
-      "fetched_at": "2026-12-08T09:46:05.004370+00:00"
-    },
-    "https://arxiv.org/abs/2612.09313": {
-      "page_url": "https://arxiv.org/abs/2612.09313",
-      "status": "unavailable",
-      "fetched_at": "2026-12-08T09:46:05.004370+00:00"
     },
     "https://arxiv.org/abs/2612.08566": {
       "page_url": "https://arxiv.org/abs/2612.08566",
@@ -1118,9 +1108,27 @@
       "fetched_at": "2026-12-04T01:17:35.277543+00:00",
       "status": "ok"
     },
-    "https://arxiv.org/abs/2612.11944": {
-      "page_url": "https://arxiv.org/abs/2612.11944",
-      "fetched_at": "2026-12-09T09:45:27.371953+00:00",
+    "https://thequantuminsider.com/2026/12/09/indian-central-bank-panel-proposes-2029-target-for-quantum-safe-finance": {
+      "image_url": "https://thequantuminsider.com/wp-content/uploads/2026/12/Indias-Quantum-Safe-Security-Shift-1.png",
+      "page_url": "https://thequantuminsider.com/2026/12/09/indian-central-bank-panel-proposes-2029-target-for-quantum-safe-finance",
+      "publisher": "The Quantum Insider",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-09T10:53:28.615905+00:00",
+      "status": "ok"
+    },
+    "https://arxiv.org/abs/2612.08803": {
+      "page_url": "https://arxiv.org/abs/2612.08803",
+      "fetched_at": "2026-12-09T10:53:28.615905+00:00",
+      "status": "unavailable"
+    },
+    "https://arxiv.org/abs/2612.09114": {
+      "page_url": "https://arxiv.org/abs/2612.09114",
+      "fetched_at": "2026-12-09T10:53:28.615905+00:00",
+      "status": "unavailable"
+    },
+    "https://arxiv.org/abs/2612.09313": {
+      "page_url": "https://arxiv.org/abs/2612.09313",
+      "fetched_at": "2026-12-09T10:53:28.615905+00:00",
       "status": "unavailable"
     }
   }
