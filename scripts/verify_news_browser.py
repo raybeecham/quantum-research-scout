@@ -341,7 +341,10 @@ def main() -> None:
         assert page.evaluate("document.documentElement.scrollWidth === innerWidth")
         page.set_viewport_size({"width": 1440, "height": 1050})
 
-        lab_page = context.new_page()
+        # Playwright's mock time is scoped to the browser context.
+        lab_context = browser.new_context(timezone_id="America/Chicago")
+        lab_context.route("**/*", intercept)
+        lab_page = lab_context.new_page()
         for stamp, edition, label in [
             ("2026-12-11T05:59:59Z", "2026-12-11", "Preview"),
             ("2026-12-11T06:00:00Z", "2026-12-11", "Friday pick"),
@@ -356,7 +359,7 @@ def main() -> None:
             current = lab_page.locator(".news-weekly-lab [data-lab-friday]:visible")
             expect(current).to_have_attribute("data-lab-friday", edition)
             expect(current.get_by_role("link")).to_have_count(2)
-        lab_page.close()
+        lab_context.close()
         page.bring_to_front()
 
         initial = displayed_ids(page)

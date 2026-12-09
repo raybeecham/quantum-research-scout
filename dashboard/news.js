@@ -893,16 +893,23 @@
     const entries = [...document.querySelectorAll("#news-lab-entries [data-lab-friday]")];
     if (!entries.length) return;
     const centralDate = new Intl.DateTimeFormat("en-US", {
-      timeZone: "America/Chicago", year: "numeric", month: "2-digit", day: "2-digit",
+      timeZone: "America/Chicago",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
     }).formatToParts(new Date());
     const part = type => centralDate.find(item => item.type === type).value;
     const today = [part("year"), part("month"), part("day")].join("-");
     const edition = entries.filter(entry => entry.dataset.labFriday <= today).at(-1) || entries[0];
     const date = edition.dataset.labFriday;
     for (const entry of entries) entry.hidden = entry !== edition;
-    const status = today >= "2027-01-08" ? "From the archive" : today < date ? "Preview" : "Friday pick";
+    const status =
+      today >= "2027-01-08" ? "From the archive" : today < date ? "Preview" : "Friday pick";
     const label = new Intl.DateTimeFormat("en-US", {
-      timeZone: "UTC", month: "long", day: "numeric", year: "numeric",
+      timeZone: "UTC",
+      month: "long",
+      day: "numeric",
+      year: "numeric",
     }).format(new Date(date + "T00:00:00Z"));
     $("news-lab-edition").textContent = status + " · " + label;
   }
