@@ -332,6 +332,33 @@ def main() -> None:
         summary.press("Enter")
         expect(check.locator("ol")).to_be_hidden()
 
+        lab = page.locator(".news-weekly-lab")
+        expect(lab).to_be_visible()
+        expect(lab.locator("[data-lab-friday]:visible")).to_have_count(1)
+        assert lab.bounding_box()["x"] > check.bounding_box()["x"]
+        page.set_viewport_size({"width": 390, "height": 844})
+        assert lab.bounding_box()["y"] >= check.bounding_box()["y"] + check.bounding_box()["height"]
+        assert page.evaluate("document.documentElement.scrollWidth === innerWidth")
+        page.set_viewport_size({"width": 1440, "height": 1050})
+
+        lab_page = context.new_page()
+        for stamp, edition, label in [
+            ("2026-12-11T05:59:59Z", "2026-12-11", "Preview"),
+            ("2026-12-11T06:00:00Z", "2026-12-11", "Friday pick"),
+            ("2026-12-18T06:00:00Z", "2026-12-18", "Friday pick"),
+            ("2026-12-25T06:00:00Z", "2026-12-25", "Friday pick"),
+            ("2027-01-01T06:00:00Z", "2027-01-01", "Friday pick"),
+            ("2027-01-08T06:00:00Z", "2027-01-01", "From the archive"),
+        ]:
+            lab_page.clock.set_fixed_time(datetime.fromisoformat(stamp))
+            lab_page.goto(base + "/?lab_test=" + stamp + "#news")
+            expect(lab_page.locator("#news-lab-edition")).to_contain_text(label)
+            current = lab_page.locator(".news-weekly-lab [data-lab-friday]:visible")
+            expect(current).to_have_attribute("data-lab-friday", edition)
+            expect(current.get_by_role("link")).to_have_count(2)
+        lab_page.close()
+        page.bring_to_front()
+
         initial = displayed_ids(page)
         assert "older-high" not in initial[:3], initial
         assert len(initial) == len(set(initial)), initial
