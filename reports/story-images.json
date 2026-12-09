@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T07:45:47.184797+00:00",
+  "updated_at": "2026-12-09T08:50:31.021523+00:00",
   "records": {
     "https://quantumcomputingreport.com/abu-dhabi-launches-government-post-quantum-readiness-program-with-quantumgate-as-uae-transitions-over-15-of-critical-infrastructure": {
       "image_url": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-118.png",
@@ -42,6 +42,11 @@
       "page_url": "https://arxiv.org/abs/2612.11949",
       "status": "unavailable",
       "fetched_at": "2026-12-09T05:45:24.695348+00:00"
+    },
+    "https://arxiv.org/abs/2612.12393": {
+      "page_url": "https://arxiv.org/abs/2612.12393",
+      "status": "unavailable",
+      "fetched_at": "2026-12-09T07:45:47.184797+00:00"
     },
     "https://quantumcomputingreport.com/florida-state-university-launches-2-1-million-multi-node-quantum-networking-testbed": {
       "image_url": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-117.png",
@@ -854,11 +859,6 @@
       "fetched_at": "2026-12-05T05:38:13.203589+00:00",
       "status": "ok"
     },
-    "https://arxiv.org/abs/2612.05462": {
-      "page_url": "https://arxiv.org/abs/2612.05462",
-      "status": "unavailable",
-      "fetched_at": "2026-12-08T08:45:42.125848+00:00"
-    },
     "https://arxiv.org/abs/2612.05522": {
       "page_url": "https://arxiv.org/abs/2612.05522",
       "status": "unavailable",
@@ -1031,11 +1031,6 @@
       "status": "unavailable",
       "fetched_at": "2026-12-09T04:49:57.451558+00:00"
     },
-    "https://arxiv.org/abs/2612.03088": {
-      "page_url": "https://arxiv.org/abs/2612.03088",
-      "status": "unavailable",
-      "fetched_at": "2026-12-08T08:45:42.125848+00:00"
-    },
     "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why": {
       "page_url": "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why",
       "status": "unavailable",
@@ -1113,9 +1108,14 @@
       "fetched_at": "2026-12-04T01:17:35.277543+00:00",
       "status": "ok"
     },
-    "https://arxiv.org/abs/2612.12393": {
-      "page_url": "https://arxiv.org/abs/2612.12393",
-      "fetched_at": "2026-12-09T07:45:47.184797+00:00",
+    "https://arxiv.org/abs/2612.05462": {
+      "page_url": "https://arxiv.org/abs/2612.05462",
+      "fetched_at": "2026-12-09T08:50:31.021523+00:00",
+      "status": "unavailable"
+    },
+    "https://arxiv.org/abs/2612.03088": {
+      "page_url": "https://arxiv.org/abs/2612.03088",
+      "fetched_at": "2026-12-09T08:50:31.021523+00:00",
       "status": "unavailable"
     }
   }
