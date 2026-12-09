@@ -4997,6 +4997,109 @@
         }
       ]
     },
+    "https://arxiv.org/abs/2612.11843": {
+      "captures": [
+        {
+          "excerpts": [
+            "The decoy-state method is central to practical quantum key distribution with weak coherent pulses",
+            "Here, we show that external intensity modulation can introduce a hidden intra-pulse side-channel even when pulses are independent and identically distributed",
+            "Time-varying modulation imprints the intensity setting on the temporal amplitude and phase of the pulse, making signal and decoy states distinguishable at fixed photon number"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-08",
+              "report_date": "2026-12-08",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.11843"
+            }
+          ],
+          "title": "Hidden side-channels in Decoy-State Quantum Key Distribution"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.11949": {
+      "captures": [
+        {
+          "excerpts": [
+            "Recently, break-even fidelity on a noisy digital quantum processor has been demonstrated for DFS$_3$-encoded logical qubits, albeit only in a memory setting",
+            "Passive symmetry-based protection using decoherence free subspaces (DFS) and noiseless subsystems (NS) offers a practical route to improving near-term quantum computations prior to the availability of large-scale..."
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-08",
+              "report_date": "2026-12-08",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.11949"
+            }
+          ],
+          "title": "Gate-Level Permutation-Protected DFS Logical Computation"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.12161": {
+      "captures": [
+        {
+          "excerpts": [
+            "However, as the surface code inefficiently stores program qubits, FTQCs instead use Quantum Low Density Parity Check (QLDPC) codes for efficiently storing idle program qubits",
+            "Fault-Tolerant Quantum Computers (FTQCs) use error correction to protect program qubits throughout program execution",
+            "Modern FTQC architectures use the surface code for computation"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-08",
+              "report_date": "2026-12-08",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.12161"
+            }
+          ],
+          "title": "HINT: Reducing Memory Overheads in a Disaggregated Quantum Memory Hierarchy"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.12435": {
+      "captures": [
+        {
+          "excerpts": [
+            "Distributed quantum computing offers a path to scaling up quantum computers by connecting multiple processors",
+            "Remote gates between processors consume Bell pairs generated stochastically over photonic links, and these pairs decohere during storage",
+            "Compilation fixes which remote gates a program requires, but not when their Bell pairs are generated"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-08",
+              "report_date": "2026-12-08",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.12435"
+            }
+          ],
+          "title": "Reinforcement Learning for Online Entanglement Scheduling in Distributed Quantum Computing"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.13109": {
+      "captures": [
+        {
+          "excerpts": [
+            "The advancement of post-quantum cryptography and the release of NIST-approved post-quantum digital signature algorithms are supporting the post-quantum migration",
+            "Blockchain technology currently relies on classical signature algorithms for transaction signing and validation, which makes blockchain technology vulnerable to post-quantum attacks"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-08",
+              "report_date": "2026-12-08",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.13109"
+            }
+          ],
+          "title": "Towards Post-Quantum Blockchain Migration: Benchmarking ML-DSA, FN-DSA, and SLH-DSA in Polkadot Substrate"
+        }
+      ]
+    },
     "https://aws.amazon.com/blogs/quantum-computing/combating-quantum-noise-with-aws-university-of-washington-capstone-project": {
       "captures": [
         {
@@ -12859,6 +12962,26 @@
             }
           ],
           "title": "Silicon Quantum Computing and Schneider Electric Advance Energy Grid Forecasting via Watermelon Quantum-Enhanced AI System"
+        }
+      ]
+    },
+    "https://quantumcomputingreport.com/simon-fraser-waterloo-and-mcmaster-researchers-model-thin-film-lithium-niobate-photonic-chip-for-hybrid-quantum-networking": {
+      "captures": [
+        {
+          "excerpts": [
+            "Researchers from Simon Fraser, Waterloo, and McMaster have designed a thin-film lithium niobate photonic chip that generates hybrid-entangled photon pairs for both free-space and fiber-optic quantum networks",
+            "By utilizing a single-layer film thickness and specialized waveguides, the monolithic chip routes polarization-encoded 790 nm photons for atmospheric channels and time-bin-encoded 1550 nm photons for telecom fibers"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-08",
+              "report_date": "2026-12-08",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/simon-fraser-waterloo-and-mcmaster-researchers-model-thin-film-lithium-niobate-photonic-chip-for-hybrid-quantum-networking"
+            }
+          ],
+          "title": "Simon Fraser, Waterloo, and McMaster Researchers Model Thin-Film Lithium Niobate Photonic Chip for Hybrid Quantum Networking"
         }
       ]
     },
