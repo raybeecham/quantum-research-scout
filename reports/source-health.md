@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-10 13:45 UTC_
+_Updated 2026-12-10 14:52 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -14,7 +14,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 
 | Source | Type | Success rate | Failure days | Advisory days | Last checked | Latest item | Freshness | Status |
 |---|---|---:|---:|---:|---|---|---|---|
-| ETSI Quantum Standards News | watch | 78% | 11 | 0 | 2026-12-10 | 2026-09-24 | stale | 🔴 failing |
+| ETSI Quantum Standards News | watch | 77% | 11 | 0 | 2026-12-10 | 2026-09-24 | stale | 🔴 failing |
 | Department of War Strategic Technology News | watch | 89% | 4 | 0 | 2026-12-10 | 2026-12-09 | fresh | 🟢 healthy |
 | Google Quantum AI | watch | 70% | 4 | 0 | 2026-12-10 | 2026-10-15 | fresh | 🟢 healthy |
 | Quantum Computing Patents | patent | 91% | 3 | 0 | 2026-12-08 | 2026-12-03 | fresh | 🟢 healthy |
@@ -84,7 +84,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | NIST Cybersecurity Insights | watch | 100% | 0 | 0 | 2026-12-10 | 2026-12-09 | fresh | 🟢 healthy |
 | NIST Post-Quantum Cryptography Project | watch | 100% | 0 | 0 | 2026-12-08 | 2025-03-07 | reference | 🟢 healthy |
 | NIST Research News | watch | 100% | 0 | 0 | 2026-12-10 | 2026-12-08 | fresh | 🟢 healthy |
-| NSF Strategic Science and Technology Missions | watch | 100% | 0 | 0 | 2026-12-10 | 2026-12-08 | fresh | 🟢 healthy |
+| NSF Strategic Science and Technology Missions | watch | 100% | 0 | 0 | 2026-12-10 | 2026-12-10 | fresh | 🟢 healthy |
 | Open Quantum Safe | rss | 100% | 0 | 0 | 2026-12-10 | 2026-12-09 | fresh | 🟢 healthy |
 | OpenSSL Library Releases | rss | 100% | 0 | 0 | 2026-12-10 | 2026-12-01 | fresh | 🟢 healthy |
 | PQCA Blog and News | rss | 100% | 0 | 0 | 2026-12-10 | 2026-12-07 | fresh | 🟢 healthy |
@@ -95,7 +95,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | PsiQuantum News | watch | 100% | 0 | 0 | 2026-12-10 | 2026-12-09 | fresh | 🟢 healthy |
 | QCi Press Releases | watch | 100% | 0 | 0 | 2026-12-10 | 2026-12-07 | fresh | 🟢 healthy |
 | QuEra Press Releases | watch | 100% | 0 | 0 | 2026-12-10 | 2026-11-10 | stale | 🟢 healthy |
-| QuSecure Press Releases | watch | 100% | 0 | 0 | 2026-12-10 | 2026-12-08 | fresh | 🟢 healthy |
+| QuSecure Press Releases | watch | 100% | 0 | 0 | 2026-12-10 | 2026-12-10 | fresh | 🟢 healthy |
 | Quantinuum News | url | 100% | 0 | 0 | 2026-12-10 | 2026-12-05 | fresh | 🟢 healthy |
 | Quantum Computing Report | rss | 97% | 0 | 0 | 2026-12-10 | 2026-12-10 | fresh | 🟢 healthy |
 | Quantum Journal | rss | 97% | 0 | 0 | 2026-12-10 | 2026-12-10 | fresh | 🟢 healthy |
