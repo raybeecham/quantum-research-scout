@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-10 18:45 UTC_
+_Updated 2026-12-10 19:50 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -21,7 +21,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | arXiv PQC and Quantum-Safe Cryptography | arxiv | 61% | 3 | 0 | 2026-11-10 | 2026-10-28 | standby | ⚪ standby |
 | arXiv Quantum Computing | arxiv | 61% | 3 | 0 | 2026-11-10 | 2026-10-29 | standby | ⚪ standby |
 | arXiv Quantum Networking and Sensing | arxiv | 62% | 3 | 0 | 2026-11-10 | 2026-10-29 | standby | ⚪ standby |
-| NIST CSRC News | url | 99% | 2 | 1 | 2026-12-10 | 2026-12-08 | fresh | 🔴 failing |
+| NIST CSRC News | url | 99% | 2 | 1 | 2026-12-10 | 2026-12-08 | fresh | 🟠 partial |
 | arXiv RSS cs.CR | arxiv_rss | 96% | 1 | 12 | 2026-12-10 | 2026-12-10 | fresh | 🟠 partial |
 | arXiv RSS quant-ph | arxiv_rss | 96% | 1 | 12 | 2026-12-10 | 2026-12-10 | fresh | 🟠 partial |
 | DOE Office of Science Updates | watch | 98% | 1 | 1 | 2026-12-10 | 2026-11-10 | stale | 🟢 healthy |
@@ -48,7 +48,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | DigiCert Blog | rss | 100% | 0 | 0 | 2026-12-10 | 2026-12-10 | fresh | 🟢 healthy |
 | Distributed Sensing and Smart Dust Patents | patent | 99% | 0 | 0 | 2026-12-08 | 2026-11-19 | stale | 🟢 healthy |
 | Fortanix Quantum Security | watch | 100% | 0 | 0 | 2026-12-10 | 2026-12-03 | fresh | 🟢 healthy |
-| Google Security Blog | rss | 100% | 0 | 0 | 2026-12-10 | 2026-12-03 | fresh | 🟢 healthy |
+| Google Security Blog | rss | 100% | 0 | 0 | 2026-12-10 | 2026-12-10 | fresh | 🟢 healthy |
 | Grants.gov · AI Forge | grant_opportunity | 100% | 0 | 0 | 2026-12-08 | 2026-07-22 | stale | 🟢 healthy |
 | Grants.gov · Advanced Computing | grant_opportunity | 100% | 0 | 0 | 2026-12-08 | 2026-10-16 | stale | 🟢 healthy |
 | Grants.gov · Artificial Intelligence | grant_opportunity | 100% | 0 | 0 | 2026-12-08 | 2026-11-30 | fresh | 🟢 healthy |
@@ -135,9 +135,9 @@ RSS and API are measured separately. Standby means no API request was made; work
 
 - Coverage status: **WATCH**
 - Healthy sources: **100** of **108**
-- Partial-coverage sources: **2**
+- Partial-coverage sources: **3**
 - Critical sources failing: **0**
-- Partial coverage: arXiv RSS cs.CR, arXiv RSS quant-ph
+- Partial coverage: NIST CSRC News, arXiv RSS cs.CR, arXiv RSS quant-ph
 
 ## Disabled Sources
 

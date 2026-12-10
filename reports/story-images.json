@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T18:45:32.214880+00:00",
+  "updated_at": "2026-12-10T19:50:35.175491+00:00",
   "records": {
     "https://quantumzeitgeist.com/cnsa-post-quantum-standards-nist-push": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/nists-post-quantum-standards-push-firms-towards-a-1200x630.jpg",
@@ -142,6 +142,14 @@
       "publisher": "Thales Cybersecurity Blog",
       "provenance": "og:image",
       "fetched_at": "2026-12-09T18:50:18.690460+00:00",
+      "status": "ok"
+    },
+    "https://www.keyfactor.com/blog/traditional-x-509-vs-merkle-tree-certificates": {
+      "image_url": "https://www.keyfactor.com/wp-content/uploads/blog-x509-vs-merkle-tree.png",
+      "page_url": "https://www.keyfactor.com/blog/traditional-x-509-vs-merkle-tree-certificates",
+      "publisher": "Keyfactor Quantum and Crypto-Agility",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-10T18:45:32.214880+00:00",
       "status": "ok"
     },
     "https://blogs.cisco.com/networking/understanding-quantum-risk-and-the-role-of-pqc-in-the-wan": {
@@ -570,11 +578,6 @@
       "page_url": "https://arxiv.org/abs/2612.06400",
       "status": "unavailable",
       "fetched_at": "2026-12-10T06:46:14.792713+00:00"
-    },
-    "https://lists.pqca.org/g/wg-readiness-tracking/message/19": {
-      "page_url": "https://lists.pqca.org/g/wg-readiness-tracking/message/19",
-      "status": "unavailable",
-      "fetched_at": "2026-12-09T18:50:18.690460+00:00"
     },
     "https://quantumcomputingreport.com/ionq-wins-12-9-million-16-7-million-usd-uk-proqure-contract-to-build-256-qubit-octet-system-at-nqcc": {
       "image_url": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-97.png",
@@ -1138,13 +1141,10 @@
       "status": "unavailable",
       "fetched_at": "2026-12-09T21:45:53.922401+00:00"
     },
-    "https://www.keyfactor.com/blog/traditional-x-509-vs-merkle-tree-certificates": {
-      "image_url": "https://www.keyfactor.com/wp-content/uploads/blog-x509-vs-merkle-tree.png",
-      "page_url": "https://www.keyfactor.com/blog/traditional-x-509-vs-merkle-tree-certificates",
-      "publisher": "Keyfactor Quantum and Crypto-Agility",
-      "provenance": "og:image",
-      "fetched_at": "2026-12-10T18:45:32.214880+00:00",
-      "status": "ok"
+    "https://lists.pqca.org/g/wg-readiness-tracking/message/19": {
+      "page_url": "https://lists.pqca.org/g/wg-readiness-tracking/message/19",
+      "fetched_at": "2026-12-10T19:50:35.175491+00:00",
+      "status": "unavailable"
     }
   }
 }
