@@ -84,7 +84,8 @@ jobs:
     needs: publication-check
     if: needs.publication-check.outputs.deploy == 'true'
     name: Build and deploy dashboard
-    runs-on: ubuntu-latest
+    # Keep browser setup off the intermittent Ubuntu 26.04 runner image.
+    runs-on: ubuntu-24.04
     # Bound the Pages lock even if setup, a browser, or artifact upload hangs.
     timeout-minutes: 35
     environment:
