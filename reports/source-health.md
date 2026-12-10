@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-10 04:46 UTC_
+_Updated 2026-12-10 05:44 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -22,8 +22,8 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | arXiv Quantum Computing | arxiv | 61% | 3 | 0 | 2026-11-10 | 2026-10-29 | standby | ⚪ standby |
 | arXiv Quantum Networking and Sensing | arxiv | 62% | 3 | 0 | 2026-11-10 | 2026-10-29 | standby | ⚪ standby |
 | NIST CSRC News | url | 99% | 2 | 1 | 2026-12-10 | 2026-12-08 | fresh | 🟢 healthy |
-| arXiv RSS cs.CR | arxiv_rss | 96% | 1 | 12 | 2026-12-10 | 2026-12-09 | fresh | 🟠 partial |
-| arXiv RSS quant-ph | arxiv_rss | 96% | 1 | 12 | 2026-12-10 | 2026-12-09 | fresh | 🟠 partial |
+| arXiv RSS cs.CR | arxiv_rss | 96% | 1 | 12 | 2026-12-10 | 2026-12-10 | fresh | 🟠 partial |
+| arXiv RSS quant-ph | arxiv_rss | 96% | 1 | 12 | 2026-12-10 | 2026-12-10 | fresh | 🟠 partial |
 | DOE Office of Science Updates | watch | 97% | 1 | 1 | 2026-12-10 | 2026-11-10 | stale | 🟢 healthy |
 | Quantum Networking and Sensing Patents | patent | 98% | 1 | 0 | 2026-12-08 | 2026-12-03 | fresh | 🟢 healthy |
 | ENISA Cryptography and PQC | watch | 100% | 0 | 9 | 2026-12-08 | 2024-03-12 | reference | 🟢 healthy |

@@ -5155,6 +5155,87 @@
         }
       ]
     },
+    "https://arxiv.org/abs/2612.14103": {
+      "captures": [
+        {
+          "excerpts": [
+            "A fault-tolerant quantum compiler translates a high-level quantum algorithm into a logical instruction set architecture (ISA) suited to the underlying error-correcting code and system architecture",
+            "For quantum low-density parity-check (QLDPC) codes, Pauli-based computation (PBC) is a natural logical ISA because multi-qubit Pauli product measurements (PPMs) can be executed natively via generalized code surgery"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-09",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.14103"
+            }
+          ],
+          "title": "Logical Compiler for Pauli-based Computation with QLDPC Codes"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.14214": {
+      "captures": [
+        {
+          "excerpts": [
+            "Probabilistic photon sources (PPS) are the most mature quantum light sources and offer a practical route toward a quantum-repeater-based quantum internet",
+            "However, the intrinsic noise from multi-photon emission has hindered the construction of global-scale quantum repeaters with multiple elementary links"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-09",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.14214"
+            }
+          ],
+          "title": "Reliable global entanglement distribution based on probabilistic photon sources"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.14493": {
+      "captures": [
+        {
+          "excerpts": [
+            "Reconfigurable neutral atom arrays offer a path to universal quantum computation with modest physical-qubit overhead",
+            "Useful implementations must control the cost of entangling gates, qubit transport, and, where error detection and postselection are included, rejected measurements"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-09",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.14493"
+            }
+          ],
+          "title": "Logical IQP circuits with in-place entangling gates on a neutral atom quantum processor"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.14665": {
+      "captures": [
+        {
+          "excerpts": [
+            "We present pqc-mlir, an MLIR-based compiler that generates high-performance implementations of ML-KEM and ML-DSA for RISC-V, x86-64, and AArch64 from a unified algorithmic description",
+            "Announce Type: cross Abstract: Fast implementations of standardized post-quantum cryptography rely heavily on architecture-specific optimizations, making performance portability difficult to achieve",
+            "ZenaTech Announces Development of AI Chips for Drones — already featured in Strategic Signals. [Open item](https://quantumzeitgeist.com/post-quantum-cybersecurity-zenatech-chips-drones)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-09",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.14665"
+            }
+          ],
+          "title": "pqc-mlir: Performance-Portable Compilation of Post-Quantum Cryptography Across CPU Architectures"
+        }
+      ]
+    },
     "https://aws.amazon.com/blogs/quantum-computing/combating-quantum-noise-with-aws-university-of-washington-capstone-project": {
       "captures": [
         {
@@ -5681,6 +5762,22 @@
               "published_date": "2026-12-09",
               "report_date": "2026-12-09",
               "sequence": 0,
+              "source": "Cisco Quantum-Safe Updates",
+              "url": "https://blogs.cisco.com/networking/understanding-quantum-risk-and-the-role-of-pqc-in-the-wan"
+            }
+          ],
+          "title": "Understanding Quantum Risk and the Role of PQC in the WAN"
+        },
+        {
+          "excerpts": [
+            "Secure your WAN against quantum threats via awareness, prioritization, and crypto-agility",
+            "Cisco provides the tools and hybrid cryptography needed to transition to PQC-safe algorithms without disrupting network availability"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-09",
+              "sequence": 1,
               "source": "Cisco Quantum-Safe Updates",
               "url": "https://blogs.cisco.com/networking/understanding-quantum-risk-and-the-role-of-pqc-in-the-wan"
             }
@@ -8656,6 +8753,13 @@
               "published_date": "2026-12-09",
               "report_date": "2026-12-09",
               "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/atom-computing-raises-355-million-series-d-at-5-9-billion-valuation-to-scale-fault-tolerant-quantum-system-manufacturing"
+            },
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-09",
+              "sequence": 2,
               "source": "Quantum Computing Report",
               "url": "https://quantumcomputingreport.com/atom-computing-raises-355-million-series-d-at-5-9-billion-valuation-to-scale-fault-tolerant-quantum-system-manufacturing"
             }
@@ -27791,6 +27895,13 @@
               "published_date": "2026-12-09",
               "report_date": "2026-12-09",
               "sequence": 1,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/09/memq-selects-infleqtion-technology-quantum-networking-testbed"
+            },
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-09",
+              "sequence": 3,
               "source": "The Quantum Insider",
               "url": "https://thequantuminsider.com/2026/12/09/memq-selects-infleqtion-technology-quantum-networking-testbed"
             }
