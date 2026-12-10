@@ -5169,6 +5169,13 @@
               "sequence": 0,
               "source": "arXiv RSS quant-ph",
               "url": "https://arxiv.org/abs/2612.14103"
+            },
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-10",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.14103"
             }
           ],
           "title": "Logical Compiler for Pauli-based Computation with QLDPC Codes"
@@ -5186,6 +5193,13 @@
             {
               "published_date": "2026-12-09",
               "report_date": "2026-12-09",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.14214"
+            },
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-10",
               "sequence": 0,
               "source": "arXiv RSS quant-ph",
               "url": "https://arxiv.org/abs/2612.14214"
@@ -5209,6 +5223,13 @@
               "sequence": 0,
               "source": "arXiv RSS quant-ph",
               "url": "https://arxiv.org/abs/2612.14493"
+            },
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-10",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.14493"
             }
           ],
           "title": "Logical IQP circuits with in-place entangling gates on a neutral atom quantum processor"
@@ -5227,6 +5248,13 @@
             {
               "published_date": "2026-12-09",
               "report_date": "2026-12-09",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.14665"
+            },
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-10",
               "sequence": 0,
               "source": "arXiv RSS cs.CR",
               "url": "https://arxiv.org/abs/2612.14665"
@@ -5780,6 +5808,13 @@
               "sequence": 1,
               "source": "Cisco Quantum-Safe Updates",
               "url": "https://blogs.cisco.com/networking/understanding-quantum-risk-and-the-role-of-pqc-in-the-wan"
+            },
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-10",
+              "sequence": 0,
+              "source": "Cisco Quantum-Safe Updates",
+              "url": "https://blogs.cisco.com/networking/understanding-quantum-risk-and-the-role-of-pqc-in-the-wan"
             }
           ],
           "title": "Understanding Quantum Risk and the Role of PQC in the WAN"
@@ -5908,6 +5943,13 @@
             {
               "published_date": "2026-12-08",
               "report_date": "2026-12-09",
+              "sequence": 0,
+              "source": "Thales Cybersecurity Blog",
+              "url": "https://cpl.thalesgroup.com/blog/cybersecurity/ai-and-post-quantum-cryptography"
+            },
+            {
+              "published_date": "2026-12-08",
+              "report_date": "2026-12-10",
               "sequence": 0,
               "source": "Thales Cybersecurity Blog",
               "url": "https://cpl.thalesgroup.com/blog/cybersecurity/ai-and-post-quantum-cryptography"
@@ -9375,6 +9417,26 @@
         }
       ]
     },
+    "https://quantumcomputingreport.com/eth-zurich-spin-off-qendra-develops-real-time-control-hardware-for-trapped-ion-and-neutral-atom-quantum-systems": {
+      "captures": [
+        {
+          "excerpts": [
+            "ETH Zurich spin-off Qendra has developed a modular hardware and orchestration system to provide real-time, low-latency control for trapped-ion and neutral-atom quantum computers",
+            "Their three-module architecture—coordinated by the Symphony layer—synchronizes optical, RF, and electrode signals to enable mid-circuit qubit measurements and active error correction"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-10",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/eth-zurich-spin-off-qendra-develops-real-time-control-hardware-for-trapped-ion-and-neutral-atom-quantum-systems"
+            }
+          ],
+          "title": "ETH Zurich Spin-Off Qendra Develops Real-Time Control Hardware for Trapped-Ion and Neutral-Atom Quantum Systems"
+        }
+      ]
+    },
     "https://quantumcomputingreport.com/etsi-identifies-technical-limitations-and-implementation-vulnerabilities-in-quantum-random-number-generators-etsi-tr-104-171": {
       "captures": [
         {
@@ -12252,6 +12314,13 @@
               "sequence": 0,
               "source": "Quantum Computing Report",
               "url": "https://quantumcomputingreport.com/quantinuum-details-fault-tolerance-scaling-benchmarks-comparing-helios-trapped-ion-architecture-against-superconducting-and-neutral-atom-systems"
+            },
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-10",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/quantinuum-details-fault-tolerance-scaling-benchmarks-comparing-helios-trapped-ion-architecture-against-superconducting-and-neutral-atom-systems"
             }
           ],
           "title": "Quantinuum Details Fault-Tolerance Scaling Benchmarks Comparing Helios Trapped-Ion Architecture Against Superconducting and Neutral-Atom Systems"
@@ -12672,6 +12741,26 @@
             }
           ],
           "title": "Qunova Computing Achieves Chemical Accuracy at 80 Qubits on Iron-Sulfur Cluster Using IBM Quantum System Two and Fugaku"
+        }
+      ]
+    },
+    "https://quantumcomputingreport.com/qusecure-outlines-crypto-agile-migration-architecture-following-nsa-pqc-advisory-and-accelerated-2027-ai-lab-timelines": {
+      "captures": [
+        {
+          "excerpts": [
+            "QuSecure has outlined an enterprise migration framework using its QuProtect R3 platform to accelerate post-quantum cryptography transitions in response to recent NSA advisories and accelerated AI lab timelines",
+            "The architecture utilizes wire-traffic sensors, agile encryptor proxies, and centralized orchestration to upgrade legacy systems without source-code rewrites"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-10",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/qusecure-outlines-crypto-agile-migration-architecture-following-nsa-pqc-advisory-and-accelerated-2027-ai-lab-timelines"
+            }
+          ],
+          "title": "QuSecure Outlines Crypto-Agile Migration Architecture Following NSA PQC Advisory and Accelerated 2027 AI Lab Timelines"
         }
       ]
     },
@@ -13239,6 +13328,27 @@
             }
           ],
           "title": "SEEQC and NVIDIA Demonstrate 50% QEC Latency and Error Rate Reduction via Digital Pre-Decoder Architecture"
+        }
+      ]
+    },
+    "https://quantumcomputingreport.com/silicom-highlights-commercial-availability-of-fpga-based-saca-hardware-accelerator-for-post-quantum-cryptography-migration": {
+      "captures": [
+        {
+          "excerpts": [
+            "The adapter addresses high computational overhead from transitional hybrid TLS deployments by handling algorithms like ML-KEM and ML-DSA",
+            "Silicom has commercially launched its FPGA-based SACA hardware accelerator to offload classical and post-quantum cryptography workloads from host CPUs",
+            "Built on a reprogrammable architecture, SACA supports in-field firmware updates to accommodate evolving NIST standards without replacing hardware"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-10",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/silicom-highlights-commercial-availability-of-fpga-based-saca-hardware-accelerator-for-post-quantum-cryptography-migration"
+            }
+          ],
+          "title": "Silicom Highlights Commercial Availability of FPGA-Based SACA Hardware Accelerator for Post-Quantum Cryptography Migration"
         }
       ]
     },
@@ -14991,6 +15101,13 @@
               "published_date": "2026-12-09",
               "report_date": "2026-12-09",
               "sequence": 2,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/certipath-cross-certifies-quantum-bridge-hours"
+            },
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-10",
+              "sequence": 0,
               "source": "Quantum Zeitgeist",
               "url": "https://quantumzeitgeist.com/certipath-cross-certifies-quantum-bridge-hours"
             }
@@ -18351,6 +18468,13 @@
               "sequence": 0,
               "source": "Quantum Zeitgeist",
               "url": "https://quantumzeitgeist.com/post-quantum-cybersecurity-zenatech-chips-drones"
+            },
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-10",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/post-quantum-cybersecurity-zenatech-chips-drones"
             }
           ],
           "title": "ZenaTech Announces Development of AI Chips for Drones"
@@ -20820,6 +20944,13 @@
             {
               "published_date": "2026-12-09",
               "report_date": "2026-12-09",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/riverlane-nssif-portfolio-sees-quantum-access"
+            },
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-10",
               "sequence": 0,
               "source": "Quantum Zeitgeist",
               "url": "https://quantumzeitgeist.com/riverlane-nssif-portfolio-sees-quantum-access"
@@ -27904,6 +28035,13 @@
               "sequence": 3,
               "source": "The Quantum Insider",
               "url": "https://thequantuminsider.com/2026/12/09/memq-selects-infleqtion-technology-quantum-networking-testbed"
+            },
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-10",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/09/memq-selects-infleqtion-technology-quantum-networking-testbed"
             }
           ],
           "title": "memQ Selects Infleqtion Technology for Quantum Networking Interoperability Testbed"
@@ -27956,6 +28094,13 @@
               "published_date": "2026-12-09",
               "report_date": "2026-12-09",
               "sequence": 1,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/09/qtrex-amtechs-partnership-japan-quantum-market"
+            },
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-10",
+              "sequence": 0,
               "source": "The Quantum Insider",
               "url": "https://thequantuminsider.com/2026/12/09/qtrex-amtechs-partnership-japan-quantum-market"
             }
