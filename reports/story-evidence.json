@@ -5155,6 +5155,26 @@
         }
       ]
     },
+    "https://arxiv.org/abs/2612.13839": {
+      "captures": [
+        {
+          "excerpts": [
+            "Single-qubit rotations are a fundamental building block of quantum algorithms, making their efficient fault-tolerant implementation a central task in quantum compilation",
+            "The previous state-of-the-art algorithm for Clifford+$T$ rotation synthesis achieves an empirical mean cost of $0.53\\log_2(1/\\epsilon)+4.86$ $T$ gates using mixed fallback, where $\\epsilon$ is the target error"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-10",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.13839"
+            }
+          ],
+          "title": "Cheaper Clifford+$T$ rotation synthesis with improved catalysts"
+        }
+      ]
+    },
     "https://arxiv.org/abs/2612.14103": {
       "captures": [
         {
@@ -5256,6 +5276,23 @@
               "published_date": "2026-12-09",
               "report_date": "2026-12-10",
               "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.14665"
+            }
+          ],
+          "title": "pqc-mlir: Performance-Portable Compilation of Post-Quantum Cryptography Across CPU Architectures"
+        },
+        {
+          "excerpts": [
+            "We present pqc-mlir, an MLIR-based compiler that generates high-performance implementations of ML-KEM and ML-DSA for RISC-V, x86-64, and AArch64 from a unified algorithmic description",
+            "Announce Type: cross Abstract: Fast implementations of standardized post-quantum cryptography rely heavily on architecture-specific optimizations, making performance portability difficult to achieve",
+            "QuSecure Outlines Crypto-Agile Migration Architecture Following NSA PQC Advisory and Accelerated 2027 AI Lab Timelines — already featured in Strategic Signals. [Open item](https://quantumcomputingreport.com/qusecure-outlines-crypto-agile-migration-architecture-following-nsa-pqc-advisory-and-accelerated-2027-ai-lab-timelines)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-10",
+              "sequence": 1,
               "source": "arXiv RSS cs.CR",
               "url": "https://arxiv.org/abs/2612.14665"
             }
@@ -15207,6 +15244,26 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/cnsa-post-quantum-standards-nist-push": {
+      "captures": [
+        {
+          "excerpts": [
+            "NIST in the U.S. finalized the first PQC standards—ML-KEM, ML-DSA, SLH-DSA—in 2024, and the NSA’s CNSA 2.0 timeline requires exclusive use of PQC by 2033",
+            "Millions of digital systems must transition from traditional public-key cryptography to post-quantum cryptography (PQC), driven by the threat of future decryption by quantum computers"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-10",
+              "report_date": "2026-12-10",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/cnsa-post-quantum-standards-nist-push"
+            }
+          ],
+          "title": "NIST’s post-quantum standards push firms towards a new cryptography"
+        }
+      ]
+    },
     "https://quantumzeitgeist.com/colorado-boulder-temperature-independent-loss-limits": {
       "captures": [
         {
@@ -18123,6 +18180,26 @@
             }
           ],
           "title": "Why the rush to post-quantum crypto is now urgent"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/organizations-post-quantum-cryptography-nsa-urges": {
+      "captures": [
+        {
+          "excerpts": [
+            "In early December, frontier AI companies disclosed to the U.S. government mathematical weaknesses in some widely used classical cryptography, prompting the NSA to urge organizations responsible for national security...",
+            "The UK's NCSC reaffirmed its 2031 target for completing the highest-priority migration activities"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-10",
+              "report_date": "2026-12-10",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/organizations-post-quantum-cryptography-nsa-urges"
+            }
+          ],
+          "title": "NSA urges immediate move to post-quantum cryptography"
         }
       ]
     },
@@ -27938,6 +28015,13 @@
             {
               "published_date": "2026-12-08",
               "report_date": "2026-12-09",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/08/quera-open-source-quantum-processor-digital-twins"
+            },
+            {
+              "published_date": "2026-12-08",
+              "report_date": "2026-12-10",
               "sequence": 0,
               "source": "The Quantum Insider",
               "url": "https://thequantuminsider.com/2026/12/08/quera-open-source-quantum-processor-digital-twins"
