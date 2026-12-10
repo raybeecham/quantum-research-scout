@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T22:45:29.642494+00:00",
+  "updated_at": "2026-12-10T23:47:59.869363+00:00",
   "records": {
     "https://quantumzeitgeist.com/cnsa-post-quantum-standards-nist-push": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/nists-post-quantum-standards-push-firms-towards-a-1200x630.jpg",
@@ -110,6 +110,14 @@
       "publisher": "Quantum Computing Report",
       "provenance": "og:image",
       "fetched_at": "2026-12-10T06:46:14.792713+00:00",
+      "status": "ok"
+    },
+    "https://quantumzeitgeist.com/bitsight-one-third-internet-endpoints-quantum": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/bitsight-one-third-internet-endpoints-lack-1200x630.jpg",
+      "page_url": "https://quantumzeitgeist.com/bitsight-one-third-internet-endpoints-quantum",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-10T22:45:29.642494+00:00",
       "status": "ok"
     },
     "https://thequantuminsider.com/2026/12/09/qtrex-amtechs-partnership-japan-quantum-market": {
@@ -390,16 +398,6 @@
       "page_url": "https://arxiv.org/abs/2612.09313",
       "status": "unavailable",
       "fetched_at": "2026-12-10T11:45:49.365302+00:00"
-    },
-    "https://arxiv.org/abs/2612.08566": {
-      "page_url": "https://arxiv.org/abs/2612.08566",
-      "status": "unavailable",
-      "fetched_at": "2026-12-09T22:46:42.623102+00:00"
-    },
-    "https://arxiv.org/abs/2612.09245": {
-      "page_url": "https://arxiv.org/abs/2612.09245",
-      "status": "unavailable",
-      "fetched_at": "2026-12-09T22:46:42.623102+00:00"
     },
     "https://quantumzeitgeist.com/ibm-quantum-chatqec-runs-circuits": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/chatqec-runs-circuits-ibm-quantum-iqm-1200x630.png",
@@ -1120,11 +1118,6 @@
       "fetched_at": "2026-12-03T13:15:35.476844+00:00",
       "status": "ok"
     },
-    "https://pqshield.com/events/we-are-attending-pkic": {
-      "page_url": "https://pqshield.com/events/we-are-attending-pkic",
-      "status": "unavailable",
-      "fetched_at": "2026-12-09T23:46:10.612349+00:00"
-    },
     "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography": {
       "image_url": "https://www.ncsc.gov.uk/sites/default/files/styles/uncropped_lg/public/images/alert-no-logo-night-purple%402x.png?itok=qfYztNKo",
       "page_url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
@@ -1170,13 +1163,20 @@
       "status": "unavailable",
       "fetched_at": "2026-12-10T21:47:51.278790+00:00"
     },
-    "https://quantumzeitgeist.com/bitsight-one-third-internet-endpoints-quantum": {
-      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/bitsight-one-third-internet-endpoints-lack-1200x630.jpg",
-      "page_url": "https://quantumzeitgeist.com/bitsight-one-third-internet-endpoints-quantum",
-      "publisher": "Quantum Zeitgeist",
-      "provenance": "og:image",
-      "fetched_at": "2026-12-10T22:45:29.642494+00:00",
-      "status": "ok"
+    "https://arxiv.org/abs/2612.08566": {
+      "page_url": "https://arxiv.org/abs/2612.08566",
+      "fetched_at": "2026-12-10T23:47:59.869363+00:00",
+      "status": "unavailable"
+    },
+    "https://arxiv.org/abs/2612.09245": {
+      "page_url": "https://arxiv.org/abs/2612.09245",
+      "fetched_at": "2026-12-10T23:47:59.869363+00:00",
+      "status": "unavailable"
+    },
+    "https://pqshield.com/events/we-are-attending-pkic": {
+      "page_url": "https://pqshield.com/events/we-are-attending-pkic",
+      "fetched_at": "2026-12-10T23:47:59.869363+00:00",
+      "status": "unavailable"
     }
   }
 }
