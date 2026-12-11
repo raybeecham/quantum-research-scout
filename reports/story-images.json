@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T11:45:08.460641+00:00",
+  "updated_at": "2026-12-11T12:45:04.334869+00:00",
   "records": {
     "https://quantumzeitgeist.com/merlin-cyber-keyfactor-federal-quantum": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/merlin-cyber-keyfactor-federal-quantum-security-1200x630.jpg",
@@ -166,6 +166,19 @@
       "fetched_at": "2026-12-09T13:45:20.858596+00:00",
       "status": "ok"
     },
+    "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0": {
+      "image_url": "https://opengraph.githubassets.com/15fd1e87ffacfe0fd24a7f8242ebd5ec673b1c6c9d3a69aaf72ed4b9fcdc8ead/open-quantum-safe/liboqs/releases/tag/0.17.0",
+      "page_url": "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0",
+      "publisher": "Open Quantum Safe",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-11T11:45:08.460641+00:00",
+      "status": "ok"
+    },
+    "https://www.psiquantum.com/news-import/psiquantum-and-globalfoundries-expand-silicon-photonics-partnership": {
+      "page_url": "https://www.psiquantum.com/news-import/psiquantum-and-globalfoundries-expand-silicon-photonics-partnership",
+      "status": "unavailable",
+      "fetched_at": "2026-12-11T11:45:08.460641+00:00"
+    },
     "https://quantumzeitgeist.com/cnsa-post-quantum-standards-nist-push": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/nists-post-quantum-standards-push-firms-towards-a-1200x630.jpg",
       "page_url": "https://quantumzeitgeist.com/cnsa-post-quantum-standards-nist-push",
@@ -230,11 +243,6 @@
       "page_url": "https://arxiv.org/abs/2612.14103",
       "status": "unavailable",
       "fetched_at": "2026-12-11T05:45:14.944908+00:00"
-    },
-    "https://arxiv.org/abs/2612.13839": {
-      "page_url": "https://arxiv.org/abs/2612.13839",
-      "status": "unavailable",
-      "fetched_at": "2026-12-10T11:45:49.365302+00:00"
     },
     "https://quantumzeitgeist.com/quantum-safe-transactions-polkadot-blockchain-node": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/polkadot-blockchain-node-ran-1000-quantum-1200x630.png",
@@ -483,21 +491,6 @@
       "provenance": "og:image",
       "fetched_at": "2026-12-08T09:27:19.577782+00:00",
       "status": "ok"
-    },
-    "https://arxiv.org/abs/2612.08803": {
-      "page_url": "https://arxiv.org/abs/2612.08803",
-      "status": "unavailable",
-      "fetched_at": "2026-12-10T11:45:49.365302+00:00"
-    },
-    "https://arxiv.org/abs/2612.09114": {
-      "page_url": "https://arxiv.org/abs/2612.09114",
-      "status": "unavailable",
-      "fetched_at": "2026-12-10T11:45:49.365302+00:00"
-    },
-    "https://arxiv.org/abs/2612.09313": {
-      "page_url": "https://arxiv.org/abs/2612.09313",
-      "status": "unavailable",
-      "fetched_at": "2026-12-10T11:45:49.365302+00:00"
     },
     "https://arxiv.org/abs/2612.08566": {
       "page_url": "https://arxiv.org/abs/2612.08566",
@@ -1130,17 +1123,32 @@
       "fetched_at": "2026-12-04T07:15:55.800036+00:00",
       "status": "ok"
     },
-    "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0": {
-      "image_url": "https://opengraph.githubassets.com/15fd1e87ffacfe0fd24a7f8242ebd5ec673b1c6c9d3a69aaf72ed4b9fcdc8ead/open-quantum-safe/liboqs/releases/tag/0.17.0",
-      "page_url": "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0",
-      "publisher": "Open Quantum Safe",
+    "https://thequantuminsider.com/2026/12/11/quix-quantum-eurohpc-quantum-grand-challenge": {
+      "image_url": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-11_16-48.png",
+      "page_url": "https://thequantuminsider.com/2026/12/11/quix-quantum-eurohpc-quantum-grand-challenge",
+      "publisher": "The Quantum Insider",
       "provenance": "og:image",
-      "fetched_at": "2026-12-11T11:45:08.460641+00:00",
+      "fetched_at": "2026-12-11T12:45:04.334869+00:00",
       "status": "ok"
     },
-    "https://www.psiquantum.com/news-import/psiquantum-and-globalfoundries-expand-silicon-photonics-partnership": {
-      "page_url": "https://www.psiquantum.com/news-import/psiquantum-and-globalfoundries-expand-silicon-photonics-partnership",
-      "fetched_at": "2026-12-11T11:45:08.460641+00:00",
+    "https://arxiv.org/abs/2612.13839": {
+      "page_url": "https://arxiv.org/abs/2612.13839",
+      "fetched_at": "2026-12-11T12:45:04.334869+00:00",
+      "status": "unavailable"
+    },
+    "https://arxiv.org/abs/2612.08803": {
+      "page_url": "https://arxiv.org/abs/2612.08803",
+      "fetched_at": "2026-12-11T12:45:04.334869+00:00",
+      "status": "unavailable"
+    },
+    "https://arxiv.org/abs/2612.09114": {
+      "page_url": "https://arxiv.org/abs/2612.09114",
+      "fetched_at": "2026-12-11T12:45:04.334869+00:00",
+      "status": "unavailable"
+    },
+    "https://arxiv.org/abs/2612.09313": {
+      "page_url": "https://arxiv.org/abs/2612.09313",
+      "fetched_at": "2026-12-11T12:45:04.334869+00:00",
       "status": "unavailable"
     }
   }
