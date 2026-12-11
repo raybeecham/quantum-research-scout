@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-11 18:45 UTC_
+_Updated 2026-12-11 19:45 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -14,7 +14,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 
 | Source | Type | Success rate | Failure days | Advisory days | Last checked | Latest item | Freshness | Status |
 |---|---|---:|---:|---:|---|---|---|---|
-| ETSI Quantum Standards News | watch | 76% | 11 | 0 | 2026-12-11 | 2026-09-24 | stale | 🔴 failing |
+| ETSI Quantum Standards News | watch | 75% | 11 | 0 | 2026-12-11 | 2026-09-24 | stale | 🔴 failing |
 | Department of War Strategic Technology News | watch | 89% | 4 | 0 | 2026-12-11 | 2026-12-10 | fresh | 🟢 healthy |
 | Google Quantum AI | watch | 71% | 4 | 0 | 2026-12-11 | 2026-10-15 | fresh | 🟢 healthy |
 | Quantum Computing Patents | patent | 91% | 3 | 0 | 2026-12-08 | 2026-12-03 | fresh | 🟢 healthy |
@@ -65,7 +65,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Grants.gov · Quantum Technologies | grant_opportunity | 100% | 0 | 0 | 2026-12-08 | 2026-10-28 | stale | 🟢 healthy |
 | Grants.gov · QuantumEAGLe | grant_opportunity | 100% | 0 | 0 | 2026-12-08 | — | unknown | 🟢 healthy |
 | Hugging Face Technical Blog | rss | 100% | 0 | 0 | 2026-12-11 | 2026-12-11 | fresh | 🟢 healthy |
-| IACR ePrint | iacr_eprint | 96% | 0 | 0 | 2026-12-11 | 2026-12-08 | fresh | 🟢 healthy |
+| IACR ePrint | iacr_eprint | 96% | 0 | 0 | 2026-12-11 | 2026-12-08 | fresh | 🔴 failing |
 | IBM Quantum Blog | url | 100% | 0 | 0 | 2026-12-11 | 2026-12-09 | fresh | 🟢 healthy |
 | IBM Research Quantum and Cryptography | watch | 100% | 0 | 0 | 2026-12-11 | 2026-12-09 | fresh | 🟢 healthy |
 | IETF PQUIP | watch | 100% | 0 | 0 | 2026-12-08 | — | reference | 🟢 healthy |
@@ -134,7 +134,7 @@ RSS and API are measured separately. Standby means no API request was made; work
 ## Operational Coverage
 
 - Coverage status: **WATCH**
-- Healthy sources: **102** of **108**
+- Healthy sources: **101** of **108**
 - Partial-coverage sources: **2**
 - Critical sources failing: **0**
 - Partial coverage: arXiv RSS cs.CR, arXiv RSS quant-ph

@@ -5462,6 +5462,22 @@
             }
           ],
           "title": "QEdgeChainDB: Efficient Post-Quantum Edge Ledgers for Resilient IoT Telemetry Through Signed Batching and Asynchronous Finalization"
+        },
+        {
+          "excerpts": [
+            "Post-quantum signatures increase ledger overhead, while synchronous quorum finalization can delay recovery",
+            "Long-lived Internet of Things (IoT) telemetry requires verifiable retention and recovery despite intermittent connectivity"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-10",
+              "report_date": "2026-12-11",
+              "sequence": 3,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.16739"
+            }
+          ],
+          "title": "QEdgeChainDB: Efficient Post-Quantum Edge Ledgers for Resilient IoT Telemetry Through Signed Batching and Asynchronous Finalization"
         }
       ]
     },
@@ -16569,6 +16585,26 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/freie-berlin-calderbank-shor-steane-codes": {
+      "captures": [
+        {
+          "excerpts": [
+            "This counterpart uses the same numbers of physical and logical qubits, has at least the original distance, and retains every original transversal logical action",
+            "The researchers identify when the search for Pauli stabilizer codes with transversal non-Clifford gates can be restricted to Calderbank-Shor-Steane (CSS) codes, proving that every non-decomposable stabilizer code of..."
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-11",
+              "report_date": "2026-12-11",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/freie-berlin-calderbank-shor-steane-codes"
+            }
+          ],
+          "title": "Can Calderbank-Shor-Steane codes match the distance of other quantum codes?"
+        }
+      ]
+    },
     "https://quantumzeitgeist.com/freie-berlin-quantum-error-correction-circuits": {
       "captures": [
         {
@@ -18169,6 +18205,25 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/ml-kem-hybrid-email-passes-tests": {
+      "captures": [
+        {
+          "excerpts": [
+            "A ten-layer architecture successfully integrates ML-KEM-768 and ML-DSA-65, ensuring all 136 automated tests completed and resisting simulated quantum attacks"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-11",
+              "report_date": "2026-12-11",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/ml-kem-hybrid-email-passes-tests"
+            }
+          ],
+          "title": "Hybrid email passes 136 tests, resists simulated quantum attacks"
+        }
+      ]
+    },
     "https://quantumzeitgeist.com/molecular-modulation-high-efficiency-signal-conversion": {
       "captures": [
         {
@@ -18605,6 +18660,26 @@
             }
           ],
           "title": "NSA urges immediate move to post-quantum cryptography"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/osfi-quantum-safe-encryption-plans-financial": {
+      "captures": [
+        {
+          "excerpts": [
+            "OSFI urges federally regulated banks to expedite migration to post-quantum cryptography (PQC), aligning with its 2024 & 2026 bulletins",
+            "Quantum eMotion Lists eShield-Q Post-Quantum VPN Gateway on AWS Marketplace and Google Cloud Marketplace — already featured in Strategic Signals. [Open item](https://quantumcomputingreport.com/quantum-emotion-lists-eshield-q-post-quantum-vpn-gateway-on-aws-marketplace-and-google-cloud-marketplace)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-11",
+              "report_date": "2026-12-11",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/osfi-quantum-safe-encryption-plans-financial"
+            }
+          ],
+          "title": "Financial regulator pushes banks to speed up quantum-safe encryption plans"
         }
       ]
     },
@@ -28846,6 +28921,26 @@
         }
       ]
     },
+    "https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima": {
+      "captures": [
+        {
+          "excerpts": [
+            "The company is one of three candidates advancing to the programme’s competition phase, which will focus on experimental quantum error correction and algorithmic demonstrations on logical qubits",
+            "Alice & Bob has been selected to join Phase 2 of PROQCIMA, France’s national programme to develop a sovereign fault-tolerant quantum computer"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-11",
+              "report_date": "2026-12-11",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima"
+            }
+          ],
+          "title": "Alice & Bob Selected for Phase 2 of France’s PROQCIMA Programme"
+        }
+      ]
+    },
     "https://thequantuminsider.com/2026/12/11/study-offers-estimates-on-when-linked-quantum-processors-could-match-a-single-machine": {
       "captures": [
         {
@@ -28858,6 +28953,23 @@
               "published_date": "2026-12-11",
               "report_date": "2026-12-11",
               "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/11/study-offers-estimates-on-when-linked-quantum-processors-could-match-a-single-machine"
+            }
+          ],
+          "title": "Study Offers Estimates on When Linked Quantum Processors Could Match a Single Machine"
+        },
+        {
+          "excerpts": [
+            "The modeled system had 418 logical qubits and matched the single processor’s speed at about 2,100 entangled pairs per second per module at 97.6% fidelity",
+            "IonQ researchers estimate that 19 linked trapped-ion processors could complete certain quantum simulations as quickly as a single processor using the same underlying design",
+            "Banana codes: High-Rate Planar Quantum Error Correction — already featured in Strategic Signals. [Open item](https://arxiv.org/abs/2612.16538)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-11",
+              "report_date": "2026-12-11",
+              "sequence": 1,
               "source": "The Quantum Insider",
               "url": "https://thequantuminsider.com/2026/12/11/study-offers-estimates-on-when-linked-quantum-processors-could-match-a-single-machine"
             }
