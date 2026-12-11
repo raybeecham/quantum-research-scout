@@ -5301,6 +5301,88 @@
         }
       ]
     },
+    "https://arxiv.org/abs/2612.16200": {
+      "captures": [
+        {
+          "excerpts": [
+            "Quantum error correction (QEC) codes are often designed and evaluated using independent and identically distributed noise",
+            "We introduce a framework that tailors QEC codes to such noise in both the code-capacity and circuit-level settings",
+            "In physical devices, however, the noise is often biased toward one Pauli error, varies across the device, and can be correlated between qubits"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-10",
+              "report_date": "2026-12-10",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.16200"
+            }
+          ],
+          "title": "Optimizing Quantum Error Correction Codes for Biased Noise with Spatial Non-Uniformity and Correlations"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.16311": {
+      "captures": [
+        {
+          "excerpts": [
+            "Atom loss provides a valuable source of error information for fault-tolerant neutral-atom quantum computing",
+            "In practice, however, loss is often detected only at readout, leaving its occurrence time and associated error propagation uncertain"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-10",
+              "report_date": "2026-12-10",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.16311"
+            }
+          ],
+          "title": "Streaming Neural Decoding of Quantum LDPC Codes with Delayed Erasures Information"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.16538": {
+      "captures": [
+        {
+          "excerpts": [
+            "The codes admit a highly local block-like structure, where a pair of logical qubits is supported around each of $\\ell$ five-qubit banana-shaped unit cells of a heavy-hexagonal lattice",
+            "We introduce Banana codes, a family of non-CSS $[[5\\ell,2\\ell,3]]$ ($\\ell\\geq 3$) quantum error-correcting codes, exhibiting favorable qubit overhead and connectivity requirements for near-term implementations"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-10",
+              "report_date": "2026-12-10",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.16538"
+            }
+          ],
+          "title": "Banana codes: High-Rate Planar Quantum Error Correction"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.16739": {
+      "captures": [
+        {
+          "excerpts": [
+            "Post-quantum signatures increase ledger overhead, while synchronous quorum finalization can delay recovery",
+            "Long-lived Internet of Things (IoT) telemetry requires verifiable retention and recovery despite intermittent connectivity",
+            "Bitsight finds one third of internet endpoints lack quantum protection — already featured in Strategic Signals. [Open item](https://quantumzeitgeist.com/bitsight-one-third-internet-endpoints-quantum)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-10",
+              "report_date": "2026-12-10",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.16739"
+            }
+          ],
+          "title": "QEdgeChainDB: Efficient Post-Quantum Edge Ledgers for Resilient IoT Telemetry Through Signed Batching and Asynchronous Finalization"
+        }
+      ]
+    },
     "https://aws.amazon.com/blogs/quantum-computing/combating-quantum-noise-with-aws-university-of-washington-capstone-project": {
       "captures": [
         {
@@ -12444,6 +12526,27 @@
             }
           ],
           "title": "Quantum eMotion Launches Post-Quantum Cryptography Modernization Practice Following Plurilock Acquisition"
+        }
+      ]
+    },
+    "https://quantumcomputingreport.com/quantum-emotion-lists-eshield-q-post-quantum-vpn-gateway-on-aws-marketplace-and-google-cloud-marketplace": {
+      "captures": [
+        {
+          "excerpts": [
+            "Quantum eMotion has listed its eShield-Q post-quantum VPN Gateway on AWS Marketplace and Google Cloud Marketplace, with Azure to follow",
+            "The virtual appliance provides hybrid post-quantum IPsec VPN and firewall capabilities designed to protect multi-cloud environments against harvest-now, decrypt-later attacks",
+            "It combines NIST-compliant algorithms with SecureKey runtime protection and optional quantum entropy seeding without requiring application code modifications"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-10",
+              "report_date": "2026-12-10",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/quantum-emotion-lists-eshield-q-post-quantum-vpn-gateway-on-aws-marketplace-and-google-cloud-marketplace"
+            }
+          ],
+          "title": "Quantum eMotion Lists eShield-Q Post-Quantum VPN Gateway on AWS Marketplace and Google Cloud Marketplace"
         }
       ]
     },
@@ -28340,6 +28443,26 @@
             }
           ],
           "title": "QTREX Partners with AmTechs to Expand in Japan’s Quantum Market"
+        }
+      ]
+    },
+    "https://thequantuminsider.com/2026/12/10/jpmorganchase-infleqtion-30-logical-qubits-mortgage-pooling": {
+      "captures": [
+        {
+          "excerpts": [
+            "Infleqtion and JPMorganChase used Infleqtion‘s Sqale quantum computer to test whether 30 logical qubits could help group simulated home loans into mortgage pools that meet specified requirements",
+            "The experiment used nine simulated loans and three pools, with the best valid result reaching 89.7% of the highest possible total value in the model"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-10",
+              "report_date": "2026-12-10",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/10/jpmorganchase-infleqtion-30-logical-qubits-mortgage-pooling"
+            }
+          ],
+          "title": "JPMorganChase and Infleqtion Test Logical Qubits on a Mortgage Pooling Problem"
         }
       ]
     },
