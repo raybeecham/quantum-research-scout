@@ -1,4 +1,5 @@
 import json
+import os
 import subprocess
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -298,3 +299,65 @@ def test_weekly_carries_provider_cooldown_without_shortening_deadlines(
     write_weekly_report(snapshot, week_end=FRIDAY)
     publish(reports, snapshot, FRIDAY)
     assert read_cooldown(published) == max(published_deadline, snapshot_deadline)
+
+
+def _git(cwd, *args):
+    return subprocess.run(
+        ["git", *args], cwd=cwd, check=True, capture_output=True, text=True
+    ).stdout
+
+
+@pytest.mark.parametrize(
+    ("name", "job", "step"),
+    [
+        (
+            "daily-research-scout.yml",
+            "scout",
+            "Commit generated reports and publication receipt",
+        ),
+        ("weekly-research-synthesis.yml", "weekly-synthesis", "Commit generated weekly reports"),
+    ],
+)
+def test_report_commit_survives_modified_private_workbench_reports(tmp_path, name, job, step):
+    """Tracked workbench reports are rewritten but excluded from the commit.
+
+    The leftover unstaged edits must not stop the rebase onto newer main commits,
+    and they must never be pushed.
+    """
+    script = next(s["run"] for s in workflow(name)["jobs"][job]["steps"] if s.get("name") == step)
+    remote = tmp_path / "remote.git"
+    _git(tmp_path, "init", "--bare", "-b", "main", str(remote))
+    seed = tmp_path / "seed"
+    _git(tmp_path, "clone", str(remote), str(seed))
+    (seed / "reports").mkdir()
+    (seed / "reports" / "procurement-intelligence.json").write_text("{}\n")
+    (seed / "reports" / "digest.md").write_text("old\n")
+    _git(seed, "-c", "user.name=t", "-c", "user.email=t@example.com", "add", "-A")
+    _git(seed, "-c", "user.name=t", "-c", "user.email=t@example.com", "commit", "-m", "seed")
+    _git(seed, "push", "origin", "HEAD:main")
+
+    work = tmp_path / "work"
+    _git(tmp_path, "clone", str(remote), str(work))
+    # An hourly refresh lands on main while the report job is running.
+    (seed / "reports" / "hourly.json").write_text("{}\n")
+    _git(seed, "-c", "user.name=t", "-c", "user.email=t@example.com", "add", "-A")
+    _git(seed, "-c", "user.name=t", "-c", "user.email=t@example.com", "commit", "-m", "hourly")
+    _git(seed, "push", "origin", "HEAD:main")
+
+    (work / "reports" / "digest.md").write_text("new\n")
+    (work / "reports" / "procurement-intelligence.json").write_text('{"private": true}\n')
+    subprocess.run(
+        ["bash", "-e", "-c", script],
+        cwd=work,
+        check=True,
+        env={**os.environ, "REPORT_DATE": "2026-12-10"},
+        capture_output=True,
+        text=True,
+    )
+
+    pushed = _git(remote, "show", "main:reports/digest.md")
+    assert pushed == "new\n"
+    assert _git(remote, "show", "main:reports/procurement-intelligence.json") == "{}\n"
+    assert _git(remote, "show", "main:reports/hourly.json") == "{}\n"
+    # The run's private output stays available to later steps in the job.
+    assert (work / "reports" / "procurement-intelligence.json").read_text() == '{"private": true}\n'
