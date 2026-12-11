@@ -171,7 +171,10 @@ jobs:
             echo "No report changes to commit"
           else
             git commit -m "Daily PQC digest $REPORT_DATE"
-            git pull --rebase origin main
+            # The excluded workbench files are still tracked, so the run leaves them
+            # modified but unstaged. Autostash keeps them out of the commit while
+            # letting the rebase onto newer hourly commits proceed.
+            git pull --rebase --autostash origin main
             git push origin HEAD:main
           fi
 
