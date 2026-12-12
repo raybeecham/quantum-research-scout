@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-12 07:46 UTC_
+_Updated 2026-12-12 08:45 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -24,7 +24,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | NIST CSRC News | url | 99% | 2 | 1 | 2026-12-12 | 2026-12-10 | fresh | 🟢 healthy |
 | arXiv RSS cs.CR | arxiv_rss | 96% | 1 | 12 | 2026-12-12 | 2026-12-11 | fresh | 🟢 healthy |
 | arXiv RSS quant-ph | arxiv_rss | 96% | 1 | 12 | 2026-12-12 | 2026-12-11 | fresh | 🟢 healthy |
-| DOE Office of Science Updates | watch | 97% | 1 | 1 | 2026-12-12 | 2026-11-10 | stale | 🔴 failing |
+| DOE Office of Science Updates | watch | 96% | 1 | 1 | 2026-12-12 | 2026-11-10 | stale | 🔴 failing |
 | Quantum Networking and Sensing Patents | patent | 98% | 1 | 0 | 2026-12-08 | 2026-12-03 | fresh | 🟢 healthy |
 | ENISA Cryptography and PQC | watch | 100% | 0 | 9 | 2026-12-08 | 2024-03-12 | reference | 🟢 healthy |
 | SAM.gov Opportunities | procurement | 98% | 0 | 3 | 2026-12-08 | 2026-12-07 | fresh | 🟢 healthy |
