@@ -23,6 +23,34 @@ from .redaction import redact_text, redact_url
 from .text import clean_source_excerpt, normalize_title, normalize_whitespace, strip_html
 from .visuals import priority_icon
 
+# A vendor domain establishes authorship, not authority over a third party.
+# For this digest slot, accept explicit first-party releases/results only.
+_VENDOR_LEAD_ACTORS = {
+    "amazon.com": r"AWS|Amazon Web Services",
+    "anthropic.com": r"Anthropic",
+    "cloudflare.com": r"Cloudflare",
+    "google.com": r"Google(?: Quantum AI)?|Chrome",
+    "ibm.com": r"IBM(?: Quantum| Research)?",
+    "ionq.com": r"IonQ",
+    "microsoft.com": r"Microsoft(?: Quantum)?",
+    "pqshield.com": r"PQShield",
+    "q-ctrl.com": r"Q[- ]CTRL",
+    "quantinuum.com": r"Quantinuum",
+}
+_LEAD_CONTEXT = re.compile(
+    r"\b(?:recap|roundup|explainer|opinion|commentary|reflections?|revisiting|"
+    r"what (?:it|this) means|what to (?:know|expect)|year in review|"
+    r"(?:remains?|remain|stays?) unchanged|no (?:change|changes)|"
+    r"(?:plans?|intends?|expects?|proposes?|aims?) to|will (?:launch|release|deploy|roll out)|"
+    r"coming soon|roadmap|statement on (?:recent|published) research|"
+    r"reacts? to|responds? to)\b",
+    re.IGNORECASE,
+)
+_VENDOR_LEAD_ACTION = (
+    r"(?:releases?|launch(?:es|ed)?|ships?|adds?|introduc(?:es|ed)|"
+    r"deploys?|demonstrat(?:es|ed)|publishes?|makes? available)"
+)
+
 FULL_ENTRY_SECTIONS = (
     "Top PQC / Security Signals",
     "AI Security Signals",
@@ -336,7 +364,8 @@ def render_digest(
         min_topic_confidence=min_topic_confidence,
     )
     summary.included_in_report = len(report_items)
-    highest_priority = _priority_label(report_items[0].score) if report_items else "NONE"
+    lead = next((item for item in report_items if _supports_digest_lead(item)), None)
+    highest_priority = _priority_label(lead.score) if lead else "NONE"
     confidence = _briefing_confidence(report_items, warnings)
 
     lines: list[str] = [
@@ -365,7 +394,7 @@ def render_digest(
         ),
         "",
     ]
-    lines.extend(_render_key_takeaways(report_items, warnings, summary, confidence))
+    lines.extend(_render_key_takeaways(report_items, warnings, summary, confidence, lead=lead))
     lines.extend(
         _render_executive_summary(
             sorted_items,
@@ -385,6 +414,12 @@ def render_digest(
         _select_strategic_signals_with_duplicates(report_items)
     )
     if strategic_items:
+        lines.extend(
+            [
+                "Scores prioritize reading; coverage here is not confirmation of a new development.",
+                "",
+            ]
+        )
         lines.extend(_render_strategic_entries(strategic_items))
     else:
         lines.append("No high-impact strategic signals met the current report filters.")
@@ -486,15 +521,21 @@ def _render_key_takeaways(
     warnings: list[SourceWarning],
     summary: DateFilterSummary,
     confidence: dict[str, object],
+    *,
+    lead: ResearchItem | None,
 ) -> list[str]:
     lines = ["## Key Takeaways", ""]
     takeaways: list[str] = []
 
-    if report_items:
-        top_item = report_items[0]
+    if lead:
         takeaways.append(
-            f"Top signal: {clean_report_title(top_item.title)} from {top_item.source_name} "
-            f"rated {_priority_label(top_item.score)} at score {top_item.score}."
+            f"Top signal: {clean_report_title(lead.title)} from {lead.source_name} "
+            f"rated {_priority_label(lead.score)} at score {lead.score}."
+        )
+    elif report_items:
+        takeaways.append(
+            "No lead qualified: no included item established a new development "
+            "from an authoritative source for that claim."
         )
 
     pqc_count = sum(1 for item in report_items if _is_pqc_security_signal(item))
@@ -668,6 +709,39 @@ def _briefing_confidence(
         "authoritative_items": authoritative_items,
         "critical_source_warnings": critical_warnings,
     }
+
+
+def _supports_digest_lead(item: ResearchItem) -> bool:
+    """Keep score and lead authority independent; a high score cannot confer authority."""
+    headline = clean_report_title(item.title)
+    if not headline or _LEAD_CONTEXT.search(headline):
+        return False
+
+    # A reaction that explicitly leaves migration guidance or timelines unchanged
+    # is useful context but is not itself a new policy outcome.
+    if re.search(
+        r"\b(?:guidance|recommendations?|timelines?|deadlines?)\b[^.!?;]{0,80}"
+        r"\b(?:unchanged|not chang\w*|not affect\w*)\b",
+        item.summary,
+        re.IGNORECASE,
+    ):
+        return False
+
+    parsed = urlsplit(item.url)
+    host = (parsed.hostname or "").casefold().rstrip(".")
+    if parsed.scheme != "https" or not host:
+        return False
+    if _is_authoritative_evidence(item) or host.endswith((".gov.uk", ".gov.sg", ".europa.eu")):
+        return True
+    if host in {"quantum-journal.org", "www.quantum-journal.org"}:
+        return parsed.path.startswith("/papers/q-")
+
+    for domain, actors in _VENDOR_LEAD_ACTORS.items():
+        if host == domain or host.endswith("." + domain):
+            return bool(
+                re.match(rf"^(?:{actors})\s+{_VENDOR_LEAD_ACTION}\b", headline, re.IGNORECASE)
+            )
+    return False
 
 
 def _is_authoritative_evidence(item: ResearchItem) -> bool:
