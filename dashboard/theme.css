@@ -11,6 +11,9 @@
   white-space: nowrap;
   border: 0;
 }
+.desk-brand .desk-brand-mark--light {
+  display: none;
+}
 @media screen {
   .theme-toggle {
     display: inline-flex;
@@ -128,6 +131,12 @@
   html[data-theme="light"] ::selection {
     background: #c9e3fa;
     color: #13283d;
+  }
+  html[data-theme="light"] .desk-brand .desk-brand-mark--dark {
+    display: none;
+  }
+  html[data-theme="light"] .desk-brand .desk-brand-mark--light {
+    display: block;
   }
   html[data-theme="light"] .desk-rail {
     background: var(--surface);
