@@ -18,6 +18,91 @@ from pqc_quantum_research_agent.report import (
 
 
 class ReportTests(unittest.TestCase):
+    @staticmethod
+    def _lead_fixture(source_name, title, url, *, score=100, summary=""):
+        return ResearchItem(
+            source_name=source_name,
+            source_type="rss",
+            title=title,
+            url=url,
+            summary=summary,
+            published_at=datetime(2026, 12, 11, 22, 0, tzinfo=timezone.utc),
+            date_filter_status="included_today",
+            category="Crypto Agility",
+            score=score,
+            matched_keywords=["post-quantum", "ml-kem"],
+            score_explanation="topic_confidence=10",
+        )
+
+    def test_daily_recap_is_context_not_a_critical_lead(self) -> None:
+        recap = self._lead_fixture(
+            "Quantum Zeitgeist",
+            "AI attacks hint at quantum risk for lattice cryptography migration",
+            "https://quantumzeitgeist.com/anthropic-attacks-hint-quantum-risk-lattice/",
+            score=164,
+            summary="Recaps November 30 lattice research and Singapore CSA's December 4 advisory.",
+        )
+        reaction = self._lead_fixture(
+            "Singapore CSA",
+            "Advisory on recent post-quantum cryptography research",
+            "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-020/",
+            summary="CSA's quantum-safe migration recommendations and timelines remain unchanged.",
+        )
+        digest = render_digest([recap, reaction], date(2026, 12, 11))
+        self.assertIn("No lead qualified", digest)
+        self.assertIn("| ⚪ NONE |", digest)
+        self.assertNotIn("Top signal:", digest)
+        self.assertIn(f"[Open item]({recap.url})", digest)
+
+    def test_daily_primary_action_leads_a_higher_scoring_trade_story(self) -> None:
+        secondary = self._lead_fixture(
+            "Trade News",
+            "NIST finalizes post-quantum migration guidance",
+            "https://trade.example/nist-release",
+            score=164,
+            summary="The story links to https://www.nist.gov/pqc/announcement.",
+        )
+        official = self._lead_fixture(
+            "NIST",
+            "NIST issues final post-quantum migration guidance",
+            "https://www.nist.gov/pqc/announcement",
+            score=61,
+        )
+        digest = render_digest([secondary, official], date(2026, 12, 11))
+        self.assertIn(
+            "Top signal: NIST issues final post-quantum migration guidance from NIST", digest
+        )
+        self.assertNotIn("Top signal: NIST finalizes", digest)
+
+    def test_daily_vendor_own_completed_release_can_lead_but_not_commentary_or_plan(self) -> None:
+        launch = self._lead_fixture(
+            "Q-CTRL News",
+            "Q-CTRL launches a post-quantum test platform",
+            "https://q-ctrl.com/news/platform",
+            score=60,
+        )
+        plan = self._lead_fixture(
+            "Q-CTRL News",
+            "Q-CTRL plans to launch a post-quantum test platform",
+            "https://q-ctrl.com/news/plan",
+            score=150,
+        )
+        commentary = self._lead_fixture(
+            "Q-CTRL News",
+            "IBM launches a post-quantum test platform",
+            "https://q-ctrl.com/news/ibm",
+            score=140,
+        )
+        impersonation = self._lead_fixture(
+            "Q-CTRL News",
+            "Q-CTRL launches ML-KEM test tooling",
+            "https://q-ctrl.com.example/news/platform",
+            score=180,
+        )
+        digest = render_digest([launch, plan, commentary, impersonation], date(2026, 12, 11))
+        self.assertIn("Top signal: Q-CTRL launches a post-quantum test platform", digest)
+        self.assertNotIn("Top signal: Q-CTRL launches ML-KEM", digest)
+
     def test_patent_publication_has_a_dedicated_section_and_caveat(self) -> None:
         item = ResearchItem(
             source_name="PQC Patents",
