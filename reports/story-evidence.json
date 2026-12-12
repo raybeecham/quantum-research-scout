@@ -5799,6 +5799,26 @@
         }
       ]
     },
+    "https://blog.cloudflare.com/pq-your-domain": {
+      "captures": [
+        {
+          "excerpts": [
+            "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027",
+            "Here is how Cloudflare is protecting your domains today and steps you can take for better security"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-11",
+              "report_date": "2026-12-12",
+              "sequence": 0,
+              "source": "Cloudflare Blog",
+              "url": "https://blog.cloudflare.com/pq-your-domain"
+            }
+          ],
+          "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography"
+        }
+      ]
+    },
     "https://blog.cloudflare.com/project-quantum-leap": {
       "captures": [
         {
@@ -19201,6 +19221,26 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/post-quantum-encryption-akamai-urges-action": {
+      "captures": [
+        {
+          "excerpts": [
+            "In three days, post-quantum cryptography transitioned from long-range planning to front-page news, prompting the NSA to advise accelerating the move to PQC, though recent AI advances do not pose an immediate...",
+            "Akamai’s Chief Security Officer noted organizations running long-deprecated ciphers are already at risk today"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-11",
+              "report_date": "2026-12-12",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/post-quantum-encryption-akamai-urges-action"
+            }
+          ],
+          "title": "Akamai urges calm, swift action on post-quantum encryption"
+        }
+      ]
+    },
     "https://quantumzeitgeist.com/post-quantum-era-ways-confidencial-helps": {
       "captures": [
         {
@@ -19626,6 +19666,13 @@
             {
               "published_date": "2026-12-11",
               "report_date": "2026-12-11",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/qedgechaindb-quantum-safe-data-logging-record"
+            },
+            {
+              "published_date": "2026-12-11",
+              "report_date": "2026-12-12",
               "sequence": 0,
               "source": "Quantum Zeitgeist",
               "url": "https://quantumzeitgeist.com/qedgechaindb-quantum-safe-data-logging-record"
@@ -21815,6 +21862,25 @@
             }
           ],
           "title": "New quantum codes cut qubit count for error correction by a third"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/rwth-aachen-fault-tolerant-qutrit-innsbruck": {
+      "captures": [
+        {
+          "excerpts": [
+            "Researchers at the Universität Innsbruck demonstrated 81 logical gates on a fault-tolerantly encoded logical Qutrit, advancing beyond qubit limitations"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-11",
+              "report_date": "2026-12-12",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/rwth-aachen-fault-tolerant-qutrit-innsbruck"
+            }
+          ],
+          "title": "Innsbruck team runs 81 gates on a fault-tolerant qutrit"
         }
       ]
     },
@@ -29418,6 +29484,25 @@
         }
       ]
     },
+    "https://www.digicert.com/blog/what-are-merkle-tree-certificates": {
+      "captures": [
+        {
+          "excerpts": [
+            "Merkle Tree Certificates are quantum-resistant X.509 digital certificates that use a different method to verify authenticity than the one used in current certificates"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-10",
+              "report_date": "2026-12-12",
+              "sequence": 0,
+              "source": "DigiCert Blog",
+              "url": "https://www.digicert.com/blog/what-are-merkle-tree-certificates"
+            }
+          ],
+          "title": "What are Merkle Tree certificates? | DigiCert"
+        }
+      ]
+    },
     "https://www.digicert.com/blog/what-users-need-to-know-about-x9-pki-certificates": {
       "captures": [
         {
@@ -29854,6 +29939,23 @@
               "published_date": "2026-12-10",
               "report_date": "2026-12-12",
               "sequence": 0,
+              "source": "Keyfactor Quantum and Crypto-Agility",
+              "url": "https://www.keyfactor.com/blog/traditional-x-509-vs-merkle-tree-certificates"
+            }
+          ],
+          "title": "Traditional X.509 vs Merkle Tree Certificates: What Changes in a Post-Quantum World"
+        },
+        {
+          "excerpts": [
+            "Post-quantum keys make X.509 certificates 10x larger",
+            "See how Merkle Tree Certificates fix size, trust and issuance, and what PKI teams should do.Traditional",
+            "Akamai urges calm, swift action on post-quantum encryption — already featured in Strategic Signals. [Open item](https://quantumzeitgeist.com/post-quantum-encryption-akamai-urges-action)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-10",
+              "report_date": "2026-12-12",
+              "sequence": 1,
               "source": "Keyfactor Quantum and Crypto-Agility",
               "url": "https://www.keyfactor.com/blog/traditional-x-509-vs-merkle-tree-certificates"
             }
