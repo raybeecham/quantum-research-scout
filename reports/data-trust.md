@@ -1,26 +1,26 @@
 # Data Trust and Evidence Admission
 
-_Updated 2026-12-08T09:19:21.138841+00:00_
+_Updated 2026-12-12T13:14:26.832403+00:00_
 
 Evidence must pass a deterministic admission gate before it can influence mission, funding, claim, relationship, or forecast intelligence.
 
 - Accepted evidence: **546**
-- Quarantined evidence or relationships: **145**
-- Acceptance rate: **79.0%**
+- Quarantined evidence or relationships: **146**
+- Acceptance rate: **78.9%**
 
 ## Admission Results
 
 | Scope | Accepted | Quarantined | Acceptance rate |
 |---|---:|---:|---:|
 | Federal missions | 46 | 100 | 31.5% |
-| Federal funding | 500 | 45 | 91.7% |
+| Federal funding | 500 | 46 | 91.6% |
 
 ## Quarantine Reasons
 
-- **Match appears only in collector query metadata**: 142
-- **No relevant term in the evidence itself**: 142
+- **Match appears only in collector query metadata**: 143
+- **No relevant term in the evidence itself**: 143
 - **Official government source**: 98
-- **Source is not an official .gov or .mil domain**: 44
+- **Source is not an official .gov or .mil domain**: 45
 - **Agency and technology inference only**: 3
 
 ## Quarantined Evidence
@@ -31,6 +31,55 @@ Evidence must pass a deterministic admission gate before it can influence missio
 - Stage: relationship admission
 - Reason: Agency and technology inference only
 - Admission score: 65
+
+### [Google.org Provides $3 Million for Illinois Quantum and Technology Workforce Training](https://thequantuminsider.com/2026/12/11/google-org-3-million-illinois-quantum-technology-workforce-training)
+
+- Scope: Federal missions
+- Stage: mission evidence admission
+- Reason: Source is not an official .gov or .mil domain, Match appears only in collector query metadata, No relevant term in the evidence itself
+- Admission score: 10
+
+### [Field Initiated Projects Program (Research)](https://www.grants.gov/search-results-detail/363972)
+
+- Scope: Federal missions
+- Stage: mission evidence admission
+- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
+- Admission score: 25
+
+### [Field Initiated Projects Program (Research)](https://www.grants.gov/search-results-detail/363972)
+
+- Scope: Federal funding
+- Stage: funding evidence admission
+- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
+- Admission score: 25
+
+### [Field Initiated Projects Program (Development)](https://www.grants.gov/search-results-detail/363971)
+
+- Scope: Federal missions
+- Stage: mission evidence admission
+- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
+- Admission score: 25
+
+### [Field Initiated Projects Program (Development)](https://www.grants.gov/search-results-detail/363971)
+
+- Scope: Federal funding
+- Stage: funding evidence admission
+- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
+- Admission score: 25
+
+### [FY 2027 Sports Visitor Program](https://www.grants.gov/search-results-detail/364360)
+
+- Scope: Federal missions
+- Stage: mission evidence admission
+- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
+- Admission score: 25
+
+### [FY 2027 Sports Visitor Program](https://www.grants.gov/search-results-detail/364360)
+
+- Scope: Federal funding
+- Stage: funding evidence admission
+- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
+- Admission score: 25
 
 ### [Press Releases November 23, 2026 QuEra Computing Joins Harvard-Led, $12 Million DOE Project to Design AI-Driven Error Correction for Fault-Tolerant Quantum Computing](https://www.quera.com/press-releases/quera-computing-joins-harvard-led-12-million-doe-project-to-design-ai-driven-error-correction-for-fault-tolerant-quantum-computing)
 
@@ -298,40 +347,19 @@ Evidence must pass a deterministic admission gate before it can influence missio
 - Reason: Source is not an official .gov or .mil domain, Match appears only in collector query metadata, No relevant term in the evidence itself
 - Admission score: 10
 
+### [Dairy Business Innovation Initiatives Program (DBI) Fiscal Year 2026](https://www.grants.gov/search-results-detail/364006)
+
+- Scope: Federal missions
+- Stage: mission evidence admission
+- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
+- Admission score: 25
+
 ### [Post-Quantum Readiness: The Timeline Is Now Written Down](https://www.keyfactor.com/blog/post-quantum-readiness-the-timeline-is-now-written-down)
 
 - Scope: Federal missions
 - Stage: mission evidence admission
 - Reason: Source is not an official .gov or .mil domain, Match appears only in collector query metadata, No relevant term in the evidence itself
 - Admission score: 10
-
-### [Field Initiated Projects Program (Research)](https://www.grants.gov/search-results-detail/363972)
-
-- Scope: Federal missions
-- Stage: mission evidence admission
-- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
-- Admission score: 25
-
-### [Field Initiated Projects Program (Research)](https://www.grants.gov/search-results-detail/363972)
-
-- Scope: Federal funding
-- Stage: funding evidence admission
-- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
-- Admission score: 25
-
-### [Field Initiated Projects Program (Development)](https://www.grants.gov/search-results-detail/363971)
-
-- Scope: Federal missions
-- Stage: mission evidence admission
-- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
-- Admission score: 25
-
-### [Field Initiated Projects Program (Development)](https://www.grants.gov/search-results-detail/363971)
-
-- Scope: Federal funding
-- Stage: funding evidence admission
-- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
-- Admission score: 25
 
 ### [The Government Just Set a Quantum Computing Deadline. Here's What It Actually Means for You.](https://www.keyfactor.com/blog/the-government-just-set-a-quantum-computing-deadline-heres-what-it-actually-means-for-you)
 
@@ -694,34 +722,6 @@ Evidence must pass a deterministic admission gate before it can influence missio
 
 - Scope: Federal funding
 - Stage: funding evidence admission
-- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
-- Admission score: 25
-
-### [American Innovation Hub: AI & Digital Skills for the Creative & Tech Economy](https://www.grants.gov/search-results-detail/363293)
-
-- Scope: Federal missions
-- Stage: mission evidence admission
-- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
-- Admission score: 25
-
-### [U.S-Nigeria Creative, Digital, & Innovation Economy Initiative](https://www.grants.gov/search-results-detail/363269)
-
-- Scope: Federal missions
-- Stage: mission evidence admission
-- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
-- Admission score: 25
-
-### [PsiQuantum Signs $125 Million Agreement with DARPA — PsiQuantum](https://www.psiquantum.com/news-import/psiquantum-signs-125-million-agreement-with-darpa)
-
-- Scope: Federal missions
-- Stage: mission evidence admission
-- Reason: Source is not an official .gov or .mil domain, Match appears only in collector query metadata, No relevant term in the evidence itself
-- Admission score: 10
-
-### [National Estuarine Research Reserve System (NERRS) Land Acquisition and Construction Program for Fiscal Year 2026](https://www.grants.gov/search-results-detail/363229)
-
-- Scope: Federal missions
-- Stage: mission evidence admission
 - Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
 - Admission score: 25
 

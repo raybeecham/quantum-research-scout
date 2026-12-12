@@ -267,9 +267,9 @@
         "State Controlled Institution of Higher Learning",
         "U.S. State Government"
       ],
-      "cache_status": "fresh",
+      "cache_status": "refreshed",
       "cage_code": "1F202",
-      "checked_at": "2026-11-12T05:17:25.012353+00:00",
+      "checked_at": "2026-12-12T13:14:26.832403+00:00",
       "contractor_name": "UNIVERSITY OF SOUTH FLORIDA",
       "contractor_score": 50,
       "dba_name": null,
@@ -347,9 +347,9 @@
         "State Controlled Institution of Higher Learning",
         "Veterinary College"
       ],
-      "cache_status": "fresh",
+      "cache_status": "refreshed",
       "cage_code": "8H404",
-      "checked_at": "2026-11-09T03:58:55.745926+00:00",
+      "checked_at": "2026-12-12T13:14:26.832403+00:00",
       "contractor_name": "AUBURN UNIVERSITY",
       "contractor_score": 49,
       "dba_name": null,
@@ -598,9 +598,9 @@
         "Educational Institution",
         "Other Not For Profit Organization"
       ],
-      "cache_status": "fresh",
+      "cache_status": "refreshed",
       "cage_code": "6D418",
-      "checked_at": "2026-11-09T03:58:55.745926+00:00",
+      "checked_at": "2026-12-12T13:14:26.832403+00:00",
       "contractor_name": "PURDUE UNIVERSITY",
       "contractor_score": 48,
       "dba_name": null,
@@ -1112,7 +1112,7 @@
         "State Controlled Institution of Higher Learning",
         "U.S. State Government"
       ],
-      "cache_status": "refreshed",
+      "cache_status": "fresh",
       "cage_code": "0UB92",
       "checked_at": "2026-12-08T09:19:21.138841+00:00",
       "contractor_name": "UNIVERSITY OF MARYLAND, COLLEGE PARK",
@@ -1636,7 +1636,7 @@
         "State Controlled Institution of Higher Learning",
         "U.S. State Government"
       ],
-      "cache_status": "refreshed",
+      "cache_status": "fresh",
       "cage_code": "2D354",
       "checked_at": "2026-12-08T09:19:21.138841+00:00",
       "contractor_name": "THE UNIVERSITY OF IOWA",
@@ -1710,7 +1710,7 @@
         "Native American Owned",
         "Self Certified Small Disadvantaged Business"
       ],
-      "cache_status": "refreshed",
+      "cache_status": "fresh",
       "cage_code": "5NTT4",
       "checked_at": "2026-12-08T09:19:21.138841+00:00",
       "contractor_name": "INUTEQ, LLC",
@@ -6091,7 +6091,7 @@
         "State Controlled Institution of Higher Learning",
         "U.S. State Government"
       ],
-      "cache_status": "fresh",
+      "cache_status": "retained",
       "cage_code": "8U547",
       "checked_at": "2026-11-14T04:27:25.885161+00:00",
       "contractor_name": "MORGAN STATE UNIVERSITY",
@@ -9587,7 +9587,7 @@
         "Women-Owned Business",
         "Women-Owned Small Business"
       ],
-      "cache_status": "fresh",
+      "cache_status": "retained",
       "cage_code": "45CF5",
       "checked_at": "2026-11-23T05:05:46.876844+00:00",
       "contractor_name": "SOLIEL LLC",
@@ -9894,7 +9894,7 @@
         "Women-Owned Business",
         "Women-Owned Small Business"
       ],
-      "cache_status": "fresh",
+      "cache_status": "retained",
       "cage_code": "0ABU8",
       "checked_at": "2026-11-23T05:05:46.876844+00:00",
       "contractor_name": "DSD LABORATORIES INC",
@@ -10101,7 +10101,7 @@
         "Service-Disabled Veteran-Owned Business",
         "Veteran-Owned Business"
       ],
-      "cache_status": "fresh",
+      "cache_status": "retained",
       "cage_code": "7LRX4",
       "checked_at": "2026-12-03T23:10:09.665308+00:00",
       "contractor_name": "ARETE CONSULTING LLC",
@@ -12731,6 +12731,19 @@
     },
     {
       "aliases": [
+        "TRUE ZERO TECHNOLOGIES, LLC"
+      ],
+      "cache_status": "run_budget_exhausted",
+      "checked_at": null,
+      "contractor_name": "TRUE ZERO TECHNOLOGIES, LLC",
+      "contractor_score": 32,
+      "identity_id": "uei:T7FZY7L6JRX6",
+      "resolution_basis": "Queued for a future bounded enrichment batch",
+      "resolution_confidence": "unknown",
+      "resolution_status": "pending"
+    },
+    {
+      "aliases": [
         "GENERAL ELECTRIC COMPANY"
       ],
       "cache_status": "fresh",
@@ -12796,6 +12809,19 @@
     },
     {
       "aliases": [
+        "STERLING COMPUTERS CORPORATION"
+      ],
+      "cache_status": "run_budget_exhausted",
+      "checked_at": null,
+      "contractor_name": "STERLING COMPUTERS CORPORATION",
+      "contractor_score": 31,
+      "identity_id": "uei:YZTLALWM4UC7",
+      "resolution_basis": "Queued for a future bounded enrichment batch",
+      "resolution_confidence": "unknown",
+      "resolution_status": "pending"
+    },
+    {
+      "aliases": [
         "CARNEGIE-MELLON UNIVERSITY"
       ],
       "cache_status": "retained",
@@ -12849,6 +12875,19 @@
       "resolution_basis": "Multiple or non-exact SAM.gov candidates require review",
       "resolution_confidence": "low",
       "resolution_status": "ambiguous"
+    },
+    {
+      "aliases": [
+        "CARNEGIE ROBOTICS LLC"
+      ],
+      "cache_status": "run_budget_exhausted",
+      "checked_at": null,
+      "contractor_name": "CARNEGIE ROBOTICS LLC",
+      "contractor_score": 30,
+      "identity_id": "name:carnegie robotics",
+      "resolution_basis": "Queued for a future bounded enrichment batch",
+      "resolution_confidence": "unknown",
+      "resolution_status": "pending"
     },
     {
       "aliases": [
@@ -14401,15 +14440,15 @@
   "summary": {
     "ambiguous": 8,
     "api_key_configured": true,
-    "name_only": 123,
+    "name_only": 126,
     "newly_resolved": 0,
     "no_match": 1,
-    "pending": 114,
+    "pending": 117,
     "queries_remaining": 0,
     "resolved": 106,
     "tracked_contractors": 75,
     "uei_coverage_percent": 141.3
   },
-  "updated_at": "2026-12-08T09:19:21.138841+00:00",
+  "updated_at": "2026-12-12T13:14:26.832403+00:00",
   "version": 1
 }

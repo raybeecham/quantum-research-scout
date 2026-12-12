@@ -4,27 +4,11 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-08 09:26 UTC_
+_Updated 2026-12-12 13:27 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 50 | 2 | 12 | 10 | 28 |
-
-## 🔴 Contract: IonQ
-
-- Severity: **critical**
-- Status: **contract**
-- IonQ matched a contract event: IonQ Wins £12.9 Million ($16.7 Million USD) UK ProQure Contract to Build 256-Qubit OCTET System at NQCC
-- [Open direct evidence](https://quantumcomputingreport.com/ionq-wins-12-9-million-16-7-million-usd-uk-proqure-contract-to-build-256-qubit-octet-system-at-nqcc)
-- [Open supporting view](entity-watch.md)
-
-## 🔴 Contract: Quantinuum
-
-- Severity: **critical**
-- Status: **contract**
-- Quantinuum matched a contract event: Quantinuum Awarded UK ProQure Contract to Build Trapped-Ion Development Testbed with Nu Quantum and Riverlane
-- [Open direct evidence](https://quantumcomputingreport.com/quantinuum-awarded-uk-proqure-contract-to-build-trapped-ion-development-testbed-with-nu-quantum-and-riverlane)
-- [Open supporting view](entity-watch.md)
+| 49 | 9 | 11 | 12 | 26 |
 
 ## 🔴 Critical theme: AI Security
 
@@ -37,7 +21,7 @@ _Updated 2026-12-08 09:26 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 PQC / Crypto Agility has critical strategic importance and rising momentum.
+- 🔴 PQC / Crypto Agility has critical strategic importance and declining momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Patent Intelligence
@@ -51,21 +35,21 @@ _Updated 2026-12-08 09:26 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 QEC / Fault Tolerance has critical strategic importance and declining momentum.
+- 🔴 QEC / Fault Tolerance has critical strategic importance and stable momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Quantum Hardware
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Quantum Hardware has critical strategic importance and stable momentum.
+- 🔴 Quantum Hardware has critical strategic importance and rising momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Quantum Networking
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Quantum Networking has critical strategic importance and stable momentum.
+- 🔴 Quantum Networking has critical strategic importance and declining momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Quantum Sensing
@@ -89,25 +73,32 @@ _Updated 2026-12-08 09:26 UTC_
 - 🔴 Standards / Government has critical strategic importance and rising momentum.
 - [Open supporting view](signals.md)
 
+## 🔴 Source failing: DOE Office of Science Updates 🆕
+
+- Severity: **critical**
+- Status: **failing**
+- 🔴 96.0% reliability with 2 warning day(s).
+- [Open supporting view](source-health.md)
+
 ## 🔴 Source failing: ETSI Quantum Standards News
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 81.6% reliability with 11 warning day(s).
+- 🔴 74.2% reliability with 12 warning day(s).
 - [Open supporting view](source-health.md)
-
-## 🟠 Actionable signal: PQC / Crypto Agility
-
-- Severity: **high**
-- Status: **actionable**
-- 🎯 PQC / Crypto Agility is actionable with high confidence.
-- [Open supporting view](signals.md)
 
 ## 🟠 Actionable signal: Patent Intelligence
 
 - Severity: **high**
 - Status: **actionable**
 - 🎯 Patent Intelligence is actionable with high confidence.
+- [Open supporting view](signals.md)
+
+## 🟠 Actionable signal: Quantum Hardware 🆕
+
+- Severity: **high**
+- Status: **actionable**
+- 🎯 Quantum Hardware is actionable with high confidence.
 - [Open supporting view](signals.md)
 
 ## 🟠 Actionable signal: Quantum Sensing
@@ -131,18 +122,34 @@ _Updated 2026-12-08 09:26 UTC_
 - 🎯 Standards / Government is actionable with high confidence.
 - [Open supporting view](signals.md)
 
-## 🟠 Rising momentum: PQC / Crypto Agility
+## 🟠 Changed: The Genesis Mission: Transforming Science and Energy with AI 🆕
 
 - Severity: **high**
-- Status: **rising**
-- ↗️ Recent evidence is 43 versus 20 in the prior period.
-- [Open supporting view](signals.md)
+- Status: **changed**
+- qualification gate · authority analytical · qualify
+- [Open direct evidence](https://www.grants.gov/search-results-detail/361526)
+- [Open supporting view](intelligence-changes.md)
+
+## 🟠 Federal opportunity closing soon: The Genesis Mission: Transforming Science and Energy with AI 🆕
+
+- Severity: **high**
+- Status: **closing-soon**
+- 5 day(s) remain · radar score 79 · Review requirements and make a bid/no-bid decision immediately.
+- [Open direct evidence](https://www.grants.gov/search-results-detail/361526)
+- [Open supporting view](federal-funding.md)
 
 ## 🟠 Rising momentum: Patent Intelligence
 
 - Severity: **high**
 - Status: **rising**
 - ↗️ Recent evidence is 8 versus 0 in the prior period.
+- [Open supporting view](signals.md)
+
+## 🟠 Rising momentum: Quantum Hardware 🆕
+
+- Severity: **high**
+- Status: **rising**
+- ↗️ Recent evidence is 17 versus 8 in the prior period.
 - [Open supporting view](signals.md)
 
 ## 🟠 Rising momentum: Quantum Sensing
@@ -180,13 +187,6 @@ _Updated 2026-12-08 09:26 UTC_
 - The latest dated item is from 2026-09-29; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: DARPA Strategic Technology Missions
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-11-16; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
 ## 🟡 Source stale: DOE Federal Science Missions
 
 - Severity: **medium**
@@ -199,13 +199,6 @@ _Updated 2026-12-08 09:26 UTC_
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-11-10; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: Department of War Strategic Technology News
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-11-20; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
 ## 🟡 Source stale: Distributed Sensing and Smart Dust Patents
@@ -261,7 +254,7 @@ _Updated 2026-12-08 09:26 UTC_
 
 - Severity: **medium**
 - Status: **stale**
-- The latest dated item is from 2026-09-21; collection may be healthy but the content stream is stale.
+- The latest dated item is from 2026-09-30; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
 ## 🟡 Source stale: Grants.gov · Quantum Genesis
@@ -299,25 +292,11 @@ _Updated 2026-12-08 09:26 UTC_
 - The latest dated item is from 2026-10-15; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: NIST Cybersecurity Insights
+## 🟡 Source stale: Post-Quantum Cryptography Patents 🆕
 
 - Severity: **medium**
 - Status: **stale**
-- The latest dated item is from 2026-10-27; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: NIST Research News
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-11-18; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: PsiQuantum News
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-11-12; collection may be healthy but the content stream is stale.
+- The latest dated item is from 2026-11-26; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
 ## 🟡 Source stale: QuEra Press Releases
@@ -334,11 +313,11 @@ _Updated 2026-12-08 09:26 UTC_
 - The latest dated item is from 2026-09-28; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: USAspending · Artificial Intelligence
+## 🟡 Source stale: USAspending · Autonomy and Sensing 🆕
 
 - Severity: **medium**
 - Status: **stale**
-- The latest dated item is from 2026-10-15; collection may be healthy but the content stream is stale.
+- The latest dated item is from 2026-11-26; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
 ## 🟡 Source stale: USAspending · Genesis Mission
@@ -348,16 +327,30 @@ _Updated 2026-12-08 09:26 UTC_
 - The latest dated item is from 2026-05-19; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: USAspending · Golden Dome 🆕
+## 🟡 Source stale: USAspending · Golden Dome
 
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-08-10; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: USAspending · Post-Quantum Cybersecurity 🆕
+## 🟡 Source stale: USAspending · Post-Quantum Cybersecurity
 
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-11-01; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: USAspending · Quantum Benchmarking Initiative 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2025-10-06; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: White House Science and Technology Missions 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-09-29; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
