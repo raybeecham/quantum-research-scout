@@ -5903,6 +5903,23 @@
         }
       ]
     },
+    "https://blog.google/security/post-quantum-security-on-android": {
+      "captures": [
+        {
+          "excerpts": [],
+          "observations": [
+            {
+              "published_date": "2026-12-10",
+              "report_date": "2026-12-12",
+              "sequence": 0,
+              "source": "Google Security Blog",
+              "url": "https://blog.google/security/post-quantum-security-on-android"
+            }
+          ],
+          "title": "Post-quantum security on Android: From hardware to applications"
+        }
+      ]
+    },
     "https://blogs.cisco.com/developer/automating-post-quantum-ipsec-on-cisco-routers-ipsec-series-part-12": {
       "captures": [
         {
@@ -14196,6 +14213,26 @@
         }
       ]
     },
+    "https://quantumcomputingreport.com/university-of-cambridge-awarded-two-erc-grants-for-three-node-quantum-repeater-network-and-diamond-spin-simulation": {
+      "captures": [
+        {
+          "excerpts": [
+            "The REPEATER project will develop a three-node solid-state quantum network using semiconductor quantum dots, while the DiamondTune project will use diamond spin ensembles to simulate many-body quantum dynamics and...",
+            "Researchers at the University of Cambridge’s Cavendish Laboratory have secured two ERC grants totaling up to €4.5 million under the Horizon Europe programme"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-11",
+              "report_date": "2026-12-12",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/university-of-cambridge-awarded-two-erc-grants-for-three-node-quantum-repeater-network-and-diamond-spin-simulation"
+            }
+          ],
+          "title": "University of Cambridge Awarded Two ERC Grants for Three-Node Quantum Repeater Network and Diamond Spin Simulation"
+        }
+      ]
+    },
     "https://quantumcomputingreport.com/university-of-innsbruck-parityqc-and-quera-turn-rydberg-array-embeddings-into-intrinsic-error-correcting-codes": {
       "captures": [
         {
@@ -14227,6 +14264,26 @@
             }
           ],
           "title": "University of Innsbruck, ParityQC, and QuEra Turn Rydberg Array Embeddings into Intrinsic Error-Correcting Codes"
+        }
+      ]
+    },
+    "https://quantumcomputingreport.com/university-of-innsbruck-wins-e3-million-3-2-million-usd-erc-grant-for-three-node-neutral-atom-quantum-network-following-otter-system-inauguration": {
+      "captures": [
+        {
+          "excerpts": [
+            "The University of Innsbruck received a €3 million ERC Consolidator Grant for its QN-AACA project to develop a three-node neutral-atom quantum network",
+            "This initiative integrates optical-tweezer arrays with nanophotonic resonators, complementing the university's recently inaugurated OTTER trapped-ion quantum computer"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-11",
+              "report_date": "2026-12-12",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/university-of-innsbruck-wins-e3-million-3-2-million-usd-erc-grant-for-three-node-neutral-atom-quantum-network-following-otter-system-inauguration"
+            }
+          ],
+          "title": "University of Innsbruck Wins €3 Million ($3.2 Million USD) ERC Grant for Three-Node Neutral-Atom Quantum Network Following OTTER System Inauguration"
         }
       ]
     },
@@ -14857,6 +14914,13 @@
             {
               "published_date": "2026-12-11",
               "report_date": "2026-12-11",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/anthropic-attacks-hint-quantum-risk-lattice"
+            },
+            {
+              "published_date": "2026-12-11",
+              "report_date": "2026-12-12",
               "sequence": 0,
               "source": "Quantum Zeitgeist",
               "url": "https://quantumzeitgeist.com/anthropic-attacks-hint-quantum-risk-lattice"
@@ -16618,6 +16682,13 @@
               "sequence": 0,
               "source": "Quantum Zeitgeist",
               "url": "https://quantumzeitgeist.com/freie-berlin-calderbank-shor-steane-codes"
+            },
+            {
+              "published_date": "2026-12-11",
+              "report_date": "2026-12-12",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/freie-berlin-calderbank-shor-steane-codes"
             }
           ],
           "title": "Can Calderbank-Shor-Steane codes match the distance of other quantum codes?"
@@ -18240,6 +18311,22 @@
             }
           ],
           "title": "Hybrid email passes 136 tests, resists simulated quantum attacks"
+        },
+        {
+          "excerpts": [
+            "A ten-layer architecture successfully integrates ML-KEM-768 and ML-DSA-65, ensuring all 136 automated tests completed and resisting simulated quantum attacks",
+            "Financial regulator pushes banks to speed up quantum-safe encryption plans — already featured in Strategic Signals. [Open item](https://quantumzeitgeist.com/osfi-quantum-safe-encryption-plans-financial)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-11",
+              "report_date": "2026-12-12",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/ml-kem-hybrid-email-passes-tests"
+            }
+          ],
+          "title": "Hybrid email passes 136 tests, resists simulated quantum attacks"
         }
       ]
     },
@@ -18716,6 +18803,13 @@
               "published_date": "2026-12-11",
               "report_date": "2026-12-11",
               "sequence": 1,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/osfi-quantum-safe-encryption-plans-financial"
+            },
+            {
+              "published_date": "2026-12-11",
+              "report_date": "2026-12-12",
+              "sequence": 0,
               "source": "Quantum Zeitgeist",
               "url": "https://quantumzeitgeist.com/osfi-quantum-safe-encryption-plans-financial"
             }
@@ -28975,6 +29069,13 @@
               "sequence": 1,
               "source": "The Quantum Insider",
               "url": "https://thequantuminsider.com/2026/12/10/jpmorganchase-infleqtion-30-logical-qubits-mortgage-pooling"
+            },
+            {
+              "published_date": "2026-12-10",
+              "report_date": "2026-12-12",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/10/jpmorganchase-infleqtion-30-logical-qubits-mortgage-pooling"
             }
           ],
           "title": "JPMorganChase and Infleqtion Test Logical Qubits on a Mortgage Pooling Problem"
@@ -28992,6 +29093,13 @@
             {
               "published_date": "2026-12-11",
               "report_date": "2026-12-11",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima"
+            },
+            {
+              "published_date": "2026-12-11",
+              "report_date": "2026-12-12",
               "sequence": 0,
               "source": "The Quantum Insider",
               "url": "https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima"
@@ -29020,6 +29128,13 @@
               "published_date": "2026-12-11",
               "report_date": "2026-12-11",
               "sequence": 2,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/11/study-offers-estimates-on-when-linked-quantum-processors-could-match-a-single-machine"
+            },
+            {
+              "published_date": "2026-12-11",
+              "report_date": "2026-12-12",
+              "sequence": 0,
               "source": "The Quantum Insider",
               "url": "https://thequantuminsider.com/2026/12/11/study-offers-estimates-on-when-linked-quantum-processors-could-match-a-single-machine"
             }
@@ -29731,6 +29846,13 @@
             {
               "published_date": "2026-12-10",
               "report_date": "2026-12-11",
+              "sequence": 0,
+              "source": "Keyfactor Quantum and Crypto-Agility",
+              "url": "https://www.keyfactor.com/blog/traditional-x-509-vs-merkle-tree-certificates"
+            },
+            {
+              "published_date": "2026-12-10",
+              "report_date": "2026-12-12",
               "sequence": 0,
               "source": "Keyfactor Quantum and Crypto-Agility",
               "url": "https://www.keyfactor.com/blog/traditional-x-509-vs-merkle-tree-certificates"
