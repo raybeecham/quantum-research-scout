@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-12 16:49 UTC_
+_Updated 2026-12-12 17:45 UTC_
 
 Rolling health is inferred from **28** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -16,8 +16,8 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 |---|---|---:|---:|---:|---|---|---|---|
 | ETSI Quantum Standards News | watch | 74% | 12 | 0 | 2026-12-12 | 2026-09-24 | stale | 🔴 failing |
 | Department of War Strategic Technology News | watch | 90% | 4 | 0 | 2026-12-12 | 2026-12-10 | fresh | 🟢 healthy |
-| DOE Office of Science Updates | watch | 96% | 2 | 1 | 2026-12-12 | 2026-11-10 | stale | 🔴 failing |
-| NIST CSRC News | url | 98% | 2 | 1 | 2026-12-12 | 2026-12-10 | fresh | 🟠 partial |
+| DOE Office of Science Updates | watch | 95% | 2 | 1 | 2026-12-12 | 2026-11-10 | stale | 🔴 failing |
+| NIST CSRC News | url | 98% | 2 | 1 | 2026-12-12 | 2026-12-10 | fresh | 🟢 healthy |
 | Quantum Computing Patents | patent | 91% | 2 | 0 | 2026-12-12 | 2026-12-10 | fresh | 🟢 healthy |
 | Quantum Networking and Sensing Patents | patent | 98% | 1 | 0 | 2026-12-12 | 2026-12-03 | fresh | 🟢 healthy |
 | arXiv RSS cs.CR | arxiv_rss | 96% | 0 | 12 | 2026-12-12 | 2026-12-11 | fresh | 🟢 healthy |
@@ -62,7 +62,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Grants.gov · Quantum Technologies | grant_opportunity | 100% | 0 | 0 | 2026-12-12 | 2026-10-28 | stale | 🟢 healthy |
 | Grants.gov · QuantumEAGLe | grant_opportunity | 100% | 0 | 0 | 2026-12-12 | — | unknown | 🟢 healthy |
 | Hugging Face Technical Blog | rss | 100% | 0 | 0 | 2026-12-12 | 2026-12-11 | fresh | 🟢 healthy |
-| IACR ePrint | iacr_eprint | 96% | 0 | 0 | 2026-12-12 | 2026-12-09 | fresh | 🟢 healthy |
+| IACR ePrint | iacr_eprint | 96% | 0 | 0 | 2026-12-12 | 2026-12-09 | fresh | 🔴 failing |
 | IBM Quantum Blog | url | 100% | 0 | 0 | 2026-12-12 | 2026-12-09 | fresh | 🟢 healthy |
 | IBM Research Quantum and Cryptography | watch | 100% | 0 | 0 | 2026-12-12 | 2026-12-09 | fresh | 🟢 healthy |
 | IETF PQUIP | watch | 100% | 0 | 0 | 2026-12-12 | — | reference | 🟢 healthy |
@@ -135,9 +135,8 @@ RSS and API are measured separately. Standby means no API request was made; work
 
 - Coverage status: **WATCH**
 - Healthy sources: **102** of **108**
-- Partial-coverage sources: **1**
+- Partial-coverage sources: **0**
 - Critical sources failing: **0**
-- Partial coverage: NIST CSRC News
 
 ## Disabled Sources
 
