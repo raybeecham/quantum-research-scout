@@ -4,9 +4,9 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-13 22:45 UTC_
+_Updated 2026-12-13 23:11 UTC_
 
-Rolling health is inferred from **29** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
+Rolling health is inferred from **30** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
 Freshness uses the latest dated item observed during scheduled collection and becomes stale after **14 days** by default; source-specific cadence is shown below. Reference pages are not daily news. Sources remain unverified until the observation ledger records a run.
 
@@ -14,16 +14,16 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 
 | Source | Type | Success rate | Failure days | Advisory days | Last checked | Latest item | Freshness | Status |
 |---|---|---:|---:|---:|---|---|---|---|
-| ETSI Quantum Standards News | watch | 72% | 14 | 0 | 2026-12-13 | 2026-09-24 | stale | 🔴 failing |
-| DOE Office of Science Updates | watch | 93% | 4 | 1 | 2026-12-13 | 2026-11-10 | stale | 🔴 failing |
+| ETSI Quantum Standards News | watch | 72% | 15 | 0 | 2026-12-13 | 2026-09-24 | stale | 🔴 failing |
+| DOE Office of Science Updates | watch | 93% | 5 | 1 | 2026-12-13 | 2026-11-10 | stale | 🔴 failing |
 | Department of War Strategic Technology News | watch | 90% | 4 | 0 | 2026-12-13 | 2026-12-10 | fresh | 🟢 healthy |
 | NIST CSRC News | url | 98% | 2 | 1 | 2026-12-13 | 2026-12-10 | fresh | 🟢 healthy |
 | Quantum Computing Patents | patent | 91% | 2 | 0 | 2026-12-13 | 2026-12-10 | fresh | 🟢 healthy |
+| SAM.gov Opportunities | procurement | 98% | 1 | 3 | 2026-12-13 | 2026-12-11 | fresh | 🔴 failing |
 | Quantum Networking and Sensing Patents | patent | 98% | 1 | 0 | 2026-12-13 | 2026-12-03 | fresh | 🟢 healthy |
 | arXiv RSS cs.CR | arxiv_rss | 96% | 0 | 12 | 2026-12-13 | 2026-12-11 | fresh | 🟢 healthy |
 | arXiv RSS quant-ph | arxiv_rss | 96% | 0 | 12 | 2026-12-13 | 2026-12-11 | fresh | 🟢 healthy |
-| ENISA Cryptography and PQC | watch | 100% | 0 | 8 | 2026-12-13 | 2024-03-12 | reference | 🟠 partial |
-| SAM.gov Opportunities | procurement | 98% | 0 | 3 | 2026-12-13 | 2026-12-11 | fresh | 🟢 healthy |
+| ENISA Cryptography and PQC | watch | 100% | 0 | 9 | 2026-12-13 | 2024-03-12 | reference | 🟠 partial |
 | DOE Federal Science Missions | watch | 100% | 0 | 1 | 2026-12-13 | 2026-11-10 | stale | 🟢 healthy |
 | AWS Quantum Technologies Blog | rss | 100% | 0 | 0 | 2026-12-13 | 2026-12-09 | fresh | 🟢 healthy |
 | AWS Security Blog | rss | 100% | 0 | 0 | 2026-12-13 | 2026-12-10 | fresh | 🟢 healthy |
@@ -133,10 +133,11 @@ RSS and API are measured separately. Standby means no API request was made; work
 
 ## Operational Coverage
 
-- Coverage status: **WATCH**
-- Healthy sources: **102** of **108**
+- Coverage status: **DEGRADED**
+- Healthy sources: **101** of **108**
 - Partial-coverage sources: **1**
-- Critical sources failing: **0**
+- Critical sources failing: **1**
+- Critical blind spots: SAM.gov Opportunities
 - Partial coverage: ENISA Cryptography and PQC
 
 ## Disabled Sources
@@ -154,6 +155,9 @@ RSS and API are measured separately. Standby means no API request was made; work
 - 2026-12-12 — **ETSI Quantum Standards News**: All discovery methods failed: HTML page returned no matching entries.
 - 2026-12-11 — **DOE Office of Science Updates**: All discovery methods failed: HTML page returned no matching entries.
 - 2026-12-11 — **ETSI Quantum Standards News**: All discovery methods failed: HTML page returned no matching entries.
+- 2026-12-09 — **DOE Office of Science Updates**: All discovery methods failed: HTML page returned no matching entries.
+- 2026-12-09 — **ETSI Quantum Standards News**: All discovery methods failed: HTML page returned no matching entries.
+- 2026-12-09 — **SAM.gov Opportunities**: Collection paused because the SAM_GOV_API_KEY secret is not configured.
 - 2026-12-08 — **DOE Office of Science Updates**: All discovery methods failed: HTML page returned no matching entries.
 - 2026-12-08 — **ETSI Quantum Standards News**: All discovery methods failed: HTML page returned no matching entries.
 - 2026-12-07 — **ETSI Quantum Standards News**: All discovery methods failed: HTML page returned no matching entries.
@@ -167,12 +171,10 @@ RSS and API are measured separately. Standby means no API request was made; work
 - 2026-11-30 — **ETSI Quantum Standards News**: All discovery methods failed: HTML page returned no matching entries.
 - 2026-11-30 — **NIST CSRC News**: Failed to fetch https://csrc.nist.gov/news: 503 Server Error: Service Unavailable for url: https://csrc.nist.gov/news
 - 2026-11-29 — **ETSI Quantum Standards News**: All discovery methods failed: HTML page returned no matching entries.
-- 2026-11-28 — **ETSI Quantum Standards News**: All discovery methods failed: HTML page returned no matching entries.
-- 2026-11-28 — **Quantum Networking and Sensing Patents**: USPTO ODP rate limited (HTTP 429): Failed to fetch https://api.uspto.gov/api/v1/patent/applications/search: 429 Client Error:  for url: https://api.uspto.gov/api/v1/patent/applications/search?q=%28applicationMetaData.inventionTitle%3A%22quantum+network%22+OR+applicationMetaData.inventionTitle%3A%22quantum+communication%22+OR+applicationMetaData.inventionTitle%3A%22quantum+sensing%22%29&limit=25
-- 2026-11-27 — **ETSI Quantum Standards News**: All discovery methods failed: HTML page returned no matching entries.
 
 ## Recent Coverage Advisories
 
+- 2026-12-09 — **ENISA Cryptography and PQC**: **ADVISORY:** Partial coverage: 2 article pages could not be read; their link titles are available but article metadata is unverified.
 - 2026-12-08 — **ENISA Cryptography and PQC**: **ADVISORY:** Partial coverage: 2 article pages could not be read; their link titles are available but article metadata is unverified.
 - 2026-12-07 — **DOE Office of Science Updates**: **ADVISORY:** Partial coverage: 1 article pages could not be read; their link titles are available but article metadata is unverified.
 - 2026-12-07 — **DOE Federal Science Missions**: **ADVISORY:** Partial coverage: 2 article pages could not be read; their link titles are available but article metadata is unverified.
@@ -192,4 +194,3 @@ RSS and API are measured separately. Standby means no API request was made; work
 - 2026-11-26 — **ENISA Cryptography and PQC**: **ADVISORY:** Partial coverage: 1 article pages could not be read; their link titles are available but article metadata is unverified.
 - 2026-11-25 — **arXiv RSS cs.CR**: **ADVISORY:** Partial coverage: feed returned 72 entries; retained 40 before classification. Relevant papers may be omitted by this collection limit.
 - 2026-11-25 — **arXiv RSS quant-ph**: **ADVISORY:** Partial coverage: feed returned 172 entries; retained 40 before classification. Relevant papers may be omitted by this collection limit.
-- 2026-11-24 — **arXiv RSS cs.CR**: **ADVISORY:** Partial coverage: feed returned 96 entries; retained 40 before classification. Relevant papers may be omitted by this collection limit.

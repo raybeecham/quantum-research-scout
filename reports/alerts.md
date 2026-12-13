@@ -4,11 +4,11 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-13 17:39 UTC_
+_Updated 2026-12-13 23:11 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 48 | 0 | 11 | 11 | 26 |
+| 47 | 1 | 12 | 9 | 26 |
 
 ## 🔴 Critical theme: AI Security
 
@@ -28,7 +28,7 @@ _Updated 2026-12-13 17:39 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Patent Intelligence has critical strategic importance and rising momentum.
+- 🔴 Patent Intelligence has critical strategic importance and declining momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: QEC / Fault Tolerance
@@ -49,7 +49,7 @@ _Updated 2026-12-13 17:39 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Quantum Networking has critical strategic importance and declining momentum.
+- 🔴 Quantum Networking has critical strategic importance and stable momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Quantum Sensing
@@ -63,7 +63,7 @@ _Updated 2026-12-13 17:39 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Quantum Software / Tooling has critical strategic importance and declining momentum.
+- 🔴 Quantum Software / Tooling has critical strategic importance and stable momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Standards / Government
@@ -77,22 +77,22 @@ _Updated 2026-12-13 17:39 UTC_
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 93.2% reliability with 4 warning day(s).
+- 🔴 92.6% reliability with 5 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🔴 Source failing: ETSI Quantum Standards News
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 72.3% reliability with 14 warning day(s).
+- 🔴 71.9% reliability with 15 warning day(s).
 - [Open supporting view](source-health.md)
 
-## 🟠 Actionable signal: Patent Intelligence
+## 🔴 Source failing: SAM.gov Opportunities 🆕
 
-- Severity: **high**
-- Status: **actionable**
-- 🎯 Patent Intelligence is actionable with high confidence.
-- [Open supporting view](signals.md)
+- Severity: **critical**
+- Status: **failing**
+- 🔴 97.7% reliability with 1 warning day(s).
+- [Open supporting view](source-health.md)
 
 ## 🟠 Actionable signal: Quantum Hardware
 
@@ -139,18 +139,11 @@ _Updated 2026-12-13 17:39 UTC_
 - [Open direct evidence](https://www.grants.gov/search-results-detail/361526)
 - [Open supporting view](federal-funding.md)
 
-## 🟠 Rising momentum: Patent Intelligence
-
-- Severity: **high**
-- Status: **rising**
-- ↗️ Recent evidence is 8 versus 0 in the prior period.
-- [Open supporting view](signals.md)
-
 ## 🟠 Rising momentum: Quantum Hardware
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 17 versus 10 in the prior period.
+- ↗️ Recent evidence is 21 versus 10 in the prior period.
 - [Open supporting view](signals.md)
 
 ## 🟠 Rising momentum: Quantum Sensing

@@ -4,32 +4,21 @@
 
 [Report Index](README.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-13 17:39 UTC_
+_Updated 2026-12-13 23:11 UTC_
 
 Signals are deduplicated across retained reports and preserved in `signals.json` as the durable evidence ledger.
 
 | Signal | Momentum | Importance | Confidence | Status | First seen | Latest seen | Evidence |
 |---|---|---|---|---|---|---|---:|
-| Patent Intelligence | ↗️ rising (8 vs 0) | 🔴 critical | high | 🎯 actionable | 2026-12-02 | 2026-12-02 | 8 |
-| Quantum Hardware | ↗️ rising (17 vs 10) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-12 | 481 |
+| Quantum Hardware | ↗️ rising (21 vs 10) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-12 | 485 |
 | Quantum Sensing | ↗️ rising (4 vs 0) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-05 | 60 |
 | Standards / Government | ↗️ rising (7 vs 4) | 🔴 critical | high | 🎯 actionable | 2026-07-21 | 2026-12-07 | 101 |
 | AI Security | ↘️ declining (1 vs 2) | 🔴 critical | high | 👁️ watching | 2026-07-01 | 2026-12-08 | 42 |
-| PQC / Crypto Agility | ↘️ declining (19 vs 35) | 🔴 critical | high | 👁️ watching | 2026-06-21 | 2026-12-12 | 460 |
-| QEC / Fault Tolerance | ➡️ stable (7 vs 9) | 🔴 critical | high | 👁️ watching | 2026-06-23 | 2026-12-11 | 158 |
-| Quantum Networking | ↘️ declining (7 vs 12) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-12 | 236 |
-| Quantum Software / Tooling | ↘️ declining (4 vs 7) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-12 | 142 |
-
-## Patent Intelligence
-
-- Organizations/sources: Strategic AI Systems Patents, Cybersecurity and Cryptography Patents, Quantum Networking and Sensing Patents, Quantum Computing Patents
-- Recommended follow-up: Track assignee concentration, related families, prosecution status, and citations; treat filings as signals, not proof of implementation or freedom to operate.
-- Recent supporting evidence:
-  - 2026-12-02 — [COMPUTING N-DIMENSIONAL SENTIMENT USING A LARGE LANGUAGE MODEL](https://data.uspto.gov/patent-file-wrapper/search/details/19771598/application-data) (Strategic AI Systems Patents, score 100)
-  - 2026-12-02 — [CONTROLLING A STYLE OF LARGE LANGUAGE MODEL(S) DURING ONGOING DIALOG(S) THROUGH UTILIZATION OF NATURAL LANGUAGE BASED RESPONSE STYLE TAG(S)](https://data.uspto.gov/patent-file-wrapper/search/details/19773835/application-data) (Strategic AI Systems Patents, score 100)
-  - 2026-12-02 — [CYBERSECURITY COMPONENTS COMMUNICATING AND COOPERATING WITH ONE OR MORE LARGE LANGUAGE MODELS](https://data.uspto.gov/patent-file-wrapper/search/details/19775465/application-data) (Cybersecurity and Cryptography Patents, score 100)
-  - 2026-12-02 — [QUANTUM COMMUNICATION OF DATA USING A DISTRIBUTED ENTANGLEMENT STATE](https://data.uspto.gov/patent-file-wrapper/search/details/19491890/application-data) (Quantum Networking and Sensing Patents, score 100)
-  - 2026-12-02 — [QUANTUM COMPUTING ENHANCED LARGE LANGUAGE MODEL (LLM) SECURITY PROTECTIONS](https://data.uspto.gov/patent-file-wrapper/search/details/19765408/application-data) (Quantum Computing Patents, score 100)
+| PQC / Crypto Agility | ↘️ declining (22 vs 35) | 🔴 critical | high | 👁️ watching | 2026-06-21 | 2026-12-12 | 463 |
+| Patent Intelligence | ↘️ declining (2 vs 8) | 🔴 critical | high | 👁️ watching | 2026-12-02 | 2026-12-09 | 10 |
+| QEC / Fault Tolerance | ➡️ stable (8 vs 9) | 🔴 critical | high | 👁️ watching | 2026-06-23 | 2026-12-11 | 159 |
+| Quantum Networking | ➡️ stable (9 vs 12) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-12 | 238 |
+| Quantum Software / Tooling | ➡️ stable (6 vs 7) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-12 | 144 |
 
 ## Quantum Hardware
 
@@ -86,16 +75,27 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
   - 2026-12-11 — [Half of US interviewed have no post-quantum plans](https://quantumzeitgeist.com/u-s-post-quantum-plans-half) (Quantum Zeitgeist, score 67)
   - 2026-12-11 — [Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography](https://blog.cloudflare.com/pq-your-domain) (Cloudflare Blog, score 47)
 
+## Patent Intelligence
+
+- Organizations/sources: Strategic AI Systems Patents, Quantum Computing Patents, Cybersecurity and Cryptography Patents, Quantum Networking and Sensing Patents
+- Recommended follow-up: Track assignee concentration, related families, prosecution status, and citations; treat filings as signals, not proof of implementation or freedom to operate.
+- Recent supporting evidence:
+  - 2026-12-09 — [FAULT-TOLERANT POST-SELECTION FOR LOGICAL QUBIT PREPARATION](https://data.uspto.gov/patent-file-wrapper/search/details/19751842/application-data) (Quantum Computing Patents, score 109)
+  - 2026-12-09 — [LARGE LANGUAGE MODEL RESPONSE OPTIMIZATION USING CUSTOM COMPUTER LANGUAGES](https://data.uspto.gov/patent-file-wrapper/search/details/19785837/application-data) (Strategic AI Systems Patents, score 100)
+  - 2026-12-02 — [COMPUTING N-DIMENSIONAL SENTIMENT USING A LARGE LANGUAGE MODEL](https://data.uspto.gov/patent-file-wrapper/search/details/19771598/application-data) (Strategic AI Systems Patents, score 100)
+  - 2026-12-02 — [CONTROLLING A STYLE OF LARGE LANGUAGE MODEL(S) DURING ONGOING DIALOG(S) THROUGH UTILIZATION OF NATURAL LANGUAGE BASED RESPONSE STYLE TAG(S)](https://data.uspto.gov/patent-file-wrapper/search/details/19773835/application-data) (Strategic AI Systems Patents, score 100)
+  - 2026-12-02 — [CYBERSECURITY COMPONENTS COMMUNICATING AND COOPERATING WITH ONE OR MORE LARGE LANGUAGE MODELS](https://data.uspto.gov/patent-file-wrapper/search/details/19775465/application-data) (Cybersecurity and Cryptography Patents, score 100)
+
 ## QEC / Fault Tolerance
 
 - Organizations/sources: Quantum Zeitgeist, Quantum Computing Report, arXiv RSS quant-ph, The Quantum Insider, QuantumNews.ai
 - Recommended follow-up: Track logical error rates, code overhead, decoder performance, and hardware demonstrations.
 - Recent supporting evidence:
   - 2026-12-11 — [Alice & Bob Selected for Phase 2 of France’s PROQCIMA Programme](https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima) (The Quantum Insider, score 128)
+  - 2026-12-09 — [Scalable testing of quantum error correction](https://quantum-journal.org/papers/q-2026-12-09-2292) (Quantum Journal, score 36)
   - 2026-12-07 — [Riverlane’s error correction spans six UK quantum hardware projects](https://quantumzeitgeist.com/error-correction-riverlane-spans-six-quantum) (Quantum Zeitgeist, score 122)
   - 2026-12-06 — [Cluster Decoders Part I: Near-Optimality on the Surface Code](https://arxiv.org/abs/2612.06400) (arXiv RSS quant-ph, score 73)
   - 2026-12-06 — [SynQBench: Hardware-Grounded Synthetic Benchmarks for Neural Quantum Error Correction Decoders](https://arxiv.org/abs/2612.07034) (arXiv RSS quant-ph, score 64)
-  - 2026-12-06 — [Stochastic Decoding of Quantum LDPC Codes](https://arxiv.org/abs/2612.06457) (arXiv RSS quant-ph, score 61)
 
 ## Quantum Networking
 
@@ -116,5 +116,5 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
   - 2026-12-12 — [RhymeQ Joins QuEra Quantum Alliance to Develop Circuit-Free Workflows for Fault-Tolerant Neutral-Atom Hardware](https://quantumcomputingreport.com/rhymeq-joins-quera-quantum-alliance-to-develop-circuit-free-workflows-for-fault-tolerant-neutral-atom-hardware) (Quantum Computing Report, score 101)
   - 2026-12-12 — [Classiq and Inserimex Partner With Vietnam Government and Academic Institutions on National Quantum Program](https://quantumcomputingreport.com/classiq-and-inserimex-partner-with-vietnam-government-and-academic-institutions-on-national-quantum-program) (Quantum Computing Report, score 100)
   - 2026-12-12 — [Quantum revenue is real, but not yet delivering a clear advantage](https://quantumzeitgeist.com/infleqtion-quantum-revenue-real-delivering-clear) (Quantum Zeitgeist, score 100)
-  - 2026-12-06 — [Succinct Post-Quantum Zero-Knowledge Proofs of Floating-Point Language-Model Inference](https://arxiv.org/abs/2612.06368) (arXiv RSS cs.CR, score 62)
-  - 2026-12-03 — [Classiq and Carahsoft Partner to Expand Quantum Application Development Across U.S. Public Sector](https://thequantuminsider.com/2026/12/03/classiq-carahsoft-quantum-software-government) (The Quantum Insider, score 100)
+  - 2026-12-09 — [liboqs version 0.17.0](https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0) (Open Quantum Safe, score 68)
+  - 2026-12-09 — [Quantum Algorithms for Nonlinear Differential Equations via Pivot-Shifted Carleman Linearization](https://quantum-journal.org/papers/q-2026-12-09-2300) (Quantum Journal, score 20)

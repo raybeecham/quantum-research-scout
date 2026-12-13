@@ -99,7 +99,7 @@
     {
       "active_sources": [],
       "disabled_sources": [],
-      "evidence_count": 37,
+      "evidence_count": 39,
       "first_party_evidence_count": 0,
       "name": "Infleqtion",
       "priority": "medium",
@@ -496,8 +496,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 2,
-      "first_party_evidence_count": 1,
+      "evidence_count": 3,
+      "first_party_evidence_count": 2,
       "name": "Open Quantum Safe",
       "priority": "high",
       "status": "covered",
@@ -581,8 +581,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 36,
-      "first_party_evidence_count": 23,
+      "evidence_count": 37,
+      "first_party_evidence_count": 24,
       "name": "QuSecure",
       "priority": "high",
       "status": "covered",
@@ -2293,7 +2293,7 @@
         "QuProtect"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 15,
+      "current_evidence_count": 16,
       "evidence": [
         {
           "alert_eligible": false,
@@ -2318,6 +2318,18 @@
           ],
           "title": "QuSecure Recognized for Best Growth Strategy in 2026 by Inc. as Post-Quantum Cryptography Demand Rises",
           "url": "https://www.qusecure.com/qusecure-inc-best-in-business-2026-best-growth-strategy/"
+        },
+        {
+          "date": "2026-12-09",
+          "key": "https://www.qusecure.com/qusecure-inc-best-in-business-2026-best-growth-strategy",
+          "report": "2026-12/2026-12-09-digest.md",
+          "score": 50,
+          "source": "QuSecure Press Releases",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "QuSecure Recognized for Best Growth Strategy in 2026 by Inc. as Post-Quantum Cryptography Demand Rises",
+          "url": "https://www.qusecure.com/qusecure-inc-best-in-business-2026-best-growth-strategy"
         },
         {
           "alert_eligible": false,
@@ -2980,7 +2992,7 @@
           "url": "https://newsroom.accenture.com/news/2025/accenture-invests-in-qusecure-to-protect-against-future-quantum-threats-with-crypto-agility"
         }
       ],
-      "evidence_count": 36,
+      "evidence_count": 37,
       "first_seen": "2026-07-07",
       "historical_evidence_count": 21,
       "latest_seen": "2026-12-10",
@@ -2988,7 +3000,7 @@
       "name": "QuSecure",
       "prior_count": 9,
       "priority": "high",
-      "recent_count": 7,
+      "recent_count": 8,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -6255,26 +6267,14 @@
     {
       "aliases": [],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 1,
+      "current_evidence_count": 2,
       "evidence": [
         {
-          "alert_eligible": false,
-          "category": "Quantum Hardware",
           "date": "2026-12-09",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "explicit_metadata:datepublished",
-          "entities": [
-            "PsiQuantum"
-          ],
-          "historical": true,
           "key": "https://www.psiquantum.com/news-import/psiquantum-and-globalfoundries-expand-silicon-photonics-partnership",
-          "observed_at": "2026-12-13T16:55:23.524647+00:00",
-          "published_at": "2026-12-09T13:25:54+00:00",
+          "report": "2026-12/2026-12-09-digest.md",
           "score": 65,
           "source": "PsiQuantum News",
-          "source_type": "watch",
-          "summary": "PsiQuantum and GlobalFoundries (GF) today announced a three-year extension and expansion of their silicon photonics partnership to advance the development and manufacturing of leading-edge silicon photonic technologies for utility-scale, fault-tolerant quantum computers.",
           "themes": [
             "Quantum Hardware"
           ],
@@ -6392,7 +6392,7 @@
       ],
       "evidence_count": 6,
       "first_seen": "2026-03-16",
-      "historical_evidence_count": 5,
+      "historical_evidence_count": 4,
       "latest_seen": "2026-12-09",
       "momentum": "rising",
       "name": "PsiQuantum",
@@ -7086,6 +7086,67 @@
     },
     {
       "aliases": [
+        "OQS",
+        "liboqs"
+      ],
+      "case_sensitive_aliases": [],
+      "current_evidence_count": 3,
+      "evidence": [
+        {
+          "date": "2026-12-09",
+          "key": "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0",
+          "report": "2026-12/2026-12-09-digest.md",
+          "score": 68,
+          "source": "Open Quantum Safe",
+          "themes": [
+            "Quantum Software / Tooling"
+          ],
+          "title": "liboqs version 0.17.0",
+          "url": "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0"
+        },
+        {
+          "date": "2026-12-01",
+          "key": "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0-rc1",
+          "report": "2026-12/2026-12-01-digest.md",
+          "score": 68,
+          "source": "Open Quantum Safe",
+          "themes": [
+            "Quantum Software / Tooling"
+          ],
+          "title": "liboqs version 0.17.0-rc1",
+          "url": "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0-rc1"
+        },
+        {
+          "date": "2026-07-27",
+          "key": "https://pqca.org/blog/2026/leadership-spotlight-qa-with-rodrigo-martin-sanchez-ledesma-oqs-tsc-co-chair",
+          "report": "2026-07/2026-07-27-digest.md",
+          "score": 63,
+          "source": "PQCA Blog and News",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Leadership Spotlight: Q&A With Rodrigo Mart\u00edn S\u00e1nchez-Ledesma, OQS TSC Co-Chair",
+          "url": "https://pqca.org/blog/2026/leadership-spotlight-qa-with-rodrigo-martin-sanchez-ledesma-oqs-tsc-co-chair"
+        }
+      ],
+      "evidence_count": 3,
+      "first_seen": "2026-07-27",
+      "historical_evidence_count": 0,
+      "latest_seen": "2026-12-09",
+      "momentum": "stable",
+      "name": "Open Quantum Safe",
+      "prior_count": 1,
+      "priority": "high",
+      "recent_count": 1,
+      "status": "active",
+      "themes": [
+        "PQC / Crypto Agility",
+        "Quantum Software / Tooling"
+      ],
+      "type": "open-source"
+    },
+    {
+      "aliases": [
         "Quantum Computing Inc",
         "QUBT"
       ],
@@ -7293,55 +7354,6 @@
     },
     {
       "aliases": [
-        "OQS",
-        "liboqs"
-      ],
-      "case_sensitive_aliases": [],
-      "current_evidence_count": 2,
-      "evidence": [
-        {
-          "date": "2026-12-01",
-          "key": "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0-rc1",
-          "report": "2026-12/2026-12-01-digest.md",
-          "score": 68,
-          "source": "Open Quantum Safe",
-          "themes": [
-            "Quantum Software / Tooling"
-          ],
-          "title": "liboqs version 0.17.0-rc1",
-          "url": "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0-rc1"
-        },
-        {
-          "date": "2026-07-27",
-          "key": "https://pqca.org/blog/2026/leadership-spotlight-qa-with-rodrigo-martin-sanchez-ledesma-oqs-tsc-co-chair",
-          "report": "2026-07/2026-07-27-digest.md",
-          "score": 63,
-          "source": "PQCA Blog and News",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Leadership Spotlight: Q&A With Rodrigo Mart\u00edn S\u00e1nchez-Ledesma, OQS TSC Co-Chair",
-          "url": "https://pqca.org/blog/2026/leadership-spotlight-qa-with-rodrigo-martin-sanchez-ledesma-oqs-tsc-co-chair"
-        }
-      ],
-      "evidence_count": 2,
-      "first_seen": "2026-07-27",
-      "historical_evidence_count": 0,
-      "latest_seen": "2026-12-01",
-      "momentum": "declining",
-      "name": "Open Quantum Safe",
-      "prior_count": 1,
-      "priority": "high",
-      "recent_count": 0,
-      "status": "quiet",
-      "themes": [
-        "PQC / Crypto Agility",
-        "Quantum Software / Tooling"
-      ],
-      "type": "open-source"
-    },
-    {
-      "aliases": [
         "Deloitte Consulting",
         "Deloitte Global",
         "Deloitte Cyber"
@@ -7394,7 +7406,7 @@
         "ColdQuanta"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 37,
+      "current_evidence_count": 39,
       "evidence": [
         {
           "date": "2026-12-12",
@@ -7407,6 +7419,30 @@
           ],
           "title": "JPMorganChase and Infleqtion Test 30 Logical Qubits on a Mortgage Pooling Problem",
           "url": "https://quantumcomputingreport.com/jpmorganchase-and-infleqtion-test-30-logical-qubits-on-a-mortgage-pooling-problem"
+        },
+        {
+          "date": "2026-12-09",
+          "key": "https://thequantuminsider.com/2026/12/09/memq-selects-infleqtion-technology-quantum-networking-testbed",
+          "report": "2026-12/2026-12-09-digest.md",
+          "score": 76,
+          "source": "The Quantum Insider",
+          "themes": [
+            "Quantum Networking"
+          ],
+          "title": "memQ Selects Infleqtion Technology for Quantum Networking Interoperability Testbed",
+          "url": "https://thequantuminsider.com/2026/12/09/memq-selects-infleqtion-technology-quantum-networking-testbed"
+        },
+        {
+          "date": "2026-12-09",
+          "key": "https://thequantuminsider.com/2026/12/09/infleqtion-strathclyde-professor-next-generation-sqale-system",
+          "report": "2026-12/2026-12-09-digest.md",
+          "score": 37,
+          "source": "The Quantum Insider",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "Infleqtion Partners with Strathclyde Professor on Next-Generation Sqale System",
+          "url": "https://thequantuminsider.com/2026/12/09/infleqtion-strathclyde-professor-next-generation-sqale-system"
         },
         {
           "date": "2026-12-06",
@@ -7841,7 +7877,7 @@
           "url": "https://quantumcomputingreport.com/infleqtion-launches-americas-quantum-space-initiative-to-develop-orbital-technology-infrastructure"
         }
       ],
-      "evidence_count": 37,
+      "evidence_count": 39,
       "first_seen": "2026-06-22",
       "historical_evidence_count": 0,
       "latest_seen": "2026-12-12",
@@ -7849,7 +7885,7 @@
       "name": "Infleqtion",
       "prior_count": 0,
       "priority": "medium",
-      "recent_count": 2,
+      "recent_count": 4,
       "status": "active",
       "themes": [
         "QEC / Fault Tolerance",
@@ -8639,8 +8675,20 @@
         "quantum LDPC"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 70,
+      "current_evidence_count": 71,
       "evidence": [
+        {
+          "date": "2026-12-09",
+          "key": "https://quantum-journal.org/papers/q-2026-12-09-2292",
+          "report": "2026-12/2026-12-09-digest.md",
+          "score": 36,
+          "source": "Quantum Journal",
+          "themes": [
+            "QEC / Fault Tolerance"
+          ],
+          "title": "Scalable testing of quantum error correction",
+          "url": "https://quantum-journal.org/papers/q-2026-12-09-2292"
+        },
         {
           "date": "2026-12-06",
           "key": "https://arxiv.org/abs/2612.06400",
@@ -9120,29 +9168,17 @@
           ],
           "title": "Infleqtion and Riverlane Partner on Quantum Error Correction",
           "url": "https://thequantuminsider.com/2026/09/29/infleqtion-riverlane-quantum-error-correction"
-        },
-        {
-          "date": "2026-09-24",
-          "key": "https://quantumcomputingreport.com/patenting-quantum-computing-innovations-part-3-implementing-a-logical-qubit-in-a-surface-code",
-          "report": "2026-09/2026-09-24-digest.md",
-          "score": 128,
-          "source": "Quantum Computing Report",
-          "themes": [
-            "QEC / Fault Tolerance"
-          ],
-          "title": "Patenting Quantum Computing Innovations \u2013 Part 3: Implementing a Logical Qubit in a Surface Code",
-          "url": "https://quantumcomputingreport.com/patenting-quantum-computing-innovations-part-3-implementing-a-logical-qubit-in-a-surface-code"
         }
       ],
-      "evidence_count": 71,
+      "evidence_count": 72,
       "first_seen": "2026-06-23",
       "historical_evidence_count": 1,
-      "latest_seen": "2026-12-06",
-      "momentum": "declining",
+      "latest_seen": "2026-12-09",
+      "momentum": "stable",
       "name": "Quantum error correction",
       "prior_count": 5,
       "priority": "critical",
-      "recent_count": 3,
+      "recent_count": 4,
       "status": "active",
       "themes": [
         "AI Security",
@@ -9157,7 +9193,7 @@
         "fault-tolerant quantum"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 42,
+      "current_evidence_count": 43,
       "evidence": [
         {
           "date": "2026-12-12",
@@ -9172,28 +9208,16 @@
           "url": "https://quantumcomputingreport.com/jpmorganchase-and-infleqtion-test-30-logical-qubits-on-a-mortgage-pooling-problem"
         },
         {
-          "alert_eligible": false,
-          "category": "Quantum Hardware",
           "date": "2026-12-09",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "explicit_metadata:datepublished",
-          "entities": [
-            "PsiQuantum"
-          ],
-          "historical": true,
-          "key": "https://www.psiquantum.com/news-import/psiquantum-and-globalfoundries-expand-silicon-photonics-partnership",
-          "observed_at": "2026-12-13T16:55:23.524647+00:00",
-          "published_at": "2026-12-09T13:25:54+00:00",
-          "score": 65,
-          "source": "PsiQuantum News",
-          "source_type": "watch",
-          "summary": "PsiQuantum and GlobalFoundries (GF) today announced a three-year extension and expansion of their silicon photonics partnership to advance the development and manufacturing of leading-edge silicon photonic technologies for utility-scale, fault-tolerant quantum computers.",
+          "key": "https://data.uspto.gov/patent-file-wrapper/search/details/19751842/application-data",
+          "report": "2026-12/2026-12-09-digest.md",
+          "score": 109,
+          "source": "Quantum Computing Patents",
           "themes": [
-            "Quantum Hardware"
+            "Patent Intelligence"
           ],
-          "title": "PsiQuantum and GlobalFoundries Expand Silicon Photonics Partnership to Advance Utility-Scale Quantum Computing \u2014 PsiQuantum",
-          "url": "https://www.psiquantum.com/news-import/psiquantum-and-globalfoundries-expand-silicon-photonics-partnership"
+          "title": "FAULT-TOLERANT POST-SELECTION FOR LOGICAL QUBIT PREPARATION",
+          "url": "https://data.uspto.gov/patent-file-wrapper/search/details/19751842/application-data"
         },
         {
           "date": "2026-12-06",
@@ -9678,7 +9702,7 @@
       ],
       "evidence_count": 46,
       "first_seen": "2026-03-16",
-      "historical_evidence_count": 4,
+      "historical_evidence_count": 3,
       "latest_seen": "2026-12-12",
       "momentum": "stable",
       "name": "Logical qubits",
@@ -9687,6 +9711,7 @@
       "recent_count": 3,
       "status": "active",
       "themes": [
+        "Patent Intelligence",
         "QEC / Fault Tolerance",
         "Quantum Hardware",
         "Quantum Networking",
@@ -11352,7 +11377,7 @@
         "entanglement distribution"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 25,
+      "current_evidence_count": 26,
       "evidence": [
         {
           "date": "2026-12-11",
@@ -11365,6 +11390,18 @@
           ],
           "title": "University of Cambridge Awarded Two ERC Grants for Three-Node Quantum Repeater Network and Diamond Spin Simulation",
           "url": "https://quantumcomputingreport.com/university-of-cambridge-awarded-two-erc-grants-for-three-node-quantum-repeater-network-and-diamond-spin-simulation"
+        },
+        {
+          "date": "2026-12-09",
+          "key": "https://thequantuminsider.com/2026/12/09/memq-selects-infleqtion-technology-quantum-networking-testbed",
+          "report": "2026-12/2026-12-09-digest.md",
+          "score": 76,
+          "source": "The Quantum Insider",
+          "themes": [
+            "Quantum Networking"
+          ],
+          "title": "memQ Selects Infleqtion Technology for Quantum Networking Interoperability Testbed",
+          "url": "https://thequantuminsider.com/2026/12/09/memq-selects-infleqtion-technology-quantum-networking-testbed"
         },
         {
           "date": "2026-12-04",
@@ -11655,7 +11692,7 @@
           "url": "https://thequantuminsider.com/2026/07/16/arq-raises-1-4-million-pre-seed-round-to-lay-the-foundations-for-the-quantum-internet"
         }
       ],
-      "evidence_count": 25,
+      "evidence_count": 26,
       "first_seen": "2026-07-16",
       "historical_evidence_count": 0,
       "latest_seen": "2026-12-11",
@@ -11663,7 +11700,7 @@
       "name": "Quantum networking",
       "prior_count": 3,
       "priority": "high",
-      "recent_count": 1,
+      "recent_count": 2,
       "status": "active",
       "themes": [
         "Patent Intelligence",
@@ -12037,6 +12074,6 @@
       "type": "technology"
     }
   ],
-  "updated_at": "2026-12-13T17:39:15.840137+00:00",
+  "updated_at": "2026-12-13T23:11:32.125009+00:00",
   "version": 2
 }
