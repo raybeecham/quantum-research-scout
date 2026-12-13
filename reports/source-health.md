@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-13 04:45 UTC_
+_Updated 2026-12-13 05:45 UTC_
 
 Rolling health is inferred from **28** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -44,7 +44,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | DigiCert Blog | rss | 100% | 0 | 0 | 2026-12-13 | 2026-12-11 | fresh | 🟢 healthy |
 | Distributed Sensing and Smart Dust Patents | patent | 99% | 0 | 0 | 2026-12-12 | 2026-11-19 | stale | 🟢 healthy |
 | Fortanix Quantum Security | watch | 100% | 0 | 0 | 2026-12-13 | 2026-12-03 | fresh | 🟢 healthy |
-| Google Quantum AI | watch | 71% | 0 | 0 | 2026-12-13 | 2026-10-15 | fresh | 🟢 healthy |
+| Google Quantum AI | watch | 72% | 0 | 0 | 2026-12-13 | 2026-10-15 | fresh | 🟢 healthy |
 | Google Security Blog | rss | 100% | 0 | 0 | 2026-12-13 | 2026-12-10 | fresh | 🟢 healthy |
 | Grants.gov · AI Forge | grant_opportunity | 100% | 0 | 0 | 2026-12-12 | 2026-07-22 | stale | 🟢 healthy |
 | Grants.gov · Advanced Computing | grant_opportunity | 100% | 0 | 0 | 2026-12-12 | 2026-10-16 | stale | 🟢 healthy |
