@@ -99,7 +99,7 @@
     {
       "active_sources": [],
       "disabled_sources": [],
-      "evidence_count": 36,
+      "evidence_count": 37,
       "first_party_evidence_count": 0,
       "name": "Infleqtion",
       "priority": "medium",
@@ -565,7 +565,7 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 15,
+      "evidence_count": 16,
       "first_party_evidence_count": 0,
       "name": "QuEra",
       "priority": "high",
@@ -1658,7 +1658,7 @@
       "latest_seen": "2026-12-04",
       "momentum": "declining",
       "name": "IBM",
-      "prior_count": 6,
+      "prior_count": 5,
       "priority": "high",
       "recent_count": 0,
       "status": "quiet",
@@ -2259,11 +2259,11 @@
       "first_seen": "2026-04-22",
       "historical_evidence_count": 10,
       "latest_seen": "2026-12-06",
-      "momentum": "stable",
+      "momentum": "declining",
       "name": "IonQ",
       "prior_count": 2,
       "priority": "high",
-      "recent_count": 2,
+      "recent_count": 1,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -3598,9 +3598,9 @@
       "latest_seen": "2026-12-07",
       "momentum": "rising",
       "name": "Quantinuum",
-      "prior_count": 1,
+      "prior_count": 2,
       "priority": "high",
-      "recent_count": 4,
+      "recent_count": 3,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -4835,8 +4835,20 @@
         "QuEra Computing"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 15,
+      "current_evidence_count": 16,
       "evidence": [
+        {
+          "date": "2026-12-12",
+          "key": "https://quantumcomputingreport.com/rhymeq-joins-quera-quantum-alliance-to-develop-circuit-free-workflows-for-fault-tolerant-neutral-atom-hardware",
+          "report": "2026-12/2026-12-12-digest.md",
+          "score": 101,
+          "source": "Quantum Computing Report",
+          "themes": [
+            "Quantum Software / Tooling"
+          ],
+          "title": "RhymeQ Joins QuEra Quantum Alliance to Develop Circuit-Free Workflows for Fault-Tolerant Neutral-Atom Hardware",
+          "url": "https://quantumcomputingreport.com/rhymeq-joins-quera-quantum-alliance-to-develop-circuit-free-workflows-for-fault-tolerant-neutral-atom-hardware"
+        },
         {
           "date": "2026-11-24",
           "key": "https://quantumcomputingreport.com/harvard-quera-nvidia-anthropic-and-three-national-labs-secure-12-million-doe-award-for-ai-driven-quantum-error-correction",
@@ -5018,16 +5030,16 @@
           "url": "https://quantumzeitgeist.com/university-college-london-quantum-thermodynamic-sampling"
         }
       ],
-      "evidence_count": 15,
+      "evidence_count": 16,
       "first_seen": "2026-07-22",
       "historical_evidence_count": 0,
-      "latest_seen": "2026-11-24",
-      "momentum": "stable",
+      "latest_seen": "2026-12-12",
+      "momentum": "rising",
       "name": "QuEra",
       "prior_count": 0,
       "priority": "high",
-      "recent_count": 0,
-      "status": "quiet",
+      "recent_count": 1,
+      "status": "active",
       "themes": [
         "AI Security",
         "QEC / Fault Tolerance",
@@ -5722,11 +5734,11 @@
       "first_seen": "2026-07-27",
       "historical_evidence_count": 0,
       "latest_seen": "2026-12-07",
-      "momentum": "rising",
+      "momentum": "stable",
       "name": "PQCA",
-      "prior_count": 0,
+      "prior_count": 1,
       "priority": "high",
-      "recent_count": 2,
+      "recent_count": 1,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility"
@@ -6593,7 +6605,7 @@
       "prior_count": 0,
       "priority": "high",
       "recent_count": 0,
-      "status": "quiet",
+      "status": "dormant",
       "themes": [
         "PQC / Crypto Agility"
       ],
@@ -7239,8 +7251,20 @@
         "ColdQuanta"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 36,
+      "current_evidence_count": 37,
       "evidence": [
+        {
+          "date": "2026-12-12",
+          "key": "https://quantumcomputingreport.com/jpmorganchase-and-infleqtion-test-30-logical-qubits-on-a-mortgage-pooling-problem",
+          "report": "2026-12/2026-12-12-digest.md",
+          "score": 94,
+          "source": "Quantum Computing Report",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "JPMorganChase and Infleqtion Test 30 Logical Qubits on a Mortgage Pooling Problem",
+          "url": "https://quantumcomputingreport.com/jpmorganchase-and-infleqtion-test-30-logical-qubits-on-a-mortgage-pooling-problem"
+        },
         {
           "date": "2026-12-06",
           "key": "https://quantumcomputingreport.com/infleqtion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-build-1000-qubit-dual-species-neutral-atom-system",
@@ -7674,15 +7698,15 @@
           "url": "https://quantumcomputingreport.com/infleqtion-launches-americas-quantum-space-initiative-to-develop-orbital-technology-infrastructure"
         }
       ],
-      "evidence_count": 36,
+      "evidence_count": 37,
       "first_seen": "2026-06-22",
       "historical_evidence_count": 0,
-      "latest_seen": "2026-12-06",
+      "latest_seen": "2026-12-12",
       "momentum": "rising",
       "name": "Infleqtion",
       "prior_count": 0,
       "priority": "medium",
-      "recent_count": 1,
+      "recent_count": 2,
       "status": "active",
       "themes": [
         "QEC / Fault Tolerance",
@@ -8343,12 +8367,12 @@
       "first_seen": "2026-07-29",
       "historical_evidence_count": 0,
       "latest_seen": "2026-12-05",
-      "momentum": "rising",
+      "momentum": "declining",
       "name": "Rigetti",
-      "prior_count": 0,
+      "prior_count": 2,
       "priority": "medium",
-      "recent_count": 2,
-      "status": "active",
+      "recent_count": 0,
+      "status": "quiet",
       "themes": [
         "QEC / Fault Tolerance",
         "Quantum Hardware",
@@ -8971,11 +8995,11 @@
       "first_seen": "2026-06-23",
       "historical_evidence_count": 1,
       "latest_seen": "2026-12-06",
-      "momentum": "stable",
+      "momentum": "declining",
       "name": "Quantum error correction",
-      "prior_count": 4,
+      "prior_count": 5,
       "priority": "critical",
-      "recent_count": 4,
+      "recent_count": 3,
       "status": "active",
       "themes": [
         "AI Security",
@@ -8990,8 +9014,20 @@
         "fault-tolerant quantum"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 41,
+      "current_evidence_count": 42,
       "evidence": [
+        {
+          "date": "2026-12-12",
+          "key": "https://quantumcomputingreport.com/jpmorganchase-and-infleqtion-test-30-logical-qubits-on-a-mortgage-pooling-problem",
+          "report": "2026-12/2026-12-12-digest.md",
+          "score": 94,
+          "source": "Quantum Computing Report",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "JPMorganChase and Infleqtion Test 30 Logical Qubits on a Mortgage Pooling Problem",
+          "url": "https://quantumcomputingreport.com/jpmorganchase-and-infleqtion-test-30-logical-qubits-on-a-mortgage-pooling-problem"
+        },
         {
           "date": "2026-12-06",
           "key": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing",
@@ -9483,29 +9519,17 @@
           ],
           "title": "$300M Series A Fuels Oratomic\u2019s Fault-Tolerant Quantum Computer Build",
           "url": "https://quantumzeitgeist.com/oratomic-fault-tolerant-quantum-computer-300m-funding"
-        },
-        {
-          "date": "2026-07-02",
-          "key": "https://quantumzeitgeist.com/d-wave-fault-tolerance-100-logical",
-          "report": "2026-07/2026-07-02-digest.md",
-          "score": 146,
-          "source": "Quantum Zeitgeist",
-          "themes": [
-            "QEC / Fault Tolerance"
-          ],
-          "title": "D-Wave Targets 100 Logical Qubits With Million-Operation Fault Tolerance",
-          "url": "https://quantumzeitgeist.com/d-wave-fault-tolerance-100-logical"
         }
       ],
-      "evidence_count": 45,
+      "evidence_count": 46,
       "first_seen": "2026-03-16",
       "historical_evidence_count": 4,
-      "latest_seen": "2026-12-06",
+      "latest_seen": "2026-12-12",
       "momentum": "declining",
       "name": "Logical qubits",
       "prior_count": 3,
       "priority": "critical",
-      "recent_count": 1,
+      "recent_count": 2,
       "status": "active",
       "themes": [
         "QEC / Fault Tolerance",
@@ -10555,9 +10579,9 @@
       "latest_seen": "2026-12-07",
       "momentum": "declining",
       "name": "ML-KEM",
-      "prior_count": 4,
+      "prior_count": 5,
       "priority": "critical",
-      "recent_count": 2,
+      "recent_count": 1,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility"
@@ -11820,6 +11844,6 @@
       "type": "technology"
     }
   ],
-  "updated_at": "2026-12-12T13:27:20.960711+00:00",
+  "updated_at": "2026-12-13T11:10:57.157719+00:00",
   "version": 2
 }

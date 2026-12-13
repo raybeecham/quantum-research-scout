@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Federal Funding](federal-funding.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-12T13:14:26.832403+00:00_
+_Updated 2026-12-13T11:06:23.176385+00:00_
 
 Patent publications are early intelligence indicators, not proof of implementation, validity, deployment, commercial readiness, infringement, or freedom to operate.
 
@@ -13,11 +13,11 @@ Patent publications are early intelligence indicators, not proof of implementati
 - Tracked publications: **250**
 - Curated notable patents: **2**
 - Automated recent discoveries: **248**
-- Published in the last 30 days: **28**
+- Published in the last 30 days: **22**
 - Unique named assignees: **138**
-- Patent families: **307**
+- Patent families: **301**
 - Applications / grants: **242 / 8**
-- Known legal status: **232 of 250**
+- Known legal status: **231 of 250**
 - Publications with citation evidence: **0**
 
 ## Highest-Significance Patent Families
@@ -103,7 +103,6 @@ The rolling two-year discovery ledger is populated by the USPTO Open Data Portal
 | [QUANTUM COMMUNICATION USING BALANCED PRIVACY AMPLIFICATION](https://data.uspto.gov/patent-file-wrapper/search/details/19653390/application-data)<br><small>US20260370461A1</small> | Application · Pending | Quantum Optics Jena GmbH | 1 member(s) · 0 citation(s) | **69 · HIGH** |
 | [DEVICE AND METHOD FOR PERFORMING QUANTUM STATE MODULATION ON BASIS OF QUANTUM AUTHENTICATION IN QUANTUM COMMUNICATION SYSTEM](https://data.uspto.gov/patent-file-wrapper/search/details/19128137/application-data)<br><small>US20260189388A1</small> | Application · Pending | LG ELECTRONICS INC. | 1 member(s) · 0 citation(s) | **69 · HIGH** |
 | [METHOD FOR CARRYING OUT USER AUTHENTICATION BY APPLYING PRE-SHARED KEY TO BASIS SELECTION IN QUANTUM COMMUNICATION SYSTEM, AND DEVICE THEREFOR](https://data.uspto.gov/patent-file-wrapper/search/details/19115322/application-data)<br><small>US20260101188A1</small> | Application · Pending | LG Electronics Inc. | 1 member(s) · 0 citation(s) | **69 · HIGH** |
-| [METHODS AND PROCEDURES FOR A ONE-WAY QUANTUM CHANNEL AUTHENTICATION FOR SECURE QUANTUM COMMUNICATION](https://data.uspto.gov/patent-file-wrapper/search/details/19303070/application-data)<br><small>US20260058805A1</small> | Application · Pending | EigenQ, Inc. | 1 member(s) · 0 citation(s) | **69 · HIGH** |
 | [THREAT DETECTION AND MITIGATION IN A NETWORKED ENVIRONMENT](https://data.uspto.gov/patent-file-wrapper/search/details/19742308/application-data)<br><small>US20260387351A1</small> | Application · Pending | The Toronto-Dominion Bank | 5 member(s) · 0 citation(s) | **69 · HIGH** |
 | [THREAT DETECTION IN A NETWORKED ENVIRONMENT AND CORRECTIVE ACTIONS TO ADDRESS THE THREAT](https://data.uspto.gov/patent-file-wrapper/search/details/19737158/application-data)<br><small>US20260361759A1</small> | Application · Pending | The Toronto-Dominion Bank | 4 member(s) · 0 citation(s) | **69 · HIGH** |
 | [THREAT DETECTION IN A NETWORKED ENVIRONMENT AND CORRECTIVE ACTIONS TO ADDRESS THE THREAT](https://data.uspto.gov/patent-file-wrapper/search/details/19737156/application-data)<br><small>US20260352701A1</small> | Application · Pending | The Toronto-Dominion Bank | 4 member(s) · 0 citation(s) | **69 · HIGH** |
@@ -215,6 +214,7 @@ The rolling two-year discovery ledger is populated by the USPTO Open Data Portal
 | [ZERO-TRUST MULTI-AGENT GOVERNANCE FRAMEWORK FOR CLINICAL ARTIFICIAL INTELLIGENCE](https://data.uspto.gov/patent-file-wrapper/search/details/19455879/application-data)<br><small>US20260154580A1</small> | Application · Pending | Not listed | 1 member(s) · 0 citation(s) | **62 · HIGH** |
 | [SYSTEM AND METHOD FOR INTELLIGENT CYBERSECURITY ANALYSIS USING ARTIFICIAL INTELLIGENCE](https://data.uspto.gov/patent-file-wrapper/search/details/19457312/application-data)<br><small>US20260156144A1</small> | Application · Pending | Not listed | 1 member(s) · 0 citation(s) | **62 · HIGH** |
 | [AUTHENTICATION METHOD USING PRE-SHARED SYMMETRIC KEY FOR LOCATION SELECTION OF AUTHENTICATION INFORMATION IN QUANTUM COMMUNICATION SYSTEM, AND APPARATUS THEREFOR](https://data.uspto.gov/patent-file-wrapper/search/details/19136577/application-data)<br><small>US20260205207A1</small> | Application · Unknown | LG ELECTRONICS INC. | 1 member(s) · 0 citation(s) | **61 · HIGH** |
+| [METHODS AND PROCEDURES FOR A ONE-WAY QUANTUM CHANNEL AUTHENTICATION FOR SECURE QUANTUM COMMUNICATION](https://data.uspto.gov/patent-file-wrapper/search/details/19303070/application-data)<br><small>US20260058805A1</small> | Application · Unknown | EigenQ, Inc. | 1 member(s) · 0 citation(s) | **61 · HIGH** |
 | [AI-ASSISTED OT CYBERSECURITY VULNERABILITY ASSESSMENT](https://data.uspto.gov/patent-file-wrapper/search/details/19782209/application-data)<br><small>US20260399993A1</small> | Application · Pending | Rockwell Automation Technologies, Inc. | 1 member(s) · 0 citation(s) | **61 · HIGH** |
 | [User Behavioral Fingerprinting for Ransomware Detection in a Logical Storage Unit Managed by a Storage System](https://data.uspto.gov/patent-file-wrapper/search/details/19772940/application-data)<br><small>US20260387359A1</small> | Application · Pending | Everpure, Inc. | 1 member(s) · 0 citation(s) | **61 · HIGH** |
 | [MOBILE NETWORK INFORMATION SHARING VIA EBPF FOR ZERO TRUST SECURITY](https://data.uspto.gov/patent-file-wrapper/search/details/19772686/application-data)<br><small>US20260390724A1</small> | Application · Pending | Palo Alto Networks, Inc. | 1 member(s) · 0 citation(s) | **61 · HIGH** |

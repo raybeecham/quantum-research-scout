@@ -4,11 +4,11 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-12 13:27 UTC_
+_Updated 2026-12-13 11:10 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 49 | 9 | 11 | 12 | 26 |
+| 48 | 1 | 11 | 11 | 26 |
 
 ## 🔴 Critical theme: AI Security
 
@@ -63,7 +63,7 @@ _Updated 2026-12-12 13:27 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Quantum Software / Tooling has critical strategic importance and rising momentum.
+- 🔴 Quantum Software / Tooling has critical strategic importance and declining momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Standards / Government
@@ -73,18 +73,18 @@ _Updated 2026-12-12 13:27 UTC_
 - 🔴 Standards / Government has critical strategic importance and rising momentum.
 - [Open supporting view](signals.md)
 
-## 🔴 Source failing: DOE Office of Science Updates 🆕
+## 🔴 Source failing: DOE Office of Science Updates
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 96.0% reliability with 2 warning day(s).
+- 🔴 93.8% reliability with 3 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🔴 Source failing: ETSI Quantum Standards News
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 74.2% reliability with 12 warning day(s).
+- 🔴 72.7% reliability with 13 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🟠 Actionable signal: Patent Intelligence
@@ -94,7 +94,7 @@ _Updated 2026-12-12 13:27 UTC_
 - 🎯 Patent Intelligence is actionable with high confidence.
 - [Open supporting view](signals.md)
 
-## 🟠 Actionable signal: Quantum Hardware 🆕
+## 🟠 Actionable signal: Quantum Hardware
 
 - Severity: **high**
 - Status: **actionable**
@@ -108,13 +108,6 @@ _Updated 2026-12-12 13:27 UTC_
 - 🎯 Quantum Sensing is actionable with high confidence.
 - [Open supporting view](signals.md)
 
-## 🟠 Actionable signal: Quantum Software / Tooling
-
-- Severity: **high**
-- Status: **actionable**
-- 🎯 Quantum Software / Tooling is actionable with high confidence.
-- [Open supporting view](signals.md)
-
 ## 🟠 Actionable signal: Standards / Government
 
 - Severity: **high**
@@ -122,7 +115,15 @@ _Updated 2026-12-12 13:27 UTC_
 - 🎯 Standards / Government is actionable with high confidence.
 - [Open supporting view](signals.md)
 
-## 🟠 Changed: The Genesis Mission: Transforming Science and Energy with AI 🆕
+## 🟠 Changed: Genesis Mission Graduate Fellowship Pilot 🆕
+
+- Severity: **high**
+- Status: **changed**
+- qualification gate · authority analytical · qualify
+- [Open direct evidence](https://www.grants.gov/search-results-detail/364033)
+- [Open supporting view](intelligence-changes.md)
+
+## 🟠 Changed: The Genesis Mission: Transforming Science and Energy with AI
 
 - Severity: **high**
 - Status: **changed**
@@ -130,11 +131,11 @@ _Updated 2026-12-12 13:27 UTC_
 - [Open direct evidence](https://www.grants.gov/search-results-detail/361526)
 - [Open supporting view](intelligence-changes.md)
 
-## 🟠 Federal opportunity closing soon: The Genesis Mission: Transforming Science and Energy with AI 🆕
+## 🟠 Federal opportunity closing soon: The Genesis Mission: Transforming Science and Energy with AI
 
 - Severity: **high**
 - Status: **closing-soon**
-- 5 day(s) remain · radar score 79 · Review requirements and make a bid/no-bid decision immediately.
+- 4 day(s) remain · radar score 79 · Review requirements and make a bid/no-bid decision immediately.
 - [Open direct evidence](https://www.grants.gov/search-results-detail/361526)
 - [Open supporting view](federal-funding.md)
 
@@ -145,11 +146,11 @@ _Updated 2026-12-12 13:27 UTC_
 - ↗️ Recent evidence is 8 versus 0 in the prior period.
 - [Open supporting view](signals.md)
 
-## 🟠 Rising momentum: Quantum Hardware 🆕
+## 🟠 Rising momentum: Quantum Hardware
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 17 versus 8 in the prior period.
+- ↗️ Recent evidence is 16 versus 10 in the prior period.
 - [Open supporting view](signals.md)
 
 ## 🟠 Rising momentum: Quantum Sensing
@@ -157,13 +158,6 @@ _Updated 2026-12-12 13:27 UTC_
 - Severity: **high**
 - Status: **rising**
 - ↗️ Recent evidence is 4 versus 0 in the prior period.
-- [Open supporting view](signals.md)
-
-## 🟠 Rising momentum: Quantum Software / Tooling
-
-- Severity: **high**
-- Status: **rising**
-- ↗️ Recent evidence is 8 versus 5 in the prior period.
 - [Open supporting view](signals.md)
 
 ## 🟠 Rising momentum: Standards / Government
@@ -292,7 +286,7 @@ _Updated 2026-12-12 13:27 UTC_
 - The latest dated item is from 2026-10-15; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: Post-Quantum Cryptography Patents 🆕
+## 🟡 Source stale: Post-Quantum Cryptography Patents
 
 - Severity: **medium**
 - Status: **stale**
@@ -313,7 +307,7 @@ _Updated 2026-12-12 13:27 UTC_
 - The latest dated item is from 2026-09-28; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: USAspending · Autonomy and Sensing 🆕
+## 🟡 Source stale: USAspending · Autonomy and Sensing
 
 - Severity: **medium**
 - Status: **stale**
@@ -341,14 +335,14 @@ _Updated 2026-12-12 13:27 UTC_
 - The latest dated item is from 2026-11-01; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: USAspending · Quantum Benchmarking Initiative 🆕
+## 🟡 Source stale: USAspending · Quantum Benchmarking Initiative
 
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2025-10-06; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: White House Science and Technology Missions 🆕
+## 🟡 Source stale: White House Science and Technology Missions
 
 - Severity: **medium**
 - Status: **stale**
