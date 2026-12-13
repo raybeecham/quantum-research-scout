@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -267,11 +268,35 @@ def test_hourly_workflow_and_deployment_wiring():
 def test_worker_dispatches_the_same_slots_as_a_cron_trigger():
     worker = (ROOT / "cron-trigger/wrangler.jsonc").read_text(encoding="utf-8")
     flow = yaml.safe_load((ROOT / ".github/workflows/hourly-news.yml").read_text(encoding="utf-8"))
-    assert f'"crons": ["{flow[True]["schedule"][0]["cron"]}"]' in worker
+    crons = json.loads(re.search(r'"crons":\s*(\[[^\]]*\])', worker)[1])
+    assert flow[True]["schedule"][0]["cron"] in crons
     assert '"WORKFLOW_FILE": "hourly-news.yml"' in worker
     assert '"workers_dev": false' in worker
     source = (ROOT / "cron-trigger/src/index.ts").read_text(encoding="utf-8")
     assert 'inputs: { trigger: "cron" }' in source and 'ref: "main"' in source
+
+
+def test_worker_dispatches_daily_and_weekly_as_gated_cron_slots():
+    worker = (ROOT / "cron-trigger/wrangler.jsonc").read_text(encoding="utf-8")
+    crons = json.loads(re.search(r'"crons":\s*(\[[^\]]*\])', worker)[1])
+    source = (ROOT / "cron-trigger/src/index.ts").read_text(encoding="utf-8")
+    for name, cron in (
+        ("daily-research-scout.yml", "5 0 * * *"),
+        ("weekly-research-synthesis.yml", "5 13,14 * * 5"),
+    ):
+        assert cron in crons and f'"{cron}": "{name}"' in source
+        flow = yaml.safe_load((ROOT / ".github/workflows" / name).read_text(encoding="utf-8"))
+        trigger = flow[True]["workflow_dispatch"]["inputs"]["trigger"]
+        assert trigger["options"] == ["manual", "cron"] and trigger["default"] == "manual"
+        assert "(cron)" in flow["run-name"]
+        deploy = yaml.safe_load(
+            (ROOT / ".github/workflows/deploy-dashboard.yml").read_text(encoding="utf-8")
+        )
+        alert = deploy["jobs"]["scheduled-deploy-alert"]["if"]
+        assert f"workflow_run.display_title == '{flow['name']} (cron)'" in alert
+        gate = next(iter(flow["jobs"].values()))["steps"][-1]
+        assert "inputs.trigger == 'cron' && 'schedule'" in gate["env"]["GATE_EVENT"]
+        assert '--event "$GATE_EVENT"' in gate["run"]
 
 
 @pytest.mark.parametrize("empty", [False, True])

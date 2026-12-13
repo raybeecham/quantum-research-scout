@@ -69,7 +69,7 @@ GitHub can drop scheduled events, so the two slots back each other up, and the `
 
 For manual recovery, use **Actions → Frontier Signal Hourly News → Run workflow** from `main`. Manual runs (the default `manual` trigger) always collect. A successful run triggers the existing Pages deployment and its browser/accessibility gates through `workflow_run`, since bot report commits do not trigger another push workflow. Hourly and daily writers share a concurrency lock. GitHub can delay or coalesce queued runs, so this is hourly polling, not guaranteed within-the-hour delivery. No extra provider keys are required; Actions usage and public publisher requests increase.
 
-These are **requested start times, not publication deadlines**. Collection, validation and Pages deployment take additional time. GitHub can delay or drop scheduled events; the off-peak catch-ups reduce dependence on a single event, but use the same scheduler and are not an independent uptime guarantee. See [GitHub's scheduling limitations](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule). Daily, weekly and monthly runs use GitHub's scheduler only. Hourly news also has the Worker below, because GitHub dropped most of its high-frequency slots in practice.
+These are **requested start times, not publication deadlines**. Collection, validation and Pages deployment take additional time. GitHub can delay or drop scheduled events; the off-peak catch-ups reduce dependence on a single event, but use the same scheduler and are not an independent uptime guarantee. See [GitHub's scheduling limitations](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule). Monthly runs use GitHub's scheduler only. Hourly news, the daily briefing and the weekly synthesis also have the Worker below: GitHub dropped most hourly slots, and in December 2026 it delivered the 6 p.m. daily slot 5 to 15 hours late and the Friday 8 a.m. weekly slot about 17 hours late.
 
 - Each daily/weekly workflow serializes its gate and collection without cancelling a running publication. A catch-up checks `reports/automation/{daily,weekly}/YYYY-MM-DD.json` against the report's SHA-256 before running. A partial report or a Friday morning snapshot is not a successful daily publication. Completed periods skip collection, API usage and notifications. Each schedule has one primary and three catch-up opportunities; GitHub can coalesce pending runs.
 - Daily scheduled runs pin the Central report date to the latest UTC-midnight due period, even if execution crosses Central midnight. Weekly runs pin explicit Monday/Friday dates to the most recent elapsed Friday 8 a.m. cutoff. They cannot drift to the wrong week merely because execution was delayed. Delays exceeding an entire daily/weekly period require an explicit historical backfill; the gate chooses the latest due period.
@@ -85,9 +85,15 @@ For a genuinely independent punctual trigger, a separately authorized scheduler 
 
 ### Hourly trigger Worker
 
-`cron-trigger/` is a separate Cloudflare Worker, `frontier-hourly-trigger`. At minutes 13 and 43 it calls GitHub's workflow-dispatch API for `hourly-news.yml` on `main` with `trigger=cron`. The workflow gives those runs the name **Frontier Signal Hourly News (cron)**. The due gate treats them exactly like scheduled slots, so the Worker and GitHub's own schedule never double a collection, and the Pages failure alert covers them. The Worker has no public URL and is separate from `quantum-scout-lab`, so the dispatch token never sits behind a request handler. It uses one of the free plan's five cron triggers.
+`cron-trigger/` is a separate Cloudflare Worker, `frontier-hourly-trigger`. It calls GitHub's workflow-dispatch API on `main` with `trigger=cron` at three cron triggers, mapped in `src/index.ts`:
 
-One-time setup, after the workflow input is on `main` (GitHub rejects a dispatch with an unknown input):
+- `13,43 * * * *`: `hourly-news.yml`, run name **Frontier Signal Hourly News (cron)**.
+- `5 0 * * *` (6:05 p.m. CST / 7:05 p.m. CDT): `daily-research-scout.yml`, run name **Frontier Signal Daily Briefing (cron)**.
+- `5 13,14 * * 5` (Friday 8:05 a.m. Central in either offset; the earlier slot skips in winter): `weekly-research-synthesis.yml`, run name **Frontier Signal Weekly Synthesis (cron)**.
+
+Each workflow's due gate treats these runs exactly like scheduled slots (`trigger=cron` is evaluated as the `schedule` event), so the Worker and GitHub's own schedule never double a collection or publication, and the Pages failure alert covers them. The Worker has no public URL and is separate from `quantum-scout-lab`, so the dispatch token never sits behind a request handler. It uses three of the free plan's five cron triggers.
+
+One-time setup, after the workflow inputs are on `main` (GitHub rejects a dispatch with an unknown input). Adding the daily and weekly slots to an existing deployment needs only step 3; the same token already covers every workflow in the repository:
 
 1. Create a GitHub **fine-grained personal access token**: Settings → Developer settings → Fine-grained tokens.
    - Name: `frontier-hourly-trigger`; expiration: one year.

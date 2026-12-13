@@ -32,3 +32,36 @@ def test_gate_keeps_logs_and_stops_publication_on_failure_or_hang(tmp_path, comm
     assert (tmp_path / "site/verification/gate/probe.log").exists()
     if expected:
         assert "Publication blocked" in result.stdout
+
+
+@pytest.mark.parametrize(
+    ("first", "second", "expected", "attempts"),
+    [
+        ("sleep 30", "printf passed", 0, 2),
+        ("sleep 30", "sleep 30", 124, 2),
+        ("exit 7", "printf passed", 7, 1),
+        ("printf passed", "exit 7", 0, 1),
+    ],
+)
+def test_only_a_hang_gets_one_retry(tmp_path, first, second, expected, attempts):
+    probe = tmp_path / "probe.sh"
+    probe.write_text(
+        "n=$(cat count 2>/dev/null || echo 0); n=$((n+1)); echo $n > count\n"
+        f'if [ "$n" = 1 ]; then {first}; else {second}; fi\n'
+    )
+    result = subprocess.run(
+        [
+            "bash",
+            "-c",
+            f"source {shlex.quote(str(SCRIPT))}; "
+            f"run_check_retry_hang probe 1s bash {shlex.quote(str(probe))}; echo PUBLISH",
+        ],
+        cwd=tmp_path,
+        capture_output=True,
+        text=True,
+        timeout=30,
+    )
+    assert result.returncode == expected, result.stdout + result.stderr
+    assert ("PUBLISH" in result.stdout) == (expected == 0)
+    assert (tmp_path / "count").read_text().strip() == str(attempts)
+    assert (tmp_path / "site/verification/gate/probe-hang.log").exists() == (attempts == 2)

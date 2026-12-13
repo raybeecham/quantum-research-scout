@@ -13,6 +13,26 @@ from verify_frontier_round2_browser import SECTIONS
 from verify_theme_browser import ROUTES
 
 AXE = Path(__file__).parent / "browser/node_modules/axe-core/axe.min.js"
+# page.evaluate has no timeout of its own, so a stalled page-side promise would
+# hang the gate until its outer budget. Bound each one so a stall fails with a
+# named step instead.
+AXE_RUN = """async () => {
+    let timer;
+    const timeout = new Promise((_, reject) => { timer = setTimeout(
+        () => reject(new Error('axe.run did not finish within 60s')), 60000); });
+    try {
+        const r = await Promise.race([
+            axe.run(document, {resultTypes: ['violations', 'incomplete']}), timeout]);
+        return {violations: r.violations, incomplete: r.incomplete};
+    } finally {
+        clearTimeout(timer);
+    }
+}"""
+
+
+def step(message):
+    """Name each phase in the gate log so a stall shows where it stopped."""
+    print(message, flush=True)
 
 
 def ready(page):
@@ -60,10 +80,12 @@ def hold_route_frames(page):
         window.addEventListener('hashchange', () => {
             window.scoutHeldRouteHash = location.hash;
         });
-        window.scoutReleaseFrames = () => new Promise(resolve => {
+        window.scoutReleaseFrames = () => new Promise((resolve, reject) => {
             window.requestAnimationFrame = original;
             for (const callback of callbacks.splice(0)) original(callback);
-            original(() => original(resolve));
+            const timer = setTimeout(
+                () => reject(new Error('Released route frames did not run within 15s')), 15000);
+            original(() => original(() => { clearTimeout(timer); resolve(); }));
         });
     }""")
 
@@ -78,6 +100,7 @@ def delayed_route_focus(page, base, output):
     for interaction in ("none", "keyboard", "pointer", "new-route", "cold-keyboard"):
         row = {"interaction": interaction}
         results.append(row)
+        step(f"Delayed route focus: {interaction}")
         try:
             # A fragment-only goto can reuse the previous document and its data.
             # Isolate each case, including its held-frame listeners and cache.
@@ -183,6 +206,7 @@ def comparison_key(options, before, other=None):
 
 
 def keyboard_workflows(page, base, output):
+    step("Keyboard workflow: comparison")
     page.goto(base + "/#compare")
     ready(page)
     section_focused(page, "compare")
@@ -204,6 +228,7 @@ def keyboard_workflows(page, base, output):
             page.locator("#compare-first").input_value()
         )
 
+    step("Keyboard workflow: question editor")
     page.goto(base + "/#questions")
     ready(page)
     tab_to(page, "#lab-new")
@@ -218,6 +243,7 @@ def keyboard_workflows(page, base, output):
     page.keyboard.press("Enter")
     expect(page.locator("#lab-list")).to_contain_text(question)
 
+    step("Keyboard workflow: notebook import")
     page.goto(base + "/#saved")
     ready(page)
     expect(page.locator("#saved")).to_be_visible()
@@ -257,6 +283,7 @@ def keyboard_workflows(page, base, output):
     page.keyboard.press("Enter")
     expect(page.locator("#saved-result-count")).to_have_text("1 saved reading")
     for control in ("#export-saved", "#export-bibtex"):
+        step(f"Keyboard workflow: export {control}")
         tab_to(page, control)
         with page.expect_download() as transfer:
             page.keyboard.press("Enter")
@@ -344,9 +371,7 @@ def main():
                 ready(page)
                 expect(page.locator("#" + ROUTES.get(section, section))).to_be_visible()
                 page.add_script_tag(path=str(AXE))
-                result = page.evaluate(
-                    "async () => { const r = await axe.run(document, {resultTypes: ['violations', 'incomplete']}); return {violations: r.violations, incomplete: r.incomplete}; }"
-                )
+                result = page.evaluate(AXE_RUN)
                 audits.append({"section": section, "width": width, "theme": theme, **result})
                 serious = [
                     v for v in result["violations"] if v["impact"] in {"serious", "critical"}
@@ -358,12 +383,11 @@ def main():
                     json.dumps(audits, indent=2), encoding="utf-8"
                 )
             # Latest story dialog is separate from its containing workspace.
+            step(f"Axe {theme}/{width} story dialog")
             page.evaluate("location.hash = 'news'")
             page.locator("#news [data-news-detail]").first.click()
             page.add_script_tag(path=str(AXE))
-            result = page.evaluate(
-                "async () => { const r = await axe.run(document, {resultTypes: ['violations', 'incomplete']}); return {violations: r.violations, incomplete: r.incomplete}; }"
-            )
+            result = page.evaluate(AXE_RUN)
             audits.append({"section": "story-details", "width": width, "theme": theme, **result})
             page.keyboard.press("Escape")
         (output / "axe-results.json").write_text(json.dumps(audits, indent=2), encoding="utf-8")
