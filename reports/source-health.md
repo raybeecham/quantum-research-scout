@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-13 08:45 UTC_
+_Updated 2026-12-13 09:45 UTC_
 
 Rolling health is inferred from **28** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -17,7 +17,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | ETSI Quantum Standards News | watch | 73% | 12 | 0 | 2026-12-13 | 2026-09-24 | stale | 🔴 failing |
 | Department of War Strategic Technology News | watch | 90% | 4 | 0 | 2026-12-13 | 2026-12-10 | fresh | 🟢 healthy |
 | DOE Office of Science Updates | watch | 94% | 2 | 1 | 2026-12-13 | 2026-11-10 | stale | 🔴 failing |
-| NIST CSRC News | url | 98% | 2 | 1 | 2026-12-13 | 2026-12-10 | fresh | 🟢 healthy |
+| NIST CSRC News | url | 98% | 2 | 1 | 2026-12-13 | 2026-12-10 | fresh | 🔴 failing |
 | Quantum Computing Patents | patent | 91% | 2 | 0 | 2026-12-12 | 2026-12-10 | fresh | 🟢 healthy |
 | Quantum Networking and Sensing Patents | patent | 98% | 1 | 0 | 2026-12-12 | 2026-12-03 | fresh | 🟢 healthy |
 | arXiv RSS cs.CR | arxiv_rss | 96% | 0 | 12 | 2026-12-13 | 2026-12-11 | fresh | 🟢 healthy |
@@ -134,7 +134,7 @@ RSS and API are measured separately. Standby means no API request was made; work
 ## Operational Coverage
 
 - Coverage status: **WATCH**
-- Healthy sources: **103** of **108**
+- Healthy sources: **102** of **108**
 - Partial-coverage sources: **0**
 - Critical sources failing: **0**
 
