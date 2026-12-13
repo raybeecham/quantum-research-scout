@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-13 13:45 UTC_
+_Updated 2026-12-13 14:45 UTC_
 
 Rolling health is inferred from **28** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -14,9 +14,9 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 
 | Source | Type | Success rate | Failure days | Advisory days | Last checked | Latest item | Freshness | Status |
 |---|---|---:|---:|---:|---|---|---|---|
-| ETSI Quantum Standards News | watch | 73% | 13 | 0 | 2026-12-13 | 2026-09-24 | stale | 🔴 failing |
+| ETSI Quantum Standards News | watch | 72% | 13 | 0 | 2026-12-13 | 2026-09-24 | stale | 🔴 failing |
 | Department of War Strategic Technology News | watch | 90% | 4 | 0 | 2026-12-13 | 2026-12-10 | fresh | 🟢 healthy |
-| DOE Office of Science Updates | watch | 94% | 3 | 1 | 2026-12-13 | 2026-11-10 | stale | 🔴 failing |
+| DOE Office of Science Updates | watch | 93% | 3 | 1 | 2026-12-13 | 2026-11-10 | stale | 🔴 failing |
 | NIST CSRC News | url | 98% | 2 | 1 | 2026-12-13 | 2026-12-10 | fresh | 🟢 healthy |
 | Quantum Computing Patents | patent | 91% | 2 | 0 | 2026-12-13 | 2026-12-10 | fresh | 🟢 healthy |
 | Quantum Networking and Sensing Patents | patent | 98% | 1 | 0 | 2026-12-13 | 2026-12-03 | fresh | 🟢 healthy |
