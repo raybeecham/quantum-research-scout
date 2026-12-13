@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T11:11:37.777717+00:00",
+  "updated_at": "2026-12-13T11:45:05.299678+00:00",
   "records": {
     "https://quantumzeitgeist.com/anthropic-attacks-hint-quantum-risk-lattice": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/ai-attacks-hint-quantum-risk-lattice-1200x630.png",
@@ -264,6 +264,14 @@
       "publisher": "Cisco Quantum-Safe Updates",
       "provenance": "og:image",
       "fetched_at": "2026-12-12T17:45:11.206895+00:00",
+      "status": "ok"
+    },
+    "https://quantumzeitgeist.com/local-inference-princeton-scales-linearly-qubit": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/princeton-team-shows-local-inference-scales-linearly-with-1200x630.png",
+      "page_url": "https://quantumzeitgeist.com/local-inference-princeton-scales-linearly-qubit",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-13T11:11:37.777717+00:00",
       "status": "ok"
     },
     "https://quantumcomputingreport.com/podcast-with-sella-brosh-ceo-and-co-founder-of-nvision-quantum-technologies": {
@@ -764,6 +772,11 @@
       "fetched_at": "2026-12-09T11:51:02.708027+00:00",
       "status": "ok"
     },
+    "https://arxiv.org/abs/2612.11944": {
+      "page_url": "https://arxiv.org/abs/2612.11944",
+      "status": "unavailable",
+      "fetched_at": "2026-12-13T11:11:37.777717+00:00"
+    },
     "https://quantumzeitgeist.com/error-correction-riverlane-spans-six-quantum": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/riverlanes-error-correction-spans-six-uk-quantum-hardware-1200x630.png",
       "page_url": "https://quantumzeitgeist.com/error-correction-riverlane-spans-six-quantum",
@@ -1152,19 +1165,6 @@
       "provenance": "og:image",
       "fetched_at": "2026-12-08T09:27:19.577782+00:00",
       "status": "ok"
-    },
-    "https://quantumzeitgeist.com/local-inference-princeton-scales-linearly-qubit": {
-      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/princeton-team-shows-local-inference-scales-linearly-with-1200x630.png",
-      "page_url": "https://quantumzeitgeist.com/local-inference-princeton-scales-linearly-qubit",
-      "publisher": "Quantum Zeitgeist",
-      "provenance": "og:image",
-      "fetched_at": "2026-12-13T11:11:37.777717+00:00",
-      "status": "ok"
-    },
-    "https://arxiv.org/abs/2612.11944": {
-      "page_url": "https://arxiv.org/abs/2612.11944",
-      "fetched_at": "2026-12-13T11:11:37.777717+00:00",
-      "status": "unavailable"
     }
   }
 }
