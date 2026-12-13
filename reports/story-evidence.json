@@ -7806,6 +7806,90 @@
         }
       ]
     },
+    "https://eprint.iacr.org/2026/3320": {
+      "captures": [
+        {
+          "excerpts": [
+            "The transition to post-quantum cryptography has shifted from the selection of isolated primitives to their composition in interoperable communication protocols",
+            "Hybrid key establishment, in which traditional and post-quantum contributions protect a shared session secret, offers an attractive hedge against both future quantum cryptanalysis and unexpected weaknesses in new...",
+            "Ubuntu launches preview of post-quantum cryptography for Noble Numbat — already featured in Strategic Signals. [Open item](https://quantumzeitgeist.com/ubuntu-preview-post-quantum-cryptography-noble)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-11",
+              "report_date": "2026-12-13",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3320"
+            }
+          ],
+          "title": "Hybrid Post-Quantum Key Establishment: From Robust Combiners to End-to-End Security"
+        }
+      ]
+    },
+    "https://eprint.iacr.org/2026/3323": {
+      "captures": [
+        {
+          "excerpts": [
+            "SOLMAE is an NTRU lattice-based post-quantum digital signature scheme that relies on floating-point arithmetic for FFT operations and Gaussian sampling",
+            "This paper investigates three Python implementations of SOLMAE-512: the original floating-point (FP) implementation, a strict Type-2 fixed-point implementation (v4), and its optimized full-integer successor (v5)",
+            "Both v4 and v5 eliminate floating-point operations from the numerical signing path"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-11",
+              "report_date": "2026-12-13",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3323"
+            }
+          ],
+          "title": "From Floating-Point to Full-Integer Arithmetic in SOLMAE-512: Implementation and Experimental Evaluation"
+        }
+      ]
+    },
+    "https://eprint.iacr.org/2026/3328": {
+      "captures": [
+        {
+          "excerpts": [
+            "The CRYSTALS suite, standardized by NIST as FIPS 203 and FIPS 204, comprises the Kyber key encapsulation mechanism and the Dilithium digital signature algorithm",
+            "Both schemes share closely related polynomial sampling procedures",
+            "In this paper, we present the first unified Rowhammer fault injection attack targeting this shared sampling logic in standard implementations"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-12",
+              "report_date": "2026-12-13",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3328"
+            }
+          ],
+          "title": "Flipping CRYSTALS: Generic Key Recovery via Rowhammer in Kyber and Dilithium"
+        }
+      ]
+    },
+    "https://eprint.iacr.org/2026/3329": {
+      "captures": [
+        {
+          "excerpts": [
+            "We present DECaMeL (Divisible E-Cash from Module Lattices), the first post-quantum divisible e-cash scheme",
+            "E-cash reproduces physical cash in the digital world, allowing users to withdraw digital money and pay with it anonymously",
+            "Practical e-cash schemes extend it with offline merchant support, divisible wallets from which one payment spends several units, and compact wallet representations"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-12",
+              "report_date": "2026-12-13",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3329"
+            }
+          ],
+          "title": "DECaMeL: Divisible E-Cash from Module Lattices"
+        }
+      ]
+    },
     "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0": {
       "captures": [
         {
