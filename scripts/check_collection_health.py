@@ -12,6 +12,13 @@ def main() -> int:
     )
     parser.add_argument("path", type=Path, nargs="?", default=Path("reports/source-health.json"))
     parser.add_argument("--fail-on-degraded", action="store_true")
+    parser.add_argument(
+        "--accept-blind-spot",
+        action="append",
+        default=[],
+        metavar="SOURCE",
+        help="Backfill only: publish even though this named critical source is a blind spot.",
+    )
     args = parser.parse_args()
 
     payload = json.loads(args.path.read_text(encoding="utf-8"))
@@ -36,6 +43,14 @@ def main() -> int:
             if critical:
                 handle.write("- Critical blind spots: " + ", ".join(critical) + "\n")
 
+    accepted = set(args.accept_blind_spot)
+    if status == "degraded" and critical and set(critical) <= accepted:
+        # A deliberate backfill without a rate-limited source. The report's own
+        # source health still lists the blind spot; nothing else is waived.
+        print(
+            "::warning title=Critical blind spot accepted for this backfill::" + ", ".join(critical)
+        )
+        return 0
     if status == "degraded":
         print(f"::error title=Critical collection coverage degraded::{', '.join(critical)}")
         return 1 if args.fail_on_degraded else 0
