@@ -4,25 +4,26 @@
 
 [Report Index](README.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-13 23:11 UTC_
+_Updated 2026-12-13 23:16 UTC_
 
 Signals are deduplicated across retained reports and preserved in `signals.json` as the durable evidence ledger.
 
 | Signal | Momentum | Importance | Confidence | Status | First seen | Latest seen | Evidence |
 |---|---|---|---|---|---|---|---:|
-| Quantum Hardware | ↗️ rising (21 vs 10) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-12 | 485 |
-| Quantum Sensing | ↗️ rising (4 vs 0) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-05 | 60 |
-| Standards / Government | ↗️ rising (7 vs 4) | 🔴 critical | high | 🎯 actionable | 2026-07-21 | 2026-12-07 | 101 |
+| Quantum Hardware | ↗️ rising (23 vs 10) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-12 | 487 |
+| Standards / Government | ↗️ rising (8 vs 5) | 🔴 critical | high | 🎯 actionable | 2026-07-21 | 2026-12-10 | 103 |
 | AI Security | ↘️ declining (1 vs 2) | 🔴 critical | high | 👁️ watching | 2026-07-01 | 2026-12-08 | 42 |
-| PQC / Crypto Agility | ↘️ declining (22 vs 35) | 🔴 critical | high | 👁️ watching | 2026-06-21 | 2026-12-12 | 463 |
+| PQC / Crypto Agility | ➡️ stable (28 vs 35) | 🔴 critical | high | 👁️ watching | 2026-06-21 | 2026-12-12 | 469 |
 | Patent Intelligence | ↘️ declining (2 vs 8) | 🔴 critical | high | 👁️ watching | 2026-12-02 | 2026-12-09 | 10 |
 | QEC / Fault Tolerance | ➡️ stable (8 vs 9) | 🔴 critical | high | 👁️ watching | 2026-06-23 | 2026-12-11 | 159 |
 | Quantum Networking | ➡️ stable (9 vs 12) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-12 | 238 |
+| Quantum Sensing | ↘️ declining (2 vs 3) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-10 | 61 |
 | Quantum Software / Tooling | ➡️ stable (6 vs 7) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-12 | 144 |
+| Vendor / Industry | ↗️ rising (1 vs 0) | 🟡 medium | low | 👁️ watching | 2026-12-10 | 2026-12-10 | 1 |
 
 ## Quantum Hardware
 
-- Organizations/sources: Quantum Zeitgeist, The Quantum Insider, QuantumNews.ai, Quantum Computing Report, arXiv RSS quant-ph
+- Organizations/sources: The Quantum Insider, Quantum Zeitgeist, QuantumNews.ai, Quantum Computing Report, arXiv RSS quant-ph
 - Recommended follow-up: Compare scaling claims with error rates, manufacturability, integration, and delivered systems.
 - Recent supporting evidence:
   - 2026-12-12 — [JPMorganChase and Infleqtion Test 30 Logical Qubits on a Mortgage Pooling Problem](https://quantumcomputingreport.com/jpmorganchase-and-infleqtion-test-30-logical-qubits-on-a-mortgage-pooling-problem) (Quantum Computing Report, score 94)
@@ -31,27 +32,16 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
   - 2026-12-12 — [Princeton team shows local inference scales linearly with qubit count](https://quantumzeitgeist.com/local-inference-princeton-scales-linearly-qubit) (Quantum Zeitgeist, score 37)
   - 2026-12-12 — [NWO and Holland High Tech Commit Over €15.5 Million ($16.7 Million USD) Across Seven Quantum and Semiconductor Projects](https://quantumcomputingreport.com/nwo-and-holland-high-tech-commit-over-e15-5-million-16-7-million-usd-across-seven-quantum-and-semiconductor-projects) (Quantum Computing Report, score 33)
 
-## Quantum Sensing
-
-- Organizations/sources: QuantumNews.ai, The Quantum Insider, Quantum Zeitgeist, Quantum Computing Report, USAspending · Quantum Technologies
-- Recommended follow-up: Prioritize quantified sensitivity, field trials, integration milestones, and customer adoption.
-- Recent supporting evidence:
-  - 2026-12-05 — [UK Government and 10 Enterprise Partners Publish Quantum Growth Alliance Statement of Intent](https://quantumcomputingreport.com/uk-government-and-10-enterprise-partners-publish-quantum-growth-alliance-statement-of-intent) (Quantum Computing Report, score 100)
-  - 2026-12-01 — [Probing Rydberg-state energy shifts beyond the standard quantum limit using a one-step entanglement protocol](https://arxiv.org/abs/2612.00139) (arXiv RSS quant-ph, score 57)
-  - 2026-11-30 — [QUANTUM SENSING WITH NON-GAUSSIAN STATES](https://www.usaspending.gov/award/ASST_NON_N000142712090_097) (USAspending · Quantum Technologies, score 100)
-  - 2026-11-29 — [Silicon carbide defects show millisecond coherence, could aid quantum sensors](https://quantumzeitgeist.com/silicon-carbide-defects-millisecond-coherence-quantum-sensors) (Quantum Zeitgeist, score 27)
-  - 2026-11-14 — [Silicon carbide nanopillars achieve record photon counts for quantum sensors](https://quantumzeitgeist.com/spin-magnetic-silicon-carbide-nanopillars-record) (Quantum Zeitgeist, score 37)
-
 ## Standards / Government
 
 - Organizations/sources: The Quantum Insider, USAspending · Quantum Technologies, QuantumNews.ai, Quantum Zeitgeist, Quantum Computing Report
 - Recommended follow-up: Monitor deadlines, procurement language, final standards, and implementation guidance.
 - Recent supporting evidence:
+  - 2026-12-10 — [NEW DELIVERY ORDER IN THE AMOUNT OF $1,090,628.00 FOR UAS WITH A DELIVERY DATE OF 07/19/27. THIS REQUIREMENT IS IN SUPPORT OF THE INL SECTION AT THE U.S. EMBASSY ISLAMABAD.](https://www.usaspending.gov/award/CONT_AWD_191NLE27F0004_1900_19AQMM25D0182_1900) (USAspending · Quantum Technologies, score 100)
+  - 2026-12-10 — [Erasing Photon-Number Correlations through Hong-Ou-Mandel Interference](https://quantum-journal.org/papers/q-2026-12-10-2302) (Quantum Journal, score 21)
   - 2026-12-07 — [EPB Secures $4.2 Million NIST Grant to Expand Quantum Computing Fellowship and Grid Optimization Program](https://quantumcomputingreport.com/epb-secures-4-2-million-nist-grant-to-expand-quantum-computing-fellowship-and-grid-optimization-program) (Quantum Computing Report, score 66)
   - 2026-12-06 — [UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing](https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing) (The Quantum Insider, score 100)
   - 2026-12-05 — [Diraq Expands Into UK With £14 Million Quantum Computing Contract](https://thequantuminsider.com/2026/12/05/diraq-expands-into-uk-with-14-million-quantum-computing-contract) (The Quantum Insider, score 100)
-  - 2026-12-05 — [IonQ Selected for UK’s ProQure National Quantum Computing Program](https://thequantuminsider.com/2026/12/05/ionq-selected-for-uks-proqure-national-quantum-computing-program) (The Quantum Insider, score 100)
-  - 2026-12-05 — [Rigetti Wins UK Quantum Computing Contract Worth Up to £8.4 Million](https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million) (The Quantum Insider, score 100)
 
 ## AI Security
 
@@ -108,6 +98,17 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
   - 2026-12-11 — [Photonic links extend quantum gates between distant qubits](https://quantumzeitgeist.com/palacky-university-quantum-gates-photonic-links) (Quantum Zeitgeist, score 58)
   - 2026-12-11 — [University of Oxford Receives ERC Consolidator Grant to Study Macroscopic Quantum Entanglement and Classical Simulatability](https://quantumcomputingreport.com/university-of-oxford-receives-erc-consolidator-grant-to-study-macroscopic-quantum-entanglement-and-classical-simulatability) (Quantum Computing Report, score 27)
 
+## Quantum Sensing
+
+- Organizations/sources: QuantumNews.ai, The Quantum Insider, Quantum Zeitgeist, Quantum Computing Report, USAspending · Quantum Technologies
+- Recommended follow-up: Prioritize quantified sensitivity, field trials, integration milestones, and customer adoption.
+- Recent supporting evidence:
+  - 2026-12-10 — [Phantom Photonics Develops Quantum Sensors for Underwater Detection](https://thequantuminsider.com/2026/12/10/phantom-photonics-quantum-sensors-underwater-detection) (The Quantum Insider, score 29)
+  - 2026-12-05 — [UK Government and 10 Enterprise Partners Publish Quantum Growth Alliance Statement of Intent](https://quantumcomputingreport.com/uk-government-and-10-enterprise-partners-publish-quantum-growth-alliance-statement-of-intent) (Quantum Computing Report, score 100)
+  - 2026-12-01 — [Probing Rydberg-state energy shifts beyond the standard quantum limit using a one-step entanglement protocol](https://arxiv.org/abs/2612.00139) (arXiv RSS quant-ph, score 57)
+  - 2026-11-30 — [QUANTUM SENSING WITH NON-GAUSSIAN STATES](https://www.usaspending.gov/award/ASST_NON_N000142712090_097) (USAspending · Quantum Technologies, score 100)
+  - 2026-11-29 — [Silicon carbide defects show millisecond coherence, could aid quantum sensors](https://quantumzeitgeist.com/silicon-carbide-defects-millisecond-coherence-quantum-sensors) (Quantum Zeitgeist, score 27)
+
 ## Quantum Software / Tooling
 
 - Organizations/sources: Quantum Zeitgeist, The Quantum Insider, QuantumNews.ai, Quantum Computing Report, Quantum Journal
@@ -118,3 +119,10 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
   - 2026-12-12 — [Quantum revenue is real, but not yet delivering a clear advantage](https://quantumzeitgeist.com/infleqtion-quantum-revenue-real-delivering-clear) (Quantum Zeitgeist, score 100)
   - 2026-12-09 — [liboqs version 0.17.0](https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0) (Open Quantum Safe, score 68)
   - 2026-12-09 — [Quantum Algorithms for Nonlinear Differential Equations via Pivot-Shifted Carleman Linearization](https://quantum-journal.org/papers/q-2026-12-09-2300) (Quantum Journal, score 20)
+
+## Vendor / Industry
+
+- Organizations/sources: Cloudflare Blog
+- Recommended follow-up: Confirm funding, partnerships, customers, product availability, and technical differentiation.
+- Recent supporting evidence:
+  - 2026-12-10 — [Introducing Cloud Workload Security: A policy check before cloud changes](https://blog.cloudflare.com/introducing-cloud-workload-security) (Cloudflare Blog, score 19)
