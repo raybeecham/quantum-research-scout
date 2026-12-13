@@ -4,17 +4,17 @@
 
 [Report Index](README.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-13 11:10 UTC_
+_Updated 2026-12-13 17:39 UTC_
 
 Signals are deduplicated across retained reports and preserved in `signals.json` as the durable evidence ledger.
 
 | Signal | Momentum | Importance | Confidence | Status | First seen | Latest seen | Evidence |
 |---|---|---|---|---|---|---|---:|
 | Patent Intelligence | ↗️ rising (8 vs 0) | 🔴 critical | high | 🎯 actionable | 2026-12-02 | 2026-12-02 | 8 |
-| Quantum Hardware | ↗️ rising (16 vs 10) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-12 | 480 |
+| Quantum Hardware | ↗️ rising (17 vs 10) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-12 | 481 |
 | Quantum Sensing | ↗️ rising (4 vs 0) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-05 | 60 |
 | Standards / Government | ↗️ rising (7 vs 4) | 🔴 critical | high | 🎯 actionable | 2026-07-21 | 2026-12-07 | 101 |
-| AI Security | ↘️ declining (3 vs 7) | 🔴 critical | high | 👁️ watching | 2026-07-01 | 2026-11-30 | 41 |
+| AI Security | ↘️ declining (1 vs 2) | 🔴 critical | high | 👁️ watching | 2026-07-01 | 2026-12-08 | 42 |
 | PQC / Crypto Agility | ↘️ declining (19 vs 35) | 🔴 critical | high | 👁️ watching | 2026-06-21 | 2026-12-12 | 460 |
 | QEC / Fault Tolerance | ➡️ stable (7 vs 9) | 🔴 critical | high | 👁️ watching | 2026-06-23 | 2026-12-11 | 158 |
 | Quantum Networking | ↘️ declining (7 vs 12) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-12 | 236 |
@@ -69,11 +69,11 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 - Organizations/sources: arXiv RSS cs.CR, Quantum Zeitgeist, QuantumNews.ai, Quantum Computing Report, Hugging Face Technical Blog
 - Recommended follow-up: Track demonstrated attack paths, mitigations, evaluations, and operational deployment guidance.
 - Recent supporting evidence:
+  - 2026-12-08 — [AI and Post-Quantum Cryptography: A Unified Cyber Strategy](https://cpl.thalesgroup.com/blog/cybersecurity/ai-and-post-quantum-cryptography) (Thales Cybersecurity Blog, score 84)
   - 2026-11-30 — [Defending Against Malicious Use of Agentic Offensive Frameworks](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks) (CISA Cybersecurity Advisories, score 100)
   - 2026-11-25 — [Reducing T gates in product formulas with agent loops](https://arxiv.org/abs/2611.33509) (arXiv RSS quant-ph, score 81)
   - 2026-11-24 — [Leaks by Installments: Cross-Session Answer Disclosure in LLM Tutors and a Ledger-Based Defense](https://arxiv.org/abs/2611.31429) (arXiv RSS cs.CR, score 52)
   - 2026-11-23 — [Introducing API and AI security on AWS, from discovery to protection](https://aws.amazon.com/blogs/security/introducing-api-and-ai-security-on-aws-from-discovery-to-protection) (AWS Security Blog, score 56)
-  - 2026-11-22 — [Extracting Next Generation Access Control Policies from Natural Language Using LLMs: An Intermediate-Representation Approach with Back-Translation Verification](https://arxiv.org/abs/2611.26941) (arXiv RSS cs.CR, score 85)
 
 ## PQC / Crypto Agility
 

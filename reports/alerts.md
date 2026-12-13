@@ -4,11 +4,11 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-13 11:10 UTC_
+_Updated 2026-12-13 17:39 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 48 | 1 | 11 | 11 | 26 |
+| 48 | 0 | 11 | 11 | 26 |
 
 ## 🔴 Critical theme: AI Security
 
@@ -77,14 +77,14 @@ _Updated 2026-12-13 11:10 UTC_
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 93.8% reliability with 3 warning day(s).
+- 🔴 93.2% reliability with 4 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🔴 Source failing: ETSI Quantum Standards News
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 72.7% reliability with 13 warning day(s).
+- 🔴 72.3% reliability with 14 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🟠 Actionable signal: Patent Intelligence
@@ -115,7 +115,7 @@ _Updated 2026-12-13 11:10 UTC_
 - 🎯 Standards / Government is actionable with high confidence.
 - [Open supporting view](signals.md)
 
-## 🟠 Changed: Genesis Mission Graduate Fellowship Pilot 🆕
+## 🟠 Changed: Genesis Mission Graduate Fellowship Pilot
 
 - Severity: **high**
 - Status: **changed**
@@ -150,7 +150,7 @@ _Updated 2026-12-13 11:10 UTC_
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 16 versus 10 in the prior period.
+- ↗️ Recent evidence is 17 versus 10 in the prior period.
 - [Open supporting view](signals.md)
 
 ## 🟠 Rising momentum: Quantum Sensing

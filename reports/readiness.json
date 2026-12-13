@@ -1563,9 +1563,9 @@
     },
     {
       "confidence": "high",
-      "evidence_count": 4,
+      "evidence_count": 5,
       "historical_evidence_count": 0,
-      "latest_evidence_at": "2026-11-24",
+      "latest_evidence_at": "2026-12-08",
       "name": "Thales",
       "priority": "high",
       "source_count": 3,
@@ -1602,6 +1602,21 @@
           "source": "The Quantum Insider",
           "title": "Thales Launches Luna 8 Hardware Security Module for Post-Quantum Cryptography Readiness",
           "url": "https://thequantuminsider.com/2026/08/04/thales-cryptographic-security-ai-post-quantum-computing"
+        },
+        {
+          "date": "2026-12-08",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "Thales Cybersecurity Blog",
+          "title": "AI and Post-Quantum Cryptography: A Unified Cyber Strategy",
+          "url": "https://cpl.thalesgroup.com/blog/cybersecurity/ai-and-post-quantum-cryptography"
         },
         {
           "date": "2026-11-10",
@@ -2518,6 +2533,6 @@
     "not_assessed": 18,
     "organizations": 43
   },
-  "updated_at": "2026-12-13T16:55:23.524647+00:00",
+  "updated_at": "2026-12-13T17:39:16.498190+00:00",
   "version": 1
 }

@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Alerts](alerts.md)
 
-_Updated 2026-12-13 16:55 UTC_
+_Updated 2026-12-13 17:39 UTC_
 
 ## Organizations
 
@@ -21,12 +21,12 @@ _Updated 2026-12-13 16:55 UTC_
 | Fortanix | ↘️ declining (0 vs 1) | 🟠 high | quiet | 2024-12-16 | 2026-12-03 | 18 | 18 |
 | PQShield | ↘️ declining (0 vs 3) | 🟠 high | quiet | 2026-07-03 | 2026-12-04 | 18 | 0 |
 | QuEra | ↗️ rising (1 vs 0) | 🟠 high | active | 2026-07-22 | 2026-12-12 | 17 | 1 |
-| DigiCert | ➡️ stable (1 vs 1) | 🟠 high | active | 2026-08-03 | 2026-12-07 | 13 | 0 |
+| DigiCert | ➡️ stable (1 vs 1) | 🟠 high | active | 2026-08-03 | 2026-12-08 | 13 | 0 |
 | Atom Computing | ➡️ stable (0 vs 0) | 🟠 high | quiet | 2025-04-03 | 2026-11-14 | 8 | 4 |
 | NSA | ↘️ declining (2 vs 6) | 🟠 high | active | 2026-12-02 | 2026-12-10 | 8 | 5 |
+| Thales | ↗️ rising (1 vs 0) | 🟠 high | active | 2026-08-04 | 2026-12-08 | 8 | 0 |
 | D-Wave | ➡️ stable (0 vs 0) | 🟠 high | dormant | 2026-06-30 | 2026-11-10 | 7 | 0 |
 | PQCA | ➡️ stable (1 vs 1) | 🟠 high | active | 2026-07-27 | 2026-12-07 | 7 | 0 |
-| Thales | ➡️ stable (0 vs 0) | 🟠 high | quiet | 2026-08-04 | 2026-11-24 | 7 | 0 |
 | Accenture / Accenture Federal Services | ➡️ stable (0 vs 0) | 🟠 high | dormant | 2025-03-31 | 2026-08-27 | 6 | 6 |
 | Google Quantum AI | ➡️ stable (0 vs 0) | 🟠 high | quiet | 2026-03-24 | 2026-11-19 | 6 | 1 |
 | PsiQuantum | ↗️ rising (1 vs 0) | 🟠 high | active | 2026-03-16 | 2026-12-09 | 6 | 5 |
@@ -110,7 +110,7 @@ _Updated 2026-12-13 16:55 UTC_
 | Quantinuum | covered | 1 | 20 |
 | Quantum Computing Inc. (QCi) | covered | 1 | 3 |
 | SandboxAQ | covered | 1 | 0 |
-| Thales | covered | 1 | 7 |
+| Thales | covered | 1 | 8 |
 | UK NCSC | covered | 3 | 0 |
 | Wiz | covered | 1 | 6 |
 | AWS | covered | 2 | 12 |

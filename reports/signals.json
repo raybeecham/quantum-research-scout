@@ -371,12 +371,21 @@
           "source": "CISA Cybersecurity Advisories",
           "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
           "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
+        },
+        {
+          "date": "2026-12-08",
+          "key": "https://cpl.thalesgroup.com/blog/cybersecurity/ai-and-post-quantum-cryptography",
+          "report": "2026-12/2026-12-08-digest.md",
+          "score": 84,
+          "source": "Thales Cybersecurity Blog",
+          "title": "AI and Post-Quantum Cryptography: A Unified Cyber Strategy",
+          "url": "https://cpl.thalesgroup.com/blog/cybersecurity/ai-and-post-quantum-cryptography"
         }
       ],
       "first_seen": "2026-07-01",
       "follow_up": "Track demonstrated attack paths, mitigations, evaluations, and operational deployment guidance.",
       "importance": "critical",
-      "latest_seen": "2026-11-30",
+      "latest_seen": "2026-12-08",
       "momentum": "declining",
       "organizations": [
         "arXiv RSS cs.CR",
@@ -385,8 +394,8 @@
         "Quantum Computing Report",
         "Hugging Face Technical Blog"
       ],
-      "prior_count": 7,
-      "recent_count": 3,
+      "prior_count": 2,
+      "recent_count": 1,
       "status": "watching"
     },
     "PQC / Crypto Agility": {
@@ -4435,15 +4444,6 @@
         },
         {
           "date": "2026-12-07",
-          "key": "https://www.digicert.com/blog/digicert-is-quantum-ready",
-          "report": "2026-12/2026-12-07-digest.md",
-          "score": 59,
-          "source": "DigiCert Blog",
-          "title": "DigiCert is quantum ready. Use our playbook. | DigiCert",
-          "url": "https://www.digicert.com/blog/digicert-is-quantum-ready"
-        },
-        {
-          "date": "2026-12-07",
           "key": "https://pqca.org/blog/2026/post-quantum-cryptography-migration-explained-and-how-pqca-helps",
           "report": "2026-12/2026-12-07-digest.md",
           "score": 65,
@@ -4477,6 +4477,15 @@
           "source": "Quantum Zeitgeist",
           "title": "Arctic Wolf launches quantum readiness review for post-quantum cryptography",
           "url": "https://quantumzeitgeist.com/arctic-wolf-quantum-readiness-review-cryptography"
+        },
+        {
+          "date": "2026-12-08",
+          "key": "https://www.digicert.com/blog/digicert-is-quantum-ready",
+          "report": "2026-12/2026-12-08-digest.md",
+          "score": 59,
+          "source": "DigiCert Blog",
+          "title": "DigiCert is quantum ready. Use our playbook. | DigiCert",
+          "url": "https://www.digicert.com/blog/digicert-is-quantum-ready"
         },
         {
           "date": "2026-12-11",
@@ -10316,6 +10325,15 @@
           "url": "https://quantumzeitgeist.com/trapped-ion-quantum-platform-government-quantinuum"
         },
         {
+          "date": "2026-12-08",
+          "key": "https://thequantuminsider.com/2026/12/08/parade-of-champions-the-elemental-teams-competing-for-the-qubit-cup",
+          "report": "2026-12/2026-12-08-digest.md",
+          "score": 50,
+          "source": "The Quantum Insider",
+          "title": "Parade of Champions: The Elemental Teams Competing for the Qubit Cup",
+          "url": "https://thequantuminsider.com/2026/12/08/parade-of-champions-the-elemental-teams-competing-for-the-qubit-cup"
+        },
+        {
           "date": "2026-12-11",
           "key": "https://quantumcomputingreport.com/qutech-and-tu-delft-researchers-awarded-two-five-year-erc-consolidator-grants-for-quantum-hardware-architectures",
           "report": "2026-12/2026-12-11-digest.md",
@@ -10419,7 +10437,7 @@
         "arXiv RSS quant-ph"
       ],
       "prior_count": 10,
-      "recent_count": 16,
+      "recent_count": 17,
       "status": "actionable"
     },
     "Quantum Networking": {
@@ -15354,6 +15372,6 @@
       "status": "actionable"
     }
   },
-  "updated_at": "2026-12-13T11:10:57.144350+00:00",
+  "updated_at": "2026-12-13T17:39:15.826408+00:00",
   "version": 1
 }
