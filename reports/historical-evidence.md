@@ -4,22 +4,31 @@
 
 [Entity Watch](entity-watch.md) · [Readiness Scorecards](readiness.md) · [Report Index](README.md)
 
-_Updated 2026-12-06 11:17 UTC_
+_Updated 2026-12-13 16:55 UTC_
 
 This bounded ledger retains up to **730 days** of official-source history. Backfilled records enrich profiles but never create retroactive alerts.
 
-- Evidence: **102** (89 dated; 13 undated)
-- Last run: **100 accepted** from 293 collected
-- Source warnings: **2**
+- Evidence: **101** (87 dated; 14 undated)
+- Last run: **99 accepted** from 288 collected
+- Source warnings: **3**
 
 | Date | Date basis | Confidence | Source | Evidence | Score |
 |---|---|---|---|---|---:|
-| 2026-12-05 | published | high | Cisco Quantum-Safe Updates | [Map the cryptography in your Cisco network: A PQC field guide](https://blogs.cisco.com/networking/map-the-cryptography-in-your-cisco-network-a-pqc-field-guide) | 30 |
-| 2026-12-04 | published | high | Cisco Quantum-Safe Updates | [Hit fast-forward on Wi Fi security for the quantum era](https://blogs.cisco.com/networking/hit-fast-forward-on-wi-fi-security-for-the-quantum-era) | 54 |
+| 2026-12-10 | published | high | Keyfactor Quantum and Crypto-Agility | [Traditional X.509 vs Merkle Tree Certificates: What Changes in a Post-Quantum World](https://www.keyfactor.com/blog/traditional-x-509-vs-merkle-tree-certificates/) | 81 |
+| 2026-12-10 | published | high | QuSecure Press Releases | [QuSecure Recognized for Best Growth Strategy in 2026 by Inc. as Post-Quantum Cryptography Demand Rises](https://www.qusecure.com/qusecure-inc-best-in-business-2026-best-growth-strategy/) | 50 |
+| 2026-12-10 | published | high | Cisco Quantum-Safe Updates | [From “Are We Ready?” to “Here’s Our Plan”: Quantum Readiness Roadmap with Cisco IQ](https://blogs.cisco.com/customerexperience/from-are-we-ready-to-heres-our-plan-quantum-readiness-roadmap-with-cisco-iq) | 40 |
+| 2026-12-09 | published | high | PsiQuantum News | [PsiQuantum and GlobalFoundries Expand Silicon Photonics Partnership to Advance Utility-Scale Quantum Computing — PsiQuantum](https://www.psiquantum.com/news-import/psiquantum-and-globalfoundries-expand-silicon-photonics-partnership) | 65 |
+| 2026-12-08 | published | high | QuSecure Press Releases | [QuSecure, Global Product Leader in Post-Quantum Cryptography, Helps Organizations Match Anthropic/OpenAI Accelerated 2027 Post-Quantum Timeline](https://www.qusecure.com/qusecure-anthropic-openai-2027-post-quantum-timeline/) | 62 |
+| 2026-12-07 | unknown | high | IonQ Technical Blog | [IonQ \| The Post-Quantum Perimeter and How IonQ and Elisity Use “Zero Trust” to Strengthen Enterprise Cybersecurity](https://ionq.com/blog/the-post-quantum-perimeter-and-how-ionq-and-elisity-use-zero-trust-to-strengthen-enterprise-cybersecurity) | 92 |
+| 2026-12-07 | published | high | QuSecure Press Releases | [How to Evaluate PQC and Crypto-Agility Platforms](https://www.qusecure.com/how-to-evaluate-pqc-and-crypto-agility-platforms/) | 88 |
+| 2026-12-07 | published | high | QuSecure Press Releases | [How to Migrate to PQC Without Replacing Your Infrastructure](https://www.qusecure.com/pqc-migration-without-replacing-infrastructure/) | 72 |
+| 2026-12-06 | published | high | QuSecure Press Releases | [Full Stack Crypto-Agility Explained](https://www.qusecure.com/full-stack-crypto-agility/) | 76 |
+| 2026-12-06 | published | high | QuSecure Press Releases | [Anthropic and OpenAI's Cryptography Statement, Explained](https://www.qusecure.com/anthropic-openai-cryptography-statement/) | 61 |
+| 2026-12-05 | published | high | Keyfactor Quantum and Crypto-Agility | [25 Years of Trust: Designing EJBCA for the Next Cryptographic Transition](https://www.keyfactor.com/blog/25-years-of-trust-designing-ejbca-for-the-next-cryptographic-transition/) | 28 |
 | 2026-12-03 | published | high | Fortanix Quantum Security | [Post Quantum Cryptography Migration Accelerates Amid Cryptanalytic Findings](https://www.fortanix.com/blog/post-quantum-cryptography-migration-accelerates-amid-cryptanalytic-findings) | 166 |
 | 2026-12-03 | published | high | QuSecure Press Releases | [Upgrade to Post-Quantum Cryptography and Crypto-Agility Today: QuSecure Responds to NSA's Call for Immediate Transition](https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition/) | 128 |
 | 2026-12-03 | published | high | Wiz Post-Quantum Security | [Wiz for PQC Readiness: Cryptographic Inventory & Migration \| Wiz Blog](https://www.wiz.io/blog/wiz-pqc-readiness-cryptographic-agility) | 106 |
-| 2026-12-03 | published | high | Cisco Quantum-Safe Updates | [AI Just Stress-Tested Post-Quantum Cryptography. Don’t Pause. Accelerate.](https://blogs.cisco.com/security/ai-just-stress-tested-post-quantum-cryptography-dont-pause-accelerate) | 100 |
+| 2026-12-03 | published | high | Wiz Post-Quantum Security | [PQC対応準備向けWiz：暗号インベントリと移行 \| Wiz ブログ](https://www.wiz.io/ja-jp/blog/wiz-pqc-readiness-cryptographic-agility) | 51 |
 | 2026-12-03 | published | high | Keyfactor Quantum and Crypto-Agility | [Implementing Quantum-Resistant Cryptography: What it is and Key Steps](https://www.keyfactor.com/blog/implementing-quantum-resistant-cryptography-key-steps/) | 46 |
 | 2026-12-03 | published | high | Keyfactor Quantum and Crypto-Agility | [How Hybrid Cryptography Works: A Practical Guide to Hybrid KEMs and Hybrid Signatures](https://www.keyfactor.com/blog/how-hybrid-cryptography-works/) | 46 |
 | 2026-12-02 | published | high | QuSecure Press Releases | [Air Force Case Study Demonstrated Quantum-Resistant Protection](https://www.qusecure.com/afgsc-post-quantum-certified-defense-system-case-study/) | 90 |
@@ -27,7 +36,6 @@ This bounded ledger retains up to **730 days** of official-source history. Backf
 | 2026-12-01 | published | high | IBM Research Quantum and Cryptography | [What Anthropic’s new research means for PQC](https://research.ibm.com/blog/anthropic-pqc-security?utm_medium=rss&utm_source=rss) | 154 |
 | 2026-12-01 | published | high | QuSecure Press Releases | [When Encryption Breaks: Why Cryptographic Agility Is the Answer](https://www.qusecure.com/when-encryption-breaks/) | 54 |
 | 2026-12-01 | unknown | high | IonQ Technical Blog | [IonQ \| IonQ Puts Condensed Matter Physics to the Test on Real Quantum Hardware](https://ionq.com/blog/ionq-puts-condensed-matter-physics-to-the-test-on-real-quantum-hardware) | 19 |
-| 2026-11-30 | published | high | QuSecure Press Releases | [The AI encryption rumors, explained](https://www.qusecure.com/has-ai-broken-encryption/) | 68 |
 | 2026-11-23 | unknown | high | IonQ Technical Blog | [IonQ \| PQC and QKD: What Mission Owners Need to Know About Quantum-Era Security](https://ionq.com/blog/pqc-and-qkd-what-mission-owners-need-to-know-about-quantum-era-security) | 70 |
 | 2026-11-18 | published | high | NIST Research News | [Quantum Physics Can Verify a Person’s Location, NIST Researchers Show](https://www.nist.gov/news-events/news/2026/11/quantum-physics-can-verify-persons-location-nist-researchers-show) | 100 |
 | 2026-11-16 | published | high | IBM Research Quantum and Cryptography | [IBM, AMD advance quantum error correction decoding at scale](https://research.ibm.com/blog/pelagos?utm_medium=rss&utm_source=rss) | 91 |
@@ -40,9 +48,10 @@ This bounded ledger retains up to **730 days** of official-source history. Backf
 | 2026-11-03 | published | high | Palo Alto Networks LIVEcommunity Blogs | [Delivering More Value to CyberArk Machine Identity SaaS Customers with NGTS](https://live.paloaltonetworks.com/t5/community-blogs/delivering-more-value-to-cyberark-machine-identity-saas/ba-p/1267315) | 26 |
 | 2026-11-02 | published | high | Palo Alto Networks LIVEcommunity Blogs | [From Visibility to Installation: AI Agents for End-to-End Certificate Lifecycle Management in NGTS](https://live.paloaltonetworks.com/t5/community-blogs/from-visibility-to-installation-ai-agents-for-end-to-end/ba-p/1267323) | 18 |
 | 2026-10-29 | unknown | high | IonQ Technical Blog | [IonQ \| Protect Network Corridors Before Native PQC Arrives \| IonQ](https://ionq.com/blog/protecting-the-network-before-the-network-is-ready) | 92 |
-| 2026-10-29 | published | high | Keyfactor Quantum and Crypto-Agility | [AI is Changing the Clock on Cryptography](https://www.keyfactor.com/blog/ai-is-changing-the-clock-on-cryptography/) | 26 |
+| 2026-10-29 | published | high | QuSecure Press Releases | [Garfield Jones on Protecting Data and Critical Infrastructure at the 47G Zero Gravity Summit](https://www.qusecure.com/garfield-jones-47g-zero-gravity-summit/) | 42 |
 | 2026-10-27 | published | high | NIST Research News | [NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards](https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography) | 100 |
 | 2026-10-26 | unknown | high | IonQ Technical Blog | [IonQ \| Leading with Proof: IonQ’s Blueprint for Quantum-Safe Enterprise Security](https://ionq.com/blog/leading-with-proof-ionqs-blueprint-for-quantum-safe-enterprise-security) | 106 |
+| 2026-10-24 | published | high | QuSecure Press Releases | [Garfield Jones on The Briefing: Quantum Security and Executive Accountability](https://www.qusecure.com/garfield-jones-the-briefing-next-guys-problem/) | 42 |
 | 2026-10-08 | published | high | Fortanix Quantum Security | [How to Prepare for Post-Quantum Cryptography](https://www.fortanix.com/blog/how-to-prepare-for-post-quantum-cryptography-pqc) | 62 |
 | 2026-10-05 | published | high | Fortanix Quantum Security | [A Guide to Post-Quantum Cryptography (PQC) Readiness](https://www.fortanix.com/blog/post-quantum-cryptography-pqc-readiness-guide) | 139 |
 | 2026-09-29 | unknown | high | Booz Allen Quantum and PQC | [4 Ways Booz Allen Is Advancing Quantum Technology](https://www.boozallen.com/insights/fast-tracking-results/advancing-quantum-technology.html) | 100 |
@@ -61,24 +70,14 @@ This bounded ledger retains up to **730 days** of official-source history. Backf
 | 2026-08-27 | published | high | QuSecure Press Releases | [World Economic Forum Cites QuSecure's Multi-Orbit Link in Its Quantum Roadmap for ICT Leaders](https://www.qusecure.com/wef-quantum-technologies-ict-leaders/) | 30 |
 | 2026-08-24 | published | high | NIST Research News | [NIST Researchers Supersize Quantum Technology to Help Detect Faint Photons](https://www.nist.gov/news-events/news/2026/08/nist-researchers-supersize-quantum-technology-help-detect-faint-photons) | 100 |
 | 2026-08-24 | published | high | Fortanix Quantum Security | [Is Post-Quantum Encryption Widely Adopted Yet](https://www.fortanix.com/blog/is-post-quantum-encryption-widely-adopted-yet) | 62 |
-| 2026-08-19 | published | high | QuSecure Press Releases | [QuSecure Featured in IQT: The Quantum Dragon Podcast with Rebecca Krauthamer](https://www.qusecure.com/iqt-quantum-dragon-podcast-post-quantum-cryptography/) | 42 |
-| 2026-08-19 | published | high | QuSecure Press Releases | [QuSecure Featured in TechNewsWorld: IBM Advances the Path to Scalable Quantum Computing](https://www.qusecure.com/technewsworld-scalable-quantum-computing-ibm/) | 14 |
-| 2026-08-17 | published | high | QuSecure Press Releases | [QuSecure Featured in SecurityInfoWatch: QuProtect R3 Added to Carahsoft's GSA Schedule](https://www.qusecure.com/securityinfowatch-carahsoft-gsa-schedule-post-quantum-cryptography/) | 42 |
-| 2026-08-12 | published | high | QuSecure Press Releases | [QuSecure Named No. 526 on the 2026 Inc. 5000 List, the Most Prestigious Ranking of America's Fastest-Growing Private Companies](https://www.qusecure.com/qusecure-2026-inc-5000-fastest-growing-private-company/) | 42 |
-| 2026-08-11 | published | high | QuSecure Press Releases | [QuSecure's Post-Quantum Cryptography Solutions Now Available on Carahsoft's GSA Schedule Contract](https://www.qusecure.com/post-quantum-cryptography-gsa-schedule/) | 100 |
 | 2026-08-05 | published | high | NIST Research News | [‘Spooky’ Particles Transit DC Suburbs, a Step Toward a Quantum Network](https://www.nist.gov/news-events/news/2026/08/spooky-particles-transit-dc-suburbs-step-toward-quantum-network) | 100 |
 | 2026-08-04 | unknown | high | IonQ Technical Blog | [IonQ \| Executive Orders Move Quantum from Research to Real Life—and It’s Truly a Watershed Moment](https://ionq.com/blog/executive-orders-move-quantum-from-research-to-real-life--and-its-truly-a-watershed-moment) | 100 |
-| 2026-08-03 | published | high | QuSecure Press Releases | [QuSecure Featured in IT Brief: Gartner Recognizes QuSecure for Crypto Agility](https://www.qusecure.com/it-brief-gartner-crypto-agility-recognition/) | 45 |
-| 2026-07-31 | published | high | QuSecure Press Releases | [QuSecure Recognized as a Sample Vendor for Crypto-Agility in Three Separate Gartner® Hype Cycle™ Reports](https://www.qusecure.com/qusecure-gartner-hype-cycle-crypto-agility/) | 76 |
 | 2026-07-30 | published | high | Fortanix Quantum Security | [Quantum-Safe Encryption with HSM: Preparing for the Future](https://www.fortanix.com/blog/quantum-safe-encryption-with-hsm-preparing-for-the-future) | 103 |
-| 2026-07-25 | published | high | QuSecure Press Releases | [QuSecure Featured in Quantum Zeitgeist: QuProtect R3 Simplifies Post-Quantum Cryptography](https://www.qusecure.com/quantum-zeitgeist-post-quantum-cryptography-platform/) | 50 |
 | 2026-07-22 | published | high | PsiQuantum News | [PsiQuantum Signs $125 Million Agreement with DARPA — PsiQuantum](https://www.psiquantum.com/news-import/psiquantum-signs-125-million-agreement-with-darpa) | 100 |
 | 2026-07-02 | published | high | Wiz Post-Quantum Security | [White House PQC Mandates Explained: EO 14409 & M-26-15 \| Wiz Blog](https://www.wiz.io/blog/white-house-post-quantum-cryptography-executive-order) | 100 |
-| 2026-06-29 | published | high | NIST Research News | [NIST Launches Center to Drive the Manufacture of Quantum Technologies](https://www.nist.gov/news-events/news/2026/06/nist-launches-center-drive-manufacture-quantum-technologies) | 100 |
 | 2026-06-16 | published | high | Atom Computing News and Research | [Atom Computing Raises More Than $300 Million to Accelerate Deployment of Fault-Tolerant, Neutral-Atom Quantum Computers - Atom Computing](https://atom-computing.com/atom-computing-raises-more-than-300-million-to-accelerate-deployment-of-fault-tolerant-neutral-atom-quantum-computers/) | 86 |
 | 2026-05-28 | published | high | Wiz Post-Quantum Security | [State of Post Quantum Cryptography \| Wiz Blog](https://www.wiz.io/blog/state-of-post-quantum-cryptography) | 44 |
 | 2026-05-21 | published | high | PsiQuantum News | [PsiQuantum Signs $100 Million Letter of Intent with the U.S. Department of Commerce — PsiQuantum](https://www.psiquantum.com/news-import/us-department-of-commerce) | 16 |
-| 2026-04-22 | unknown | high | IonQ Technical Blog | [IonQ \| Blueprint for Fault-Tolerant Trapped-Ion Quantum Computing: The Walking Cat Architecture](https://ionq.com/blog/blueprint-for-fault-tolerant-trapped-ion-quantum-computing-the-walking-cat-architecture) | 94 |
 | 2026-04-16 | published | high | PsiQuantum News | [PsiQuantum, the University of Tokyo, and Mitsubishi Chemical Corporation Announce Partnership to Bolster Quantum Workforce Development in Japan — PsiQuantum](https://www.psiquantum.com/news-import/utokyo-mitsubishi-partnership) | 100 |
 | 2026-03-25 | published | high | Atom Computing News and Research | [Atom Computing Announces Strategic Collaboration with Cisco to Advance Scalable, Networked, and Distributed Quantum Computing - Atom Computing](https://atom-computing.com/atom-computing-announces-strategic-collaboration-with-cisco-to-advance-scalable-networked-and-distributed-quantum-computing/) | 48 |
 | 2026-03-24 | published | high | Google Quantum AI | [Building superconducting and neutral atom quantum computers](https://blog.google/innovation-and-ai/technology/research/neutral-atom-quantum-computers/) | 49 |
@@ -102,9 +101,9 @@ This bounded ledger retains up to **730 days** of official-source history. Backf
 | 2025-03-31 | published | high | Accenture Federal Services Quantum Readiness | [Quantum Computing in the Federal Government \| Accenture](https://www.accenture.com/en-us/insights/us-federal-government/future-quantum-speed?country=US) | 100 |
 | 2025-02-06 | unknown | high | Booz Allen Quantum and PQC | [From the Frontlines of Post-Quantum Cryptography](https://www.boozallen.com/insights/velocity/from-the-frontlines-of-post-quantum-cryptography.html) | 50 |
 | 2024-12-16 | published | high | Fortanix Quantum Security | [Simplifying PQC Migration in the Post-Quantum Era](https://www.fortanix.com/blog/simplifying-pqc-migration-with-fortanix-key-insight-in-the-post-quantum-era) | 66 |
-| 2024-12-09 | published | high | Google Quantum AI | [Meet Willow, our state-of-the-art quantum chip](https://blog.google/innovation-and-ai/technology/research/google-willow-quantum-chip/) | 26 |
 | Unknown | unknown | unknown | Accenture Quantum and PQC News | [QuSecure and Accenture Team in First Successful Multi-Orbit Communications Link Showcasing Post-Quantum Crypto Modernization](https://newsroom.accenture.com/news/2023/qusecure-and-accenture-team-in-first-successful-multi-orbit-communications-link-showcasing-post-quantum-crypto-modernization) | 100 |
 | Unknown | unknown | unknown | Accenture Quantum and PQC News | [Banco Sabadell Collaborates with Accenture and QuSecure to Advance Quantum Safe Infrastructure](https://newsroom.accenture.com/news/2024/banco-sabadell-collaborates-with-accenture-and-qusecure-to-advance-quantum-safe-infrastructure) | 72 |
+| Unknown | unknown | unknown | QuEra Press Releases | [Press Releases December 8, 2026 QuEra Computing Publishes Open-Source Quantum Digital-Twin Framework, an Early Result of Multi-Year Research Collaboration with NVIDIA](https://www.quera.com/press-releases/quera-computing-publishes-open-source-quantum-digital-twin-framework-an-early-result-of-multi-year-research-collaboration-with-nvidia) | 70 |
 | Unknown | unknown | unknown | Accenture Quantum and PQC News | [Accenture Invests in QuSecure to Protect Against Future Quantum Threats with Crypto Agility](https://newsroom.accenture.com/news/2025/accenture-invests-in-qusecure-to-protect-against-future-quantum-threats-with-crypto-agility) | 69 |
 | Unknown | unknown | unknown | IETF PQUIP | [Post-Quantum Use In Protocols (pquip)](https://datatracker.ietf.org/group/pquip/about/) | 62 |
 | Unknown | unknown | unknown | Deloitte Quantum Cyber Readiness | [Intro to Deloitte's crypto-inventory methodology Deloitte's crypto-inventory methodology provides a deeper look into what steps to take to effectively conduct a cryptographic inventory.](https://www.deloitte.com/content/dam/assets-shared/docs/services/risk-advisory/2024/intro-to-deloitte-crypto-inventory-methodology.pdf) | 43 |
@@ -114,8 +113,10 @@ This bounded ledger retains up to **730 days** of official-source history. Backf
 | Unknown | unknown | unknown | QCi Press Releases | [Quantum Computing Inc. to Showcase Quantum Secure Communications Beyond Quantum Key Distribution at ECOC 2026 - Quantum Computing Inc](https://quantumcomputinginc.com/news/press-releases/2026/quantum-computing-inc.-to-showcase-quantum-secure-communications-beyond-quantum-key-distribution-at-ecoc-2026) | 24 |
 | Unknown | unknown | unknown | QCi Press Releases | [Quantum Computing Inc. Expands Global Quantum Adoption Through New Hamad Bin Khalifa University Framework Agreement - Quantum Computing Inc](https://quantumcomputinginc.com/news/press-releases/2026/quantum-computing-inc.-expands-global-quantum-adoption-through-new-hamad-bin-khalifa-university-framework-agreement) | 19 |
 | Unknown | unknown | unknown | Lockheed Martin Quantum Technology | [The Quantum Opportunity Beyond Computing](https://www.lockheedmartin.com/en-us/news/features/2026/the-quantum-opportunity-beyond-computing.html) | 18 |
+| Unknown | unknown | unknown | Lockheed Martin Quantum Technology | [Quantum Innovation Center Advances Quantum Capabilities with Speed and Scale](https://www.lockheedmartin.com/en-us/news/features/2026/Quantum-Innovation-Center-Advances-Quantum-Capabilities-with-Speed-and-Scale.html) | 16 |
 
 ## Collection Warnings
 
-- **NIST Post-Quantum Cryptography Project**: All discovery methods failed: HTML discovery failed: Failed to fetch https://csrc.nist.gov/projects/post-quantum-cryptography: 503 Server Error: Service Unavailable for url: https://csrc.nist.gov/projects/post-quantum-cryptography
+- **DOE Office of Science Updates**: All discovery methods failed: HTML page returned no matching entries.
+- **ENISA Cryptography and PQC**: Partial coverage: 1 article pages could not be read; their link titles are available but article metadata is unverified.
 - **ETSI Quantum Standards News**: All discovery methods failed: HTML page returned no matching entries.

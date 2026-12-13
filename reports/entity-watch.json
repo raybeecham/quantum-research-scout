@@ -27,7 +27,7 @@
           "type": "url"
         }
       ],
-      "evidence_count": 6,
+      "evidence_count": 8,
       "first_party_evidence_count": 0,
       "name": "NSA",
       "priority": "high",
@@ -141,7 +141,7 @@
       ],
       "disabled_sources": [],
       "evidence_count": 27,
-      "first_party_evidence_count": 4,
+      "first_party_evidence_count": 3,
       "name": "NIST",
       "priority": "critical",
       "status": "covered",
@@ -241,8 +241,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 25,
-      "first_party_evidence_count": 17,
+      "evidence_count": 26,
+      "first_party_evidence_count": 18,
       "name": "Cisco",
       "priority": "high",
       "status": "covered",
@@ -363,8 +363,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 7,
-      "first_party_evidence_count": 2,
+      "evidence_count": 6,
+      "first_party_evidence_count": 1,
       "name": "Google Quantum AI",
       "priority": "high",
       "status": "covered",
@@ -384,7 +384,7 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 66,
+      "evidence_count": 65,
       "first_party_evidence_count": 6,
       "name": "IBM",
       "priority": "high",
@@ -427,7 +427,7 @@
       ],
       "disabled_sources": [],
       "evidence_count": 49,
-      "first_party_evidence_count": 11,
+      "first_party_evidence_count": 12,
       "name": "IonQ",
       "priority": "high",
       "status": "covered",
@@ -448,8 +448,8 @@
           "type": "rss"
         }
       ],
-      "evidence_count": 18,
-      "first_party_evidence_count": 14,
+      "evidence_count": 19,
+      "first_party_evidence_count": 15,
       "name": "Keyfactor",
       "priority": "high",
       "status": "covered",
@@ -549,8 +549,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 5,
-      "first_party_evidence_count": 4,
+      "evidence_count": 6,
+      "first_party_evidence_count": 5,
       "name": "PsiQuantum",
       "priority": "high",
       "status": "covered",
@@ -565,8 +565,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 16,
-      "first_party_evidence_count": 0,
+      "evidence_count": 17,
+      "first_party_evidence_count": 1,
       "name": "QuEra",
       "priority": "high",
       "status": "covered",
@@ -581,8 +581,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 37,
-      "first_party_evidence_count": 24,
+      "evidence_count": 36,
+      "first_party_evidence_count": 23,
       "name": "QuSecure",
       "priority": "high",
       "status": "covered",
@@ -687,8 +687,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 5,
-      "first_party_evidence_count": 5,
+      "evidence_count": 6,
+      "first_party_evidence_count": 6,
       "name": "Wiz",
       "priority": "high",
       "status": "covered",
@@ -757,6 +757,30 @@
           ],
           "title": "EPB Secures $4.2 Million NIST Grant to Expand Quantum Computing Fellowship and Grid Optimization Program",
           "url": "https://quantumcomputingreport.com/epb-secures-4-2-million-nist-grant-to-expand-quantum-computing-fellowship-and-grid-optimization-program"
+        },
+        {
+          "alert_eligible": false,
+          "category": "PQC",
+          "date": "2026-12-06",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "rss_feed_timestamp:watch",
+          "entities": [
+            "QuSecure"
+          ],
+          "historical": true,
+          "key": "https://www.qusecure.com/anthropic-openai-cryptography-statement",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-06T12:00:00+00:00",
+          "score": 61,
+          "source": "QuSecure Press Releases",
+          "source_type": "watch",
+          "summary": "Anthropic and OpenAI found flaws in some internet cryptography, not in NIST's PQC standards. What they disclosed, and how to migrate without code changes.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Anthropic and OpenAI's Cryptography Statement, Explained",
+          "url": "https://www.qusecure.com/anthropic-openai-cryptography-statement/"
         },
         {
           "date": "2026-12-02",
@@ -830,7 +854,7 @@
           ],
           "historical": true,
           "key": "https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-10-27T12:00:00+00:00",
           "score": 100,
           "source": "NIST Research News",
@@ -1047,30 +1071,6 @@
           "url": "https://thequantuminsider.com/2026/07/24/terra-quantum-apex-ai-post-quantum-cryptography"
         },
         {
-          "alert_eligible": false,
-          "category": "Standards / Policy",
-          "date": "2026-06-29",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "rss_feed_timestamp:watch",
-          "entities": [
-            "NIST"
-          ],
-          "historical": true,
-          "key": "https://www.nist.gov/news-events/news/2026/06/nist-launches-center-drive-manufacture-quantum-technologies",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2026-06-29T12:00:00+00:00",
-          "score": 100,
-          "source": "NIST Research News",
-          "source_type": "watch",
-          "summary": "NIST has announced an agreement with SRI International to establish the Quantum Manufacturing Engineering Center (QMEC).",
-          "themes": [
-            "Standards / Government"
-          ],
-          "title": "NIST Launches Center to Drive the Manufacture of Quantum Technologies",
-          "url": "https://www.nist.gov/news-events/news/2026/06/nist-launches-center-drive-manufacture-quantum-technologies"
-        },
-        {
           "date": "2026-06-25",
           "key": "https://quantumzeitgeist.com/microsoft-nist-defines-crypto-agility-key",
           "report": "2026-06/2026-06-25-digest.md",
@@ -1094,7 +1094,7 @@
           ],
           "historical": true,
           "key": "https://www.nist.gov/blogs/cybersecurity-insights/impact-artificial-intelligence-cybersecurity-workforce",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2025-06-12T12:00:00+00:00",
           "score": 100,
           "source": "NIST Cybersecurity Insights",
@@ -1111,11 +1111,11 @@
       "first_seen": "2025-06-12",
       "historical_evidence_count": 3,
       "latest_seen": "2026-12-07",
-      "momentum": "stable",
+      "momentum": "rising",
       "name": "NIST",
       "prior_count": 1,
       "priority": "critical",
-      "recent_count": 1,
+      "recent_count": 2,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -1183,7 +1183,7 @@
           ],
           "historical": true,
           "key": "https://research.ibm.com/blog/anthropic-pqc-security",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-12-01T06:00:00+00:00",
           "score": 154,
           "source": "IBM Research Quantum and Cryptography",
@@ -1267,7 +1267,7 @@
           ],
           "historical": true,
           "key": "https://research.ibm.com/blog/pelagos",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-11-16T15:59:00+00:00",
           "score": 91,
           "source": "IBM Research Quantum and Cryptography",
@@ -1351,7 +1351,7 @@
           ],
           "historical": true,
           "key": "https://research.ibm.com/blog/spin-qubits-explained",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-11-12T15:30:00+00:00",
           "score": 33,
           "source": "IBM Research Quantum and Cryptography",
@@ -1652,9 +1652,9 @@
           "url": "https://quantumcomputingreport.com/usc-and-quantum-elements-demonstrate-surface-code-scaling-on-ibm-heavy-hex-processors"
         }
       ],
-      "evidence_count": 66,
+      "evidence_count": 65,
       "first_seen": "2026-06-23",
-      "historical_evidence_count": 4,
+      "historical_evidence_count": 3,
       "latest_seen": "2026-12-04",
       "momentum": "declining",
       "name": "IBM",
@@ -1678,6 +1678,30 @@
       "case_sensitive_aliases": [],
       "current_evidence_count": 39,
       "evidence": [
+        {
+          "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2026-12-07",
+          "date_confidence": "high",
+          "date_kind": "unknown",
+          "date_source": "explicit_metadata:ionq_article_header",
+          "entities": [
+            "IonQ"
+          ],
+          "historical": true,
+          "key": "https://ionq.com/blog/the-post-quantum-perimeter-and-how-ionq-and-elisity-use-zero-trust-to-strengthen-enterprise-cybersecurity",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-07T00:00:00+00:00",
+          "score": 92,
+          "source": "IonQ Technical Blog",
+          "source_type": "watch",
+          "summary": "For CIOs and CISOs, enterprise risk is an ever-present threat. Whether it\u2019s AI-driven attacks, ransomware and polymorphic malware that compromise flat, non-segmented networks or \u201cQ-Day,\u201d the point when cryptographically relevant quantum computers break public-key standards like RSA and ECC \u2013 constant vigilance is required. Federal guidance including NSA\u2019s CNSA 2.0 and OMB Memorandum M-26-15, sets migration timelines for the federal systems each document covers.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "IonQ | The Post-Quantum Perimeter and How IonQ and Elisity Use \u201cZero Trust\u201d to Strengthen Enterprise Cybersecurity",
+          "url": "https://ionq.com/blog/the-post-quantum-perimeter-and-how-ionq-and-elisity-use-zero-trust-to-strengthen-enterprise-cybersecurity"
+        },
         {
           "date": "2026-12-06",
           "key": "https://quantumcomputingreport.com/ionq-wins-12-9-million-16-7-million-usd-uk-proqure-contract-to-build-256-qubit-octet-system-at-nqcc",
@@ -1714,7 +1738,7 @@
           ],
           "historical": true,
           "key": "https://ionq.com/blog/ionq-puts-condensed-matter-physics-to-the-test-on-real-quantum-hardware",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-12-01T00:00:00+00:00",
           "score": 19,
           "source": "IonQ Technical Blog",
@@ -1774,7 +1798,7 @@
           ],
           "historical": true,
           "key": "https://ionq.com/blog/pqc-and-qkd-what-mission-owners-need-to-know-about-quantum-era-security",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-11-23T00:00:00+00:00",
           "score": 70,
           "source": "IonQ Technical Blog",
@@ -1810,7 +1834,7 @@
           ],
           "historical": true,
           "key": "https://ionq.com/blog/the-prove-it-stage-what-darpas-stage-c-means-for-ionq",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-11-11T00:00:00+00:00",
           "score": 28,
           "source": "IonQ Technical Blog",
@@ -1870,7 +1894,7 @@
           ],
           "historical": true,
           "key": "https://ionq.com/blog/protecting-the-network-before-the-network-is-ready",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-10-29T00:00:00+00:00",
           "score": 92,
           "source": "IonQ Technical Blog",
@@ -1930,7 +1954,7 @@
           ],
           "historical": true,
           "key": "https://ionq.com/blog/leading-with-proof-ionqs-blueprint-for-quantum-safe-enterprise-security",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-10-26T00:00:00+00:00",
           "score": 106,
           "source": "IonQ Technical Blog",
@@ -2014,7 +2038,7 @@
           ],
           "historical": true,
           "key": "https://ionq.com/blog/from-signal-to-insight-evaluating-quantum-generative-models-on-real-satellite-radar",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-09-24T00:00:00+00:00",
           "score": 36,
           "source": "IonQ Technical Blog",
@@ -2074,7 +2098,7 @@
           ],
           "historical": true,
           "key": "https://ionq.com/blog/innovating-manufacturing-and-scaling-highlights-from-ionq-investor-day-2026",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-09-18T00:00:00+00:00",
           "score": 96,
           "source": "IonQ Technical Blog",
@@ -2098,7 +2122,7 @@
           ],
           "historical": true,
           "key": "https://ionq.com/blog/the-four-clocks-of-pqc-migration-and-why-they-dont-agree",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-09-16T00:00:00+00:00",
           "score": 42,
           "source": "IonQ Technical Blog",
@@ -2241,29 +2265,17 @@
           ],
           "title": "IonQ\u2019s quantum space division wins $25.6M radar imagery contract",
           "url": "https://quantumzeitgeist.com/ionqs-win-quantum-space-25-6m"
-        },
-        {
-          "date": "2026-08-06",
-          "key": "https://quantumzeitgeist.com/ionqs-quantum-plan-atomic-clocks",
-          "report": "2026-08/2026-08-06-digest.md",
-          "score": 100,
-          "source": "Quantum Zeitgeist",
-          "themes": [
-            "Quantum Sensing"
-          ],
-          "title": "IonQ\u2019s quantum plan builds 125 atomic clocks for U.S. government use",
-          "url": "https://quantumzeitgeist.com/ionqs-quantum-plan-atomic-clocks"
         }
       ],
       "evidence_count": 49,
-      "first_seen": "2026-04-22",
+      "first_seen": "2026-06-22",
       "historical_evidence_count": 10,
-      "latest_seen": "2026-12-06",
-      "momentum": "declining",
+      "latest_seen": "2026-12-07",
+      "momentum": "stable",
       "name": "IonQ",
       "prior_count": 2,
       "priority": "high",
-      "recent_count": 1,
+      "recent_count": 2,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -2284,6 +2296,102 @@
       "current_evidence_count": 15,
       "evidence": [
         {
+          "alert_eligible": false,
+          "category": "PQC",
+          "date": "2026-12-10",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "rss_feed_timestamp:watch",
+          "entities": [
+            "QuSecure"
+          ],
+          "historical": true,
+          "key": "https://www.qusecure.com/qusecure-inc-best-in-business-2026-best-growth-strategy",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-10T05:00:00+00:00",
+          "score": 50,
+          "source": "QuSecure Press Releases",
+          "source_type": "watch",
+          "summary": "QuSecure was named to Inc.'s 2026 Best in Business list in the Best Growth Strategy category, as demand for post-quantum cryptography rises.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "QuSecure Recognized for Best Growth Strategy in 2026 by Inc. as Post-Quantum Cryptography Demand Rises",
+          "url": "https://www.qusecure.com/qusecure-inc-best-in-business-2026-best-growth-strategy/"
+        },
+        {
+          "alert_eligible": false,
+          "category": "PQC",
+          "date": "2026-12-08",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "rss_feed_timestamp:watch",
+          "entities": [
+            "QuSecure"
+          ],
+          "historical": true,
+          "key": "https://www.qusecure.com/qusecure-anthropic-openai-2027-post-quantum-timeline",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-08T05:00:00+00:00",
+          "score": 62,
+          "source": "QuSecure Press Releases",
+          "source_type": "watch",
+          "summary": "QuSecure helps organizations move to PQC on the accelerated timeline Anthropic and OpenAI have set for their own systems.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "QuSecure, Global Product Leader in Post-Quantum Cryptography, Helps Organizations Match Anthropic/OpenAI Accelerated 2027 Post-Quantum Timeline",
+          "url": "https://www.qusecure.com/qusecure-anthropic-openai-2027-post-quantum-timeline/"
+        },
+        {
+          "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2026-12-07",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "rss_feed_timestamp:watch",
+          "entities": [
+            "QuSecure"
+          ],
+          "historical": true,
+          "key": "https://www.qusecure.com/how-to-evaluate-pqc-and-crypto-agility-platforms",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-07T09:30:00+00:00",
+          "score": 88,
+          "source": "QuSecure Press Releases",
+          "source_type": "watch",
+          "summary": "Criteria for evaluating PQC and crypto-agility platforms: discovery with remediation, legacy coverage, change by policy, data residency, and evidence.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "How to Evaluate PQC and Crypto-Agility Platforms",
+          "url": "https://www.qusecure.com/how-to-evaluate-pqc-and-crypto-agility-platforms/"
+        },
+        {
+          "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2026-12-07",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "rss_feed_timestamp:watch",
+          "entities": [
+            "QuSecure"
+          ],
+          "historical": true,
+          "key": "https://www.qusecure.com/pqc-migration-without-replacing-infrastructure",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-07T09:00:00+00:00",
+          "score": 72,
+          "source": "QuSecure Press Releases",
+          "source_type": "watch",
+          "summary": "Post-quantum migration without replacing infrastructure: protect each connection beside the application, move to TLS 1.3 first, and discover in parallel.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "How to Migrate to PQC Without Replacing Your Infrastructure",
+          "url": "https://www.qusecure.com/pqc-migration-without-replacing-infrastructure/"
+        },
+        {
           "date": "2026-12-06",
           "key": "https://www.qusecure.com/full-stack-crypto-agility",
           "report": "2026-12/2026-12-06-digest.md",
@@ -2294,6 +2402,54 @@
           ],
           "title": "Full Stack Crypto-Agility Explained",
           "url": "https://www.qusecure.com/full-stack-crypto-agility"
+        },
+        {
+          "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2026-12-06",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "rss_feed_timestamp:watch",
+          "entities": [
+            "QuSecure"
+          ],
+          "historical": true,
+          "key": "https://www.qusecure.com/full-stack-crypto-agility",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-06T09:00:00+00:00",
+          "score": 76,
+          "source": "QuSecure Press Releases",
+          "source_type": "watch",
+          "summary": "Full Stack Crypto-Agility means discovering, modernizing, managing and enforcing cryptography under one policy, so changing algorithms is a policy change.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Full Stack Crypto-Agility Explained",
+          "url": "https://www.qusecure.com/full-stack-crypto-agility/"
+        },
+        {
+          "alert_eligible": false,
+          "category": "PQC",
+          "date": "2026-12-06",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "rss_feed_timestamp:watch",
+          "entities": [
+            "QuSecure"
+          ],
+          "historical": true,
+          "key": "https://www.qusecure.com/anthropic-openai-cryptography-statement",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-06T12:00:00+00:00",
+          "score": 61,
+          "source": "QuSecure Press Releases",
+          "source_type": "watch",
+          "summary": "Anthropic and OpenAI found flaws in some internet cryptography, not in NIST's PQC standards. What they disclosed, and how to migrate without code changes.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Anthropic and OpenAI's Cryptography Statement, Explained",
+          "url": "https://www.qusecure.com/anthropic-openai-cryptography-statement/"
         },
         {
           "date": "2026-12-03",
@@ -2331,7 +2487,7 @@
           ],
           "historical": true,
           "key": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-12-03T05:00:00+00:00",
           "score": 128,
           "source": "QuSecure Press Releases",
@@ -2367,7 +2523,7 @@
           ],
           "historical": true,
           "key": "https://www.qusecure.com/afgsc-post-quantum-certified-defense-system-case-study",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-12-02T09:00:00+00:00",
           "score": 90,
           "source": "QuSecure Press Releases",
@@ -2391,7 +2547,7 @@
           ],
           "historical": true,
           "key": "https://www.qusecure.com/nsa-post-quantum-cryptography-guidance",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-12-02T09:00:00+00:00",
           "score": 62,
           "source": "QuSecure Press Releases",
@@ -2427,7 +2583,7 @@
           ],
           "historical": true,
           "key": "https://www.qusecure.com/when-encryption-breaks",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-12-01T09:00:00+00:00",
           "score": 54,
           "source": "QuSecure Press Releases",
@@ -2453,8 +2609,8 @@
         },
         {
           "alert_eligible": false,
-          "category": "Crypto Agility",
-          "date": "2026-11-30",
+          "category": "PQC",
+          "date": "2026-10-29",
           "date_confidence": "high",
           "date_kind": "published",
           "date_source": "rss_feed_timestamp:watch",
@@ -2462,18 +2618,42 @@
             "QuSecure"
           ],
           "historical": true,
-          "key": "https://www.qusecure.com/has-ai-broken-encryption",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2026-11-30T09:00:00+00:00",
-          "score": 68,
+          "key": "https://www.qusecure.com/garfield-jones-47g-zero-gravity-summit",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-10-29T12:00:00+00:00",
+          "score": 42,
           "source": "QuSecure Press Releases",
           "source_type": "watch",
-          "summary": "AI hasn't broken encryption. What the rumors said, what Anthropic published, and why the real lesson is crypto-agility.",
+          "summary": "At the 47G Zero Gravity Summit, Garfield Jones argued that a post-quantum plan should start from the data attackers want, not from a list of machines.",
           "themes": [
             "PQC / Crypto Agility"
           ],
-          "title": "The AI encryption rumors, explained",
-          "url": "https://www.qusecure.com/has-ai-broken-encryption/"
+          "title": "Garfield Jones on Protecting Data and Critical Infrastructure at the 47G Zero Gravity Summit",
+          "url": "https://www.qusecure.com/garfield-jones-47g-zero-gravity-summit/"
+        },
+        {
+          "alert_eligible": false,
+          "category": "PQC",
+          "date": "2026-10-24",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "rss_feed_timestamp:watch",
+          "entities": [
+            "QuSecure"
+          ],
+          "historical": true,
+          "key": "https://www.qusecure.com/garfield-jones-the-briefing-next-guys-problem",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-10-24T16:23:41+00:00",
+          "score": 42,
+          "source": "QuSecure Press Releases",
+          "source_type": "watch",
+          "summary": "On The Briefing, Garfield Jones tells Dr. Tuboise Floyd what to do when your organization is ready for post-quantum cryptography and your vendors are not.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Garfield Jones on The Briefing: Quantum Security and Executive Accountability",
+          "url": "https://www.qusecure.com/garfield-jones-the-briefing-next-guys-problem/"
         },
         {
           "alert_eligible": false,
@@ -2487,7 +2667,7 @@
           ],
           "historical": true,
           "key": "https://www.qusecure.com/qusecure-gartner-cool-vendor-data-security",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-09-22T05:00:00+00:00",
           "score": 50,
           "source": "QuSecure Press Releases",
@@ -2535,7 +2715,7 @@
           ],
           "historical": true,
           "key": "https://www.qusecure.com/qusecure-army-project-convergence-capstone-6-trl-7",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-09-02T05:00:00+00:00",
           "score": 118,
           "source": "QuSecure Press Releases",
@@ -2583,7 +2763,7 @@
           ],
           "historical": true,
           "key": "https://www.qusecure.com/omb-m-23-02-federal-cryptographic-inventory",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-08-30T11:00:00+00:00",
           "score": 43,
           "source": "QuSecure Press Releases",
@@ -2607,7 +2787,7 @@
           ],
           "historical": true,
           "key": "https://www.qusecure.com/pci-dss-4-0-cryptographic-inventory",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-08-30T09:00:00+00:00",
           "score": 39,
           "source": "QuSecure Press Releases",
@@ -2631,7 +2811,7 @@
           ],
           "historical": true,
           "key": "https://www.qusecure.com/oil-gas-critical-infrastructure-post-quantum-case-study",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-08-28T09:00:00+00:00",
           "score": 50,
           "source": "QuSecure Press Releases",
@@ -2655,7 +2835,7 @@
           ],
           "historical": true,
           "key": "https://www.qusecure.com/wef-quantum-technologies-ict-leaders",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-08-27T09:00:00+00:00",
           "score": 30,
           "source": "QuSecure Press Releases",
@@ -2666,102 +2846,6 @@
           ],
           "title": "World Economic Forum Cites QuSecure's Multi-Orbit Link in Its Quantum Roadmap for ICT Leaders",
           "url": "https://www.qusecure.com/wef-quantum-technologies-ict-leaders/"
-        },
-        {
-          "alert_eligible": false,
-          "category": "PQC",
-          "date": "2026-08-19",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "rss_feed_timestamp:watch",
-          "entities": [
-            "QuSecure"
-          ],
-          "historical": true,
-          "key": "https://www.qusecure.com/iqt-quantum-dragon-podcast-post-quantum-cryptography",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2026-08-19T11:35:06+00:00",
-          "score": 42,
-          "source": "QuSecure Press Releases",
-          "source_type": "watch",
-          "summary": "Inside Quantum Technology's Quantum Dragon podcast, on the widening gap between organizations preparing early for post-quantum work and those delaying.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "QuSecure Featured in IQT: The Quantum Dragon Podcast with Rebecca Krauthamer",
-          "url": "https://www.qusecure.com/iqt-quantum-dragon-podcast-post-quantum-cryptography/"
-        },
-        {
-          "alert_eligible": false,
-          "category": "Quantum Hardware",
-          "date": "2026-08-19",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "rss_feed_timestamp:watch",
-          "entities": [
-            "QuSecure"
-          ],
-          "historical": true,
-          "key": "https://www.qusecure.com/technewsworld-scalable-quantum-computing-ibm",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2026-08-19T20:49:55+00:00",
-          "score": 14,
-          "source": "QuSecure Press Releases",
-          "source_type": "watch",
-          "summary": "TechNewsWorld covered IBM's demonstration of linked cryogenic modules, with QuSecure's Garfield Jones on why stabilizing qubits matters.",
-          "themes": [
-            "Quantum Hardware"
-          ],
-          "title": "QuSecure Featured in TechNewsWorld: IBM Advances the Path to Scalable Quantum Computing",
-          "url": "https://www.qusecure.com/technewsworld-scalable-quantum-computing-ibm/"
-        },
-        {
-          "alert_eligible": false,
-          "category": "PQC",
-          "date": "2026-08-17",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "rss_feed_timestamp:watch",
-          "entities": [
-            "QuSecure"
-          ],
-          "historical": true,
-          "key": "https://www.qusecure.com/securityinfowatch-carahsoft-gsa-schedule-post-quantum-cryptography",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2026-08-17T11:12:44+00:00",
-          "score": 42,
-          "source": "QuSecure Press Releases",
-          "source_type": "watch",
-          "summary": "SecurityInfoWatch on QuProtect R3 reaching Carahsoft's GSA Schedule, giving federal agencies a procurement path to post-quantum tooling.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "QuSecure Featured in SecurityInfoWatch: QuProtect R3 Added to Carahsoft's GSA Schedule",
-          "url": "https://www.qusecure.com/securityinfowatch-carahsoft-gsa-schedule-post-quantum-cryptography/"
-        },
-        {
-          "alert_eligible": false,
-          "category": "PQC",
-          "date": "2026-08-12",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "rss_feed_timestamp:watch",
-          "entities": [
-            "QuSecure"
-          ],
-          "historical": true,
-          "key": "https://www.qusecure.com/qusecure-2026-inc-5000-fastest-growing-private-company",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2026-08-12T15:55:30+00:00",
-          "score": 42,
-          "source": "QuSecure Press Releases",
-          "source_type": "watch",
-          "summary": "QuSecure ranked 526th on the 2026 Inc. 5000, recognized for three years of revenue growth in post-quantum cryptography.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "QuSecure Named No. 526 on the 2026 Inc. 5000 List, the Most Prestigious Ranking of America's Fastest-Growing Private Companies",
-          "url": "https://www.qusecure.com/qusecure-2026-inc-5000-fastest-growing-private-company/"
         },
         {
           "date": "2026-08-11",
@@ -2788,78 +2872,6 @@
           "url": "https://thequantuminsider.com/2026/08/11/qusecure-post-quantum-cryptography-solutions-carahsoft-gsa-schedule"
         },
         {
-          "alert_eligible": false,
-          "category": "PQC",
-          "date": "2026-08-11",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "rss_feed_timestamp:watch",
-          "entities": [
-            "QuSecure"
-          ],
-          "historical": true,
-          "key": "https://www.qusecure.com/post-quantum-cryptography-gsa-schedule",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2026-08-11T16:05:38+00:00",
-          "score": 100,
-          "source": "QuSecure Press Releases",
-          "source_type": "watch",
-          "summary": "QuProtect R3 was added to Carahsoft's GSA Schedule contract, widening the procurement route for US government teams.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "QuSecure's Post-Quantum Cryptography Solutions Now Available on Carahsoft's GSA Schedule Contract",
-          "url": "https://www.qusecure.com/post-quantum-cryptography-gsa-schedule/"
-        },
-        {
-          "alert_eligible": false,
-          "category": "Crypto Agility",
-          "date": "2026-08-03",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "rss_feed_timestamp:watch",
-          "entities": [
-            "QuSecure"
-          ],
-          "historical": true,
-          "key": "https://www.qusecure.com/it-brief-gartner-crypto-agility-recognition",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2026-08-03T17:47:17+00:00",
-          "score": 45,
-          "source": "QuSecure Press Releases",
-          "source_type": "watch",
-          "summary": "IT Brief on QuSecure named a Sample Vendor for crypto agility in three Gartner Hype Cycle reports, across zero trust, application and data security.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "QuSecure Featured in IT Brief: Gartner Recognizes QuSecure for Crypto Agility",
-          "url": "https://www.qusecure.com/it-brief-gartner-crypto-agility-recognition/"
-        },
-        {
-          "alert_eligible": false,
-          "category": "Crypto Agility",
-          "date": "2026-07-31",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "rss_feed_timestamp:watch",
-          "entities": [
-            "QuSecure"
-          ],
-          "historical": true,
-          "key": "https://www.qusecure.com/qusecure-gartner-hype-cycle-crypto-agility",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2026-07-31T15:00:33+00:00",
-          "score": 76,
-          "source": "QuSecure Press Releases",
-          "source_type": "watch",
-          "summary": "Gartner named QuSecure a Sample Vendor for crypto-agility in three Hype Cycle reports, on changing algorithms without rebuilding systems.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "QuSecure Recognized as a Sample Vendor for Crypto-Agility in Three Separate Gartner\u00ae Hype Cycle\u2122 Reports",
-          "url": "https://www.qusecure.com/qusecure-gartner-hype-cycle-crypto-agility/"
-        },
-        {
           "date": "2026-07-25",
           "key": "https://quantumzeitgeist.com/post-quantum-crypto-qusecures-platform-simplifies",
           "report": "2026-07/2026-07-25-digest.md",
@@ -2870,30 +2882,6 @@
           ],
           "title": "QuSecure\u2019s Platform Simplifies Post-Quantum Crypto for Federal Networks",
           "url": "https://quantumzeitgeist.com/post-quantum-crypto-qusecures-platform-simplifies"
-        },
-        {
-          "alert_eligible": false,
-          "category": "PQC",
-          "date": "2026-07-25",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "rss_feed_timestamp:watch",
-          "entities": [
-            "QuSecure"
-          ],
-          "historical": true,
-          "key": "https://www.qusecure.com/quantum-zeitgeist-post-quantum-cryptography-platform",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2026-07-25T16:37:52+00:00",
-          "score": 50,
-          "source": "QuSecure Press Releases",
-          "source_type": "watch",
-          "summary": "Quantum Zeitgeist on how QuProtect R3 modernizes encryption through centralized policy management with minimal operational disruption.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "QuSecure Featured in Quantum Zeitgeist: QuProtect R3 Simplifies Post-Quantum Cryptography",
-          "url": "https://www.qusecure.com/quantum-zeitgeist-post-quantum-cryptography-platform/"
         },
         {
           "date": "2026-07-15",
@@ -2931,7 +2919,7 @@
           ],
           "historical": true,
           "key": "https://newsroom.accenture.com/news/2023/qusecure-and-accenture-team-in-first-successful-multi-orbit-communications-link-showcasing-post-quantum-crypto-modernization",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": null,
           "score": 100,
           "source": "Accenture Quantum and PQC News",
@@ -2955,7 +2943,7 @@
           ],
           "historical": true,
           "key": "https://newsroom.accenture.com/news/2024/banco-sabadell-collaborates-with-accenture-and-qusecure-to-advance-quantum-safe-infrastructure",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": null,
           "score": 72,
           "source": "Accenture Quantum and PQC News",
@@ -2979,7 +2967,7 @@
           ],
           "historical": true,
           "key": "https://newsroom.accenture.com/news/2025/accenture-invests-in-qusecure-to-protect-against-future-quantum-threats-with-crypto-agility",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": null,
           "score": 69,
           "source": "Accenture Quantum and PQC News",
@@ -2992,19 +2980,18 @@
           "url": "https://newsroom.accenture.com/news/2025/accenture-invests-in-qusecure-to-protect-against-future-quantum-threats-with-crypto-agility"
         }
       ],
-      "evidence_count": 37,
+      "evidence_count": 36,
       "first_seen": "2026-07-07",
-      "historical_evidence_count": 22,
-      "latest_seen": "2026-12-06",
-      "momentum": "declining",
+      "historical_evidence_count": 21,
+      "latest_seen": "2026-12-10",
+      "momentum": "stable",
       "name": "QuSecure",
-      "prior_count": 10,
+      "prior_count": 9,
       "priority": "high",
-      "recent_count": 1,
+      "recent_count": 7,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
-        "Quantum Hardware",
         "Quantum Networking"
       ],
       "type": "company"
@@ -3016,6 +3003,30 @@
       "case_sensitive_aliases": [],
       "current_evidence_count": 24,
       "evidence": [
+        {
+          "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2026-12-10",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "rss_feed_timestamp:watch",
+          "entities": [
+            "Cisco"
+          ],
+          "historical": true,
+          "key": "https://blogs.cisco.com/customerexperience/from-are-we-ready-to-heres-our-plan-quantum-readiness-roadmap-with-cisco-iq",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-10T18:05:50+00:00",
+          "score": 40,
+          "source": "Cisco Quantum-Safe Updates",
+          "source_type": "watch",
+          "summary": "The NSA's December 2, 2026 advisory turned PQC migration into an immediate operational necessity. Find out how Cisco & Cisco IQ helps you maintain your security posture through the most significant cryptographic challenge of our time.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "From \u201cAre We Ready?\u201d to \u201cHere\u2019s Our Plan\u201d: Quantum Readiness Roadmap with Cisco IQ",
+          "url": "https://blogs.cisco.com/customerexperience/from-are-we-ready-to-heres-our-plan-quantum-readiness-roadmap-with-cisco-iq"
+        },
         {
           "date": "2026-12-04",
           "key": "https://blogs.cisco.com/networking/hit-fast-forward-on-wi-fi-security-for-the-quantum-era",
@@ -3316,7 +3327,7 @@
           ],
           "historical": true,
           "key": "https://atom-computing.com/atom-computing-announces-strategic-collaboration-with-cisco-to-advance-scalable-networked-and-distributed-quantum-computing",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-03-25T13:03:00+00:00",
           "score": 48,
           "source": "Atom Computing News and Research",
@@ -3329,16 +3340,16 @@
           "url": "https://atom-computing.com/atom-computing-announces-strategic-collaboration-with-cisco-to-advance-scalable-networked-and-distributed-quantum-computing/"
         }
       ],
-      "evidence_count": 25,
+      "evidence_count": 26,
       "first_seen": "2026-03-25",
-      "historical_evidence_count": 1,
-      "latest_seen": "2026-12-04",
+      "historical_evidence_count": 2,
+      "latest_seen": "2026-12-10",
       "momentum": "declining",
       "name": "Cisco",
       "prior_count": 4,
       "priority": "high",
-      "recent_count": 0,
-      "status": "quiet",
+      "recent_count": 1,
+      "status": "active",
       "themes": [
         "PQC / Crypto Agility",
         "Quantum Hardware",
@@ -3862,467 +3873,58 @@
       "type": "company"
     },
     {
-      "aliases": [
-        "Fortanix DSM",
-        "Fortanix Key Insight",
-        "PQC Central"
-      ],
-      "case_sensitive_aliases": [],
-      "current_evidence_count": 0,
-      "evidence": [
-        {
-          "alert_eligible": false,
-          "category": "Crypto Agility",
-          "date": "2026-12-03",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "json_ld:datePublished",
-          "entities": [
-            "Fortanix"
-          ],
-          "historical": true,
-          "key": "https://www.fortanix.com/blog/post-quantum-cryptography-migration-accelerates-amid-cryptanalytic-findings",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2026-12-03T00:00:00+00:00",
-          "score": 166,
-          "source": "Fortanix Quantum Security",
-          "source_type": "watch",
-          "summary": "New lattice cryptanalysis doesn't break ML-KEM or ML-DSA. Learn what experts and the NSA advise, and how Fortanix helps accelerate your PQC migration.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Post Quantum Cryptography Migration Accelerates Amid Cryptanalytic Findings",
-          "url": "https://www.fortanix.com/blog/post-quantum-cryptography-migration-accelerates-amid-cryptanalytic-findings"
-        },
-        {
-          "alert_eligible": false,
-          "category": "Crypto Agility",
-          "date": "2026-11-12",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "json_ld:datePublished",
-          "entities": [
-            "Fortanix"
-          ],
-          "historical": true,
-          "key": "https://www.fortanix.com/blog/practical-roadmap-for-post-quantum-cryptography-pqc-migration",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2026-11-12T00:00:00+00:00",
-          "score": 116,
-          "source": "Fortanix Quantum Security",
-          "source_type": "watch",
-          "summary": "Explore a practical PQC migration roadmap covering cryptographic discovery, risk assessment, testing & crypto-agility to meet quantum-readiness deadlines.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Roadmap for Post-Quantum Cryptography (PQC) Migration",
-          "url": "https://www.fortanix.com/blog/practical-roadmap-for-post-quantum-cryptography-pqc-migration"
-        },
-        {
-          "alert_eligible": false,
-          "category": "PQC",
-          "date": "2026-10-08",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "json_ld:datePublished",
-          "entities": [
-            "Fortanix"
-          ],
-          "historical": true,
-          "key": "https://www.fortanix.com/blog/how-to-prepare-for-post-quantum-cryptography-pqc",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2026-10-08T00:00:00+00:00",
-          "score": 62,
-          "source": "Fortanix Quantum Security",
-          "source_type": "watch",
-          "summary": "Learn more about how you can prepare for post-quantum cryptography (PQC) to fight the inevitable quantum threat with Fortanix PQC solutions.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "How to Prepare for Post-Quantum Cryptography",
-          "url": "https://www.fortanix.com/blog/how-to-prepare-for-post-quantum-cryptography-pqc"
-        },
-        {
-          "alert_eligible": false,
-          "category": "Crypto Agility",
-          "date": "2026-10-05",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "json_ld:datePublished",
-          "entities": [
-            "Fortanix"
-          ],
-          "historical": true,
-          "key": "https://www.fortanix.com/blog/post-quantum-cryptography-pqc-readiness-guide",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2026-10-05T00:00:00+00:00",
-          "score": 139,
-          "source": "Fortanix Quantum Security",
-          "source_type": "watch",
-          "summary": "A guide to Post-Quantum Cryptography (PQC) Readiness that explains the four key stages from cryptographic inventory & risk assessment to migration planning & long-term crypto-agility.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "A Guide to Post-Quantum Cryptography (PQC) Readiness",
-          "url": "https://www.fortanix.com/blog/post-quantum-cryptography-pqc-readiness-guide"
-        },
-        {
-          "alert_eligible": false,
-          "category": "PQC",
-          "date": "2026-08-24",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "json_ld:datePublished",
-          "entities": [
-            "Fortanix"
-          ],
-          "historical": true,
-          "key": "https://www.fortanix.com/blog/is-post-quantum-encryption-widely-adopted-yet",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2026-08-24T00:00:00+00:00",
-          "score": 62,
-          "source": "Fortanix Quantum Security",
-          "source_type": "watch",
-          "summary": "Is post-quantum encryption widely adopted yet? Explore PQC adoption, key challenges, and practical steps to prepare your organization for quantum threats.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Is Post-Quantum Encryption Widely Adopted Yet",
-          "url": "https://www.fortanix.com/blog/is-post-quantum-encryption-widely-adopted-yet"
-        },
-        {
-          "alert_eligible": false,
-          "category": "Crypto Agility",
-          "date": "2026-07-30",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "json_ld:datePublished",
-          "entities": [
-            "Fortanix"
-          ],
-          "historical": true,
-          "key": "https://www.fortanix.com/blog/quantum-safe-encryption-with-hsm-preparing-for-the-future",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2026-07-30T00:00:00+00:00",
-          "score": 103,
-          "source": "Fortanix Quantum Security",
-          "source_type": "watch",
-          "summary": "Learn how HSM encryption enables quantum-safe security. Discover crypto agility, key management best practices, and how to prepare for post-quantum threats.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Quantum-Safe Encryption with HSM: Preparing for the Future",
-          "url": "https://www.fortanix.com/blog/quantum-safe-encryption-with-hsm-preparing-for-the-future"
-        },
-        {
-          "alert_eligible": false,
-          "category": "Crypto Agility",
-          "date": "2026-02-04",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "json_ld:datePublished",
-          "entities": [
-            "Fortanix"
-          ],
-          "historical": true,
-          "key": "https://www.fortanix.com/blog/guide-to-mastering-data-security-in-post-quantum-world",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2026-02-04T00:00:00+00:00",
-          "score": 112,
-          "source": "Fortanix Quantum Security",
-          "source_type": "watch",
-          "summary": "Master data security for the post-quantum era: stop harvest-now attacks with PQC readiness, crypto-agility, and Fortanix assessment + remediation.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Guide to Mastering Data Security in Post-Quantum World",
-          "url": "https://www.fortanix.com/blog/guide-to-mastering-data-security-in-post-quantum-world"
-        },
-        {
-          "alert_eligible": false,
-          "category": "Crypto Agility",
-          "date": "2026-01-15",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "json_ld:datePublished",
-          "entities": [
-            "Fortanix"
-          ],
-          "historical": true,
-          "key": "https://www.fortanix.com/blog/how-crypto-agility-defines-the-next-gen-hsm",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2026-01-15T00:00:00+00:00",
-          "score": 55,
-          "source": "Fortanix Quantum Security",
-          "source_type": "watch",
-          "summary": "Learn how crypto agility and identity-first design define next-gen HSMs, enabling automated key lifecycles, cloud scale, observability, and PQC readiness.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "How Crypto Agility Defines the Next-Gen HSM",
-          "url": "https://www.fortanix.com/blog/how-crypto-agility-defines-the-next-gen-hsm"
-        },
-        {
-          "alert_eligible": false,
-          "category": "Crypto Agility",
-          "date": "2026-01-14",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "json_ld:datePublished",
-          "entities": [
-            "Fortanix"
-          ],
-          "historical": true,
-          "key": "https://www.fortanix.com/blog/quantum-data-governance-securing-ai-training-data-in-a-post-quantum-world",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2026-01-14T00:00:00+00:00",
-          "score": 100,
-          "source": "Fortanix Quantum Security",
-          "source_type": "watch",
-          "summary": "Explore quantum-ready data governance for AI\u2014protect training data with strong encryption, centralized key management, and crypto-agility in a post-quantum world.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Quantum Data Governance: Securing AI Training Data in a Post-Quantum World",
-          "url": "https://www.fortanix.com/blog/quantum-data-governance-securing-ai-training-data-in-a-post-quantum-world"
-        },
-        {
-          "alert_eligible": false,
-          "category": "PQC",
-          "date": "2025-09-29",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "json_ld:datePublished",
-          "entities": [
-            "Fortanix"
-          ],
-          "historical": true,
-          "key": "https://www.fortanix.com/blog/fortanix-and-bigid-partners-to-unveil-data-security-for-ai-and-post-quantum-world",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2025-09-29T00:00:00+00:00",
-          "score": 42,
-          "source": "Fortanix Quantum Security",
-          "source_type": "watch",
-          "summary": "Fortanix partners with BigID to close the gap between discovery & protection with encryption, tokenization & key management\u2014ready for AI & post-quantum.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Fortanix Partners with BigID for Upleveling Data Security",
-          "url": "https://www.fortanix.com/blog/fortanix-and-bigid-partners-to-unveil-data-security-for-ai-and-post-quantum-world"
-        },
-        {
-          "alert_eligible": false,
-          "category": "PQC",
-          "date": "2025-08-06",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "json_ld:datePublished",
-          "entities": [
-            "Fortanix"
-          ],
-          "historical": true,
-          "key": "https://www.fortanix.com/blog/quantum-key-encryption-in-a-post-quantum-world",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2025-08-06T00:00:00+00:00",
-          "score": 50,
-          "source": "Fortanix Quantum Security",
-          "source_type": "watch",
-          "summary": "Prepare for the quantum era with cryptographic agility\u2014learn how quantum key encryption & post-quantum strategies safeguard your data from future threats.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Quantum Key Encryption in a Post-Quantum World",
-          "url": "https://www.fortanix.com/blog/quantum-key-encryption-in-a-post-quantum-world"
-        },
-        {
-          "alert_eligible": false,
-          "category": "PQC",
-          "date": "2025-07-24",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "json_ld:datePublished",
-          "entities": [
-            "Fortanix"
-          ],
-          "historical": true,
-          "key": "https://www.fortanix.com/blog/difference-between-post-quantum-crypto-and-quantum-crypto",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2025-07-24T00:00:00+00:00",
-          "score": 50,
-          "source": "Fortanix Quantum Security",
-          "source_type": "watch",
-          "summary": "Read the blog to understand the differences between post-quantum crypto & quantum crypto & how to future-proof your data in the age of quantum computing.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Difference Between Post-Quantum Crypto & Quantum Crypto",
-          "url": "https://www.fortanix.com/blog/difference-between-post-quantum-crypto-and-quantum-crypto"
-        },
-        {
-          "alert_eligible": false,
-          "category": "PQC",
-          "date": "2025-07-23",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "json_ld:datePublished",
-          "entities": [
-            "Fortanix"
-          ],
-          "historical": true,
-          "key": "https://www.fortanix.com/blog/quantum-security-for-post-quantum-cryptography",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2025-07-23T00:00:00+00:00",
-          "score": 78,
-          "source": "Fortanix Quantum Security",
-          "source_type": "watch",
-          "summary": "Prepare for the quantum era. Learn why post-quantum security matters now and how to future-proof your data with practical, quantum-safe strategies.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Quantum Security for Post-Quantum Cryptography",
-          "url": "https://www.fortanix.com/blog/quantum-security-for-post-quantum-cryptography"
-        },
-        {
-          "alert_eligible": false,
-          "category": "PQC",
-          "date": "2025-07-22",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "json_ld:datePublished",
-          "entities": [
-            "Fortanix"
-          ],
-          "historical": true,
-          "key": "https://www.fortanix.com/blog/risk-of-delaying-quantum-safe-algorithms-in-data-security",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2025-07-22T00:00:00+00:00",
-          "score": 64,
-          "source": "Fortanix Quantum Security",
-          "source_type": "watch",
-          "summary": "Postponing quantum safe algorithms adoption can expose your data to future threats. Learn how to secure it now and prepare for the quantum era.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Risks of delaying post-quantum cryptography adoption",
-          "url": "https://www.fortanix.com/blog/risk-of-delaying-quantum-safe-algorithms-in-data-security"
-        },
-        {
-          "alert_eligible": false,
-          "category": "PQC",
-          "date": "2025-06-10",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "json_ld:datePublished",
-          "entities": [
-            "Fortanix"
-          ],
-          "historical": true,
-          "key": "https://www.fortanix.com/blog/is-your-data-future-proof-why-quantum-resistant-cryptography-matters-now",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2025-06-10T00:00:00+00:00",
-          "score": 34,
-          "source": "Fortanix Quantum Security",
-          "source_type": "watch",
-          "summary": "Quantum computing threatens today\u2019s encryption. Learn why quantum-resistant cryptography is critical now and how Fortanix helps secure your digital future.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Why Quantum-Resistant Cryptography Matters Now",
-          "url": "https://www.fortanix.com/blog/is-your-data-future-proof-why-quantum-resistant-cryptography-matters-now"
-        },
-        {
-          "alert_eligible": false,
-          "category": "PQC",
-          "date": "2025-06-03",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "json_ld:datePublished",
-          "entities": [
-            "Fortanix"
-          ],
-          "historical": true,
-          "key": "https://www.fortanix.com/blog/a-peek-inside-post-quantum-key",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2025-06-03T00:00:00+00:00",
-          "score": 50,
-          "source": "Fortanix Quantum Security",
-          "source_type": "watch",
-          "summary": "Explore what\u2019s inside post-quantum keys, how module lattices replace integers, and why secure cryptographic implementation needs a new approach.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "A Peek Inside Post-Quantum Keys",
-          "url": "https://www.fortanix.com/blog/a-peek-inside-post-quantum-key"
-        },
-        {
-          "alert_eligible": false,
-          "category": "Crypto Agility",
-          "date": "2025-05-06",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "json_ld:datePublished",
-          "entities": [
-            "Fortanix"
-          ],
-          "historical": true,
-          "key": "https://www.fortanix.com/blog/untold-challenge-of-post-quantum-cryptography-migration",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2025-05-06T00:00:00+00:00",
-          "score": 50,
-          "source": "Fortanix Quantum Security",
-          "source_type": "watch",
-          "summary": "Uncover the hidden risks of Post-Quantum Cryptography migration. Learn how ghost incompatibility can silently break security, integrations, and compliance.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Untold Challenge of Post-Quantum Cryptography Migration",
-          "url": "https://www.fortanix.com/blog/untold-challenge-of-post-quantum-cryptography-migration"
-        },
-        {
-          "alert_eligible": false,
-          "category": "Crypto Agility",
-          "date": "2024-12-16",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "json_ld:datePublished",
-          "entities": [
-            "Fortanix"
-          ],
-          "historical": true,
-          "key": "https://www.fortanix.com/blog/simplifying-pqc-migration-with-fortanix-key-insight-in-the-post-quantum-era",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2024-12-16T00:00:00+00:00",
-          "score": 66,
-          "source": "Fortanix Quantum Security",
-          "source_type": "watch",
-          "summary": "Simplify your PQC migration with Fortanix Key Insight. Discover, prioritize & remediate cryptographic risks to secure your enterprise in the quantum era.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Simplifying PQC Migration in the Post-Quantum Era",
-          "url": "https://www.fortanix.com/blog/simplifying-pqc-migration-with-fortanix-key-insight-in-the-post-quantum-era"
-        }
-      ],
-      "evidence_count": 18,
-      "first_seen": "2024-12-16",
-      "historical_evidence_count": 18,
-      "latest_seen": "2026-12-03",
-      "momentum": "declining",
-      "name": "Fortanix",
-      "prior_count": 1,
-      "priority": "high",
-      "recent_count": 0,
-      "status": "quiet",
-      "themes": [
-        "PQC / Crypto Agility"
-      ],
-      "type": "company"
-    },
-    {
       "aliases": [],
       "case_sensitive_aliases": [],
       "current_evidence_count": 15,
       "evidence": [
+        {
+          "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2026-12-10",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "json_ld:datePublished",
+          "entities": [
+            "Keyfactor"
+          ],
+          "historical": true,
+          "key": "https://www.keyfactor.com/blog/traditional-x-509-vs-merkle-tree-certificates",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-10T18:20:18+00:00",
+          "score": 81,
+          "source": "Keyfactor Quantum and Crypto-Agility",
+          "source_type": "watch",
+          "summary": "Post-quantum keys make X.509 certificates 10x larger. See how Merkle Tree Certificates fix size, trust and issuance, and what PKI teams should do.Traditional",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Traditional X.509 vs Merkle Tree Certificates: What Changes in a Post-Quantum World",
+          "url": "https://www.keyfactor.com/blog/traditional-x-509-vs-merkle-tree-certificates/"
+        },
+        {
+          "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2026-12-05",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "json_ld:datePublished",
+          "entities": [
+            "Keyfactor"
+          ],
+          "historical": true,
+          "key": "https://www.keyfactor.com/blog/25-years-of-trust-designing-ejbca-for-the-next-cryptographic-transition",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-05T04:19:18+00:00",
+          "score": 28,
+          "source": "Keyfactor Quantum and Crypto-Agility",
+          "source_type": "watch",
+          "summary": "Keyfactor\u2019s goal is to keep evolving EJBCA so users can prepare for PQC migration and build the ability to adapt to future changes.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "25 Years of Trust: Designing EJBCA for the Next Cryptographic Transition",
+          "url": "https://www.keyfactor.com/blog/25-years-of-trust-designing-ejbca-for-the-next-cryptographic-transition/"
+        },
         {
           "alert_eligible": false,
           "category": "PQC",
@@ -4335,7 +3937,7 @@
           ],
           "historical": true,
           "key": "https://www.keyfactor.com/blog/implementing-quantum-resistant-cryptography-key-steps",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-12-03T18:22:31+00:00",
           "score": 46,
           "source": "Keyfactor Quantum and Crypto-Agility",
@@ -4359,7 +3961,7 @@
           ],
           "historical": true,
           "key": "https://www.keyfactor.com/blog/how-hybrid-cryptography-works",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-12-03T19:10:29+00:00",
           "score": 46,
           "source": "Keyfactor Quantum and Crypto-Agility",
@@ -4370,30 +3972,6 @@
           ],
           "title": "How Hybrid Cryptography Works: A Practical Guide to Hybrid KEMs and Hybrid Signatures",
           "url": "https://www.keyfactor.com/blog/how-hybrid-cryptography-works/"
-        },
-        {
-          "alert_eligible": false,
-          "category": "PQC",
-          "date": "2026-10-29",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "json_ld:datePublished",
-          "entities": [
-            "Keyfactor"
-          ],
-          "historical": true,
-          "key": "https://www.keyfactor.com/blog/ai-is-changing-the-clock-on-cryptography",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2026-10-29T20:48:45+00:00",
-          "score": 26,
-          "source": "Keyfactor Quantum and Crypto-Agility",
-          "source_type": "watch",
-          "summary": "The organizations that will be best prepared for the future haven\u2019t simply picked the \u2018perfect\u2019 algorithm to prevent either an AI or PQC breakthrough.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "AI is Changing the Clock on Cryptography",
-          "url": "https://www.keyfactor.com/blog/ai-is-changing-the-clock-on-cryptography/"
         },
         {
           "date": "2026-10-06",
@@ -4576,19 +4154,476 @@
           "url": "https://thequantuminsider.com/2026/07/06/keyfactor-1b-growth-investment-summit-partners"
         }
       ],
-      "evidence_count": 18,
+      "evidence_count": 19,
       "first_seen": "2026-07-06",
-      "historical_evidence_count": 3,
-      "latest_seen": "2026-12-03",
+      "historical_evidence_count": 4,
+      "latest_seen": "2026-12-10",
       "momentum": "declining",
       "name": "Keyfactor",
-      "prior_count": 2,
+      "prior_count": 3,
+      "priority": "high",
+      "recent_count": 1,
+      "status": "active",
+      "themes": [
+        "PQC / Crypto Agility",
+        "Standards / Government"
+      ],
+      "type": "company"
+    },
+    {
+      "aliases": [
+        "Fortanix DSM",
+        "Fortanix Key Insight",
+        "PQC Central"
+      ],
+      "case_sensitive_aliases": [],
+      "current_evidence_count": 0,
+      "evidence": [
+        {
+          "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2026-12-03",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "json_ld:datePublished",
+          "entities": [
+            "Fortanix"
+          ],
+          "historical": true,
+          "key": "https://www.fortanix.com/blog/post-quantum-cryptography-migration-accelerates-amid-cryptanalytic-findings",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-03T00:00:00+00:00",
+          "score": 166,
+          "source": "Fortanix Quantum Security",
+          "source_type": "watch",
+          "summary": "New lattice cryptanalysis doesn't break ML-KEM or ML-DSA. Learn what experts and the NSA advise, and how Fortanix helps accelerate your PQC migration.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Post Quantum Cryptography Migration Accelerates Amid Cryptanalytic Findings",
+          "url": "https://www.fortanix.com/blog/post-quantum-cryptography-migration-accelerates-amid-cryptanalytic-findings"
+        },
+        {
+          "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2026-11-12",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "json_ld:datePublished",
+          "entities": [
+            "Fortanix"
+          ],
+          "historical": true,
+          "key": "https://www.fortanix.com/blog/practical-roadmap-for-post-quantum-cryptography-pqc-migration",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-11-12T00:00:00+00:00",
+          "score": 116,
+          "source": "Fortanix Quantum Security",
+          "source_type": "watch",
+          "summary": "Explore a practical PQC migration roadmap covering cryptographic discovery, risk assessment, testing & crypto-agility to meet quantum-readiness deadlines.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Roadmap for Post-Quantum Cryptography (PQC) Migration",
+          "url": "https://www.fortanix.com/blog/practical-roadmap-for-post-quantum-cryptography-pqc-migration"
+        },
+        {
+          "alert_eligible": false,
+          "category": "PQC",
+          "date": "2026-10-08",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "json_ld:datePublished",
+          "entities": [
+            "Fortanix"
+          ],
+          "historical": true,
+          "key": "https://www.fortanix.com/blog/how-to-prepare-for-post-quantum-cryptography-pqc",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-10-08T00:00:00+00:00",
+          "score": 62,
+          "source": "Fortanix Quantum Security",
+          "source_type": "watch",
+          "summary": "Learn more about how you can prepare for post-quantum cryptography (PQC) to fight the inevitable quantum threat with Fortanix PQC solutions.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "How to Prepare for Post-Quantum Cryptography",
+          "url": "https://www.fortanix.com/blog/how-to-prepare-for-post-quantum-cryptography-pqc"
+        },
+        {
+          "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2026-10-05",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "json_ld:datePublished",
+          "entities": [
+            "Fortanix"
+          ],
+          "historical": true,
+          "key": "https://www.fortanix.com/blog/post-quantum-cryptography-pqc-readiness-guide",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-10-05T00:00:00+00:00",
+          "score": 139,
+          "source": "Fortanix Quantum Security",
+          "source_type": "watch",
+          "summary": "A guide to Post-Quantum Cryptography (PQC) Readiness that explains the four key stages from cryptographic inventory & risk assessment to migration planning & long-term crypto-agility.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "A Guide to Post-Quantum Cryptography (PQC) Readiness",
+          "url": "https://www.fortanix.com/blog/post-quantum-cryptography-pqc-readiness-guide"
+        },
+        {
+          "alert_eligible": false,
+          "category": "PQC",
+          "date": "2026-08-24",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "json_ld:datePublished",
+          "entities": [
+            "Fortanix"
+          ],
+          "historical": true,
+          "key": "https://www.fortanix.com/blog/is-post-quantum-encryption-widely-adopted-yet",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-08-24T00:00:00+00:00",
+          "score": 62,
+          "source": "Fortanix Quantum Security",
+          "source_type": "watch",
+          "summary": "Is post-quantum encryption widely adopted yet? Explore PQC adoption, key challenges, and practical steps to prepare your organization for quantum threats.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Is Post-Quantum Encryption Widely Adopted Yet",
+          "url": "https://www.fortanix.com/blog/is-post-quantum-encryption-widely-adopted-yet"
+        },
+        {
+          "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2026-07-30",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "json_ld:datePublished",
+          "entities": [
+            "Fortanix"
+          ],
+          "historical": true,
+          "key": "https://www.fortanix.com/blog/quantum-safe-encryption-with-hsm-preparing-for-the-future",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-07-30T00:00:00+00:00",
+          "score": 103,
+          "source": "Fortanix Quantum Security",
+          "source_type": "watch",
+          "summary": "Learn how HSM encryption enables quantum-safe security. Discover crypto agility, key management best practices, and how to prepare for post-quantum threats.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Quantum-Safe Encryption with HSM: Preparing for the Future",
+          "url": "https://www.fortanix.com/blog/quantum-safe-encryption-with-hsm-preparing-for-the-future"
+        },
+        {
+          "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2026-02-04",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "json_ld:datePublished",
+          "entities": [
+            "Fortanix"
+          ],
+          "historical": true,
+          "key": "https://www.fortanix.com/blog/guide-to-mastering-data-security-in-post-quantum-world",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-02-04T00:00:00+00:00",
+          "score": 112,
+          "source": "Fortanix Quantum Security",
+          "source_type": "watch",
+          "summary": "Master data security for the post-quantum era: stop harvest-now attacks with PQC readiness, crypto-agility, and Fortanix assessment + remediation.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Guide to Mastering Data Security in Post-Quantum World",
+          "url": "https://www.fortanix.com/blog/guide-to-mastering-data-security-in-post-quantum-world"
+        },
+        {
+          "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2026-01-15",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "json_ld:datePublished",
+          "entities": [
+            "Fortanix"
+          ],
+          "historical": true,
+          "key": "https://www.fortanix.com/blog/how-crypto-agility-defines-the-next-gen-hsm",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-01-15T00:00:00+00:00",
+          "score": 55,
+          "source": "Fortanix Quantum Security",
+          "source_type": "watch",
+          "summary": "Learn how crypto agility and identity-first design define next-gen HSMs, enabling automated key lifecycles, cloud scale, observability, and PQC readiness.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "How Crypto Agility Defines the Next-Gen HSM",
+          "url": "https://www.fortanix.com/blog/how-crypto-agility-defines-the-next-gen-hsm"
+        },
+        {
+          "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2026-01-14",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "json_ld:datePublished",
+          "entities": [
+            "Fortanix"
+          ],
+          "historical": true,
+          "key": "https://www.fortanix.com/blog/quantum-data-governance-securing-ai-training-data-in-a-post-quantum-world",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-01-14T00:00:00+00:00",
+          "score": 100,
+          "source": "Fortanix Quantum Security",
+          "source_type": "watch",
+          "summary": "Explore quantum-ready data governance for AI\u2014protect training data with strong encryption, centralized key management, and crypto-agility in a post-quantum world.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Quantum Data Governance: Securing AI Training Data in a Post-Quantum World",
+          "url": "https://www.fortanix.com/blog/quantum-data-governance-securing-ai-training-data-in-a-post-quantum-world"
+        },
+        {
+          "alert_eligible": false,
+          "category": "PQC",
+          "date": "2025-09-29",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "json_ld:datePublished",
+          "entities": [
+            "Fortanix"
+          ],
+          "historical": true,
+          "key": "https://www.fortanix.com/blog/fortanix-and-bigid-partners-to-unveil-data-security-for-ai-and-post-quantum-world",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2025-09-29T00:00:00+00:00",
+          "score": 42,
+          "source": "Fortanix Quantum Security",
+          "source_type": "watch",
+          "summary": "Fortanix partners with BigID to close the gap between discovery & protection with encryption, tokenization & key management\u2014ready for AI & post-quantum.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Fortanix Partners with BigID for Upleveling Data Security",
+          "url": "https://www.fortanix.com/blog/fortanix-and-bigid-partners-to-unveil-data-security-for-ai-and-post-quantum-world"
+        },
+        {
+          "alert_eligible": false,
+          "category": "PQC",
+          "date": "2025-08-06",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "json_ld:datePublished",
+          "entities": [
+            "Fortanix"
+          ],
+          "historical": true,
+          "key": "https://www.fortanix.com/blog/quantum-key-encryption-in-a-post-quantum-world",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2025-08-06T00:00:00+00:00",
+          "score": 50,
+          "source": "Fortanix Quantum Security",
+          "source_type": "watch",
+          "summary": "Prepare for the quantum era with cryptographic agility\u2014learn how quantum key encryption & post-quantum strategies safeguard your data from future threats.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Quantum Key Encryption in a Post-Quantum World",
+          "url": "https://www.fortanix.com/blog/quantum-key-encryption-in-a-post-quantum-world"
+        },
+        {
+          "alert_eligible": false,
+          "category": "PQC",
+          "date": "2025-07-24",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "json_ld:datePublished",
+          "entities": [
+            "Fortanix"
+          ],
+          "historical": true,
+          "key": "https://www.fortanix.com/blog/difference-between-post-quantum-crypto-and-quantum-crypto",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2025-07-24T00:00:00+00:00",
+          "score": 50,
+          "source": "Fortanix Quantum Security",
+          "source_type": "watch",
+          "summary": "Read the blog to understand the differences between post-quantum crypto & quantum crypto & how to future-proof your data in the age of quantum computing.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Difference Between Post-Quantum Crypto & Quantum Crypto",
+          "url": "https://www.fortanix.com/blog/difference-between-post-quantum-crypto-and-quantum-crypto"
+        },
+        {
+          "alert_eligible": false,
+          "category": "PQC",
+          "date": "2025-07-23",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "json_ld:datePublished",
+          "entities": [
+            "Fortanix"
+          ],
+          "historical": true,
+          "key": "https://www.fortanix.com/blog/quantum-security-for-post-quantum-cryptography",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2025-07-23T00:00:00+00:00",
+          "score": 78,
+          "source": "Fortanix Quantum Security",
+          "source_type": "watch",
+          "summary": "Prepare for the quantum era. Learn why post-quantum security matters now and how to future-proof your data with practical, quantum-safe strategies.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Quantum Security for Post-Quantum Cryptography",
+          "url": "https://www.fortanix.com/blog/quantum-security-for-post-quantum-cryptography"
+        },
+        {
+          "alert_eligible": false,
+          "category": "PQC",
+          "date": "2025-07-22",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "json_ld:datePublished",
+          "entities": [
+            "Fortanix"
+          ],
+          "historical": true,
+          "key": "https://www.fortanix.com/blog/risk-of-delaying-quantum-safe-algorithms-in-data-security",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2025-07-22T00:00:00+00:00",
+          "score": 64,
+          "source": "Fortanix Quantum Security",
+          "source_type": "watch",
+          "summary": "Postponing quantum safe algorithms adoption can expose your data to future threats. Learn how to secure it now and prepare for the quantum era.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Risks of delaying post-quantum cryptography adoption",
+          "url": "https://www.fortanix.com/blog/risk-of-delaying-quantum-safe-algorithms-in-data-security"
+        },
+        {
+          "alert_eligible": false,
+          "category": "PQC",
+          "date": "2025-06-10",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "json_ld:datePublished",
+          "entities": [
+            "Fortanix"
+          ],
+          "historical": true,
+          "key": "https://www.fortanix.com/blog/is-your-data-future-proof-why-quantum-resistant-cryptography-matters-now",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2025-06-10T00:00:00+00:00",
+          "score": 34,
+          "source": "Fortanix Quantum Security",
+          "source_type": "watch",
+          "summary": "Quantum computing threatens today\u2019s encryption. Learn why quantum-resistant cryptography is critical now and how Fortanix helps secure your digital future.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Why Quantum-Resistant Cryptography Matters Now",
+          "url": "https://www.fortanix.com/blog/is-your-data-future-proof-why-quantum-resistant-cryptography-matters-now"
+        },
+        {
+          "alert_eligible": false,
+          "category": "PQC",
+          "date": "2025-06-03",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "json_ld:datePublished",
+          "entities": [
+            "Fortanix"
+          ],
+          "historical": true,
+          "key": "https://www.fortanix.com/blog/a-peek-inside-post-quantum-key",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2025-06-03T00:00:00+00:00",
+          "score": 50,
+          "source": "Fortanix Quantum Security",
+          "source_type": "watch",
+          "summary": "Explore what\u2019s inside post-quantum keys, how module lattices replace integers, and why secure cryptographic implementation needs a new approach.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "A Peek Inside Post-Quantum Keys",
+          "url": "https://www.fortanix.com/blog/a-peek-inside-post-quantum-key"
+        },
+        {
+          "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2025-05-06",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "json_ld:datePublished",
+          "entities": [
+            "Fortanix"
+          ],
+          "historical": true,
+          "key": "https://www.fortanix.com/blog/untold-challenge-of-post-quantum-cryptography-migration",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2025-05-06T00:00:00+00:00",
+          "score": 50,
+          "source": "Fortanix Quantum Security",
+          "source_type": "watch",
+          "summary": "Uncover the hidden risks of Post-Quantum Cryptography migration. Learn how ghost incompatibility can silently break security, integrations, and compliance.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Untold Challenge of Post-Quantum Cryptography Migration",
+          "url": "https://www.fortanix.com/blog/untold-challenge-of-post-quantum-cryptography-migration"
+        },
+        {
+          "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2024-12-16",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "json_ld:datePublished",
+          "entities": [
+            "Fortanix"
+          ],
+          "historical": true,
+          "key": "https://www.fortanix.com/blog/simplifying-pqc-migration-with-fortanix-key-insight-in-the-post-quantum-era",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2024-12-16T00:00:00+00:00",
+          "score": 66,
+          "source": "Fortanix Quantum Security",
+          "source_type": "watch",
+          "summary": "Simplify your PQC migration with Fortanix Key Insight. Discover, prioritize & remediate cryptographic risks to secure your enterprise in the quantum era.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Simplifying PQC Migration in the Post-Quantum Era",
+          "url": "https://www.fortanix.com/blog/simplifying-pqc-migration-with-fortanix-key-insight-in-the-post-quantum-era"
+        }
+      ],
+      "evidence_count": 18,
+      "first_seen": "2024-12-16",
+      "historical_evidence_count": 18,
+      "latest_seen": "2026-12-03",
+      "momentum": "declining",
+      "name": "Fortanix",
+      "prior_count": 1,
       "priority": "high",
       "recent_count": 0,
       "status": "quiet",
       "themes": [
-        "PQC / Crypto Agility",
-        "Standards / Government"
+        "PQC / Crypto Agility"
       ],
       "type": "company"
     },
@@ -5028,11 +5063,35 @@
           ],
           "title": "QuEra\u2019s 78-Site Graphene System Validates Quantum Thermodynamic Sampling",
           "url": "https://quantumzeitgeist.com/university-college-london-quantum-thermodynamic-sampling"
+        },
+        {
+          "alert_eligible": false,
+          "category": "Quantum Software / Tooling",
+          "date": null,
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "date_source": "",
+          "entities": [
+            "QuEra"
+          ],
+          "historical": true,
+          "key": "https://www.quera.com/press-releases/quera-computing-publishes-open-source-quantum-digital-twin-framework-an-early-result-of-multi-year-research-collaboration-with-nvidia",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": null,
+          "score": 70,
+          "source": "QuEra Press Releases",
+          "source_type": "watch",
+          "summary": "PPVM, developed by QuEra and accelerated with NVIDIA cuQuantum, lets QuEra build and test fault-tolerant software, including AI decoders and compilers, ahead\u2026",
+          "themes": [
+            "Quantum Software / Tooling"
+          ],
+          "title": "Press Releases December 8, 2026 QuEra Computing Publishes Open-Source Quantum Digital-Twin Framework, an Early Result of Multi-Year Research Collaboration with NVIDIA",
+          "url": "https://www.quera.com/press-releases/quera-computing-publishes-open-source-quantum-digital-twin-framework-an-early-result-of-multi-year-research-collaboration-with-nvidia"
         }
       ],
-      "evidence_count": 16,
+      "evidence_count": 17,
       "first_seen": "2026-07-22",
-      "historical_evidence_count": 0,
+      "historical_evidence_count": 1,
       "latest_seen": "2026-12-12",
       "momentum": "rising",
       "name": "QuEra",
@@ -5291,7 +5350,7 @@
           ],
           "historical": true,
           "key": "https://atom-computing.com/atom-computing-raises-more-than-300-million-to-accelerate-deployment-of-fault-tolerant-neutral-atom-quantum-computers",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-06-16T13:03:00+00:00",
           "score": 86,
           "source": "Atom Computing News and Research",
@@ -5315,7 +5374,7 @@
           ],
           "historical": true,
           "key": "https://atom-computing.com/atom-computing-announces-strategic-collaboration-with-cisco-to-advance-scalable-networked-and-distributed-quantum-computing",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-03-25T13:03:00+00:00",
           "score": 48,
           "source": "Atom Computing News and Research",
@@ -5339,7 +5398,7 @@
           ],
           "historical": true,
           "key": "https://atom-computing.com/atom-computing-selected-by-darpa-for-the-next-stage-of-exploring-near-term-utility-scale-quantum-computing-with-neutral-atoms",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2025-11-07T15:00:00+00:00",
           "score": 24,
           "source": "Atom Computing News and Research",
@@ -5363,7 +5422,7 @@
           ],
           "historical": true,
           "key": "https://atom-computing.com/atom-computing-selected-by-darpa-to-explore-near-term-utility-scale-quantum-computing-with-neutral-atoms",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2025-04-03T15:20:00+00:00",
           "score": 24,
           "source": "Atom Computing News and Research",
@@ -5392,6 +5451,185 @@
         "Quantum Networking"
       ],
       "type": "company"
+    },
+    {
+      "aliases": [
+        "National Security Agency"
+      ],
+      "case_sensitive_aliases": [],
+      "current_evidence_count": 3,
+      "evidence": [
+        {
+          "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2026-12-10",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "rss_feed_timestamp:watch",
+          "entities": [
+            "Cisco"
+          ],
+          "historical": true,
+          "key": "https://blogs.cisco.com/customerexperience/from-are-we-ready-to-heres-our-plan-quantum-readiness-roadmap-with-cisco-iq",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-10T18:05:50+00:00",
+          "score": 40,
+          "source": "Cisco Quantum-Safe Updates",
+          "source_type": "watch",
+          "summary": "The NSA's December 2, 2026 advisory turned PQC migration into an immediate operational necessity. Find out how Cisco & Cisco IQ helps you maintain your security posture through the most significant cryptographic challenge of our time.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "From \u201cAre We Ready?\u201d to \u201cHere\u2019s Our Plan\u201d: Quantum Readiness Roadmap with Cisco IQ",
+          "url": "https://blogs.cisco.com/customerexperience/from-are-we-ready-to-heres-our-plan-quantum-readiness-roadmap-with-cisco-iq"
+        },
+        {
+          "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2026-12-07",
+          "date_confidence": "high",
+          "date_kind": "unknown",
+          "date_source": "explicit_metadata:ionq_article_header",
+          "entities": [
+            "IonQ"
+          ],
+          "historical": true,
+          "key": "https://ionq.com/blog/the-post-quantum-perimeter-and-how-ionq-and-elisity-use-zero-trust-to-strengthen-enterprise-cybersecurity",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-07T00:00:00+00:00",
+          "score": 92,
+          "source": "IonQ Technical Blog",
+          "source_type": "watch",
+          "summary": "For CIOs and CISOs, enterprise risk is an ever-present threat. Whether it\u2019s AI-driven attacks, ransomware and polymorphic malware that compromise flat, non-segmented networks or \u201cQ-Day,\u201d the point when cryptographically relevant quantum computers break public-key standards like RSA and ECC \u2013 constant vigilance is required. Federal guidance including NSA\u2019s CNSA 2.0 and OMB Memorandum M-26-15, sets migration timelines for the federal systems each document covers.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "IonQ | The Post-Quantum Perimeter and How IonQ and Elisity Use \u201cZero Trust\u201d to Strengthen Enterprise Cybersecurity",
+          "url": "https://ionq.com/blog/the-post-quantum-perimeter-and-how-ionq-and-elisity-use-zero-trust-to-strengthen-enterprise-cybersecurity"
+        },
+        {
+          "date": "2026-12-04",
+          "key": "https://thequantuminsider.com/2026/12/04/ibm-supports-nsa-call-accelerate-post-quantum-cryptography-migration",
+          "report": "2026-12/2026-12-04-digest.md",
+          "score": 133,
+          "source": "The Quantum Insider",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "IBM Supports NSA Call to Accelerate Post-Quantum Cryptography Migration",
+          "url": "https://thequantuminsider.com/2026/12/04/ibm-supports-nsa-call-accelerate-post-quantum-cryptography-migration"
+        },
+        {
+          "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2026-12-03",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "json_ld:datePublished",
+          "entities": [
+            "Fortanix"
+          ],
+          "historical": true,
+          "key": "https://www.fortanix.com/blog/post-quantum-cryptography-migration-accelerates-amid-cryptanalytic-findings",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-03T00:00:00+00:00",
+          "score": 166,
+          "source": "Fortanix Quantum Security",
+          "source_type": "watch",
+          "summary": "New lattice cryptanalysis doesn't break ML-KEM or ML-DSA. Learn what experts and the NSA advise, and how Fortanix helps accelerate your PQC migration.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Post Quantum Cryptography Migration Accelerates Amid Cryptanalytic Findings",
+          "url": "https://www.fortanix.com/blog/post-quantum-cryptography-migration-accelerates-amid-cryptanalytic-findings"
+        },
+        {
+          "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2026-12-03",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "rss_feed_timestamp:watch",
+          "entities": [
+            "QuSecure"
+          ],
+          "historical": true,
+          "key": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-03T05:00:00+00:00",
+          "score": 128,
+          "source": "QuSecure Press Releases",
+          "source_type": "watch",
+          "summary": "QuSecure advises that organizations should upgrade their most critical systems to post-quantum cryptography (PQC) and crypto-agility now.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Upgrade to Post-Quantum Cryptography and Crypto-Agility Today: QuSecure Responds to NSA's Call for Immediate Transition",
+          "url": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition/"
+        },
+        {
+          "date": "2026-12-03",
+          "key": "https://quantumzeitgeist.com/quantum-safe-systems-nsa-buyers-must",
+          "report": "2026-12/2026-12-03-digest.md",
+          "score": 115,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "NSA says buyers must demand quantum-safe systems",
+          "url": "https://quantumzeitgeist.com/quantum-safe-systems-nsa-buyers-must"
+        },
+        {
+          "date": "2026-12-02",
+          "key": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition",
+          "report": "2026-12/2026-12-02-digest.md",
+          "score": 128,
+          "source": "QuSecure Press Releases",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Upgrade to Post-Quantum Cryptography and Crypto-Agility Today: QuSecure Responds to NSA's Call for Immediate Transition",
+          "url": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition"
+        },
+        {
+          "alert_eligible": false,
+          "category": "PQC",
+          "date": "2026-12-02",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "rss_feed_timestamp:watch",
+          "entities": [
+            "QuSecure"
+          ],
+          "historical": true,
+          "key": "https://www.qusecure.com/nsa-post-quantum-cryptography-guidance",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-02T09:00:00+00:00",
+          "score": 62,
+          "source": "QuSecure Press Releases",
+          "source_type": "watch",
+          "summary": "NSA advised an immediate move to post-quantum cryptography. What the guidance means, how to start this week, and what to tell the board.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "NSA's Immediate Post-Quantum Cryptography Guidance: What It Means and What to Do Now",
+          "url": "https://www.qusecure.com/nsa-post-quantum-cryptography-guidance/"
+        }
+      ],
+      "evidence_count": 8,
+      "first_seen": "2026-12-02",
+      "historical_evidence_count": 5,
+      "latest_seen": "2026-12-10",
+      "momentum": "declining",
+      "name": "NSA",
+      "prior_count": 6,
+      "priority": "high",
+      "recent_count": 2,
+      "status": "active",
+      "themes": [
+        "PQC / Crypto Agility"
+      ],
+      "type": "government"
     },
     {
       "aliases": [
@@ -5500,141 +5738,6 @@
         "Quantum Hardware",
         "Quantum Software / Tooling",
         "Standards / Government"
-      ],
-      "type": "company"
-    },
-    {
-      "aliases": [
-        "Google Quantum",
-        "Google AI Quantum"
-      ],
-      "case_sensitive_aliases": [],
-      "current_evidence_count": 5,
-      "evidence": [
-        {
-          "date": "2026-11-19",
-          "key": "https://quantumcomputingreport.com/google-quantum-ai-demonstrates-measurement-contextuality-across-105-qubits-on-willow-processors",
-          "report": "2026-11/2026-11-19-digest.md",
-          "score": 82,
-          "source": "Quantum Computing Report",
-          "themes": [
-            "Quantum Hardware"
-          ],
-          "title": "Google Quantum AI Demonstrates Measurement Contextuality Across 105 Qubits on Willow Processors",
-          "url": "https://quantumcomputingreport.com/google-quantum-ai-demonstrates-measurement-contextuality-across-105-qubits-on-willow-processors"
-        },
-        {
-          "date": "2026-11-10",
-          "key": "https://quantumcomputingreport.com/google-deepmind-and-google-quantum-ai-use-lean-4-to-discover-formally-verified-quantum-algorithms",
-          "report": "2026-11/2026-11-10-digest.md",
-          "score": 79,
-          "source": "Quantum Computing Report",
-          "themes": [
-            "AI Security"
-          ],
-          "title": "Google DeepMind and Google Quantum AI Use Lean 4 to Discover Formally Verified Quantum Algorithms",
-          "url": "https://quantumcomputingreport.com/google-deepmind-and-google-quantum-ai-use-lean-4-to-discover-formally-verified-quantum-algorithms"
-        },
-        {
-          "date": "2026-10-15",
-          "key": "https://quantumcomputingreport.com/google-quantum-ai-deepmind-demonstrate-modular-hyperbolic-codes-for-over-30x-qec-overhead-reduction",
-          "report": "2026-10/2026-10-15-digest.md",
-          "score": 93,
-          "source": "Quantum Computing Report",
-          "themes": [
-            "QEC / Fault Tolerance"
-          ],
-          "title": "Google Quantum AI & DeepMind Demonstrate Modular Hyperbolic Codes for Over 30x QEC Overhead Reduction",
-          "url": "https://quantumcomputingreport.com/google-quantum-ai-deepmind-demonstrate-modular-hyperbolic-codes-for-over-30x-qec-overhead-reduction"
-        },
-        {
-          "date": "2026-10-15",
-          "key": "https://quantumcomputingreport.com/google-quantum-ai-demonstrates-magic-state-cultivation-on-willow-processor-in-science-milestone",
-          "report": "2026-10/2026-10-15-digest.md",
-          "score": 90,
-          "source": "Quantum Computing Report",
-          "themes": [
-            "Quantum Software / Tooling"
-          ],
-          "title": "Google Quantum AI Demonstrates Magic State Cultivation on Willow Processor in Science Milestone",
-          "url": "https://quantumcomputingreport.com/google-quantum-ai-demonstrates-magic-state-cultivation-on-willow-processor-in-science-milestone"
-        },
-        {
-          "date": "2026-06-27",
-          "key": "https://quantumzeitgeist.com/google-quantum-computing",
-          "report": "2026-06/2026-06-27-digest.md",
-          "score": 51,
-          "source": "QuantumNews.ai",
-          "themes": [
-            "Quantum Hardware"
-          ],
-          "title": "Google Quantum Computing",
-          "url": "https://quantumzeitgeist.com/google-quantum-computing"
-        },
-        {
-          "alert_eligible": false,
-          "category": "Quantum Hardware",
-          "date": "2026-03-24",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "explicit_metadata:article:published_time",
-          "entities": [
-            "Google Quantum AI"
-          ],
-          "historical": true,
-          "key": "https://blog.google/innovation-and-ai/technology/research/neutral-atom-quantum-computers",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2026-03-24T00:00:00+00:00",
-          "score": 49,
-          "source": "Google Quantum AI",
-          "source_type": "watch",
-          "summary": "An overview of Google Quantum AI\u2019s work on superconducting and neutral atom quantum computers.",
-          "themes": [
-            "Quantum Hardware"
-          ],
-          "title": "Building superconducting and neutral atom quantum computers",
-          "url": "https://blog.google/innovation-and-ai/technology/research/neutral-atom-quantum-computers/"
-        },
-        {
-          "alert_eligible": false,
-          "category": "Quantum Hardware",
-          "date": "2024-12-09",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "explicit_metadata:article:published_time",
-          "entities": [
-            "Google Quantum AI"
-          ],
-          "historical": true,
-          "key": "https://blog.google/innovation-and-ai/technology/research/google-willow-quantum-chip",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2024-12-09T00:00:00+00:00",
-          "score": 26,
-          "source": "Google Quantum AI",
-          "source_type": "watch",
-          "summary": "Our new quantum chip demonstrates error correction and performance that paves the way to a useful, large-scale quantum computer.",
-          "themes": [
-            "Quantum Hardware"
-          ],
-          "title": "Meet Willow, our state-of-the-art quantum chip",
-          "url": "https://blog.google/innovation-and-ai/technology/research/google-willow-quantum-chip/"
-        }
-      ],
-      "evidence_count": 7,
-      "first_seen": "2024-12-09",
-      "historical_evidence_count": 2,
-      "latest_seen": "2026-11-19",
-      "momentum": "stable",
-      "name": "Google Quantum AI",
-      "prior_count": 0,
-      "priority": "high",
-      "recent_count": 0,
-      "status": "quiet",
-      "themes": [
-        "AI Security",
-        "QEC / Fault Tolerance",
-        "Quantum Hardware",
-        "Quantum Software / Tooling"
       ],
       "type": "company"
     },
@@ -5876,7 +5979,7 @@
           ],
           "historical": true,
           "key": "https://www.qusecure.com/wef-quantum-technologies-ict-leaders",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-08-27T09:00:00+00:00",
           "score": 30,
           "source": "QuSecure Press Releases",
@@ -5900,7 +6003,7 @@
           ],
           "historical": true,
           "key": "https://www.accenture.com/en-us/insights/us-federal-government/future-quantum-speed?country=US",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2025-03-31T15:54:00+00:00",
           "score": 100,
           "source": "Accenture Federal Services Quantum Readiness",
@@ -5924,7 +6027,7 @@
           ],
           "historical": true,
           "key": "https://newsroom.accenture.com/news/2023/qusecure-and-accenture-team-in-first-successful-multi-orbit-communications-link-showcasing-post-quantum-crypto-modernization",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": null,
           "score": 100,
           "source": "Accenture Quantum and PQC News",
@@ -5948,7 +6051,7 @@
           ],
           "historical": true,
           "key": "https://newsroom.accenture.com/news/2024/banco-sabadell-collaborates-with-accenture-and-qusecure-to-advance-quantum-safe-infrastructure",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": null,
           "score": 72,
           "source": "Accenture Quantum and PQC News",
@@ -5972,7 +6075,7 @@
           ],
           "historical": true,
           "key": "https://newsroom.accenture.com/news/2025/accenture-invests-in-qusecure-to-protect-against-future-quantum-threats-with-crypto-agility",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": null,
           "score": 69,
           "source": "Accenture Quantum and PQC News",
@@ -5996,7 +6099,7 @@
           ],
           "historical": true,
           "key": "https://newsroom.accenture.com/news/2023/accenture-invests-in-aliro-quantum-to-establish-secure-quantum-networks",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": null,
           "score": 43,
           "source": "Accenture Quantum and PQC News",
@@ -6028,140 +6131,144 @@
     },
     {
       "aliases": [
-        "National Security Agency"
+        "Google Quantum",
+        "Google AI Quantum"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 3,
+      "current_evidence_count": 5,
       "evidence": [
         {
-          "date": "2026-12-04",
-          "key": "https://thequantuminsider.com/2026/12/04/ibm-supports-nsa-call-accelerate-post-quantum-cryptography-migration",
-          "report": "2026-12/2026-12-04-digest.md",
-          "score": 133,
-          "source": "The Quantum Insider",
+          "date": "2026-11-19",
+          "key": "https://quantumcomputingreport.com/google-quantum-ai-demonstrates-measurement-contextuality-across-105-qubits-on-willow-processors",
+          "report": "2026-11/2026-11-19-digest.md",
+          "score": 82,
+          "source": "Quantum Computing Report",
           "themes": [
-            "PQC / Crypto Agility"
+            "Quantum Hardware"
           ],
-          "title": "IBM Supports NSA Call to Accelerate Post-Quantum Cryptography Migration",
-          "url": "https://thequantuminsider.com/2026/12/04/ibm-supports-nsa-call-accelerate-post-quantum-cryptography-migration"
+          "title": "Google Quantum AI Demonstrates Measurement Contextuality Across 105 Qubits on Willow Processors",
+          "url": "https://quantumcomputingreport.com/google-quantum-ai-demonstrates-measurement-contextuality-across-105-qubits-on-willow-processors"
+        },
+        {
+          "date": "2026-11-10",
+          "key": "https://quantumcomputingreport.com/google-deepmind-and-google-quantum-ai-use-lean-4-to-discover-formally-verified-quantum-algorithms",
+          "report": "2026-11/2026-11-10-digest.md",
+          "score": 79,
+          "source": "Quantum Computing Report",
+          "themes": [
+            "AI Security"
+          ],
+          "title": "Google DeepMind and Google Quantum AI Use Lean 4 to Discover Formally Verified Quantum Algorithms",
+          "url": "https://quantumcomputingreport.com/google-deepmind-and-google-quantum-ai-use-lean-4-to-discover-formally-verified-quantum-algorithms"
+        },
+        {
+          "date": "2026-10-15",
+          "key": "https://quantumcomputingreport.com/google-quantum-ai-deepmind-demonstrate-modular-hyperbolic-codes-for-over-30x-qec-overhead-reduction",
+          "report": "2026-10/2026-10-15-digest.md",
+          "score": 93,
+          "source": "Quantum Computing Report",
+          "themes": [
+            "QEC / Fault Tolerance"
+          ],
+          "title": "Google Quantum AI & DeepMind Demonstrate Modular Hyperbolic Codes for Over 30x QEC Overhead Reduction",
+          "url": "https://quantumcomputingreport.com/google-quantum-ai-deepmind-demonstrate-modular-hyperbolic-codes-for-over-30x-qec-overhead-reduction"
+        },
+        {
+          "date": "2026-10-15",
+          "key": "https://quantumcomputingreport.com/google-quantum-ai-demonstrates-magic-state-cultivation-on-willow-processor-in-science-milestone",
+          "report": "2026-10/2026-10-15-digest.md",
+          "score": 90,
+          "source": "Quantum Computing Report",
+          "themes": [
+            "Quantum Software / Tooling"
+          ],
+          "title": "Google Quantum AI Demonstrates Magic State Cultivation on Willow Processor in Science Milestone",
+          "url": "https://quantumcomputingreport.com/google-quantum-ai-demonstrates-magic-state-cultivation-on-willow-processor-in-science-milestone"
+        },
+        {
+          "date": "2026-06-27",
+          "key": "https://quantumzeitgeist.com/google-quantum-computing",
+          "report": "2026-06/2026-06-27-digest.md",
+          "score": 51,
+          "source": "QuantumNews.ai",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "Google Quantum Computing",
+          "url": "https://quantumzeitgeist.com/google-quantum-computing"
         },
         {
           "alert_eligible": false,
-          "category": "Crypto Agility",
-          "date": "2026-12-03",
+          "category": "Quantum Hardware",
+          "date": "2026-03-24",
           "date_confidence": "high",
           "date_kind": "published",
-          "date_source": "json_ld:datePublished",
+          "date_source": "explicit_metadata:article:published_time",
           "entities": [
-            "Fortanix"
+            "Google Quantum AI"
           ],
           "historical": true,
-          "key": "https://www.fortanix.com/blog/post-quantum-cryptography-migration-accelerates-amid-cryptanalytic-findings",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2026-12-03T00:00:00+00:00",
-          "score": 166,
-          "source": "Fortanix Quantum Security",
+          "key": "https://blog.google/innovation-and-ai/technology/research/neutral-atom-quantum-computers",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-03-24T00:00:00+00:00",
+          "score": 49,
+          "source": "Google Quantum AI",
           "source_type": "watch",
-          "summary": "New lattice cryptanalysis doesn't break ML-KEM or ML-DSA. Learn what experts and the NSA advise, and how Fortanix helps accelerate your PQC migration.",
+          "summary": "An overview of Google Quantum AI\u2019s work on superconducting and neutral atom quantum computers.",
           "themes": [
-            "PQC / Crypto Agility"
+            "Quantum Hardware"
           ],
-          "title": "Post Quantum Cryptography Migration Accelerates Amid Cryptanalytic Findings",
-          "url": "https://www.fortanix.com/blog/post-quantum-cryptography-migration-accelerates-amid-cryptanalytic-findings"
-        },
-        {
-          "alert_eligible": false,
-          "category": "Crypto Agility",
-          "date": "2026-12-03",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "rss_feed_timestamp:watch",
-          "entities": [
-            "QuSecure"
-          ],
-          "historical": true,
-          "key": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2026-12-03T05:00:00+00:00",
-          "score": 128,
-          "source": "QuSecure Press Releases",
-          "source_type": "watch",
-          "summary": "QuSecure advises that organizations should upgrade their most critical systems to post-quantum cryptography (PQC) and crypto-agility now.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Upgrade to Post-Quantum Cryptography and Crypto-Agility Today: QuSecure Responds to NSA's Call for Immediate Transition",
-          "url": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition/"
-        },
-        {
-          "date": "2026-12-03",
-          "key": "https://quantumzeitgeist.com/quantum-safe-systems-nsa-buyers-must",
-          "report": "2026-12/2026-12-03-digest.md",
-          "score": 115,
-          "source": "Quantum Zeitgeist",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "NSA says buyers must demand quantum-safe systems",
-          "url": "https://quantumzeitgeist.com/quantum-safe-systems-nsa-buyers-must"
-        },
-        {
-          "date": "2026-12-02",
-          "key": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition",
-          "report": "2026-12/2026-12-02-digest.md",
-          "score": 128,
-          "source": "QuSecure Press Releases",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Upgrade to Post-Quantum Cryptography and Crypto-Agility Today: QuSecure Responds to NSA's Call for Immediate Transition",
-          "url": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition"
-        },
-        {
-          "alert_eligible": false,
-          "category": "PQC",
-          "date": "2026-12-02",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "rss_feed_timestamp:watch",
-          "entities": [
-            "QuSecure"
-          ],
-          "historical": true,
-          "key": "https://www.qusecure.com/nsa-post-quantum-cryptography-guidance",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2026-12-02T09:00:00+00:00",
-          "score": 62,
-          "source": "QuSecure Press Releases",
-          "source_type": "watch",
-          "summary": "NSA advised an immediate move to post-quantum cryptography. What the guidance means, how to start this week, and what to tell the board.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "NSA's Immediate Post-Quantum Cryptography Guidance: What It Means and What to Do Now",
-          "url": "https://www.qusecure.com/nsa-post-quantum-cryptography-guidance/"
+          "title": "Building superconducting and neutral atom quantum computers",
+          "url": "https://blog.google/innovation-and-ai/technology/research/neutral-atom-quantum-computers/"
         }
       ],
       "evidence_count": 6,
-      "first_seen": "2026-12-02",
-      "historical_evidence_count": 3,
-      "latest_seen": "2026-12-04",
-      "momentum": "declining",
-      "name": "NSA",
-      "prior_count": 6,
+      "first_seen": "2026-03-24",
+      "historical_evidence_count": 1,
+      "latest_seen": "2026-11-19",
+      "momentum": "stable",
+      "name": "Google Quantum AI",
+      "prior_count": 0,
       "priority": "high",
       "recent_count": 0,
       "status": "quiet",
       "themes": [
-        "PQC / Crypto Agility"
+        "AI Security",
+        "QEC / Fault Tolerance",
+        "Quantum Hardware",
+        "Quantum Software / Tooling"
       ],
-      "type": "government"
+      "type": "company"
     },
     {
       "aliases": [],
       "case_sensitive_aliases": [],
       "current_evidence_count": 1,
       "evidence": [
+        {
+          "alert_eligible": false,
+          "category": "Quantum Hardware",
+          "date": "2026-12-09",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "explicit_metadata:datepublished",
+          "entities": [
+            "PsiQuantum"
+          ],
+          "historical": true,
+          "key": "https://www.psiquantum.com/news-import/psiquantum-and-globalfoundries-expand-silicon-photonics-partnership",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-09T13:25:54+00:00",
+          "score": 65,
+          "source": "PsiQuantum News",
+          "source_type": "watch",
+          "summary": "PsiQuantum and GlobalFoundries (GF) today announced a three-year extension and expansion of their silicon photonics partnership to advance the development and manufacturing of leading-edge silicon photonic technologies for utility-scale, fault-tolerant quantum computers.",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "PsiQuantum and GlobalFoundries Expand Silicon Photonics Partnership to Advance Utility-Scale Quantum Computing \u2014 PsiQuantum",
+          "url": "https://www.psiquantum.com/news-import/psiquantum-and-globalfoundries-expand-silicon-photonics-partnership"
+        },
         {
           "date": "2026-09-02",
           "key": "https://quantumcomputingreport.com/psiquantum-and-brookhaven-national-lab-partner-to-develop-fault-tolerant-algorithms-on-construct-platform",
@@ -6186,7 +6293,7 @@
           ],
           "historical": true,
           "key": "https://www.psiquantum.com/news-import/psiquantum-signs-125-million-agreement-with-darpa",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-07-22T13:00:39+00:00",
           "score": 100,
           "source": "PsiQuantum News",
@@ -6210,7 +6317,7 @@
           ],
           "historical": true,
           "key": "https://www.psiquantum.com/news-import/us-department-of-commerce",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-05-21T10:42:56+00:00",
           "score": 16,
           "source": "PsiQuantum News",
@@ -6234,7 +6341,7 @@
           ],
           "historical": true,
           "key": "https://www.psiquantum.com/news-import/utokyo-mitsubishi-partnership",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-04-16T01:00:15+00:00",
           "score": 100,
           "source": "PsiQuantum News",
@@ -6258,7 +6365,7 @@
           ],
           "historical": true,
           "key": "https://www.psiquantum.com/news-import/construct-nvidia-cudaq",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-03-16T20:30:34+00:00",
           "score": 56,
           "source": "PsiQuantum News",
@@ -6271,16 +6378,16 @@
           "url": "https://www.psiquantum.com/news-import/construct-nvidia-cudaq"
         }
       ],
-      "evidence_count": 5,
+      "evidence_count": 6,
       "first_seen": "2026-03-16",
-      "historical_evidence_count": 4,
-      "latest_seen": "2026-09-02",
-      "momentum": "stable",
+      "historical_evidence_count": 5,
+      "latest_seen": "2026-12-09",
+      "momentum": "rising",
       "name": "PsiQuantum",
       "prior_count": 0,
       "priority": "high",
-      "recent_count": 0,
-      "status": "dormant",
+      "recent_count": 1,
+      "status": "active",
       "themes": [
         "Quantum Hardware",
         "Quantum Software / Tooling",
@@ -6307,7 +6414,7 @@
           ],
           "historical": true,
           "key": "https://www.wiz.io/blog/wiz-pqc-readiness-cryptographic-agility",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-12-03T20:09:17+00:00",
           "score": 106,
           "source": "Wiz Post-Quantum Security",
@@ -6321,6 +6428,30 @@
         },
         {
           "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2026-12-03",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "explicit_metadata:article:published_time",
+          "entities": [
+            "Wiz"
+          ],
+          "historical": true,
+          "key": "https://www.wiz.io/ja-jp/blog/wiz-pqc-readiness-cryptographic-agility",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-03T20:09:17+00:00",
+          "score": 51,
+          "source": "Wiz Post-Quantum Security",
+          "source_type": "watch",
+          "summary": "Wiz for PQC Readiness\u3092\u6d3b\u7528\u3057\u3066\u30dd\u30b9\u30c8\u91cf\u5b50\u6697\u53f7\u3078\u306e\u79fb\u884c\u3092\u52a0\u901f\uff1a\u7d99\u7d9a\u7684\u306aCBOM\u30a4\u30f3\u30d9\u30f3\u30c8\u30ea\u3001Security Graph\u306b\u3088\u308b\u30ea\u30b9\u30af\u306e\u512a\u5148\u9806\u4f4d\u4ed8\u3051\u3001\u304a\u3088\u3073\u30ac\u30fc\u30c9\u30ec\u30fc\u30eb\u3002",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "PQC\u5bfe\u5fdc\u6e96\u5099\u5411\u3051Wiz\uff1a\u6697\u53f7\u30a4\u30f3\u30d9\u30f3\u30c8\u30ea\u3068\u79fb\u884c | Wiz \u30d6\u30ed\u30b0",
+          "url": "https://www.wiz.io/ja-jp/blog/wiz-pqc-readiness-cryptographic-agility"
+        },
+        {
+          "alert_eligible": false,
           "category": "PQC",
           "date": "2026-07-02",
           "date_confidence": "high",
@@ -6331,7 +6462,7 @@
           ],
           "historical": true,
           "key": "https://www.wiz.io/blog/white-house-post-quantum-cryptography-executive-order",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-07-02T01:48:01+00:00",
           "score": 100,
           "source": "Wiz Post-Quantum Security",
@@ -6355,7 +6486,7 @@
           ],
           "historical": true,
           "key": "https://www.wiz.io/blog/state-of-post-quantum-cryptography",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-05-28T13:34:55+00:00",
           "score": 44,
           "source": "Wiz Post-Quantum Security",
@@ -6379,7 +6510,7 @@
           ],
           "historical": true,
           "key": "https://www.wiz.io/academy/cloud-security/post-quantum-cryptography",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-01-16T14:10:56+00:00",
           "score": 50,
           "source": "Wiz Post-Quantum Security",
@@ -6403,7 +6534,7 @@
           ],
           "historical": true,
           "key": "https://www.wiz.io/blog/preparing-for-post-quantum-cryptography",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-01-08T14:51:34+00:00",
           "score": 50,
           "source": "Wiz Post-Quantum Security",
@@ -6416,13 +6547,13 @@
           "url": "https://www.wiz.io/blog/preparing-for-post-quantum-cryptography"
         }
       ],
-      "evidence_count": 5,
+      "evidence_count": 6,
       "first_seen": "2026-01-08",
-      "historical_evidence_count": 5,
+      "historical_evidence_count": 6,
       "latest_seen": "2026-12-03",
       "momentum": "declining",
       "name": "Wiz",
-      "prior_count": 1,
+      "prior_count": 2,
       "priority": "high",
       "recent_count": 0,
       "status": "quiet",
@@ -6523,7 +6654,7 @@
           ],
           "historical": true,
           "key": "http://www.ietf.org/blog/iab-pq-workshop-impressions",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-11-12T23:16:00+00:00",
           "score": 50,
           "source": "IETF Post-Quantum Updates",
@@ -6559,7 +6690,7 @@
           ],
           "historical": true,
           "key": "http://www.ietf.org/blog/iab-pq-workshop-cfp",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-08-27T18:16:00+00:00",
           "score": 50,
           "source": "IETF Post-Quantum Updates",
@@ -6583,7 +6714,7 @@
           ],
           "historical": true,
           "key": "https://datatracker.ietf.org/group/pquip/about",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": null,
           "score": 62,
           "source": "IETF PQUIP",
@@ -6728,7 +6859,7 @@
           ],
           "historical": true,
           "key": "https://www.lockheedmartin.com/en-us/news/features/2026/the-quantum-opportunity-beyond-computing.html",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": null,
           "score": 18,
           "source": "Lockheed Martin Quantum Technology",
@@ -6752,7 +6883,7 @@
           ],
           "historical": true,
           "key": "https://www.lockheedmartin.com/en-us/news/features/2026/Quantum-Innovation-Center-Advances-Quantum-Capabilities-with-Speed-and-Scale.html",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": null,
           "score": 16,
           "source": "Lockheed Martin Quantum Technology",
@@ -6803,7 +6934,7 @@
           ],
           "historical": true,
           "key": "https://www.boozallen.com/insights/fast-tracking-results/advancing-quantum-technology.html",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-09-29T00:00:00+00:00",
           "score": 100,
           "source": "Booz Allen Quantum and PQC",
@@ -6839,7 +6970,7 @@
           ],
           "historical": true,
           "key": "https://www.boozallen.com/insights/velocity/from-the-frontlines-of-post-quantum-cryptography.html",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2025-02-06T00:00:00+00:00",
           "score": 50,
           "source": "Booz Allen Quantum and PQC",
@@ -6963,7 +7094,7 @@
           ],
           "historical": true,
           "key": "https://quantumcomputinginc.com/news/press-releases/2026/quantum-computing-inc.-announces-framework-agreement-with-planck-dynamics-to-deploy-neurawave-photonic-reservoir-computer-as-a-foundational-platform-for-next-generation-ai-applications",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": null,
           "score": 28,
           "source": "QCi Press Releases",
@@ -6987,7 +7118,7 @@
           ],
           "historical": true,
           "key": "https://quantumcomputinginc.com/news/press-releases/2026/quantum-computing-inc.-to-showcase-quantum-secure-communications-beyond-quantum-key-distribution-at-ecoc-2026",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": null,
           "score": 24,
           "source": "QCi Press Releases",
@@ -7011,7 +7142,7 @@
           ],
           "historical": true,
           "key": "https://quantumcomputinginc.com/news/press-releases/2026/quantum-computing-inc.-expands-global-quantum-adoption-through-new-hamad-bin-khalifa-university-framework-agreement",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": null,
           "score": 19,
           "source": "QCi Press Releases",
@@ -7119,7 +7250,7 @@
           ],
           "historical": true,
           "key": "https://quantum.microsoft.com/en-us/insights/blogs/scalable-logical-qubits",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-09-22T00:00:00+00:00",
           "score": 75,
           "source": "Microsoft Quantum Blog",
@@ -7218,7 +7349,7 @@
           ],
           "historical": true,
           "key": "https://www.deloitte.com/content/dam/assets-shared/docs/services/risk-advisory/2024/intro-to-deloitte-crypto-inventory-methodology.pdf",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": null,
           "score": 43,
           "source": "Deloitte Quantum Cyber Readiness",
@@ -8424,7 +8555,7 @@
           ],
           "historical": true,
           "key": "https://www.intel.com/content/www/us/en/research/quantum-computing.html",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": null,
           "score": 12,
           "source": "Intel Quantum Research",
@@ -8750,7 +8881,7 @@
           ],
           "historical": true,
           "key": "https://research.ibm.com/blog/pelagos",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-11-16T15:59:00+00:00",
           "score": 91,
           "source": "IBM Research Quantum and Cryptography",
@@ -9029,6 +9160,30 @@
           "url": "https://quantumcomputingreport.com/jpmorganchase-and-infleqtion-test-30-logical-qubits-on-a-mortgage-pooling-problem"
         },
         {
+          "alert_eligible": false,
+          "category": "Quantum Hardware",
+          "date": "2026-12-09",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "explicit_metadata:datepublished",
+          "entities": [
+            "PsiQuantum"
+          ],
+          "historical": true,
+          "key": "https://www.psiquantum.com/news-import/psiquantum-and-globalfoundries-expand-silicon-photonics-partnership",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-09T13:25:54+00:00",
+          "score": 65,
+          "source": "PsiQuantum News",
+          "source_type": "watch",
+          "summary": "PsiQuantum and GlobalFoundries (GF) today announced a three-year extension and expansion of their silicon photonics partnership to advance the development and manufacturing of leading-edge silicon photonic technologies for utility-scale, fault-tolerant quantum computers.",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "PsiQuantum and GlobalFoundries Expand Silicon Photonics Partnership to Advance Utility-Scale Quantum Computing \u2014 PsiQuantum",
+          "url": "https://www.psiquantum.com/news-import/psiquantum-and-globalfoundries-expand-silicon-photonics-partnership"
+        },
+        {
           "date": "2026-12-06",
           "key": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing",
           "report": "2026-12/2026-12-06-digest.md",
@@ -9148,7 +9303,7 @@
           ],
           "historical": true,
           "key": "https://research.ibm.com/blog/pelagos",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-11-16T15:59:00+00:00",
           "score": 91,
           "source": "IBM Research Quantum and Cryptography",
@@ -9292,7 +9447,7 @@
           ],
           "historical": true,
           "key": "https://quantum.microsoft.com/en-us/insights/blogs/scalable-logical-qubits",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-09-22T00:00:00+00:00",
           "score": 75,
           "source": "Microsoft Quantum Blog",
@@ -9507,29 +9662,17 @@
           ],
           "title": "New Plaquette Framework for Benchmarking Fault-Tolerant Quantum Computers",
           "url": "https://quantumzeitgeist.com/plaquette-framework-benchmarking-ftqc"
-        },
-        {
-          "date": "2026-07-07",
-          "key": "https://quantumzeitgeist.com/oratomic-fault-tolerant-quantum-computer-300m-funding",
-          "report": "2026-07/2026-07-07-digest.md",
-          "score": 83,
-          "source": "QuantumNews.ai",
-          "themes": [
-            "QEC / Fault Tolerance"
-          ],
-          "title": "$300M Series A Fuels Oratomic\u2019s Fault-Tolerant Quantum Computer Build",
-          "url": "https://quantumzeitgeist.com/oratomic-fault-tolerant-quantum-computer-300m-funding"
         }
       ],
       "evidence_count": 46,
       "first_seen": "2026-03-16",
       "historical_evidence_count": 4,
       "latest_seen": "2026-12-12",
-      "momentum": "declining",
+      "momentum": "stable",
       "name": "Logical qubits",
       "prior_count": 3,
       "priority": "critical",
-      "recent_count": 2,
+      "recent_count": 3,
       "status": "active",
       "themes": [
         "QEC / Fault Tolerance",
@@ -9552,6 +9695,54 @@
       "current_evidence_count": 21,
       "evidence": [
         {
+          "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2026-12-10",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "json_ld:datePublished",
+          "entities": [
+            "Keyfactor"
+          ],
+          "historical": true,
+          "key": "https://www.keyfactor.com/blog/traditional-x-509-vs-merkle-tree-certificates",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-10T18:20:18+00:00",
+          "score": 81,
+          "source": "Keyfactor Quantum and Crypto-Agility",
+          "source_type": "watch",
+          "summary": "Post-quantum keys make X.509 certificates 10x larger. See how Merkle Tree Certificates fix size, trust and issuance, and what PKI teams should do.Traditional",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Traditional X.509 vs Merkle Tree Certificates: What Changes in a Post-Quantum World",
+          "url": "https://www.keyfactor.com/blog/traditional-x-509-vs-merkle-tree-certificates/"
+        },
+        {
+          "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2026-12-07",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "rss_feed_timestamp:watch",
+          "entities": [
+            "QuSecure"
+          ],
+          "historical": true,
+          "key": "https://www.qusecure.com/how-to-evaluate-pqc-and-crypto-agility-platforms",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-07T09:30:00+00:00",
+          "score": 88,
+          "source": "QuSecure Press Releases",
+          "source_type": "watch",
+          "summary": "Criteria for evaluating PQC and crypto-agility platforms: discovery with remediation, legacy coverage, change by policy, data residency, and evidence.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "How to Evaluate PQC and Crypto-Agility Platforms",
+          "url": "https://www.qusecure.com/how-to-evaluate-pqc-and-crypto-agility-platforms/"
+        },
+        {
           "date": "2026-12-06",
           "key": "https://www.qusecure.com/full-stack-crypto-agility",
           "report": "2026-12/2026-12-06-digest.md",
@@ -9566,6 +9757,54 @@
         {
           "alert_eligible": false,
           "category": "Crypto Agility",
+          "date": "2026-12-06",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "rss_feed_timestamp:watch",
+          "entities": [
+            "QuSecure"
+          ],
+          "historical": true,
+          "key": "https://www.qusecure.com/full-stack-crypto-agility",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-06T09:00:00+00:00",
+          "score": 76,
+          "source": "QuSecure Press Releases",
+          "source_type": "watch",
+          "summary": "Full Stack Crypto-Agility means discovering, modernizing, managing and enforcing cryptography under one policy, so changing algorithms is a policy change.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Full Stack Crypto-Agility Explained",
+          "url": "https://www.qusecure.com/full-stack-crypto-agility/"
+        },
+        {
+          "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2026-12-05",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "json_ld:datePublished",
+          "entities": [
+            "Keyfactor"
+          ],
+          "historical": true,
+          "key": "https://www.keyfactor.com/blog/25-years-of-trust-designing-ejbca-for-the-next-cryptographic-transition",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-05T04:19:18+00:00",
+          "score": 28,
+          "source": "Keyfactor Quantum and Crypto-Agility",
+          "source_type": "watch",
+          "summary": "Keyfactor\u2019s goal is to keep evolving EJBCA so users can prepare for PQC migration and build the ability to adapt to future changes.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "25 Years of Trust: Designing EJBCA for the Next Cryptographic Transition",
+          "url": "https://www.keyfactor.com/blog/25-years-of-trust-designing-ejbca-for-the-next-cryptographic-transition/"
+        },
+        {
+          "alert_eligible": false,
+          "category": "Crypto Agility",
           "date": "2026-12-03",
           "date_confidence": "high",
           "date_kind": "published",
@@ -9575,7 +9814,7 @@
           ],
           "historical": true,
           "key": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-12-03T05:00:00+00:00",
           "score": 128,
           "source": "QuSecure Press Releases",
@@ -9599,7 +9838,7 @@
           ],
           "historical": true,
           "key": "https://www.wiz.io/blog/wiz-pqc-readiness-cryptographic-agility",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-12-03T20:09:17+00:00",
           "score": 106,
           "source": "Wiz Post-Quantum Security",
@@ -9613,6 +9852,30 @@
         },
         {
           "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2026-12-03",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "explicit_metadata:article:published_time",
+          "entities": [
+            "Wiz"
+          ],
+          "historical": true,
+          "key": "https://www.wiz.io/ja-jp/blog/wiz-pqc-readiness-cryptographic-agility",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-03T20:09:17+00:00",
+          "score": 51,
+          "source": "Wiz Post-Quantum Security",
+          "source_type": "watch",
+          "summary": "Wiz for PQC Readiness\u3092\u6d3b\u7528\u3057\u3066\u30dd\u30b9\u30c8\u91cf\u5b50\u6697\u53f7\u3078\u306e\u79fb\u884c\u3092\u52a0\u901f\uff1a\u7d99\u7d9a\u7684\u306aCBOM\u30a4\u30f3\u30d9\u30f3\u30c8\u30ea\u3001Security Graph\u306b\u3088\u308b\u30ea\u30b9\u30af\u306e\u512a\u5148\u9806\u4f4d\u4ed8\u3051\u3001\u304a\u3088\u3073\u30ac\u30fc\u30c9\u30ec\u30fc\u30eb\u3002",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "PQC\u5bfe\u5fdc\u6e96\u5099\u5411\u3051Wiz\uff1a\u6697\u53f7\u30a4\u30f3\u30d9\u30f3\u30c8\u30ea\u3068\u79fb\u884c | Wiz \u30d6\u30ed\u30b0",
+          "url": "https://www.wiz.io/ja-jp/blog/wiz-pqc-readiness-cryptographic-agility"
+        },
+        {
+          "alert_eligible": false,
           "category": "PQC",
           "date": "2026-12-03",
           "date_confidence": "high",
@@ -9623,7 +9886,7 @@
           ],
           "historical": true,
           "key": "https://www.keyfactor.com/blog/implementing-quantum-resistant-cryptography-key-steps",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-12-03T18:22:31+00:00",
           "score": 46,
           "source": "Keyfactor Quantum and Crypto-Agility",
@@ -9647,7 +9910,7 @@
           ],
           "historical": true,
           "key": "https://www.keyfactor.com/blog/how-hybrid-cryptography-works",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-12-03T19:10:29+00:00",
           "score": 46,
           "source": "Keyfactor Quantum and Crypto-Agility",
@@ -9695,7 +9958,7 @@
           ],
           "historical": true,
           "key": "https://www.qusecure.com/when-encryption-breaks",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-12-01T09:00:00+00:00",
           "score": 54,
           "source": "QuSecure Press Releases",
@@ -9710,30 +9973,6 @@
         {
           "alert_eligible": false,
           "category": "Crypto Agility",
-          "date": "2026-11-30",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "rss_feed_timestamp:watch",
-          "entities": [
-            "QuSecure"
-          ],
-          "historical": true,
-          "key": "https://www.qusecure.com/has-ai-broken-encryption",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2026-11-30T09:00:00+00:00",
-          "score": 68,
-          "source": "QuSecure Press Releases",
-          "source_type": "watch",
-          "summary": "AI hasn't broken encryption. What the rumors said, what Anthropic published, and why the real lesson is crypto-agility.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "The AI encryption rumors, explained",
-          "url": "https://www.qusecure.com/has-ai-broken-encryption/"
-        },
-        {
-          "alert_eligible": false,
-          "category": "Crypto Agility",
           "date": "2026-11-12",
           "date_confidence": "high",
           "date_kind": "published",
@@ -9743,7 +9982,7 @@
           ],
           "historical": true,
           "key": "https://www.fortanix.com/blog/practical-roadmap-for-post-quantum-cryptography-pqc-migration",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-11-12T00:00:00+00:00",
           "score": 116,
           "source": "Fortanix Quantum Security",
@@ -9766,30 +10005,6 @@
           ],
           "title": "Crypto Agility: Cut the Cost of Security Updates | Thales",
           "url": "https://cpl.thalesgroup.com/blog/encryption/crypto-agility-cost-of-security-updates"
-        },
-        {
-          "alert_eligible": false,
-          "category": "PQC",
-          "date": "2026-10-29",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "json_ld:datePublished",
-          "entities": [
-            "Keyfactor"
-          ],
-          "historical": true,
-          "key": "https://www.keyfactor.com/blog/ai-is-changing-the-clock-on-cryptography",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2026-10-29T20:48:45+00:00",
-          "score": 26,
-          "source": "Keyfactor Quantum and Crypto-Agility",
-          "source_type": "watch",
-          "summary": "The organizations that will be best prepared for the future haven\u2019t simply picked the \u2018perfect\u2019 algorithm to prevent either an AI or PQC breakthrough.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "AI is Changing the Clock on Cryptography",
-          "url": "https://www.keyfactor.com/blog/ai-is-changing-the-clock-on-cryptography/"
         },
         {
           "date": "2026-10-07",
@@ -9827,7 +10042,7 @@
           ],
           "historical": true,
           "key": "https://www.fortanix.com/blog/post-quantum-cryptography-pqc-readiness-guide",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-10-05T00:00:00+00:00",
           "score": 139,
           "source": "Fortanix Quantum Security",
@@ -9923,7 +10138,7 @@
           ],
           "historical": true,
           "key": "https://www.qusecure.com/qusecure-army-project-convergence-capstone-6-trl-7",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-09-02T05:00:00+00:00",
           "score": 118,
           "source": "QuSecure Press Releases",
@@ -9947,7 +10162,7 @@
           ],
           "historical": true,
           "key": "https://www.qusecure.com/omb-m-23-02-federal-cryptographic-inventory",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-08-30T11:00:00+00:00",
           "score": 43,
           "source": "QuSecure Press Releases",
@@ -9971,7 +10186,7 @@
           ],
           "historical": true,
           "key": "https://www.qusecure.com/pci-dss-4-0-cryptographic-inventory",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-08-30T09:00:00+00:00",
           "score": 39,
           "source": "QuSecure Press Releases",
@@ -9994,30 +10209,6 @@
           ],
           "title": "SEALSQ Highlights Role of Crypto-Agility in Preparing for Future Cryptographic Threats",
           "url": "https://thequantuminsider.com/2026/08/03/sealsq-hardware-based-crypto-agility-ai-accelerates-cryptanalysis"
-        },
-        {
-          "alert_eligible": false,
-          "category": "Crypto Agility",
-          "date": "2026-08-03",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "rss_feed_timestamp:watch",
-          "entities": [
-            "QuSecure"
-          ],
-          "historical": true,
-          "key": "https://www.qusecure.com/it-brief-gartner-crypto-agility-recognition",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2026-08-03T17:47:17+00:00",
-          "score": 45,
-          "source": "QuSecure Press Releases",
-          "source_type": "watch",
-          "summary": "IT Brief on QuSecure named a Sample Vendor for crypto agility in three Gartner Hype Cycle reports, across zero trust, application and data security.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "QuSecure Featured in IT Brief: Gartner Recognizes QuSecure for Crypto Agility",
-          "url": "https://www.qusecure.com/it-brief-gartner-crypto-agility-recognition/"
         },
         {
           "date": "2026-07-31",
@@ -10046,30 +10237,6 @@
         {
           "alert_eligible": false,
           "category": "Crypto Agility",
-          "date": "2026-07-31",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "rss_feed_timestamp:watch",
-          "entities": [
-            "QuSecure"
-          ],
-          "historical": true,
-          "key": "https://www.qusecure.com/qusecure-gartner-hype-cycle-crypto-agility",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2026-07-31T15:00:33+00:00",
-          "score": 76,
-          "source": "QuSecure Press Releases",
-          "source_type": "watch",
-          "summary": "Gartner named QuSecure a Sample Vendor for crypto-agility in three Hype Cycle reports, on changing algorithms without rebuilding systems.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "QuSecure Recognized as a Sample Vendor for Crypto-Agility in Three Separate Gartner\u00ae Hype Cycle\u2122 Reports",
-          "url": "https://www.qusecure.com/qusecure-gartner-hype-cycle-crypto-agility/"
-        },
-        {
-          "alert_eligible": false,
-          "category": "Crypto Agility",
           "date": "2026-07-30",
           "date_confidence": "high",
           "date_kind": "published",
@@ -10079,7 +10246,7 @@
           ],
           "historical": true,
           "key": "https://www.fortanix.com/blog/quantum-safe-encryption-with-hsm-preparing-for-the-future",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-07-30T00:00:00+00:00",
           "score": 103,
           "source": "Fortanix Quantum Security",
@@ -10175,7 +10342,7 @@
           ],
           "historical": true,
           "key": "https://www.fortanix.com/blog/guide-to-mastering-data-security-in-post-quantum-world",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-02-04T00:00:00+00:00",
           "score": 112,
           "source": "Fortanix Quantum Security",
@@ -10199,7 +10366,7 @@
           ],
           "historical": true,
           "key": "https://www.fortanix.com/blog/how-crypto-agility-defines-the-next-gen-hsm",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-01-15T00:00:00+00:00",
           "score": 55,
           "source": "Fortanix Quantum Security",
@@ -10223,7 +10390,7 @@
           ],
           "historical": true,
           "key": "https://www.fortanix.com/blog/quantum-data-governance-securing-ai-training-data-in-a-post-quantum-world",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-01-14T00:00:00+00:00",
           "score": 100,
           "source": "Fortanix Quantum Security",
@@ -10234,41 +10401,17 @@
           ],
           "title": "Quantum Data Governance: Securing AI Training Data in a Post-Quantum World",
           "url": "https://www.fortanix.com/blog/quantum-data-governance-securing-ai-training-data-in-a-post-quantum-world"
-        },
-        {
-          "alert_eligible": false,
-          "category": "PQC",
-          "date": "2025-08-06",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "json_ld:datePublished",
-          "entities": [
-            "Fortanix"
-          ],
-          "historical": true,
-          "key": "https://www.fortanix.com/blog/quantum-key-encryption-in-a-post-quantum-world",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
-          "published_at": "2025-08-06T00:00:00+00:00",
-          "score": 50,
-          "source": "Fortanix Quantum Security",
-          "source_type": "watch",
-          "summary": "Prepare for the quantum era with cryptographic agility\u2014learn how quantum key encryption & post-quantum strategies safeguard your data from future threats.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Quantum Key Encryption in a Post-Quantum World",
-          "url": "https://www.fortanix.com/blog/quantum-key-encryption-in-a-post-quantum-world"
         }
       ],
-      "evidence_count": 43,
+      "evidence_count": 44,
       "first_seen": "2025-08-06",
-      "historical_evidence_count": 22,
-      "latest_seen": "2026-12-06",
+      "historical_evidence_count": 23,
+      "latest_seen": "2026-12-10",
       "momentum": "declining",
       "name": "Crypto-agility",
-      "prior_count": 8,
+      "prior_count": 9,
       "priority": "critical",
-      "recent_count": 1,
+      "recent_count": 4,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -10296,7 +10439,7 @@
           ],
           "historical": true,
           "key": "https://www.fortanix.com/blog/post-quantum-cryptography-migration-accelerates-amid-cryptanalytic-findings",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-12-03T00:00:00+00:00",
           "score": 166,
           "source": "Fortanix Quantum Security",
@@ -10320,7 +10463,7 @@
           ],
           "historical": true,
           "key": "https://research.ibm.com/blog/anthropic-pqc-security",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-12-01T06:00:00+00:00",
           "score": 154,
           "source": "IBM Research Quantum and Cryptography",
@@ -10476,7 +10619,7 @@
           ],
           "historical": true,
           "key": "https://www.fortanix.com/blog/post-quantum-cryptography-migration-accelerates-amid-cryptanalytic-findings",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-12-03T00:00:00+00:00",
           "score": 166,
           "source": "Fortanix Quantum Security",
@@ -10500,7 +10643,7 @@
           ],
           "historical": true,
           "key": "https://www.qusecure.com/afgsc-post-quantum-certified-defense-system-case-study",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-12-02T09:00:00+00:00",
           "score": 90,
           "source": "QuSecure Press Releases",
@@ -10524,7 +10667,7 @@
           ],
           "historical": true,
           "key": "https://research.ibm.com/blog/anthropic-pqc-security",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-12-01T06:00:00+00:00",
           "score": 154,
           "source": "IBM Research Quantum and Cryptography",
@@ -10580,6 +10723,54 @@
       "momentum": "declining",
       "name": "ML-KEM",
       "prior_count": 5,
+      "priority": "critical",
+      "recent_count": 1,
+      "status": "active",
+      "themes": [
+        "PQC / Crypto Agility"
+      ],
+      "type": "technology"
+    },
+    {
+      "aliases": [
+        "CNSA Suite 2.0",
+        "Commercial National Security Algorithm Suite 2.0"
+      ],
+      "case_sensitive_aliases": [],
+      "current_evidence_count": 0,
+      "evidence": [
+        {
+          "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2026-12-07",
+          "date_confidence": "high",
+          "date_kind": "unknown",
+          "date_source": "explicit_metadata:ionq_article_header",
+          "entities": [
+            "IonQ"
+          ],
+          "historical": true,
+          "key": "https://ionq.com/blog/the-post-quantum-perimeter-and-how-ionq-and-elisity-use-zero-trust-to-strengthen-enterprise-cybersecurity",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-07T00:00:00+00:00",
+          "score": 92,
+          "source": "IonQ Technical Blog",
+          "source_type": "watch",
+          "summary": "For CIOs and CISOs, enterprise risk is an ever-present threat. Whether it\u2019s AI-driven attacks, ransomware and polymorphic malware that compromise flat, non-segmented networks or \u201cQ-Day,\u201d the point when cryptographically relevant quantum computers break public-key standards like RSA and ECC \u2013 constant vigilance is required. Federal guidance including NSA\u2019s CNSA 2.0 and OMB Memorandum M-26-15, sets migration timelines for the federal systems each document covers.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "IonQ | The Post-Quantum Perimeter and How IonQ and Elisity Use \u201cZero Trust\u201d to Strengthen Enterprise Cybersecurity",
+          "url": "https://ionq.com/blog/the-post-quantum-perimeter-and-how-ionq-and-elisity-use-zero-trust-to-strengthen-enterprise-cybersecurity"
+        }
+      ],
+      "evidence_count": 1,
+      "first_seen": "2026-12-07",
+      "historical_evidence_count": 1,
+      "latest_seen": "2026-12-07",
+      "momentum": "rising",
+      "name": "CNSA 2.0",
+      "prior_count": 0,
       "priority": "critical",
       "recent_count": 1,
       "status": "active",
@@ -10693,7 +10884,7 @@
           ],
           "historical": true,
           "key": "https://ionq.com/blog/pqc-and-qkd-what-mission-owners-need-to-know-about-quantum-era-security",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-11-23T00:00:00+00:00",
           "score": 70,
           "source": "IonQ Technical Blog",
@@ -10849,7 +11040,7 @@
           ],
           "historical": true,
           "key": "https://ionq.com/blog/leading-with-proof-ionqs-blueprint-for-quantum-safe-enterprise-security",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-10-26T00:00:00+00:00",
           "score": 106,
           "source": "IonQ Technical Blog",
@@ -10993,7 +11184,7 @@
           ],
           "historical": true,
           "key": "https://www.qusecure.com/wef-quantum-technologies-ict-leaders",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": "2026-08-27T09:00:00+00:00",
           "score": 30,
           "source": "QuSecure Press Releases",
@@ -11113,7 +11304,7 @@
           ],
           "historical": true,
           "key": "https://quantumcomputinginc.com/news/press-releases/2026/quantum-computing-inc.-to-showcase-quantum-secure-communications-beyond-quantum-key-distribution-at-ecoc-2026",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": null,
           "score": 24,
           "source": "QCi Press Releases",
@@ -11740,7 +11931,7 @@
           ],
           "historical": true,
           "key": "https://www.lockheedmartin.com/en-us/news/features/2026/the-quantum-opportunity-beyond-computing.html",
-          "observed_at": "2026-12-06T11:17:42.648949+00:00",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
           "published_at": null,
           "score": 18,
           "source": "Lockheed Martin Quantum Technology",
@@ -11825,16 +12016,6 @@
   "unseen_technologies": [
     {
       "aliases": [
-        "CNSA Suite 2.0",
-        "Commercial National Security Algorithm Suite 2.0"
-      ],
-      "case_sensitive_aliases": [],
-      "name": "CNSA 2.0",
-      "priority": "critical",
-      "type": "technology"
-    },
-    {
-      "aliases": [
         "FIPS 205",
         "SPHINCS"
       ],
@@ -11844,6 +12025,6 @@
       "type": "technology"
     }
   ],
-  "updated_at": "2026-12-13T11:10:57.157719+00:00",
+  "updated_at": "2026-12-13T16:55:23.524647+00:00",
   "version": 2
 }

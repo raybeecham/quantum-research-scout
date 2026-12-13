@@ -38,12 +38,12 @@
   "organizations": [
     {
       "confidence": "high",
-      "evidence_count": 14,
-      "historical_evidence_count": 1,
-      "latest_evidence_at": "2026-12-02",
+      "evidence_count": 15,
+      "historical_evidence_count": 2,
+      "latest_evidence_at": "2026-12-06",
       "name": "NIST",
       "priority": "critical",
-      "source_count": 7,
+      "source_count": 8,
       "stage": "production",
       "stage_label": "Production",
       "stage_rank": 5,
@@ -92,6 +92,21 @@
           "source": "Quantum Zeitgeist",
           "title": "NIST Defines Crypto-Agility as Key to PQC Resilience Says Microsoft",
           "url": "https://quantumzeitgeist.com/microsoft-nist-defines-crypto-agility-key"
+        },
+        {
+          "date": "2026-12-06",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "historical": true,
+          "matched_patterns": [
+            "pqc"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "QuSecure Press Releases",
+          "title": "Anthropic and OpenAI's Cryptography Statement, Explained",
+          "url": "https://www.qusecure.com/anthropic-openai-cryptography-statement/"
         },
         {
           "date": "2026-10-28",
@@ -153,30 +168,15 @@
           "source": "Quantum Computing Report",
           "title": "Florida Atlantic University Receives NIST Grant to Build South Florida Quantum Cybersecurity Workforce Ecosystem",
           "url": "https://quantumcomputingreport.com/florida-atlantic-university-receives-nist-grant-to-build-south-florida-quantum-cybersecurity-workforce-ecosystem"
-        },
-        {
-          "date": "2026-10-06",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "quantum cyber"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "The Quantum Insider",
-          "title": "FAU Receives $200,000 NIST Award for Quantum Cybersecurity Workforce",
-          "url": "https://thequantuminsider.com/2026/10/06/fau-nist-grant-quantum-cybersecurity-workforce"
         }
       ],
       "type": "government"
     },
     {
       "confidence": "high",
-      "evidence_count": 13,
-      "historical_evidence_count": 0,
-      "latest_evidence_at": "2026-12-04",
+      "evidence_count": 14,
+      "historical_evidence_count": 1,
+      "latest_evidence_at": "2026-12-10",
       "name": "Cisco",
       "priority": "high",
       "source_count": 3,
@@ -198,6 +198,21 @@
           "source": "Cisco Quantum-Safe Updates",
           "title": "AI Just Stress-Tested Post-Quantum Cryptography. Don\u2019t Pause. Accelerate.",
           "url": "https://blogs.cisco.com/security/ai-just-stress-tested-post-quantum-cryptography-dont-pause-accelerate"
+        },
+        {
+          "date": "2026-12-10",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "historical": true,
+          "matched_patterns": [
+            "readiness"
+          ],
+          "observed_stage": "planning",
+          "observed_stage_label": "Planning",
+          "rank": 3,
+          "source": "Cisco Quantum-Safe Updates",
+          "title": "From \u201cAre We Ready?\u201d to \u201cHere\u2019s Our Plan\u201d: Quantum Readiness Roadmap with Cisco IQ",
+          "url": "https://blogs.cisco.com/customerexperience/from-are-we-ready-to-heres-our-plan-quantum-readiness-roadmap-with-cisco-iq"
         },
         {
           "date": "2026-10-22",
@@ -288,30 +303,15 @@
           "source": "Cisco Quantum-Safe Updates",
           "title": "PQC for Dummies\u2014Cisco Special Edition: Why we wrote it",
           "url": "https://blogs.cisco.com/networking/pqc-for-dummies-cisco-special-edition-why-we-wrote-it"
-        },
-        {
-          "date": "2026-09-01",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "Cisco Quantum-Safe Updates",
-          "title": "Post-Quantum Key Exchange on Cisco Routers \u2013 IPsec Series, Part 9",
-          "url": "https://blogs.cisco.com/developer/post-quantum-key-exchange-on-cisco-routers-ipsec-series-part-9"
         }
       ],
       "type": "company"
     },
     {
       "confidence": "high",
-      "evidence_count": 6,
-      "historical_evidence_count": 5,
-      "latest_evidence_at": "2026-11-23",
+      "evidence_count": 7,
+      "historical_evidence_count": 6,
+      "latest_evidence_at": "2026-12-07",
       "name": "IonQ",
       "priority": "high",
       "source_count": 2,
@@ -333,6 +333,22 @@
           "source": "IonQ Technical Blog",
           "title": "IonQ | Innovating, Manufacturing, and Scaling: Highlights from IonQ Investor Day 2026",
           "url": "https://ionq.com/blog/innovating-manufacturing-and-scaling-highlights-from-ionq-investor-day-2026"
+        },
+        {
+          "date": "2026-12-07",
+          "date_confidence": "high",
+          "date_kind": "unknown",
+          "historical": true,
+          "matched_patterns": [
+            "post-quantum",
+            "cnsa 2.0"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "IonQ Technical Blog",
+          "title": "IonQ | The Post-Quantum Perimeter and How IonQ and Elisity Use \u201cZero Trust\u201d to Strengthen Enterprise Cybersecurity",
+          "url": "https://ionq.com/blog/the-post-quantum-perimeter-and-how-ionq-and-elisity-use-zero-trust-to-strengthen-enterprise-cybersecurity"
         },
         {
           "date": "2026-11-23",
@@ -553,9 +569,9 @@
     },
     {
       "confidence": "high",
-      "evidence_count": 28,
-      "historical_evidence_count": 20,
-      "latest_evidence_at": "2026-12-06",
+      "evidence_count": 29,
+      "historical_evidence_count": 21,
+      "latest_evidence_at": "2026-12-10",
       "name": "QuSecure",
       "priority": "high",
       "source_count": 4,
@@ -610,6 +626,21 @@
           "url": "https://www.qusecure.com/oil-gas-critical-infrastructure-post-quantum-case-study/"
         },
         {
+          "date": "2026-12-07",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "historical": true,
+          "matched_patterns": [
+            "crypto-agility"
+          ],
+          "observed_stage": "planning",
+          "observed_stage_label": "Planning",
+          "rank": 3,
+          "source": "QuSecure Press Releases",
+          "title": "How to Evaluate PQC and Crypto-Agility Platforms",
+          "url": "https://www.qusecure.com/how-to-evaluate-pqc-and-crypto-agility-platforms/"
+        },
+        {
           "date": "2026-12-06",
           "date_confidence": "unknown",
           "date_kind": "unknown",
@@ -623,6 +654,21 @@
           "source": "QuSecure Press Releases",
           "title": "Full Stack Crypto-Agility Explained",
           "url": "https://www.qusecure.com/full-stack-crypto-agility"
+        },
+        {
+          "date": "2026-12-06",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "historical": true,
+          "matched_patterns": [
+            "crypto-agility"
+          ],
+          "observed_stage": "planning",
+          "observed_stage_label": "Planning",
+          "rank": 3,
+          "source": "QuSecure Press Releases",
+          "title": "Full Stack Crypto-Agility Explained",
+          "url": "https://www.qusecure.com/full-stack-crypto-agility/"
         },
         {
           "date": "2026-12-03",
@@ -653,37 +699,6 @@
           "source": "QuSecure Press Releases",
           "title": "Upgrade to Post-Quantum Cryptography and Crypto-Agility Today: QuSecure Responds to NSA's Call for Immediate Transition",
           "url": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition"
-        },
-        {
-          "date": "2026-11-30",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "historical": true,
-          "matched_patterns": [
-            "crypto-agility"
-          ],
-          "observed_stage": "planning",
-          "observed_stage_label": "Planning",
-          "rank": 3,
-          "source": "QuSecure Press Releases",
-          "title": "The AI encryption rumors, explained",
-          "url": "https://www.qusecure.com/has-ai-broken-encryption/"
-        },
-        {
-          "date": "2026-09-02",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "historical": true,
-          "matched_patterns": [
-            "readiness",
-            "crypto-agility"
-          ],
-          "observed_stage": "planning",
-          "observed_stage_label": "Planning",
-          "rank": 3,
-          "source": "QuSecure Press Releases",
-          "title": "QuSecure Delivers Field-Ready Post-Quantum Cryptography and Crypto-Agility for U.S. Army at Project Convergence Capstone 6",
-          "url": "https://www.qusecure.com/qusecure-army-project-convergence-capstone-6-trl-7/"
         }
       ],
       "type": "company"
@@ -833,8 +848,8 @@
     },
     {
       "confidence": "medium",
-      "evidence_count": 5,
-      "historical_evidence_count": 5,
+      "evidence_count": 6,
+      "historical_evidence_count": 6,
       "latest_evidence_at": "2026-12-03",
       "name": "Wiz",
       "priority": "high",
@@ -872,6 +887,21 @@
           "source": "Wiz Post-Quantum Security",
           "title": "Wiz for PQC Readiness: Cryptographic Inventory & Migration | Wiz Blog",
           "url": "https://www.wiz.io/blog/wiz-pqc-readiness-cryptographic-agility"
+        },
+        {
+          "date": "2026-12-03",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "historical": true,
+          "matched_patterns": [
+            "readiness"
+          ],
+          "observed_stage": "planning",
+          "observed_stage_label": "Planning",
+          "rank": 3,
+          "source": "Wiz Post-Quantum Security",
+          "title": "PQC\u5bfe\u5fdc\u6e96\u5099\u5411\u3051Wiz\uff1a\u6697\u53f7\u30a4\u30f3\u30d9\u30f3\u30c8\u30ea\u3068\u79fb\u884c | Wiz \u30d6\u30ed\u30b0",
+          "url": "https://www.wiz.io/ja-jp/blog/wiz-pqc-readiness-cryptographic-agility"
         },
         {
           "date": "2026-01-08",
@@ -1260,9 +1290,9 @@
     },
     {
       "confidence": "high",
-      "evidence_count": 10,
-      "historical_evidence_count": 2,
-      "latest_evidence_at": "2026-12-03",
+      "evidence_count": 11,
+      "historical_evidence_count": 3,
+      "latest_evidence_at": "2026-12-10",
       "name": "Keyfactor",
       "priority": "high",
       "source_count": 3,
@@ -1270,6 +1300,21 @@
       "stage_label": "Planning",
       "stage_rank": 3,
       "supporting_evidence": [
+        {
+          "date": "2026-12-05",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "historical": true,
+          "matched_patterns": [
+            "prepare for"
+          ],
+          "observed_stage": "planning",
+          "observed_stage_label": "Planning",
+          "rank": 3,
+          "source": "Keyfactor Quantum and Crypto-Agility",
+          "title": "25 Years of Trust: Designing EJBCA for the Next Cryptographic Transition",
+          "url": "https://www.keyfactor.com/blog/25-years-of-trust-designing-ejbca-for-the-next-cryptographic-transition/"
+        },
         {
           "date": "2026-10-06",
           "date_confidence": "unknown",
@@ -1346,6 +1391,21 @@
           "url": "https://thequantuminsider.com/2026/07/22/keyfactor-expands-partner-program-for-post-quantum-security"
         },
         {
+          "date": "2026-12-10",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "historical": true,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "Keyfactor Quantum and Crypto-Agility",
+          "title": "Traditional X.509 vs Merkle Tree Certificates: What Changes in a Post-Quantum World",
+          "url": "https://www.keyfactor.com/blog/traditional-x-509-vs-merkle-tree-certificates/"
+        },
+        {
           "date": "2026-12-03",
           "date_confidence": "high",
           "date_kind": "published",
@@ -1360,52 +1420,37 @@
           "source": "Keyfactor Quantum and Crypto-Agility",
           "title": "Implementing Quantum-Resistant Cryptography: What it is and Key Steps",
           "url": "https://www.keyfactor.com/blog/implementing-quantum-resistant-cryptography-key-steps/"
-        },
-        {
-          "date": "2026-10-29",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "historical": true,
-          "matched_patterns": [
-            "pqc"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "Keyfactor Quantum and Crypto-Agility",
-          "title": "AI is Changing the Clock on Cryptography",
-          "url": "https://www.keyfactor.com/blog/ai-is-changing-the-clock-on-cryptography/"
-        },
-        {
-          "date": "2026-07-25",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "Quantum Zeitgeist",
-          "title": "Keyfactor Partners Gain Tools for AI & Post-Quantum Security Services",
-          "url": "https://quantumzeitgeist.com/keyfactor-security-services-ai-post-quantum"
         }
       ],
       "type": "company"
     },
     {
       "confidence": "high",
-      "evidence_count": 6,
-      "historical_evidence_count": 3,
-      "latest_evidence_at": "2026-12-04",
+      "evidence_count": 8,
+      "historical_evidence_count": 5,
+      "latest_evidence_at": "2026-12-10",
       "name": "NSA",
       "priority": "high",
-      "source_count": 4,
+      "source_count": 6,
       "stage": "planning",
       "stage_label": "Planning",
       "stage_rank": 3,
       "supporting_evidence": [
+        {
+          "date": "2026-12-10",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "historical": true,
+          "matched_patterns": [
+            "readiness"
+          ],
+          "observed_stage": "planning",
+          "observed_stage_label": "Planning",
+          "rank": 3,
+          "source": "Cisco Quantum-Safe Updates",
+          "title": "From \u201cAre We Ready?\u201d to \u201cHere\u2019s Our Plan\u201d: Quantum Readiness Roadmap with Cisco IQ",
+          "url": "https://blogs.cisco.com/customerexperience/from-are-we-ready-to-heres-our-plan-quantum-readiness-roadmap-with-cisco-iq"
+        },
         {
           "date": "2026-12-03",
           "date_confidence": "high",
@@ -1435,6 +1480,22 @@
           "source": "QuSecure Press Releases",
           "title": "Upgrade to Post-Quantum Cryptography and Crypto-Agility Today: QuSecure Responds to NSA's Call for Immediate Transition",
           "url": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition"
+        },
+        {
+          "date": "2026-12-07",
+          "date_confidence": "high",
+          "date_kind": "unknown",
+          "historical": true,
+          "matched_patterns": [
+            "post-quantum",
+            "cnsa 2.0"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "IonQ Technical Blog",
+          "title": "IonQ | The Post-Quantum Perimeter and How IonQ and Elisity Use \u201cZero Trust\u201d to Strengthen Enterprise Cybersecurity",
+          "url": "https://ionq.com/blog/the-post-quantum-perimeter-and-how-ionq-and-elisity-use-zero-trust-to-strengthen-enterprise-cybersecurity"
         },
         {
           "date": "2026-12-04",
@@ -2457,6 +2518,6 @@
     "not_assessed": 18,
     "organizations": 43
   },
-  "updated_at": "2026-12-13T11:10:57.797713+00:00",
+  "updated_at": "2026-12-13T16:55:23.524647+00:00",
   "version": 1
 }
