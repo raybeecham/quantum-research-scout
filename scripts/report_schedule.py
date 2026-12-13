@@ -153,9 +153,18 @@ def plan(root: Path, kind: str, now: datetime, event: str, requested_date="", fo
     }
 
 
+def check_backfill(requested_date: str, now: datetime) -> None:
+    """A run that skips a critical source must target an already-past Central day."""
+    today = now.astimezone(CENTRAL).date()
+    if not requested_date or date.fromisoformat(requested_date) >= today:
+        raise SystemExit(
+            f"Skipping a critical source needs a report_date before {today}; got {requested_date!r}"
+        )
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("command", choices=("plan", "record"))
+    parser.add_argument("command", choices=("plan", "record", "check-backfill"))
     parser.add_argument("--kind", choices=("daily", "weekly"), required=True)
     parser.add_argument("--reports-dir", type=Path, default=Path("reports"))
     parser.add_argument("--date", default=os.getenv("REPORT_DATE", ""))
@@ -164,6 +173,9 @@ def main() -> int:
     parser.add_argument("--github-output", type=Path)
     args = parser.parse_args()
     now = datetime.now(timezone.utc)
+    if args.command == "check-backfill":
+        check_backfill(args.date, now)
+        return 0
     if args.command == "record":
         if not args.date:
             parser.error("record requires --date")
