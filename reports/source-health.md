@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-14 20:45 UTC_
+_Updated 2026-12-14 21:45 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -15,10 +15,10 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Source | Type | Success rate | Failure days | Advisory days | Last checked | Latest item | Freshness | Status |
 |---|---|---:|---:|---:|---|---|---|---|
 | ETSI Quantum Standards News | watch | 70% | 17 | 0 | 2026-12-14 | 2026-09-24 | stale | 🔴 failing |
-| DOE Office of Science Updates | watch | 91% | 7 | 1 | 2026-12-14 | 2026-11-10 | stale | 🔴 failing |
+| DOE Office of Science Updates | watch | 90% | 7 | 1 | 2026-12-14 | 2026-11-10 | stale | 🔴 failing |
 | Department of War Strategic Technology News | watch | 90% | 4 | 0 | 2026-12-14 | 2026-12-10 | fresh | 🟢 healthy |
 | SAM.gov Opportunities | procurement | 97% | 2 | 3 | 2026-12-14 | 2026-12-11 | fresh | 🟢 healthy |
-| NIST CSRC News | url | 98% | 2 | 2 | 2026-12-14 | 2026-12-10 | fresh | 🔴 failing |
+| NIST CSRC News | url | 98% | 2 | 2 | 2026-12-14 | 2026-12-10 | fresh | 🟢 healthy |
 | Quantum Computing Patents | patent | 91% | 2 | 0 | 2026-12-14 | 2026-12-10 | fresh | 🟢 healthy |
 | Quantum Networking and Sensing Patents | patent | 98% | 1 | 0 | 2026-12-14 | 2026-12-03 | fresh | 🟢 healthy |
 | arXiv RSS cs.CR | arxiv_rss | 96% | 0 | 13 | 2026-12-14 | 2026-12-14 | fresh | 🟠 partial |
@@ -62,7 +62,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Grants.gov · Quantum Technologies | grant_opportunity | 100% | 0 | 0 | 2026-12-14 | 2026-10-28 | stale | 🟢 healthy |
 | Grants.gov · QuantumEAGLe | grant_opportunity | 100% | 0 | 0 | 2026-12-14 | — | unknown | 🟢 healthy |
 | Hugging Face Technical Blog | rss | 100% | 0 | 0 | 2026-12-14 | 2026-12-11 | fresh | 🟢 healthy |
-| IACR ePrint | iacr_eprint | 96% | 0 | 0 | 2026-12-14 | 2026-12-13 | fresh | 🟢 healthy |
+| IACR ePrint | iacr_eprint | 96% | 0 | 0 | 2026-12-14 | 2026-12-13 | fresh | 🔴 failing |
 | IBM Quantum Blog | url | 100% | 0 | 0 | 2026-12-14 | 2026-12-09 | fresh | 🟢 healthy |
 | IBM Research Quantum and Cryptography | watch | 100% | 0 | 0 | 2026-12-14 | 2026-12-09 | fresh | 🟢 healthy |
 | IETF PQUIP | watch | 100% | 0 | 0 | 2026-12-14 | — | reference | 🟢 healthy |
@@ -74,7 +74,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Keyfactor Quantum and Crypto-Agility | watch | 100% | 0 | 0 | 2026-12-14 | 2026-12-11 | fresh | 🟢 healthy |
 | Kubernetes Blog | rss | 100% | 0 | 0 | 2026-12-14 | 2026-12-08 | fresh | 🟢 healthy |
 | Lockheed Martin Quantum Technology | watch | 100% | 0 | 0 | 2026-12-14 | 2026-07-14 | stale | 🟢 healthy |
-| Microsoft Quantum Blog | watch | 100% | 0 | 0 | 2026-12-14 | 2026-09-22 | stale | 🟢 healthy |
+| Microsoft Quantum Blog | watch | 100% | 0 | 0 | 2026-12-14 | 2026-12-14 | fresh | 🟢 healthy |
 | NCSC UK Guidance | rss | 100% | 0 | 0 | 2026-12-14 | 2026-10-15 | stale | 🟢 healthy |
 | NCSC UK News | rss | 100% | 0 | 0 | 2026-12-14 | 2026-12-09 | fresh | 🟢 healthy |
 | NCSC UK Reports | rss | 100% | 0 | 0 | 2026-12-14 | 2026-11-03 | fresh | 🟢 healthy |
