@@ -8,6 +8,8 @@ from urllib.parse import parse_qs, urlsplit
 from playwright.sync_api import expect, sync_playwright
 from verify_theme_browser import ROUTES, assert_no_overflow
 
+from pqc_quantum_research_agent.dashboard_data import FIRST_LOAD_DATA_LIMIT_BYTES
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -53,7 +55,7 @@ def main():
         files = [urlsplit(url).path.rsplit("/", 1)[-1] for url in requests]
         assert set(files) == {"index.json", "news.json"}, files
         initial_bytes = sum((Path("site/data") / file).stat().st_size for file in files)
-        assert initial_bytes <= 1_050_000, initial_bytes
+        assert initial_bytes <= FIRST_LOAD_DATA_LIMIT_BYTES, initial_bytes
         # The compact wire representation must restore every story field, not
         # merely enough metadata to render a headline or satisfy the byte gate.
         complete = json.loads(Path("site/data/dashboard.json").read_text(encoding="utf-8"))
