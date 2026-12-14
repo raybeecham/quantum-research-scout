@@ -5481,6 +5481,186 @@
         }
       ]
     },
+    "https://arxiv.org/abs/2612.17450": {
+      "captures": [
+        {
+          "excerpts": [
+            "Known qLRC constructions are algebraic (evaluation codes, cyclic or constacyclic codes, algebraic-geometry codes, matrix-product codes, combinatorial designs); none exploits the quantum LDPC families used in fault...",
+            "none exploits the quantum LDPC families used in fault-tolerant practice",
+            "In this paper, we study quantum locally repairable codes (qLRCs), in which any single erased qudit can be recovered from only a few others. qLRCs are a candidate primitive for large-scale quantum data storage"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-13",
+              "report_date": "2026-12-13",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.17450"
+            }
+          ],
+          "title": "Quantum Locally Repairable Codes from Bicycle Codes"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.17638": {
+      "captures": [
+        {
+          "excerpts": [
+            "Fault-tolerant quantum computations built from surface-code lattice surgery are commonly specified as ZX-diagrams, whose logical correctness is certified by \\emph{correlation surfaces}: sets of stabilizers that...",
+            "Computing these surfaces relies either on general SAT encodings or ad-hoc graph traversal"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-13",
+              "report_date": "2026-12-13",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.17638"
+            }
+          ],
+          "title": "XOR-SAT and Belief Propagation for Correlation Surfaces in Fault-Tolerant Quantum Circuits"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.17780": {
+      "captures": [
+        {
+          "excerpts": [
+            "Over the past few years, post-quantum cryptography has moved from a research agenda into a standardization reality, and the discussion has shifted from whether migration is necessary to how deployed systems will...",
+            "Because the replacement signatures are larger by orders of magnitude, migrating TLS authentication is widely assumed to be expensive"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-13",
+              "report_date": "2026-12-13",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.17780"
+            }
+          ],
+          "title": "Localizing Post-Quantum TLS Authentication Overhead in TLS 1.3: An Empirical Study for Migration Readiness"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.17839": {
+      "captures": [
+        {
+          "excerpts": [
+            "Given local stabilizer generators, qubit coordinates, and an ideal syndrome for a distance-$d$ planar stabilizer code on $n$ qubits, our deterministic decoder corrects every Pauli error of weight below $d/2$ in time..."
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-13",
+              "report_date": "2026-12-13",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.17839"
+            }
+          ],
+          "title": "Full-radius decoding of planar local stabilizer codes and distance-preserving destructive readout"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.17841": {
+      "captures": [
+        {
+          "excerpts": [
+            "We separate these two effects for the variational quantum eigensolver (VQE) on H$_2$ in a minimal basis, an exact two-qubit problem, protected by the [[5, 1, 3]] code using paired training and frozen-parameter evaluation",
+            "Moving variational quantum algorithms from noisy intermediate-scale quantum (NISQ) hardware to early fault-tolerant devices changes both how a circuit executes and how its parameters are optimized"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-13",
+              "report_date": "2026-12-13",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.17841"
+            }
+          ],
+          "title": "Logical Encoding, Error Mitigation, and Optimization in Variational Eigensolvers: A Two-Qubit H$_2$ Case Study of the NISQ-to-Early-Fault-Tolerant Transition"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.17988": {
+      "captures": [
+        {
+          "excerpts": [
+            "Randomized product-formula algorithms offer advantages over their deterministic counterparts and are expected to play a key role in achieving the first practical quantum advantage in the early fault-tolerant era",
+            "Among them, qDRIFT trades bias against gate count, whereas Time Evolution by Probabilistic Angle Interpolation (TE-PAI) is unbiased but trades gate count against sampling overhead"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-13",
+              "report_date": "2026-12-13",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.17988"
+            }
+          ],
+          "title": "Cost-Optimal Interpolation Between Biased and Unbiased Hamiltonian Simulation"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.18118": {
+      "captures": [
+        {
+          "excerpts": [
+            "DNSSEC, the security extension of DNS, will suffer from a `maximum message size issue' once NIST's newly selected post-quantum digital signature algorithms are adopted",
+            "This could slow resolution when the standard DNS protocol with TCP fallback is used and significantly increase the proportion of queries over TCP"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-13",
+              "report_date": "2026-12-13",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.18118"
+            }
+          ],
+          "title": "PQ-DNS over QUIC: An Empirical Analysis"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.18849": {
+      "captures": [
+        {
+          "excerpts": [
+            "Large language models are increasingly vulnerable to privacy attacks at inference time, including model inversion, training data extraction, and prompt injection",
+            "Prior research on privacy attacks against LLMs has largely emphasized improving attack success, while practical defenses for deployed models remain limited"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-13",
+              "report_date": "2026-12-13",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.18849"
+            }
+          ],
+          "title": "Argox: A Framework for Securing Large Language Models from Model Inversion Attacks"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.18946": {
+      "captures": [
+        {
+          "excerpts": [
+            "The growing popularity of LLMs (Large Language Models) comes with additional safety, security, and ethical risks because of potential misuses",
+            "Jailbreak attacks based on prompt optimizations or encryption transformations are able to obfuscate the malicious intentions of the adversary queries and retrieve unsafe responses from the models, reaching high..."
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-13",
+              "report_date": "2026-12-13",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.18946"
+            }
+          ],
+          "title": "Text Preprocessing for Red Teaming of Large Language Models"
+        }
+      ]
+    },
     "https://aws.amazon.com/blogs/quantum-computing/combating-quantum-noise-with-aws-university-of-washington-capstone-project": {
       "captures": [
         {
