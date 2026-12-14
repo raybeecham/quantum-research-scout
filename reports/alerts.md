@@ -4,24 +4,24 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-13 23:16 UTC_
+_Updated 2026-12-14 12:08 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 46 | 1 | 12 | 8 | 26 |
+| 46 | 2 | 11 | 9 | 26 |
 
 ## 🔴 Critical theme: AI Security
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 AI Security has critical strategic importance and declining momentum.
+- 🔴 AI Security has critical strategic importance and rising momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: PQC / Crypto Agility
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 PQC / Crypto Agility has critical strategic importance and stable momentum.
+- 🔴 PQC / Crypto Agility has critical strategic importance and declining momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Patent Intelligence
@@ -35,7 +35,7 @@ _Updated 2026-12-13 23:16 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 QEC / Fault Tolerance has critical strategic importance and stable momentum.
+- 🔴 QEC / Fault Tolerance has critical strategic importance and declining momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Quantum Hardware
@@ -77,22 +77,22 @@ _Updated 2026-12-13 23:16 UTC_
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 92.5% reliability with 6 warning day(s).
+- 🔴 91.3% reliability with 7 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🔴 Source failing: ETSI Quantum Standards News
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 71.8% reliability with 16 warning day(s).
+- 🔴 70.9% reliability with 17 warning day(s).
 - [Open supporting view](source-health.md)
 
-## 🔴 Source failing: SAM.gov Opportunities
+## 🟠 Actionable signal: AI Security 🆕
 
-- Severity: **critical**
-- Status: **failing**
-- 🔴 96.9% reliability with 2 warning day(s).
-- [Open supporting view](source-health.md)
+- Severity: **high**
+- Status: **actionable**
+- 🎯 AI Security is actionable with high confidence.
+- [Open supporting view](signals.md)
 
 ## 🟠 Actionable signal: Quantum Hardware
 
@@ -128,15 +128,22 @@ _Updated 2026-12-13 23:16 UTC_
 
 - Severity: **high**
 - Status: **closing-soon**
-- 4 day(s) remain · radar score 79 · Review requirements and make a bid/no-bid decision immediately.
+- 3 day(s) remain · radar score 79 · Review requirements and make a bid/no-bid decision immediately.
 - [Open direct evidence](https://www.grants.gov/search-results-detail/361526)
 - [Open supporting view](federal-funding.md)
+
+## 🟠 Rising momentum: AI Security 🆕
+
+- Severity: **high**
+- Status: **rising**
+- ↗️ Recent evidence is 3 versus 1 in the prior period.
+- [Open supporting view](signals.md)
 
 ## 🟠 Rising momentum: Quantum Hardware
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 23 versus 10 in the prior period.
+- ↗️ Recent evidence is 22 versus 12 in the prior period.
 - [Open supporting view](signals.md)
 
 ## 🟠 Rising momentum: Standards / Government
@@ -145,14 +152,6 @@ _Updated 2026-12-13 23:16 UTC_
 - Status: **rising**
 - ↗️ Recent evidence is 8 versus 5 in the prior period.
 - [Open supporting view](signals.md)
-
-## 🟠 Standard: Cisco 🆕
-
-- Severity: **high**
-- Status: **standard**
-- Cisco matched a standard event: From “Are We Ready?” to “Here’s Our Plan”: Quantum Readiness Roadmap with Cisco IQ
-- [Open direct evidence](https://blogs.cisco.com/customerexperience/from-are-we-ready-to-heres-our-plan-quantum-readiness-roadmap-with-cisco-iq)
-- [Open supporting view](entity-watch.md)
 
 ## 🟡 Source stale: Accenture Quantum and PQC News
 

@@ -380,13 +380,31 @@
           "source": "Thales Cybersecurity Blog",
           "title": "AI and Post-Quantum Cryptography: A Unified Cyber Strategy",
           "url": "https://cpl.thalesgroup.com/blog/cybersecurity/ai-and-post-quantum-cryptography"
+        },
+        {
+          "date": "2026-12-13",
+          "key": "https://arxiv.org/abs/2612.18946",
+          "report": "2026-12/2026-12-13-digest.md",
+          "score": 70,
+          "source": "arXiv RSS cs.CR",
+          "title": "Text Preprocessing for Red Teaming of Large Language Models",
+          "url": "https://arxiv.org/abs/2612.18946"
+        },
+        {
+          "date": "2026-12-13",
+          "key": "https://arxiv.org/abs/2612.18849",
+          "report": "2026-12/2026-12-13-digest.md",
+          "score": 75,
+          "source": "arXiv RSS cs.CR",
+          "title": "Argox: A Framework for Securing Large Language Models from Model Inversion Attacks",
+          "url": "https://arxiv.org/abs/2612.18849"
         }
       ],
       "first_seen": "2026-07-01",
       "follow_up": "Track demonstrated attack paths, mitigations, evaluations, and operational deployment guidance.",
       "importance": "critical",
-      "latest_seen": "2026-12-08",
-      "momentum": "declining",
+      "latest_seen": "2026-12-13",
+      "momentum": "rising",
       "organizations": [
         "arXiv RSS cs.CR",
         "Quantum Zeitgeist",
@@ -394,9 +412,9 @@
         "Quantum Computing Report",
         "Hugging Face Technical Blog"
       ],
-      "prior_count": 2,
-      "recent_count": 1,
-      "status": "watching"
+      "prior_count": 1,
+      "recent_count": 3,
+      "status": "actionable"
     },
     "PQC / Crypto Agility": {
       "confidence": "high",
@@ -4621,13 +4639,40 @@
           "source": "Quantum Zeitgeist",
           "title": "Ubuntu launches preview of post-quantum cryptography for Noble Numbat",
           "url": "https://quantumzeitgeist.com/ubuntu-preview-post-quantum-cryptography-noble"
+        },
+        {
+          "date": "2026-12-13",
+          "key": "https://arxiv.org/abs/2612.17488",
+          "report": "2026-12/2026-12-13-digest.md",
+          "score": 58,
+          "source": "arXiv RSS cs.CR",
+          "title": "Learning from Modular Bits with an Application to Post-Quantum Encryption",
+          "url": "https://arxiv.org/abs/2612.17488"
+        },
+        {
+          "date": "2026-12-13",
+          "key": "https://arxiv.org/abs/2612.17780",
+          "report": "2026-12/2026-12-13-digest.md",
+          "score": 74,
+          "source": "arXiv RSS cs.CR",
+          "title": "Localizing Post-Quantum TLS Authentication Overhead in TLS 1.3: An Empirical Study for Migration Readiness",
+          "url": "https://arxiv.org/abs/2612.17780"
+        },
+        {
+          "date": "2026-12-13",
+          "key": "https://arxiv.org/abs/2612.18118",
+          "report": "2026-12/2026-12-13-digest.md",
+          "score": 83,
+          "source": "arXiv RSS cs.CR",
+          "title": "PQ-DNS over QUIC: An Empirical Analysis",
+          "url": "https://arxiv.org/abs/2612.18118"
         }
       ],
       "first_seen": "2026-06-21",
       "follow_up": "Validate standards alignment and look for concrete migration, inventory, and deployment evidence.",
       "importance": "critical",
-      "latest_seen": "2026-12-12",
-      "momentum": "stable",
+      "latest_seen": "2026-12-13",
+      "momentum": "declining",
       "organizations": [
         "The Quantum Insider",
         "Quantum Zeitgeist",
@@ -4635,8 +4680,8 @@
         "Quantum Computing Report",
         "arXiv RSS cs.CR"
       ],
-      "prior_count": 35,
-      "recent_count": 28,
+      "prior_count": 40,
+      "recent_count": 25,
       "status": "watching"
     },
     "Patent Intelligence": {
@@ -6181,13 +6226,40 @@
           "source": "The Quantum Insider",
           "title": "Alice & Bob Selected for Phase 2 of France\u2019s PROQCIMA Programme",
           "url": "https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima"
+        },
+        {
+          "date": "2026-12-13",
+          "key": "https://arxiv.org/abs/2612.17450",
+          "report": "2026-12/2026-12-13-digest.md",
+          "score": 92,
+          "source": "arXiv RSS quant-ph",
+          "title": "Quantum Locally Repairable Codes from Bicycle Codes",
+          "url": "https://arxiv.org/abs/2612.17450"
+        },
+        {
+          "date": "2026-12-13",
+          "key": "https://arxiv.org/abs/2612.17638",
+          "report": "2026-12/2026-12-13-digest.md",
+          "score": 93,
+          "source": "arXiv RSS quant-ph",
+          "title": "XOR-SAT and Belief Propagation for Correlation Surfaces in Fault-Tolerant Quantum Circuits",
+          "url": "https://arxiv.org/abs/2612.17638"
+        },
+        {
+          "date": "2026-12-13",
+          "key": "https://arxiv.org/abs/2612.17839",
+          "report": "2026-12/2026-12-13-digest.md",
+          "score": 112,
+          "source": "arXiv RSS quant-ph",
+          "title": "Full-radius decoding of planar local stabilizer codes and distance-preserving destructive readout",
+          "url": "https://arxiv.org/abs/2612.17839"
         }
       ],
       "first_seen": "2026-06-23",
       "follow_up": "Track logical error rates, code overhead, decoder performance, and hardware demonstrations.",
       "importance": "critical",
-      "latest_seen": "2026-12-11",
-      "momentum": "stable",
+      "latest_seen": "2026-12-13",
+      "momentum": "declining",
       "organizations": [
         "Quantum Zeitgeist",
         "Quantum Computing Report",
@@ -6195,8 +6267,8 @@
         "The Quantum Insider",
         "QuantumNews.ai"
       ],
-      "prior_count": 9,
-      "recent_count": 8,
+      "prior_count": 13,
+      "recent_count": 6,
       "status": "watching"
     },
     "Quantum Hardware": {
@@ -10584,22 +10656,40 @@
           "source": "Quantum Computing Report",
           "title": "JPMorganChase and Infleqtion Test 30 Logical Qubits on a Mortgage Pooling Problem",
           "url": "https://quantumcomputingreport.com/jpmorganchase-and-infleqtion-test-30-logical-qubits-on-a-mortgage-pooling-problem"
+        },
+        {
+          "date": "2026-12-13",
+          "key": "https://quantumzeitgeist.com/bis-design-software-export-rules-cover",
+          "report": "2026-12/2026-12-13-digest.md",
+          "score": 17,
+          "source": "Quantum Zeitgeist",
+          "title": "US export rules cover quantum cooling, design software",
+          "url": "https://quantumzeitgeist.com/bis-design-software-export-rules-cover"
+        },
+        {
+          "date": "2026-12-13",
+          "key": "https://arxiv.org/abs/2612.17841",
+          "report": "2026-12/2026-12-13-digest.md",
+          "score": 86,
+          "source": "arXiv RSS quant-ph",
+          "title": "Logical Encoding, Error Mitigation, and Optimization in Variational Eigensolvers: A Two-Qubit H$_2$ Case Study of the NISQ-to-Early-Fault-Tolerant Transition",
+          "url": "https://arxiv.org/abs/2612.17841"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Compare scaling claims with error rates, manufacturability, integration, and delivered systems.",
       "importance": "critical",
-      "latest_seen": "2026-12-12",
+      "latest_seen": "2026-12-13",
       "momentum": "rising",
       "organizations": [
-        "The Quantum Insider",
         "Quantum Zeitgeist",
+        "The Quantum Insider",
         "QuantumNews.ai",
         "Quantum Computing Report",
         "arXiv RSS quant-ph"
       ],
-      "prior_count": 10,
-      "recent_count": 23,
+      "prior_count": 12,
+      "recent_count": 22,
       "status": "actionable"
     },
     "Quantum Networking": {
@@ -12746,12 +12836,21 @@
           "source": "Quantum Zeitgeist",
           "title": "Lithium niobate waveguides could make purer photon pairs for quantum networks",
           "url": "https://quantumzeitgeist.com/physique-nice-lithium-niobate-waveguides-purer"
+        },
+        {
+          "date": "2026-12-13",
+          "key": "https://quantumzeitgeist.com/umd-replica-trick-entanglement-cuts-cost",
+          "report": "2026-12/2026-12-13-digest.md",
+          "score": 27,
+          "source": "Quantum Zeitgeist",
+          "title": "Replica trick cuts the cost of quantum entanglement measurements",
+          "url": "https://quantumzeitgeist.com/umd-replica-trick-entanglement-cuts-cost"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Watch for measured entanglement distance, fidelity, repeater progress, and deployed links.",
       "importance": "critical",
-      "latest_seen": "2026-12-12",
+      "latest_seen": "2026-12-13",
       "momentum": "stable",
       "organizations": [
         "Quantum Zeitgeist",
@@ -12760,8 +12859,8 @@
         "Quantum Computing Report",
         "arXiv RSS quant-ph"
       ],
-      "prior_count": 12,
-      "recent_count": 9,
+      "prior_count": 10,
+      "recent_count": 10,
       "status": "watching"
     },
     "Quantum Sensing": {
@@ -14631,12 +14730,30 @@
           "source": "Quantum Computing Report",
           "title": "RhymeQ Joins QuEra Quantum Alliance to Develop Circuit-Free Workflows for Fault-Tolerant Neutral-Atom Hardware",
           "url": "https://quantumcomputingreport.com/rhymeq-joins-quera-quantum-alliance-to-develop-circuit-free-workflows-for-fault-tolerant-neutral-atom-hardware"
+        },
+        {
+          "date": "2026-12-13",
+          "key": "https://eprint.iacr.org/2026/3347",
+          "report": "2026-12/2026-12-13-digest.md",
+          "score": 39,
+          "source": "IACR ePrint",
+          "title": "ProSwiftSNNI: Memory-Aware Scheduling for Distributed Secure Neural Network Inference under Network Constraints",
+          "url": "https://eprint.iacr.org/2026/3347"
+        },
+        {
+          "date": "2026-12-13",
+          "key": "https://arxiv.org/abs/2612.17988",
+          "report": "2026-12/2026-12-13-digest.md",
+          "score": 69,
+          "source": "arXiv RSS quant-ph",
+          "title": "Cost-Optimal Interpolation Between Biased and Unbiased Hamiltonian Simulation",
+          "url": "https://arxiv.org/abs/2612.17988"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Look for reproducible benchmarks, hardware targets, adoption, and production use.",
       "importance": "critical",
-      "latest_seen": "2026-12-12",
+      "latest_seen": "2026-12-13",
       "momentum": "stable",
       "organizations": [
         "Quantum Zeitgeist",
@@ -14645,8 +14762,8 @@
         "Quantum Computing Report",
         "Quantum Journal"
       ],
-      "prior_count": 7,
-      "recent_count": 6,
+      "prior_count": 8,
+      "recent_count": 7,
       "status": "watching"
     },
     "Standards / Government": {
@@ -15622,6 +15739,6 @@
       "status": "watching"
     }
   },
-  "updated_at": "2026-12-13T23:16:20.557319+00:00",
+  "updated_at": "2026-12-14T12:08:54.935698+00:00",
   "version": 1
 }

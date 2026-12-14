@@ -2305,9 +2305,9 @@
         "Minority Institution",
         "Other Not For Profit Organization"
       ],
-      "cache_status": "fresh",
+      "cache_status": "refreshed",
       "cage_code": "50853",
-      "checked_at": "2026-11-10T05:32:14.119303+00:00",
+      "checked_at": "2026-12-14T11:54:00.577499+00:00",
       "contractor_name": "REGENTS OF THE UNIVERSITY OF CALIFORNIA, THE",
       "contractor_score": 40,
       "dba_name": "University of California, Berkeley",
@@ -2913,9 +2913,9 @@
         "State Controlled Institution of Higher Learning",
         "U.S. State Government"
       ],
-      "cache_status": "fresh",
+      "cache_status": "refreshed",
       "cage_code": "4B808",
-      "checked_at": "2026-11-10T05:32:14.119303+00:00",
+      "checked_at": "2026-12-14T11:54:00.577499+00:00",
       "contractor_name": "UNIVERSITY OF ILLINOIS",
       "contractor_score": 39,
       "dba_name": "The Board of Trustees of the University of Illinois",
@@ -3008,9 +3008,9 @@
         "Non-Profit Organization",
         "State Controlled Institution of Higher Learning"
       ],
-      "cache_status": "fresh",
+      "cache_status": "refreshed",
       "cage_code": "9B981",
-      "checked_at": "2026-11-12T05:17:25.012353+00:00",
+      "checked_at": "2026-12-14T11:54:00.577499+00:00",
       "contractor_name": "UNIVERSITY OF TEXAS AT AUSTIN",
       "contractor_score": 38,
       "dba_name": null,
@@ -14439,16 +14439,16 @@
   "scope_note": "Public SAM.gov entity-registration, business-type, NAICS, PSC, and hierarchy evidence. Name searches resolve only on an exact normalized legal-name or alias match.",
   "summary": {
     "ambiguous": 8,
-    "api_key_configured": false,
+    "api_key_configured": true,
     "name_only": 126,
     "newly_resolved": 0,
     "no_match": 1,
     "pending": 117,
-    "queries_remaining": 3,
+    "queries_remaining": 0,
     "resolved": 106,
     "tracked_contractors": 75,
     "uei_coverage_percent": 141.3
   },
-  "updated_at": "2026-12-13T23:14:04.670201+00:00",
+  "updated_at": "2026-12-14T11:54:00.577499+00:00",
   "version": 1
 }

@@ -2,7 +2,7 @@
 
 > **Frontier Signal** · Intelligence archive and operational dashboard
 
-_Updated 2026-12-13 23:20 UTC_
+_Updated 2026-12-14 12:08 UTC_
 
 [Latest Reports](#latest-reports) · [Intelligence Tracking](#intelligence-tracking) · [Current Themes](#current-high-priority-themes) · [Archive](#archive-summary)
 
@@ -10,7 +10,7 @@ _Updated 2026-12-13 23:20 UTC_
 
 ## Latest Reports
 
-- Daily: [2026-12-12-digest](2026-12/2026-12-12-digest.md)
+- Daily: [2026-12-13-digest](2026-12/2026-12-13-digest.md)
 - Weekly: [2026-12-07_to_2026-12-11-weekly](weekly/2026/2026-12-07_to_2026-12-11-weekly.md)
 - Monthly: [2026-11-monthly](monthly/2026/2026-11-monthly.md)
 
