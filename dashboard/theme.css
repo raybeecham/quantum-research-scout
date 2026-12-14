@@ -321,3 +321,53 @@
     display: none;
   }
 }
+
+/* Frontier Signal logo. The lockup carries the name, so the masthead shows artwork only
+   and the link keeps its accessible name. Artwork follows the site's active theme
+   (data-theme), which can differ from the device preference. The kit sets 165 CSS px
+   as the smallest lockup width; narrower headers use the mark alone. */
+:root .desk-brand img.desk-brand-logo {
+  display: block;
+  width: 210px;
+  max-width: none;
+  height: auto;
+}
+:root .desk-brand img.desk-brand-mark {
+  display: none;
+  width: 36px;
+  height: auto;
+}
+:root img.desk-brand-mark--light,
+:root .desk-brand img.desk-brand-logo--light {
+  display: none;
+}
+html[data-theme="light"] .desk-brand img.desk-brand-logo--dark,
+html[data-theme="light"] img.desk-brand-mark--dark {
+  display: none;
+}
+html[data-theme="light"] .desk-brand img.desk-brand-logo--light,
+html[data-theme="light"] img.desk-brand-mark--light {
+  display: block;
+}
+@media (max-width: 640px) {
+  :root .desk-brand img.desk-brand-logo {
+    width: 176px;
+  }
+}
+@media (max-width: 319px) {
+  :root .desk-brand img.desk-brand-logo,
+  :root[data-theme] .desk-brand img.desk-brand-logo {
+    display: none;
+  }
+  :root .desk-brand img.desk-brand-mark--dark {
+    display: block;
+    width: 32px;
+  }
+  html[data-theme="light"] .desk-brand img.desk-brand-mark--dark {
+    display: none;
+  }
+  html[data-theme="light"] .desk-brand img.desk-brand-mark--light {
+    display: block;
+    width: 32px;
+  }
+}
