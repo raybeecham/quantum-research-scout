@@ -6,6 +6,11 @@ from collections import Counter
 
 _TEXT_REF = "~s:"
 
+# Raw bytes of index.json + news.json fetched on a first visit to the news desk.
+# A full seven-day window (every daily report present) builds to about 1.1 MB raw,
+# about 150 KB gzipped, so the old 1,050,000 cap only held while days were missing.
+FIRST_LOAD_DATA_LIMIT_BYTES = 1_300_000
+
 
 def share_news_text(data):
     """Losslessly share repeated long text inside one pack; no extra fetch is needed."""

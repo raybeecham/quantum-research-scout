@@ -183,3 +183,15 @@ context.window.ScoutData.loadRoute('news').then(data => console.log(JSON.stringi
     restored = json.loads(result.stdout)
     assert restored["stories"] == payload["reading_brief"]["stories"]
     assert "story_records" not in restored and "story_omit" not in restored
+
+
+def test_first_load_data_limit_is_shared_by_both_browser_gates():
+    from pqc_quantum_research_agent.dashboard_data import FIRST_LOAD_DATA_LIMIT_BYTES
+
+    # A full seven-day window measured 1,098,391 bytes on 2026-12-13; keep real headroom.
+    assert FIRST_LOAD_DATA_LIMIT_BYTES >= 1_250_000
+    root = Path(__file__).resolve().parents[1] / "scripts"
+    for name in ("verify_lazy_data_browser.py", "verify_round4_browser.py"):
+        text = (root / name).read_text(encoding="utf-8")
+        assert "FIRST_LOAD_DATA_LIMIT_BYTES" in text, name
+        assert "1_050_000" not in text, name
