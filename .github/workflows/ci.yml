@@ -127,7 +127,7 @@ jobs:
 
       - name: Confirm the build produced the expected assets
         run: |
-          for asset in index.html entity.html styles.css components.css desk.css app.js desk.js research.js questions.js news.js news.css news-preferences.js news-detail.js news-detail.css story.js story.css stories/index.html theme.js theme.css math.js entity.js favicon.svg data/dashboard.json vendor/katex-0.18.7/dist/katex.min.js vendor/katex-0.18.7/dist/katex.min.css vendor/katex-0.18.7/dist/fonts/KaTeX_Main-Regular.woff2; do
+          for asset in index.html entity.html styles.css components.css desk.css app.js desk.js research.js questions.js news.js news.css news-preferences.js news-detail.js news-detail.css story.js story.css stories/index.html theme.js theme.css math.js entity.js favicon.svg brand/lockup-dark.svg brand/lockup-light.svg brand/favicon.ico brand/apple-touch-icon.png brand/og-image.png brand/Manrope-OFL.txt data/dashboard.json vendor/katex-0.18.7/dist/katex.min.js vendor/katex-0.18.7/dist/katex.min.css vendor/katex-0.18.7/dist/fonts/KaTeX_Main-Regular.woff2; do
             test -s "site/$asset" || { echo "missing or empty: site/$asset"; exit 1; }
           done
 

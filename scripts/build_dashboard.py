@@ -402,8 +402,9 @@ def build_dashboard(
     if (assets / "vendor").is_dir():
         shutil.copytree(assets / "vendor", output / "vendor", dirs_exist_ok=True)
 
-    if (assets / "images").is_dir():
-        shutil.copytree(assets / "images", output / "images", dirs_exist_ok=True)
+    for folder in ("images", "brand"):
+        if (assets / folder).is_dir():
+            shutil.copytree(assets / folder, output / folder, dirs_exist_ok=True)
 
     write_story_archive(story_archive, output, repo_url=repo_url, asset_version=asset_version)
 
@@ -425,7 +426,7 @@ def build_dashboard(
         "robots.txt",
         *story_archive["url_registry"]["urls"],
     ]
-    for folder in ("vendor", "images"):
+    for folder in ("vendor", "images", "brand"):
         public_files.extend(
             file.relative_to(assets).as_posix()
             for file in (assets / folder).rglob("*")
