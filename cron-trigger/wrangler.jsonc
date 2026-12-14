@@ -10,7 +10,8 @@
     "REPOSITORY": "raybeecham/quantum-research-scout",
     "WORKFLOW_FILE": "hourly-news.yml",
   },
-  // Same slots as the workflow's own schedule; the due gate keeps one collection per hour.
-  "triggers": { "crons": ["13,43 * * * *"] },
+  // Same slots as each workflow's own schedule (see src/index.ts SLOTS); every
+  // workflow's due gate keeps one collection per period. Uses 3 of 5 free crons.
+  "triggers": { "crons": ["13,43 * * * *", "5 0 * * *", "5 13,14 * * 5"] },
   "observability": { "enabled": true, "logs": { "enabled": true } },
 }

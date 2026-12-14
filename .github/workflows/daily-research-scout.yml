@@ -1,13 +1,21 @@
 name: Frontier Signal Daily Briefing
+run-name: ${{ inputs.trigger == 'cron' && 'Frontier Signal Daily Briefing (cron)' || 'Frontier Signal Daily Briefing' }}
 
 on:
   schedule:
     # UTC schedule: 00:00 daily.
     # 7 PM CDT / 6 PM CST. Off-peak catch-up checks skip completed periods.
+    # GitHub has delivered these 5-15 hours late, so the frontier-hourly-trigger
+    # Worker (cron-trigger/) also dispatches the primary slot with trigger=cron.
     - cron: "0 0 * * *"
     - cron: "17 0,2,4 * * *"
   workflow_dispatch:
     inputs:
+      trigger:
+        description: "manual runs as a dispatch; cron is gated exactly like a scheduled slot"
+        type: choice
+        options: [manual, cron]
+        default: manual
       report_date:
         description: "Optional America/Chicago report date to regenerate (YYYY-MM-DD)"
         required: false
@@ -53,7 +61,9 @@ jobs:
         env:
           REPORT_DATE: ${{ inputs.report_date || '' }}
           FORCE_REPORT: ${{ inputs.force || false }}
-        run: python scripts/report_schedule.py plan --kind daily --github-output "$GITHUB_OUTPUT"
+          # A Worker cron dispatch pins the same UTC-midnight period as a scheduled slot.
+          GATE_EVENT: ${{ inputs.trigger == 'cron' && 'schedule' || github.event_name }}
+        run: python scripts/report_schedule.py plan --kind daily --event "$GATE_EVENT" --github-output "$GITHUB_OUTPUT"
 
   scout:
     name: Collect and report

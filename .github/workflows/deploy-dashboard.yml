@@ -172,7 +172,9 @@ jobs:
     if: >-
       always() && github.event_name == 'workflow_run' &&
       (github.event.workflow_run.event == 'schedule' ||
-      github.event.workflow_run.display_title == 'Frontier Signal Hourly News (cron)')
+      github.event.workflow_run.display_title == 'Frontier Signal Hourly News (cron)' ||
+      github.event.workflow_run.display_title == 'Frontier Signal Daily Briefing (cron)' ||
+      github.event.workflow_run.display_title == 'Frontier Signal Weekly Synthesis (cron)')
     name: Report scheduled deployment outcome
     runs-on: ubuntu-latest
     timeout-minutes: 5

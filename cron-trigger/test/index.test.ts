@@ -39,3 +39,29 @@ describe("dispatch", () => {
     expect(fetcher).not.toHaveBeenCalled();
   });
 });
+
+describe("workflowFor", () => {
+  it("maps every configured cron to its workflow", async () => {
+    const { SLOTS, workflowFor } = await import("../src/index");
+    const { readFileSync } = await import("node:fs");
+    const config = readFileSync(new URL("../wrangler.jsonc", import.meta.url), "utf-8");
+    const crons = JSON.parse(config.match(/"crons":\s*(\[[^\]]*\])/)![1]) as string[];
+    expect(crons.sort()).toEqual(Object.keys(SLOTS).sort());
+    expect(workflowFor("13,43 * * * *", env)).toBe("hourly-news.yml");
+    expect(workflowFor("5 0 * * *", env)).toBe("daily-research-scout.yml");
+    expect(workflowFor("5 13,14 * * 5", env)).toBe("weekly-research-synthesis.yml");
+  });
+
+  it("refuses an unmapped cron instead of dispatching the wrong workflow", async () => {
+    const { workflowFor } = await import("../src/index");
+    expect(() => workflowFor("0 * * * *", env)).toThrow("No workflow is mapped");
+  });
+
+  it("dispatches the daily briefing as a cron slot", async () => {
+    const fetcher = vi.fn(async () => new Response(null, { status: 204 }));
+    await dispatch(env, fetcher as typeof fetch, "daily-research-scout.yml");
+    const [url, init] = fetcher.mock.calls[0] as unknown as [string, RequestInit];
+    expect(url).toContain("/actions/workflows/daily-research-scout.yml/dispatches");
+    expect(JSON.parse(init.body as string)).toEqual({ ref: "main", inputs: { trigger: "cron" } });
+  });
+});

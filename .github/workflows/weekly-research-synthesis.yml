@@ -1,8 +1,11 @@
 name: Frontier Signal Weekly Synthesis
+run-name: ${{ inputs.trigger == 'cron' && 'Frontier Signal Weekly Synthesis (cron)' || 'Frontier Signal Weekly Synthesis' }}
 
 on:
   schedule:
     # Native timezone scheduling keeps the 8 AM start across DST changes.
+    # GitHub has delivered these many hours late, so the frontier-hourly-trigger
+    # Worker (cron-trigger/) also dispatches 8:05 AM Central with trigger=cron.
     - cron: "0 8 * * 5"
       timezone: America/Chicago
     # Best-effort catch-ups; never regenerate an already-published week.
@@ -10,6 +13,11 @@ on:
       timezone: America/Chicago
   workflow_dispatch:
     inputs:
+      trigger:
+        description: "manual runs as a dispatch; cron is gated exactly like a scheduled slot"
+        type: choice
+        options: [manual, cron]
+        default: manual
       report_date:
         description: "Optional Friday cutoff date (YYYY-MM-DD); defaults to the most recent completed Friday 8 AM cutoff"
         type: string
@@ -51,7 +59,8 @@ jobs:
         env:
           REPORT_DATE: ${{ inputs.report_date || '' }}
           FORCE_REPORT: ${{ inputs.force || false }}
-        run: python scripts/report_schedule.py plan --kind weekly --github-output "$GITHUB_OUTPUT"
+          GATE_EVENT: ${{ inputs.trigger == 'cron' && 'schedule' || github.event_name }}
+        run: python scripts/report_schedule.py plan --kind weekly --event "$GATE_EVENT" --github-output "$GITHUB_OUTPUT"
 
   weekly-synthesis:
     name: Generate weekly synthesis
