@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-14 05:46 UTC_
+_Updated 2026-12-14 06:45 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -95,7 +95,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | QuSecure Press Releases | watch | 100% | 0 | 0 | 2026-12-14 | 2026-12-10 | fresh | 🟢 healthy |
 | Quantinuum News | url | 100% | 0 | 0 | 2026-12-14 | 2026-12-05 | fresh | 🟢 healthy |
 | Quantum Computing Report | rss | 97% | 0 | 0 | 2026-12-14 | 2026-12-13 | fresh | 🟢 healthy |
-| Quantum Journal | rss | 96% | 0 | 0 | 2026-12-14 | 2026-12-10 | fresh | 🔴 failing |
+| Quantum Journal | rss | 96% | 0 | 0 | 2026-12-14 | 2026-12-10 | fresh | 🟢 healthy |
 | Quantum Zeitgeist | rss | 99% | 0 | 0 | 2026-12-14 | 2026-12-13 | fresh | 🟢 healthy |
 | SandboxAQ Blog | url | 100% | 0 | 0 | 2026-12-14 | 2026-12-05 | fresh | 🟢 healthy |
 | Strategic AI Systems Patents | patent | 99% | 0 | 0 | 2026-12-13 | 2026-12-10 | fresh | 🟢 healthy |
@@ -134,7 +134,7 @@ RSS and API are measured separately. Standby means no API request was made; work
 ## Operational Coverage
 
 - Coverage status: **DEGRADED**
-- Healthy sources: **97** of **108**
+- Healthy sources: **98** of **108**
 - Partial-coverage sources: **3**
 - Critical sources failing: **1**
 - Critical blind spots: SAM.gov Opportunities
