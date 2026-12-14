@@ -10,6 +10,8 @@ from xml.etree import ElementTree as ET
 from playwright.sync_api import expect, sync_playwright
 from verify_theme_browser import ROUTES, assert_no_overflow
 
+from pqc_quantum_research_agent.dashboard_data import FIRST_LOAD_DATA_LIMIT_BYTES
+
 
 def ready(page):
     page.wait_for_function(
@@ -33,7 +35,7 @@ def main():
     assert len(news["accounts"]) == len(set(news["accounts"]))
     assert (
         sum((root / "data" / name).stat().st_size for name in ("index.json", "news.json"))
-        <= 1_050_000
+        <= FIRST_LOAD_DATA_LIMIT_BYTES
     )
     registry = json.loads((root / "data/story-urls.json").read_text(encoding="utf-8"))["urls"]
     sitemap = ET.parse(root / "sitemap.xml")
