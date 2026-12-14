@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-14 02:47 UTC_
+_Updated 2026-12-14 03:45 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -14,7 +14,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 
 | Source | Type | Success rate | Failure days | Advisory days | Last checked | Latest item | Freshness | Status |
 |---|---|---:|---:|---:|---|---|---|---|
-| ETSI Quantum Standards News | watch | 72% | 16 | 0 | 2026-12-14 | 2026-09-24 | stale | 🔴 failing |
+| ETSI Quantum Standards News | watch | 71% | 16 | 0 | 2026-12-14 | 2026-09-24 | stale | 🔴 failing |
 | DOE Office of Science Updates | watch | 92% | 6 | 1 | 2026-12-14 | 2026-11-10 | stale | 🔴 failing |
 | Department of War Strategic Technology News | watch | 90% | 4 | 0 | 2026-12-14 | 2026-12-10 | fresh | 🟢 healthy |
 | SAM.gov Opportunities | procurement | 97% | 2 | 3 | 2026-12-13 | 2026-12-11 | fresh | 🔴 failing |
@@ -32,7 +32,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Atom Computing News and Research | watch | 100% | 0 | 0 | 2026-12-14 | 2026-12-03 | fresh | 🟢 healthy |
 | BSI Germany Quantum-Safe Guidance | watch | 100% | 0 | 0 | 2026-12-13 | 2026-10-21 | reference | 🟢 healthy |
 | Booz Allen Quantum and PQC | watch | 100% | 0 | 0 | 2026-12-14 | 2026-09-29 | stale | 🟢 healthy |
-| CISA Cybersecurity Advisories | rss | 97% | 0 | 0 | 2026-12-14 | 2026-12-11 | fresh | 🟢 healthy |
+| CISA Cybersecurity Advisories | rss | 98% | 0 | 0 | 2026-12-14 | 2026-12-11 | fresh | 🟢 healthy |
 | Cisco Quantum-Safe Updates | watch | 100% | 0 | 0 | 2026-12-14 | 2026-12-10 | fresh | 🟢 healthy |
 | Cloud and Edge Infrastructure Patents | patent | 100% | 0 | 0 | 2026-12-13 | 2026-12-10 | fresh | 🟢 healthy |
 | Cloudflare Blog | rss | 100% | 0 | 0 | 2026-12-14 | 2026-12-11 | fresh | 🟢 healthy |
