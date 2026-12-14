@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-13 23:44 UTC_
+_Updated 2026-12-14 00:45 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -14,38 +14,38 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 
 | Source | Type | Success rate | Failure days | Advisory days | Last checked | Latest item | Freshness | Status |
 |---|---|---:|---:|---:|---|---|---|---|
-| ETSI Quantum Standards News | watch | 72% | 16 | 0 | 2026-12-13 | 2026-09-24 | stale | 🔴 failing |
-| DOE Office of Science Updates | watch | 92% | 6 | 1 | 2026-12-13 | 2026-11-10 | stale | 🔴 failing |
-| Department of War Strategic Technology News | watch | 90% | 4 | 0 | 2026-12-13 | 2026-12-10 | fresh | 🟢 healthy |
+| ETSI Quantum Standards News | watch | 72% | 16 | 0 | 2026-12-14 | 2026-09-24 | stale | 🔴 failing |
+| DOE Office of Science Updates | watch | 92% | 6 | 1 | 2026-12-14 | 2026-11-10 | stale | 🔴 failing |
+| Department of War Strategic Technology News | watch | 90% | 4 | 0 | 2026-12-14 | 2026-12-10 | fresh | 🟢 healthy |
 | SAM.gov Opportunities | procurement | 97% | 2 | 3 | 2026-12-13 | 2026-12-11 | fresh | 🔴 failing |
-| NIST CSRC News | url | 98% | 2 | 1 | 2026-12-13 | 2026-12-10 | fresh | 🟢 healthy |
+| NIST CSRC News | url | 98% | 2 | 1 | 2026-12-14 | 2026-12-10 | fresh | 🟢 healthy |
 | Quantum Computing Patents | patent | 91% | 2 | 0 | 2026-12-13 | 2026-12-10 | fresh | 🟢 healthy |
 | Quantum Networking and Sensing Patents | patent | 98% | 1 | 0 | 2026-12-13 | 2026-12-03 | fresh | 🟢 healthy |
-| arXiv RSS cs.CR | arxiv_rss | 96% | 0 | 12 | 2026-12-13 | 2026-12-11 | fresh | 🟢 healthy |
-| arXiv RSS quant-ph | arxiv_rss | 96% | 0 | 12 | 2026-12-13 | 2026-12-11 | fresh | 🟢 healthy |
+| arXiv RSS cs.CR | arxiv_rss | 96% | 0 | 12 | 2026-12-14 | 2026-12-11 | fresh | 🟢 healthy |
+| arXiv RSS quant-ph | arxiv_rss | 96% | 0 | 12 | 2026-12-14 | 2026-12-11 | fresh | 🟢 healthy |
 | ENISA Cryptography and PQC | watch | 100% | 0 | 10 | 2026-12-13 | 2024-03-12 | reference | 🟠 partial |
-| DOE Federal Science Missions | watch | 100% | 0 | 1 | 2026-12-13 | 2026-11-10 | stale | 🟢 healthy |
-| AWS Quantum Technologies Blog | rss | 100% | 0 | 0 | 2026-12-13 | 2026-12-09 | fresh | 🟢 healthy |
-| AWS Security Blog | rss | 100% | 0 | 0 | 2026-12-13 | 2026-12-10 | fresh | 🟢 healthy |
+| DOE Federal Science Missions | watch | 100% | 0 | 1 | 2026-12-14 | 2026-11-10 | stale | 🟢 healthy |
+| AWS Quantum Technologies Blog | rss | 100% | 0 | 0 | 2026-12-14 | 2026-12-09 | fresh | 🟢 healthy |
+| AWS Security Blog | rss | 100% | 0 | 0 | 2026-12-14 | 2026-12-10 | fresh | 🟢 healthy |
 | Accenture Federal Services Quantum Readiness | watch | 100% | 0 | 0 | 2026-12-13 | 2026-08-04 | reference | 🟢 healthy |
-| Accenture Quantum and PQC News | watch | 100% | 0 | 0 | 2026-12-13 | 2025-10-20 | stale | 🟢 healthy |
-| Atom Computing News and Research | watch | 100% | 0 | 0 | 2026-12-13 | 2026-12-03 | fresh | 🟢 healthy |
+| Accenture Quantum and PQC News | watch | 100% | 0 | 0 | 2026-12-14 | 2025-10-20 | stale | 🟢 healthy |
+| Atom Computing News and Research | watch | 100% | 0 | 0 | 2026-12-14 | 2026-12-03 | fresh | 🟢 healthy |
 | BSI Germany Quantum-Safe Guidance | watch | 100% | 0 | 0 | 2026-12-13 | 2026-10-21 | reference | 🟢 healthy |
-| Booz Allen Quantum and PQC | watch | 100% | 0 | 0 | 2026-12-13 | 2026-09-29 | stale | 🟢 healthy |
-| CISA Cybersecurity Advisories | rss | 97% | 0 | 0 | 2026-12-13 | 2026-12-11 | fresh | 🟢 healthy |
-| Cisco Quantum-Safe Updates | watch | 100% | 0 | 0 | 2026-12-13 | 2026-12-10 | fresh | 🟢 healthy |
+| Booz Allen Quantum and PQC | watch | 100% | 0 | 0 | 2026-12-14 | 2026-09-29 | stale | 🟢 healthy |
+| CISA Cybersecurity Advisories | rss | 97% | 0 | 0 | 2026-12-14 | 2026-12-11 | fresh | 🟢 healthy |
+| Cisco Quantum-Safe Updates | watch | 100% | 0 | 0 | 2026-12-14 | 2026-12-10 | fresh | 🟢 healthy |
 | Cloud and Edge Infrastructure Patents | patent | 100% | 0 | 0 | 2026-12-13 | 2026-12-10 | fresh | 🟢 healthy |
-| Cloudflare Blog | rss | 100% | 0 | 0 | 2026-12-13 | 2026-12-11 | fresh | 🟢 healthy |
-| Cloudflare Post-Quantum Blog | rss | 100% | 0 | 0 | 2026-12-13 | 2026-12-11 | fresh | 🟢 healthy |
+| Cloudflare Blog | rss | 100% | 0 | 0 | 2026-12-14 | 2026-12-11 | fresh | 🟢 healthy |
+| Cloudflare Post-Quantum Blog | rss | 100% | 0 | 0 | 2026-12-14 | 2026-12-11 | fresh | 🟢 healthy |
 | Cybersecurity and Cryptography Patents | patent | 100% | 0 | 0 | 2026-12-13 | 2026-12-10 | fresh | 🟢 healthy |
-| DARPA Strategic Technology Missions | watch | 100% | 0 | 0 | 2026-12-13 | 2026-12-03 | fresh | 🟢 healthy |
+| DARPA Strategic Technology Missions | watch | 100% | 0 | 0 | 2026-12-14 | 2026-12-03 | fresh | 🟢 healthy |
 | Deloitte Quantum Cyber Readiness | watch | 100% | 0 | 0 | 2026-12-13 | — | reference | 🟢 healthy |
-| Department of War Strategic Technology Releases | watch | 100% | 0 | 0 | 2026-12-13 | 2026-12-11 | fresh | 🟢 healthy |
-| DigiCert Blog | rss | 100% | 0 | 0 | 2026-12-13 | 2026-12-11 | fresh | 🟢 healthy |
+| Department of War Strategic Technology Releases | watch | 100% | 0 | 0 | 2026-12-14 | 2026-12-11 | fresh | 🟢 healthy |
+| DigiCert Blog | rss | 100% | 0 | 0 | 2026-12-14 | 2026-12-11 | fresh | 🟢 healthy |
 | Distributed Sensing and Smart Dust Patents | patent | 99% | 0 | 0 | 2026-12-13 | 2026-11-19 | stale | 🟢 healthy |
-| Fortanix Quantum Security | watch | 100% | 0 | 0 | 2026-12-13 | 2026-12-03 | fresh | 🟢 healthy |
-| Google Quantum AI | watch | 72% | 0 | 0 | 2026-12-13 | 2026-10-15 | fresh | 🟢 healthy |
-| Google Security Blog | rss | 100% | 0 | 0 | 2026-12-13 | 2026-12-10 | fresh | 🟢 healthy |
+| Fortanix Quantum Security | watch | 100% | 0 | 0 | 2026-12-14 | 2026-12-03 | fresh | 🟢 healthy |
+| Google Quantum AI | watch | 72% | 0 | 0 | 2026-12-14 | 2026-10-15 | fresh | 🟢 healthy |
+| Google Security Blog | rss | 100% | 0 | 0 | 2026-12-14 | 2026-12-10 | fresh | 🟢 healthy |
 | Grants.gov · AI Forge | grant_opportunity | 100% | 0 | 0 | 2026-12-13 | 2026-07-22 | stale | 🟢 healthy |
 | Grants.gov · Advanced Computing | grant_opportunity | 100% | 0 | 0 | 2026-12-13 | 2026-10-16 | stale | 🟢 healthy |
 | Grants.gov · Artificial Intelligence | grant_opportunity | 100% | 0 | 0 | 2026-12-13 | 2026-12-10 | fresh | 🟢 healthy |
@@ -61,47 +61,47 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Grants.gov · Quantum Genesis | grant_opportunity | 100% | 0 | 0 | 2026-12-13 | 2026-06-30 | stale | 🟢 healthy |
 | Grants.gov · Quantum Technologies | grant_opportunity | 100% | 0 | 0 | 2026-12-13 | 2026-10-28 | stale | 🟢 healthy |
 | Grants.gov · QuantumEAGLe | grant_opportunity | 100% | 0 | 0 | 2026-12-13 | — | unknown | 🟢 healthy |
-| Hugging Face Technical Blog | rss | 100% | 0 | 0 | 2026-12-13 | 2026-12-11 | fresh | 🟢 healthy |
-| IACR ePrint | iacr_eprint | 96% | 0 | 0 | 2026-12-13 | 2026-12-13 | fresh | 🟢 healthy |
-| IBM Quantum Blog | url | 100% | 0 | 0 | 2026-12-13 | 2026-12-09 | fresh | 🟢 healthy |
-| IBM Research Quantum and Cryptography | watch | 100% | 0 | 0 | 2026-12-13 | 2026-12-09 | fresh | 🟢 healthy |
+| Hugging Face Technical Blog | rss | 100% | 0 | 0 | 2026-12-14 | 2026-12-11 | fresh | 🟢 healthy |
+| IACR ePrint | iacr_eprint | 96% | 0 | 0 | 2026-12-14 | 2026-12-13 | fresh | 🟢 healthy |
+| IBM Quantum Blog | url | 100% | 0 | 0 | 2026-12-14 | 2026-12-09 | fresh | 🟢 healthy |
+| IBM Research Quantum and Cryptography | watch | 100% | 0 | 0 | 2026-12-14 | 2026-12-09 | fresh | 🟢 healthy |
 | IETF PQUIP | watch | 100% | 0 | 0 | 2026-12-13 | — | reference | 🟢 healthy |
-| IETF Post-Quantum Updates | watch | 100% | 0 | 0 | 2026-12-13 | 2026-11-12 | fresh | 🟢 healthy |
-| InfoQ Quantum Computing | rss | 100% | 0 | 0 | 2026-12-13 | 2026-11-09 | fresh | 🟢 healthy |
+| IETF Post-Quantum Updates | watch | 100% | 0 | 0 | 2026-12-14 | 2026-11-12 | fresh | 🟢 healthy |
+| InfoQ Quantum Computing | rss | 100% | 0 | 0 | 2026-12-14 | 2026-11-09 | fresh | 🟢 healthy |
 | Intel Quantum Research | watch | 100% | 0 | 0 | 2026-12-13 | — | reference | 🟢 healthy |
-| IonQ News | rss | 100% | 0 | 0 | 2026-12-13 | 2026-12-09 | fresh | 🟢 healthy |
-| IonQ Technical Blog | watch | 100% | 0 | 0 | 2026-12-13 | 2026-12-07 | fresh | 🟢 healthy |
-| Keyfactor Quantum and Crypto-Agility | watch | 100% | 0 | 0 | 2026-12-13 | 2026-12-11 | fresh | 🟢 healthy |
-| Kubernetes Blog | rss | 100% | 0 | 0 | 2026-12-13 | 2026-12-08 | fresh | 🟢 healthy |
-| Lockheed Martin Quantum Technology | watch | 100% | 0 | 0 | 2026-12-13 | 2026-07-14 | stale | 🟢 healthy |
-| Microsoft Quantum Blog | watch | 100% | 0 | 0 | 2026-12-13 | 2026-09-22 | stale | 🟢 healthy |
-| NCSC UK Guidance | rss | 100% | 0 | 0 | 2026-12-13 | 2026-10-15 | stale | 🟢 healthy |
-| NCSC UK News | rss | 100% | 0 | 0 | 2026-12-13 | 2026-12-09 | fresh | 🟢 healthy |
-| NCSC UK Reports | rss | 100% | 0 | 0 | 2026-12-13 | 2026-11-03 | fresh | 🟢 healthy |
-| NIST Cybersecurity Insights | watch | 100% | 0 | 0 | 2026-12-13 | 2026-12-09 | fresh | 🟢 healthy |
+| IonQ News | rss | 100% | 0 | 0 | 2026-12-14 | 2026-12-09 | fresh | 🟢 healthy |
+| IonQ Technical Blog | watch | 100% | 0 | 0 | 2026-12-14 | 2026-12-07 | fresh | 🟢 healthy |
+| Keyfactor Quantum and Crypto-Agility | watch | 100% | 0 | 0 | 2026-12-14 | 2026-12-11 | fresh | 🟢 healthy |
+| Kubernetes Blog | rss | 100% | 0 | 0 | 2026-12-14 | 2026-12-08 | fresh | 🟢 healthy |
+| Lockheed Martin Quantum Technology | watch | 100% | 0 | 0 | 2026-12-14 | 2026-07-14 | stale | 🟢 healthy |
+| Microsoft Quantum Blog | watch | 100% | 0 | 0 | 2026-12-14 | 2026-09-22 | stale | 🟢 healthy |
+| NCSC UK Guidance | rss | 100% | 0 | 0 | 2026-12-14 | 2026-10-15 | stale | 🟢 healthy |
+| NCSC UK News | rss | 100% | 0 | 0 | 2026-12-14 | 2026-12-09 | fresh | 🟢 healthy |
+| NCSC UK Reports | rss | 100% | 0 | 0 | 2026-12-14 | 2026-11-03 | fresh | 🟢 healthy |
+| NIST Cybersecurity Insights | watch | 100% | 0 | 0 | 2026-12-14 | 2026-12-09 | fresh | 🟢 healthy |
 | NIST Post-Quantum Cryptography Project | watch | 100% | 0 | 0 | 2026-12-13 | 2025-03-07 | reference | 🟢 healthy |
-| NIST Research News | watch | 100% | 0 | 0 | 2026-12-13 | 2026-12-08 | fresh | 🟢 healthy |
-| NSF Strategic Science and Technology Missions | watch | 100% | 0 | 0 | 2026-12-13 | 2026-12-10 | fresh | 🟢 healthy |
-| Open Quantum Safe | rss | 100% | 0 | 0 | 2026-12-13 | 2026-12-09 | fresh | 🟢 healthy |
-| OpenSSL Library Releases | rss | 100% | 0 | 0 | 2026-12-13 | 2026-12-01 | fresh | 🟢 healthy |
-| PQCA Blog and News | rss | 100% | 0 | 0 | 2026-12-13 | 2026-12-07 | fresh | 🟢 healthy |
-| PQCA Readiness Tracking | rss | 100% | 0 | 0 | 2026-12-13 | 2026-12-05 | fresh | 🟢 healthy |
-| PQShield | rss | 100% | 0 | 0 | 2026-12-13 | 2026-12-07 | fresh | 🟢 healthy |
-| Palo Alto Networks LIVEcommunity Blogs | watch | 100% | 0 | 0 | 2026-12-13 | 2026-12-12 | fresh | 🟢 healthy |
+| NIST Research News | watch | 100% | 0 | 0 | 2026-12-14 | 2026-12-08 | fresh | 🟢 healthy |
+| NSF Strategic Science and Technology Missions | watch | 100% | 0 | 0 | 2026-12-14 | 2026-12-10 | fresh | 🟢 healthy |
+| Open Quantum Safe | rss | 100% | 0 | 0 | 2026-12-14 | 2026-12-09 | fresh | 🟢 healthy |
+| OpenSSL Library Releases | rss | 100% | 0 | 0 | 2026-12-14 | 2026-12-01 | fresh | 🟢 healthy |
+| PQCA Blog and News | rss | 100% | 0 | 0 | 2026-12-14 | 2026-12-07 | fresh | 🟢 healthy |
+| PQCA Readiness Tracking | rss | 100% | 0 | 0 | 2026-12-14 | 2026-12-05 | fresh | 🟢 healthy |
+| PQShield | rss | 100% | 0 | 0 | 2026-12-14 | 2026-12-07 | fresh | 🟢 healthy |
+| Palo Alto Networks LIVEcommunity Blogs | watch | 100% | 0 | 0 | 2026-12-14 | 2026-12-12 | fresh | 🟢 healthy |
 | Post-Quantum Cryptography Patents | patent | 99% | 0 | 0 | 2026-12-13 | 2026-11-26 | stale | 🟢 healthy |
-| PsiQuantum News | watch | 100% | 0 | 0 | 2026-12-13 | 2026-12-09 | fresh | 🟢 healthy |
-| QCi Press Releases | watch | 100% | 0 | 0 | 2026-12-13 | 2026-12-07 | fresh | 🟢 healthy |
-| QuEra Press Releases | watch | 100% | 0 | 0 | 2026-12-13 | 2026-11-10 | stale | 🟢 healthy |
-| QuSecure Press Releases | watch | 100% | 0 | 0 | 2026-12-13 | 2026-12-10 | fresh | 🟢 healthy |
-| Quantinuum News | url | 100% | 0 | 0 | 2026-12-13 | 2026-12-05 | fresh | 🟢 healthy |
-| Quantum Computing Report | rss | 97% | 0 | 0 | 2026-12-13 | 2026-12-13 | fresh | 🟢 healthy |
-| Quantum Journal | rss | 96% | 0 | 0 | 2026-12-13 | 2026-12-10 | fresh | 🟢 healthy |
-| Quantum Zeitgeist | rss | 99% | 0 | 0 | 2026-12-13 | 2026-12-13 | fresh | 🟢 healthy |
-| SandboxAQ Blog | url | 100% | 0 | 0 | 2026-12-13 | 2026-12-05 | fresh | 🟢 healthy |
+| PsiQuantum News | watch | 100% | 0 | 0 | 2026-12-14 | 2026-12-09 | fresh | 🟢 healthy |
+| QCi Press Releases | watch | 100% | 0 | 0 | 2026-12-14 | 2026-12-07 | fresh | 🟢 healthy |
+| QuEra Press Releases | watch | 100% | 0 | 0 | 2026-12-14 | 2026-11-10 | stale | 🟢 healthy |
+| QuSecure Press Releases | watch | 100% | 0 | 0 | 2026-12-14 | 2026-12-10 | fresh | 🟢 healthy |
+| Quantinuum News | url | 100% | 0 | 0 | 2026-12-14 | 2026-12-05 | fresh | 🟢 healthy |
+| Quantum Computing Report | rss | 97% | 0 | 0 | 2026-12-14 | 2026-12-13 | fresh | 🟢 healthy |
+| Quantum Journal | rss | 96% | 0 | 0 | 2026-12-14 | 2026-12-10 | fresh | 🟢 healthy |
+| Quantum Zeitgeist | rss | 99% | 0 | 0 | 2026-12-14 | 2026-12-13 | fresh | 🟢 healthy |
+| SandboxAQ Blog | url | 100% | 0 | 0 | 2026-12-14 | 2026-12-05 | fresh | 🟢 healthy |
 | Strategic AI Systems Patents | patent | 99% | 0 | 0 | 2026-12-13 | 2026-12-10 | fresh | 🟢 healthy |
-| Thales Cybersecurity Blog | url | 100% | 0 | 0 | 2026-12-13 | 2026-12-10 | fresh | 🟢 healthy |
-| The Quantum Insider | rss | 100% | 0 | 0 | 2026-12-13 | 2026-12-11 | fresh | 🟢 healthy |
-| Trail of Bits Cryptography | rss | 100% | 0 | 0 | 2026-12-13 | 2026-12-01 | fresh | 🟢 healthy |
+| Thales Cybersecurity Blog | url | 100% | 0 | 0 | 2026-12-14 | 2026-12-10 | fresh | 🟢 healthy |
+| The Quantum Insider | rss | 100% | 0 | 0 | 2026-12-14 | 2026-12-11 | fresh | 🟢 healthy |
+| Trail of Bits Cryptography | rss | 100% | 0 | 0 | 2026-12-14 | 2026-12-01 | fresh | 🟢 healthy |
 | USAspending · AI Forge | federal_award | 100% | 0 | 0 | 2026-12-13 | 2026-09-28 | stale | 🟢 healthy |
 | USAspending · Advanced Computing | federal_award | 100% | 0 | 0 | 2026-12-13 | 2026-12-01 | fresh | 🟢 healthy |
 | USAspending · Artificial Intelligence | federal_award | 100% | 0 | 0 | 2026-12-13 | 2026-12-05 | fresh | 🟢 healthy |
@@ -117,8 +117,8 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | USAspending · Quantum Genesis | federal_award | 100% | 0 | 0 | 2026-12-13 | — | unknown | 🟢 healthy |
 | USAspending · Quantum Technologies | federal_award | 100% | 0 | 0 | 2026-12-13 | 2026-12-11 | fresh | 🟢 healthy |
 | USAspending · QuantumEAGLe | federal_award | 100% | 0 | 0 | 2026-12-13 | — | unknown | 🟢 healthy |
-| White House Science and Technology Missions | watch | 97% | 0 | 0 | 2026-12-13 | 2026-09-29 | stale | 🟢 healthy |
-| Wiz Post-Quantum Security | watch | 100% | 0 | 0 | 2026-12-13 | 2026-12-03 | fresh | 🟢 healthy |
+| White House Science and Technology Missions | watch | 97% | 0 | 0 | 2026-12-14 | 2026-09-29 | stale | 🟢 healthy |
+| Wiz Post-Quantum Security | watch | 100% | 0 | 0 | 2026-12-14 | 2026-12-03 | fresh | 🟢 healthy |
 | arXiv PQC and Quantum-Safe Cryptography | arxiv | 61% | 0 | 0 | 2026-11-10 | 2026-10-28 | standby | ⚪ standby |
 | arXiv Quantum Computing | arxiv | 61% | 0 | 0 | 2026-11-10 | 2026-10-29 | standby | ⚪ standby |
 | arXiv Quantum Networking and Sensing | arxiv | 62% | 0 | 0 | 2026-11-10 | 2026-10-29 | standby | ⚪ standby |
