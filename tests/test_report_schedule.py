@@ -361,3 +361,37 @@ def test_report_commit_survives_modified_private_workbench_reports(tmp_path, nam
     assert _git(remote, "show", "main:reports/hourly.json") == "{}\n"
     # The run's private output stays available to later steps in the job.
     assert (work / "reports" / "procurement-intelligence.json").read_text() == '{"private": true}\n'
+
+
+def test_skipping_a_critical_source_is_only_for_a_past_central_day():
+    from scripts.report_schedule import check_backfill
+
+    # 03:00 UTC on Dec 13 is still Dec 12 in Chicago.
+    now = datetime(2026, 12, 13, 3, 0, tzinfo=timezone.utc)
+    check_backfill("2026-12-09", now)
+    check_backfill("2026-12-11", now)
+    for requested in ("", "2026-12-12", "2026-12-13"):
+        with pytest.raises(SystemExit):
+            check_backfill(requested, now)
+
+
+def test_daily_workflow_keeps_sam_unless_a_backfill_skips_it():
+    root = Path(__file__).resolve().parents[1]
+    flow = yaml.safe_load((root / ".github/workflows/daily-research-scout.yml").read_text())
+    skip = flow[True]["workflow_dispatch"]["inputs"]["skip_sam"]
+    assert skip["type"] == "boolean" and skip["default"] is False
+    scout = flow["jobs"]["scout"]["steps"]
+    guard = next(i for i, step in enumerate(scout) if "check-backfill" in step.get("run", ""))
+    assert scout[guard]["if"] == "inputs.skip_sam"
+    steps = {step.get("name"): step for step in scout}
+    collect_index = next(
+        i for i, step in enumerate(scout) if step.get("name", "").startswith("Collect")
+    )
+    assert guard < collect_index
+    collect = next(step for name, step in steps.items() if name.startswith("Collect"))
+    assert collect["env"]["SAM_GOV_API_KEY"] == (
+        "${{ !inputs.skip_sam && secrets.SAM_GOV_API_KEY || '' }}"
+    )
+    health = steps["Enforce critical collection coverage before publication"]
+    assert '--accept-blind-spot "SAM.gov Opportunities"' in health["run"]
+    assert 'if [ "$SKIP_SAM" = "true" ]' in health["run"]

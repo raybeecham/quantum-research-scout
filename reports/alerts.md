@@ -4,11 +4,11 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-13 11:10 UTC_
+_Updated 2026-12-13 23:16 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 48 | 1 | 11 | 11 | 26 |
+| 46 | 1 | 12 | 8 | 26 |
 
 ## 🔴 Critical theme: AI Security
 
@@ -21,14 +21,14 @@ _Updated 2026-12-13 11:10 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 PQC / Crypto Agility has critical strategic importance and declining momentum.
+- 🔴 PQC / Crypto Agility has critical strategic importance and stable momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Patent Intelligence
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Patent Intelligence has critical strategic importance and rising momentum.
+- 🔴 Patent Intelligence has critical strategic importance and declining momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: QEC / Fault Tolerance
@@ -49,21 +49,21 @@ _Updated 2026-12-13 11:10 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Quantum Networking has critical strategic importance and declining momentum.
+- 🔴 Quantum Networking has critical strategic importance and stable momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Quantum Sensing
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Quantum Sensing has critical strategic importance and rising momentum.
+- 🔴 Quantum Sensing has critical strategic importance and declining momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Quantum Software / Tooling
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Quantum Software / Tooling has critical strategic importance and declining momentum.
+- 🔴 Quantum Software / Tooling has critical strategic importance and stable momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Standards / Government
@@ -77,35 +77,28 @@ _Updated 2026-12-13 11:10 UTC_
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 93.8% reliability with 3 warning day(s).
+- 🔴 92.5% reliability with 6 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🔴 Source failing: ETSI Quantum Standards News
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 72.7% reliability with 13 warning day(s).
+- 🔴 71.8% reliability with 16 warning day(s).
 - [Open supporting view](source-health.md)
 
-## 🟠 Actionable signal: Patent Intelligence
+## 🔴 Source failing: SAM.gov Opportunities
 
-- Severity: **high**
-- Status: **actionable**
-- 🎯 Patent Intelligence is actionable with high confidence.
-- [Open supporting view](signals.md)
+- Severity: **critical**
+- Status: **failing**
+- 🔴 96.9% reliability with 2 warning day(s).
+- [Open supporting view](source-health.md)
 
 ## 🟠 Actionable signal: Quantum Hardware
 
 - Severity: **high**
 - Status: **actionable**
 - 🎯 Quantum Hardware is actionable with high confidence.
-- [Open supporting view](signals.md)
-
-## 🟠 Actionable signal: Quantum Sensing
-
-- Severity: **high**
-- Status: **actionable**
-- 🎯 Quantum Sensing is actionable with high confidence.
 - [Open supporting view](signals.md)
 
 ## 🟠 Actionable signal: Standards / Government
@@ -115,7 +108,7 @@ _Updated 2026-12-13 11:10 UTC_
 - 🎯 Standards / Government is actionable with high confidence.
 - [Open supporting view](signals.md)
 
-## 🟠 Changed: Genesis Mission Graduate Fellowship Pilot 🆕
+## 🟠 Changed: Genesis Mission Graduate Fellowship Pilot
 
 - Severity: **high**
 - Status: **changed**
@@ -139,33 +132,27 @@ _Updated 2026-12-13 11:10 UTC_
 - [Open direct evidence](https://www.grants.gov/search-results-detail/361526)
 - [Open supporting view](federal-funding.md)
 
-## 🟠 Rising momentum: Patent Intelligence
-
-- Severity: **high**
-- Status: **rising**
-- ↗️ Recent evidence is 8 versus 0 in the prior period.
-- [Open supporting view](signals.md)
-
 ## 🟠 Rising momentum: Quantum Hardware
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 16 versus 10 in the prior period.
-- [Open supporting view](signals.md)
-
-## 🟠 Rising momentum: Quantum Sensing
-
-- Severity: **high**
-- Status: **rising**
-- ↗️ Recent evidence is 4 versus 0 in the prior period.
+- ↗️ Recent evidence is 23 versus 10 in the prior period.
 - [Open supporting view](signals.md)
 
 ## 🟠 Rising momentum: Standards / Government
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 7 versus 4 in the prior period.
+- ↗️ Recent evidence is 8 versus 5 in the prior period.
 - [Open supporting view](signals.md)
+
+## 🟠 Standard: Cisco 🆕
+
+- Severity: **high**
+- Status: **standard**
+- Cisco matched a standard event: From “Are We Ready?” to “Here’s Our Plan”: Quantum Readiness Roadmap with Cisco IQ
+- [Open direct evidence](https://blogs.cisco.com/customerexperience/from-are-we-ready-to-heres-our-plan-quantum-readiness-roadmap-with-cisco-iq)
+- [Open supporting view](entity-watch.md)
 
 ## 🟡 Source stale: Accenture Quantum and PQC News
 

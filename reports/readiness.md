@@ -4,7 +4,7 @@
 
 [Entity Watch](entity-watch.md) · [Historical Evidence](historical-evidence.md) · [Standards Timeline](standards-timeline.md)
 
-_Updated 2026-12-13 16:55 UTC_
+_Updated 2026-12-13 23:16 UTC_
 
 Public evidence indicates observed activity, not an audit of an organization's internal cryptographic posture.
 
@@ -13,18 +13,18 @@ Assessed **25 of 43** configured organizations.
 | Organization | Observed stage | Confidence | PQC evidence | Sources | Historical | Latest dated evidence |
 |---|---|---|---:|---:|---:|---|
 | NIST | Production | high | 15 | 8 | 2 | 2026-12-06 |
-| Cisco | Pilot / Testing | high | 14 | 3 | 1 | 2026-12-10 |
+| Cisco | Pilot / Testing | high | 13 | 3 | 0 | 2026-12-04 |
 | IonQ | Pilot / Testing | high | 7 | 2 | 6 | 2026-12-07 |
 | PQShield | Pilot / Testing | high | 12 | 2 | 0 | 2026-12-04 |
-| QuSecure | Pilot / Testing | high | 29 | 4 | 21 | 2026-12-10 |
+| QuSecure | Pilot / Testing | high | 30 | 4 | 21 | 2026-12-10 |
 | Fortanix | Pilot / Testing | medium | 18 | 1 | 18 | 2026-12-03 |
 | Wiz | Pilot / Testing | medium | 6 | 1 | 6 | 2026-12-03 |
 | Accenture / Accenture Federal Services | Planning | high | 4 | 2 | 4 | 2026-08-27 |
 | DigiCert | Planning | high | 7 | 4 | 0 | 2026-12-03 |
 | IBM | Planning | high | 8 | 4 | 1 | 2026-12-04 |
-| Keyfactor | Planning | high | 11 | 3 | 3 | 2026-12-10 |
-| NSA | Planning | high | 8 | 6 | 5 | 2026-12-10 |
-| Thales | Planning | high | 4 | 3 | 0 | 2026-11-24 |
+| Keyfactor | Planning | high | 12 | 3 | 3 | 2026-12-10 |
+| NSA | Planning | high | 7 | 5 | 4 | 2026-12-07 |
+| Thales | Planning | high | 5 | 3 | 0 | 2026-12-08 |
 | CISA | Planning | medium | 2 | 1 | 0 | 2026-11-05 |
 | PQCA | Inventory | medium | 3 | 1 | 0 | 2026-12-07 |
 | Deloitte | Inventory | low | 1 | 1 | 1 | Unknown |

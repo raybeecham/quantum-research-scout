@@ -24,6 +24,10 @@ on:
         description: "Regenerate even if this period already has a validated publication receipt"
         type: boolean
         default: false
+      skip_sam:
+        description: "Backfill only (needs a past report_date): skip SAM.gov and publish with it listed as a blind spot"
+        type: boolean
+        default: false
 
 # Serialize the gate AND collection so a late primary cannot race its catch-up.
 concurrency:
@@ -83,6 +87,12 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Allow skipping SAM.gov only for a past-date backfill
+        if: inputs.skip_sam
+        env:
+          REPORT_DATE: ${{ inputs.report_date || '' }}
+        run: python scripts/report_schedule.py check-backfill --kind daily --date "$REPORT_DATE"
+
       - name: Restore research database cache
         uses: actions/cache@v5
         with:
@@ -99,7 +109,8 @@ jobs:
           REPORTS_DIR: ${{ github.workspace }}/reports
           REPORT_DATE: ${{ needs.publication-gate.outputs.report_date }}
           USPTO_ODP_API_KEY: ${{ secrets.USPTO_ODP_API_KEY }}
-          SAM_GOV_API_KEY: ${{ secrets.SAM_GOV_API_KEY }}
+          # A past-date backfill may skip SAM.gov when its daily quota is spent.
+          SAM_GOV_API_KEY: ${{ !inputs.skip_sam && secrets.SAM_GOV_API_KEY || '' }}
         run: |
           mkdir -p "$REPORTS_DIR"
           RETENTION_DAYS=30
@@ -150,7 +161,14 @@ jobs:
           python scripts/sanitize_report_secrets.py reports
 
       - name: Enforce critical collection coverage before publication
-        run: python scripts/check_collection_health.py reports/source-health.json --fail-on-degraded
+        env:
+          SKIP_SAM: ${{ inputs.skip_sam || false }}
+        run: |
+          args=(--fail-on-degraded)
+          if [ "$SKIP_SAM" = "true" ]; then
+            args+=(--accept-blind-spot "SAM.gov Opportunities")
+          fi
+          python scripts/check_collection_health.py reports/source-health.json "${args[@]}"
 
       - name: Validate dashboard build before publication
         run: |

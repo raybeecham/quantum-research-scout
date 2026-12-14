@@ -5739,6 +5739,26 @@
         }
       ]
     },
+    "https://blog.cloudflare.com/introducing-cloud-workload-security": {
+      "captures": [
+        {
+          "excerpts": [
+            "Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect",
+            "Most tools find cloud misconfigurations after they're live"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-10",
+              "report_date": "2026-12-10",
+              "sequence": 0,
+              "source": "Cloudflare Blog",
+              "url": "https://blog.cloudflare.com/introducing-cloud-workload-security"
+            }
+          ],
+          "title": "Introducing Cloud Workload Security: A policy check before cloud changes"
+        }
+      ]
+    },
     "https://blog.cloudflare.com/ipsec-downgrade-protection": {
       "captures": [
         {
@@ -5944,6 +5964,13 @@
           "observations": [
             {
               "published_date": "2026-12-10",
+              "report_date": "2026-12-10",
+              "sequence": 0,
+              "source": "Google Security Blog",
+              "url": "https://blog.google/security/post-quantum-security-on-android"
+            },
+            {
+              "published_date": "2026-12-10",
               "report_date": "2026-12-12",
               "sequence": 0,
               "source": "Google Security Blog",
@@ -5962,6 +5989,13 @@
             "Find out how Cisco & Cisco IQ helps you maintain your security posture through the most significant cryptographic challenge of our time"
           ],
           "observations": [
+            {
+              "published_date": "2026-12-10",
+              "report_date": "2026-12-10",
+              "sequence": 0,
+              "source": "Cisco Quantum-Safe Updates",
+              "url": "https://blogs.cisco.com/customerexperience/from-are-we-ready-to-heres-our-plan-quantum-readiness-roadmap-with-cisco-iq"
+            },
             {
               "published_date": "2026-12-10",
               "report_date": "2026-12-12",
@@ -6242,6 +6276,13 @@
             "Explore why AI security and post-quantum cryptography must go hand in hand, and how crypto agility can help enterprises build long-term cyber resilience"
           ],
           "observations": [
+            {
+              "published_date": "2026-12-08",
+              "report_date": "2026-12-08",
+              "sequence": 0,
+              "source": "Thales Cybersecurity Blog",
+              "url": "https://cpl.thalesgroup.com/blog/cybersecurity/ai-and-post-quantum-cryptography"
+            },
             {
               "published_date": "2026-12-08",
               "report_date": "2026-12-09",
@@ -6534,6 +6575,25 @@
         }
       ]
     },
+    "https://data.uspto.gov/patent-file-wrapper/search/details/19751842/application-data": {
+      "captures": [
+        {
+          "excerpts": [
+            "Applicant: PsiQuantum, Corp. · USPTO publication US20260397911A1"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-09",
+              "sequence": 0,
+              "source": "Quantum Computing Patents",
+              "url": "https://data.uspto.gov/patent-file-wrapper/search/details/19751842/application-data"
+            }
+          ],
+          "title": "FAULT-TOLERANT POST-SELECTION FOR LOGICAL QUBIT PREPARATION"
+        }
+      ]
+    },
     "https://data.uspto.gov/patent-file-wrapper/search/details/19765408/application-data": {
       "captures": [
         {
@@ -6664,6 +6724,25 @@
             }
           ],
           "title": "XM INPUT PROCESSING SYSTEM FOR DEFINING PROMPTS FOR A LARGE LANGUAGE MODEL AND RECEIVING MODEL OUTPUTS"
+        }
+      ]
+    },
+    "https://data.uspto.gov/patent-file-wrapper/search/details/19785837/application-data": {
+      "captures": [
+        {
+          "excerpts": [
+            "Applicant: Palantir Technologies Inc. · USPTO publication US20260397427A1"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-09",
+              "sequence": 0,
+              "source": "Strategic AI Systems Patents",
+              "url": "https://data.uspto.gov/patent-file-wrapper/search/details/19785837/application-data"
+            }
+          ],
+          "title": "LARGE LANGUAGE MODEL RESPONSE OPTIMIZATION USING CUSTOM COMPUTER LANGUAGES"
         }
       ]
     },
@@ -7922,6 +8001,13 @@
           "observations": [
             {
               "published_date": "2026-12-09",
+              "report_date": "2026-12-09",
+              "sequence": 0,
+              "source": "Open Quantum Safe",
+              "url": "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0"
+            },
+            {
+              "published_date": "2026-12-09",
               "report_date": "2026-12-11",
               "sequence": 0,
               "source": "Open Quantum Safe",
@@ -8855,6 +8941,107 @@
         }
       ]
     },
+    "https://quantum-journal.org/papers/q-2026-12-09-2292": {
+      "captures": [
+        {
+          "excerpts": [
+            "Quantum 10, 2292 (2026). https://doi.org/10.22331/q-2026-12-09-2292 The standard method for benchmarking quantum error correction is Monte Carlo sampling",
+            "However, direct estimation of rare logical failures through unconditional Monte Carlo sampling can be prohibitively expensive, even with efficient simulators such as stim",
+            "In this paper, we present a scalable approach that combines stratified fault injection with extrapolation"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-09",
+              "sequence": 0,
+              "source": "Quantum Journal",
+              "url": "https://quantum-journal.org/papers/q-2026-12-09-2292"
+            }
+          ],
+          "title": "Scalable testing of quantum error correction"
+        }
+      ]
+    },
+    "https://quantum-journal.org/papers/q-2026-12-09-2295": {
+      "captures": [
+        {
+          "excerpts": [
+            "Quantum 10, 2295 (2026). https://doi.org/10.22331/q-2026-12-09-2295 Greenberger-Horne-Zeilinger (GHZ) states play a central role in quantum computing and communication protocols, as a typical multipartite entanglement..."
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-09",
+              "sequence": 0,
+              "source": "Quantum Journal",
+              "url": "https://quantum-journal.org/papers/q-2026-12-09-2295"
+            }
+          ],
+          "title": "GHZ-Preserving Gates and Optimized Distillation Circuits"
+        }
+      ]
+    },
+    "https://quantum-journal.org/papers/q-2026-12-09-2296": {
+      "captures": [
+        {
+          "excerpts": [
+            "The indices of our tensors primarily correspond to fermionic modes, but also include qubits and fixed odd-parity states",
+            "Our graphical calculus extends the ZX calculus for systems involving qubits",
+            "Quantum 10, 2296 (2026). https://doi.org/10.22331/q-2026-12-09-2296 We introduce a graphical calculus, consisting of a set of fermionic tensors with tensor-network equations, which can be used to perform various..."
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-09",
+              "sequence": 0,
+              "source": "Quantum Journal",
+              "url": "https://quantum-journal.org/papers/q-2026-12-09-2296"
+            }
+          ],
+          "title": "Graphical Calculus for Fermionic Tensors"
+        }
+      ]
+    },
+    "https://quantum-journal.org/papers/q-2026-12-09-2300": {
+      "captures": [
+        {
+          "excerpts": [
+            "Quantum 10, 2300 (2026). https://doi.org/10.22331/q-2026-12-09-2300 We develop a pivot-shifted Carleman linearization framework for quantum algorithms solving quadratic nonlinear ordinary differential equations",
+            "By shifting the dynamics by a pivot state prior to Carleman lifting, and combining this with a Lyapunov transform and rescaling, we enlarge the class of nonlinear systems that can be efficiently simulated on quantum..."
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-09",
+              "sequence": 0,
+              "source": "Quantum Journal",
+              "url": "https://quantum-journal.org/papers/q-2026-12-09-2300"
+            }
+          ],
+          "title": "Quantum Algorithms for Nonlinear Differential Equations via Pivot-Shifted Carleman Linearization"
+        }
+      ]
+    },
+    "https://quantum-journal.org/papers/q-2026-12-10-2302": {
+      "captures": [
+        {
+          "excerpts": [
+            "Quantum 10, 2302 (2026). https://doi.org/10.22331/q-2026-12-10-2302 A parametric down-conversion source interfering on a beam splitter can be described as both a source of entangled N00N-states or a source of...",
+            "The disparity between these outcomes can be attributed to whether one takes a standard discrete- or continuous-variable approach to describing the system"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-10",
+              "report_date": "2026-12-10",
+              "sequence": 0,
+              "source": "Quantum Journal",
+              "url": "https://quantum-journal.org/papers/q-2026-12-10-2302"
+            }
+          ],
+          "title": "Erasing Photon-Number Correlations through Hong-Ou-Mandel Interference"
+        }
+      ]
+    },
     "https://quantumcomputingreport.com/aalborg-university-orders-conscience-plugnteach-superconducting-quantum-computer-for-hands-on-engineering-training": {
       "captures": [
         {
@@ -9780,6 +9967,26 @@
             }
           ],
           "title": "E.ON, Qoro Quantum, and NQCC Scale Constrained Optimization on IBM Heron QPUs via Distributed QAOA and Spatial Packing"
+        }
+      ]
+    },
+    "https://quantumcomputingreport.com/egypt-releases-national-quantum-technology-strategy-2027-2030-across-13-initiatives-and-five-strategic-pillars": {
+      "captures": [
+        {
+          "excerpts": [
+            "The framework prioritizes cloud-based quantum access across strategic sectors while implementing a phased post-quantum cryptography transition to secure critical infrastructure against future cybersecurity risks",
+            "Egypt’s Ministry of Communications and Information Technology has released its National Quantum Technology Strategy (2027–2030), establishing five pillars and 13 initiatives to advance shared infrastructure, workforce..."
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-12",
+              "report_date": "2026-12-13",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/egypt-releases-national-quantum-technology-strategy-2027-2030-across-13-initiatives-and-five-strategic-pillars"
+            }
+          ],
+          "title": "Egypt Releases National Quantum Technology Strategy (2027–2030) Across 13 Initiatives and Five Strategic Pillars"
         }
       ]
     },
@@ -12629,6 +12836,13 @@
             {
               "published_date": "2026-12-12",
               "report_date": "2026-12-12",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/qblox-reports-6-1-microsecond-gpu-round-trip-latency-with-nvidia-nvqlink-and-dgx-spark"
+            },
+            {
+              "published_date": "2026-12-12",
+              "report_date": "2026-12-13",
               "sequence": 0,
               "source": "Quantum Computing Report",
               "url": "https://quantumcomputingreport.com/qblox-reports-6-1-microsecond-gpu-round-trip-latency-with-nvidia-nvqlink-and-dgx-spark"
@@ -29535,6 +29749,25 @@
         }
       ]
     },
+    "https://thequantuminsider.com/2026/12/08/parade-of-champions-the-elemental-teams-competing-for-the-qubit-cup": {
+      "captures": [
+        {
+          "excerpts": [
+            "Trapped ions, superconducting circuits, silicon spin, photons, neutral atoms, diamond defects and gold all compete as materials for the qubit"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-08",
+              "report_date": "2026-12-08",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/08/parade-of-champions-the-elemental-teams-competing-for-the-qubit-cup"
+            }
+          ],
+          "title": "Parade of Champions: The Elemental Teams Competing for the Qubit Cup"
+        }
+      ]
+    },
     "https://thequantuminsider.com/2026/12/08/quera-open-source-quantum-processor-digital-twins": {
       "captures": [
         {
@@ -29640,6 +29873,60 @@
             }
           ],
           "title": "Indian Central Bank Panel Proposes 2029 Target for Quantum-Safe Finance"
+        },
+        {
+          "excerpts": [
+            "A Reserve Bank of India panel proposed that financial institutions adopt cryptography designed to resist quantum computing attacks by 2029"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-09",
+              "sequence": 1,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/09/indian-central-bank-panel-proposes-2029-target-for-quantum-safe-finance"
+            }
+          ],
+          "title": "Indian Central Bank Panel Proposes 2029 Target for Quantum-Safe Finance"
+        }
+      ]
+    },
+    "https://thequantuminsider.com/2026/12/09/infleqtion-strathclyde-professor-next-generation-sqale-system": {
+      "captures": [
+        {
+          "excerpts": [
+            "Infleqtion and Professor Jonathan Pritchard will work on neutral-atom quantum computing, including qubit control, error correction and the next Sqale system",
+            "Scalable testing of quantum error correction — already featured in Strategic Signals. [Open item](https://quantum-journal.org/papers/q-2026-12-09-2292)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-09",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/09/infleqtion-strathclyde-professor-next-generation-sqale-system"
+            }
+          ],
+          "title": "Infleqtion Partners with Strathclyde Professor on Next-Generation Sqale System"
+        }
+      ]
+    },
+    "https://thequantuminsider.com/2026/12/09/laser-written-photon-sources-could-help-build-quantum-communication-chips": {
+      "captures": [
+        {
+          "excerpts": [
+            "Researchers at Lithuania’s Center for Physical Sciences and Technology created near-infrared single-photon sources at predetermined locations"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-09",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/09/laser-written-photon-sources-could-help-build-quantum-communication-chips"
+            }
+          ],
+          "title": "Laser-Written Photon Sources Could Help Build Quantum Communication Chips"
         }
       ]
     },
@@ -29654,6 +29941,13 @@
               "published_date": "2026-12-09",
               "report_date": "2026-12-09",
               "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/09/memq-selects-infleqtion-technology-quantum-networking-testbed"
+            },
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-09",
+              "sequence": 4,
               "source": "The Quantum Insider",
               "url": "https://thequantuminsider.com/2026/12/09/memq-selects-infleqtion-technology-quantum-networking-testbed"
             },
@@ -29767,6 +30061,25 @@
         }
       ]
     },
+    "https://thequantuminsider.com/2026/12/09/toobit-5-million-post-quantum-security-research-fund": {
+      "captures": [
+        {
+          "excerpts": [
+            "Toobit has launched a $5 million post-quantum research fund to support open-source tools, security audits and research into crypto wallet migration tools"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-09",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/09/toobit-5-million-post-quantum-security-research-fund"
+            }
+          ],
+          "title": "Toobit Launches $5 Million Fund for Post-Quantum Security Research"
+        }
+      ]
+    },
     "https://thequantuminsider.com/2026/12/10/jpmorganchase-infleqtion-30-logical-qubits-mortgage-pooling": {
       "captures": [
         {
@@ -29799,6 +30112,13 @@
           "observations": [
             {
               "published_date": "2026-12-10",
+              "report_date": "2026-12-10",
+              "sequence": 1,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/10/jpmorganchase-infleqtion-30-logical-qubits-mortgage-pooling"
+            },
+            {
+              "published_date": "2026-12-10",
               "report_date": "2026-12-11",
               "sequence": 1,
               "source": "The Quantum Insider",
@@ -29813,6 +30133,83 @@
             }
           ],
           "title": "JPMorganChase and Infleqtion Test Logical Qubits on a Mortgage Pooling Problem"
+        }
+      ]
+    },
+    "https://thequantuminsider.com/2026/12/10/new-protocol-purifies-qubits-to-preserve-fragile-states": {
+      "captures": [
+        {
+          "excerpts": [
+            "MIT researchers reported they developed a protocol called quantum purity amplification that reduces noise in qubits"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-10",
+              "report_date": "2026-12-10",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/10/new-protocol-purifies-qubits-to-preserve-fragile-states"
+            }
+          ],
+          "title": "New Protocol 'Purifies' Qubits to Preserve Fragile States"
+        }
+      ]
+    },
+    "https://thequantuminsider.com/2026/12/10/phantom-photonics-quantum-sensors-underwater-detection": {
+      "captures": [
+        {
+          "excerpts": [
+            "Phantom Photonics is developing quantum-enhanced photonic sensors for underwater detection, with reported ranges of up to 200 metres in clear water today"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-10",
+              "report_date": "2026-12-10",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/10/phantom-photonics-quantum-sensors-underwater-detection"
+            }
+          ],
+          "title": "Phantom Photonics Develops Quantum Sensors for Underwater Detection"
+        }
+      ]
+    },
+    "https://thequantuminsider.com/2026/12/10/sealsq-texas-instruments-long-term-technology-agreements": {
+      "captures": [
+        {
+          "excerpts": [
+            "Texas Instruments will license SEALSQ technology and work with the company to develop next-generation secure semiconductor and post-quantum security products"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-10",
+              "report_date": "2026-12-10",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/10/sealsq-texas-instruments-long-term-technology-agreements"
+            }
+          ],
+          "title": "SEALSQ and Texas Instruments Sign Long-Term Technology Agreements"
+        }
+      ]
+    },
+    "https://thequantuminsider.com/2026/12/10/splendor-labs-quantum-blockchain-upgrade-validator-security": {
+      "captures": [
+        {
+          "excerpts": [
+            "Splendor Labs has activated Quantum v1.5.0, adding a separate post-quantum security layer for validator authorization to its blockchain infrastructure",
+            "From “Are We Ready?” to “Here’s Our Plan”: Quantum Readiness Roadmap with Cisco IQ — already featured in Strategic Signals. [Open item](https://blogs.cisco.com/customerexperience/from-are-we-ready-to-heres-our-plan-quantum-readiness-roadmap-with-cisco-iq)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-10",
+              "report_date": "2026-12-10",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/10/splendor-labs-quantum-blockchain-upgrade-validator-security"
+            }
+          ],
+          "title": "Splendor Labs Advances Next-Generation Quantum Blockchain Security as Ethereum and Solana Accelerate Migration Efforts"
         }
       ]
     },
@@ -30061,6 +30458,13 @@
               "sequence": 0,
               "source": "DigiCert Blog",
               "url": "https://www.digicert.com/blog/digicert-is-quantum-ready"
+            },
+            {
+              "published_date": "2026-12-08",
+              "report_date": "2026-12-08",
+              "sequence": 0,
+              "source": "DigiCert Blog",
+              "url": "https://www.digicert.com/blog/digicert-is-quantum-ready"
             }
           ],
           "title": "DigiCert is quantum ready. Use our playbook. | DigiCert"
@@ -30173,6 +30577,13 @@
             "Merkle Tree Certificates are quantum-resistant X.509 digital certificates that use a different method to verify authenticity than the one used in current certificates"
           ],
           "observations": [
+            {
+              "published_date": "2026-12-10",
+              "report_date": "2026-12-10",
+              "sequence": 0,
+              "source": "DigiCert Blog",
+              "url": "https://www.digicert.com/blog/what-are-merkle-tree-certificates"
+            },
             {
               "published_date": "2026-12-10",
               "report_date": "2026-12-12",
@@ -30796,6 +31207,13 @@
           "observations": [
             {
               "published_date": "2026-12-09",
+              "report_date": "2026-12-09",
+              "sequence": 0,
+              "source": "PsiQuantum News",
+              "url": "https://www.psiquantum.com/news-import/psiquantum-and-globalfoundries-expand-silicon-photonics-partnership"
+            },
+            {
+              "published_date": "2026-12-09",
               "report_date": "2026-12-11",
               "sequence": 0,
               "source": "PsiQuantum News",
@@ -31002,6 +31420,26 @@
             }
           ],
           "title": "How to Migrate to PQC Without Replacing Your Infrastructure"
+        }
+      ]
+    },
+    "https://www.qusecure.com/qusecure-inc-best-in-business-2026-best-growth-strategy": {
+      "captures": [
+        {
+          "excerpts": [
+            "QuSecure was named to Inc.'s 2026 Best in Business list in the Best Growth Strategy category, as demand for post-quantum cryptography rises",
+            "Toobit Launches $5 Million Fund for Post-Quantum Security Research — already featured in Strategic Signals. [Open item](https://thequantuminsider.com/2026/12/09/toobit-5-million-post-quantum-security-research-fund)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-09",
+              "report_date": "2026-12-09",
+              "sequence": 0,
+              "source": "QuSecure Press Releases",
+              "url": "https://www.qusecure.com/qusecure-inc-best-in-business-2026-best-growth-strategy"
+            }
+          ],
+          "title": "QuSecure Recognized for Best Growth Strategy in 2026 by Inc. as Post-Quantum Cryptography Demand Rises"
         }
       ]
     },
