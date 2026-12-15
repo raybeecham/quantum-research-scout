@@ -8637,6 +8637,27 @@
         }
       ]
     },
+    "https://lists.pqca.org/g/wg-readiness-tracking/message/20": {
+      "captures": [
+        {
+          "excerpts": [
+            "Hello PQCA community, We are Rosetta Quantum, an independent company in Santiago, Chile, that measures post-quantum readiness from the outside",
+            "We test hybrid key exchange (X25519MLKEM768) over TLS and STARTTLS, along with certificate algorithms and the provider at the edge",
+            "We probe a fixed sample of 220 Chilean organizations across twelve sectors, including banking, insurance, health, telecom, energy and government"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-15",
+              "report_date": "2026-12-15",
+              "sequence": 0,
+              "source": "PQCA Readiness Tracking",
+              "url": "https://lists.pqca.org/g/wg-readiness-tracking/message/20"
+            }
+          ],
+          "title": "Introduction: Rosetta Quantum, external PQC measurement in Chile"
+        }
+      ]
+    },
     "https://live.paloaltonetworks.com/t5/community-blogs/delivering-more-value-to-cyberark-machine-identity-saas/ba-p/1267315": {
       "captures": [
         {
@@ -20791,6 +20812,25 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/post-quantum-encryption-aviatrix-embeds-connections": {
+      "captures": [
+        {
+          "excerpts": [
+            "Aviatrix 10.2 embeds hybrid key exchange utilizing standards from NIST, protecting cloud connections with future-proof cryptography, on by default"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-15",
+              "report_date": "2026-12-15",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/post-quantum-encryption-aviatrix-embeds-connections"
+            }
+          ],
+          "title": "Aviatrix embeds post-quantum encryption in cloud connections, on by default"
+        }
+      ]
+    },
     "https://quantumzeitgeist.com/post-quantum-era-ways-confidencial-helps": {
       "captures": [
         {
@@ -31601,6 +31641,23 @@
               "published_date": "2026-12-15",
               "report_date": "2026-12-15",
               "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/15/qmill-joins-uk-quantum-consortium-fabriq"
+            }
+          ],
+          "title": "QMill Joins UK Quantum Computing Consortium FabriQ"
+        },
+        {
+          "excerpts": [
+            "QMill will contribute applications in quantum-safe cryptography and industrial optimisation to a consortium developing a 150-qubit superconducting quantum computing testbed",
+            "Finnish quantum software company QMill has established a UK subsidiary and joined the FabriQ consortium, supported by the UK Government’s ProQure programme",
+            "UAE Cyber Security Council Partners with QuantumGate and CPX on PQC Migration — already featured in Strategic Signals. [Open item](https://thequantuminsider.com/2026/12/14/uae-cyber-security-council-quantumgate-cpx-pqc-migration)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-15",
+              "report_date": "2026-12-15",
+              "sequence": 1,
               "source": "The Quantum Insider",
               "url": "https://thequantuminsider.com/2026/12/15/qmill-joins-uk-quantum-consortium-fabriq"
             }
