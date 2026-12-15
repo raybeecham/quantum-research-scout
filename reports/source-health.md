@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-15 18:45 UTC_
+_Updated 2026-12-15 19:45 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -16,7 +16,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 |---|---|---:|---:|---:|---|---|---|---|
 | ETSI Quantum Standards News | watch | 69% | 18 | 0 | 2026-12-15 | 2026-09-24 | stale | 🔴 failing |
 | DOE Office of Science Updates | watch | 89% | 8 | 1 | 2026-12-15 | 2026-11-10 | stale | 🔴 failing |
-| Department of War Strategic Technology News | watch | 90% | 4 | 0 | 2026-12-15 | 2026-12-10 | fresh | 🟢 healthy |
+| Department of War Strategic Technology News | watch | 90% | 4 | 0 | 2026-12-15 | 2026-12-15 | fresh | 🟢 healthy |
 | NIST CSRC News | url | 98% | 2 | 3 | 2026-12-15 | 2026-12-10 | fresh | 🟢 healthy |
 | SAM.gov Opportunities | procurement | 97% | 2 | 3 | 2026-12-15 | 2026-12-11 | fresh | 🟢 healthy |
 | Quantum Computing Patents | patent | 91% | 2 | 0 | 2026-12-15 | 2026-12-10 | fresh | 🟢 healthy |
@@ -71,8 +71,8 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Intel Quantum Research | watch | 100% | 0 | 0 | 2026-12-15 | — | reference | 🟢 healthy |
 | IonQ News | rss | 100% | 0 | 0 | 2026-12-15 | 2026-12-14 | fresh | 🟢 healthy |
 | IonQ Technical Blog | watch | 100% | 0 | 0 | 2026-12-15 | 2026-12-07 | fresh | 🟢 healthy |
-| Keyfactor Quantum and Crypto-Agility | watch | 100% | 0 | 0 | 2026-12-15 | 2026-12-11 | fresh | 🟢 healthy |
-| Kubernetes Blog | rss | 100% | 0 | 0 | 2026-12-15 | 2026-12-08 | fresh | 🟢 healthy |
+| Keyfactor Quantum and Crypto-Agility | watch | 100% | 0 | 0 | 2026-12-15 | 2026-12-15 | fresh | 🟢 healthy |
+| Kubernetes Blog | rss | 100% | 0 | 0 | 2026-12-15 | 2026-12-15 | fresh | 🟢 healthy |
 | Lockheed Martin Quantum Technology | watch | 100% | 0 | 0 | 2026-12-15 | 2026-07-14 | stale | 🟢 healthy |
 | Microsoft Quantum Blog | watch | 100% | 0 | 0 | 2026-12-15 | 2026-12-14 | fresh | 🟢 healthy |
 | NCSC UK Guidance | rss | 100% | 0 | 0 | 2026-12-15 | 2026-10-15 | stale | 🟢 healthy |
