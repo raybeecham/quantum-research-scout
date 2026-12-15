@@ -3080,6 +3080,56 @@
       "admission": {
         "basis": "The collector query names the mission, but the evidence title, summary, and URL do not.",
         "confidence": "low",
+        "matched_alias": "Golden Dome",
+        "reason_codes": [
+          "official_source",
+          "query_metadata_only",
+          "no_contextual_match"
+        ],
+        "score": 25,
+        "status": "quarantined"
+      },
+      "date": "2026-12-14",
+      "key": "https://www.grants.gov/search-results-detail/364395",
+      "kind": "observed official update",
+      "mission_id": "golden-dome",
+      "mission_name": "Golden Dome for America",
+      "score": 0,
+      "source": "Grants.gov \u00b7 Golden Dome",
+      "stage": "mission evidence admission",
+      "summary": "Agency: DOL-ETA \u00b7 Opportunity: FOA-ETA-27-12 \u00b7 Status: posted \u00b7 Matched search: Golden Dome",
+      "title": "Strengthening Community Colleges Training Grants (Round 7)",
+      "url": "https://www.grants.gov/search-results-detail/364395"
+    },
+    {
+      "admission": {
+        "basis": "The collector query names the mission, but the evidence title, summary, and URL do not.",
+        "confidence": "low",
+        "matched_alias": "Executive Order 14412",
+        "reason_codes": [
+          "non_government_source",
+          "query_metadata_only",
+          "no_contextual_match"
+        ],
+        "score": 10,
+        "status": "quarantined"
+      },
+      "date": "2026-12-14",
+      "key": "https://quantumzeitgeist.com/qtonic-quantum-platform-post-security",
+      "kind": "observed official update",
+      "mission_id": "federal-pqc-transition",
+      "mission_name": "Federal Post-Quantum Cryptography Transition",
+      "score": 100,
+      "source": "Quantum Zeitgeist",
+      "stage": "mission evidence admission",
+      "summary": "Qtonic Quantum Corp today launched Federal Readiness Command in QScout Pulse, the first readiness platform to cover both National Security Presidential Memorandum 19 (NSPM-19), issued December 11, and Executive Order 14412 on post-quantum cryptography. Federal civilian agencies must inventory\u2026",
+      "title": "Qtonic Quantum launches platform for US post-quantum security rules",
+      "url": "https://quantumzeitgeist.com/qtonic-quantum-platform-post-security"
+    },
+    {
+      "admission": {
+        "basis": "The collector query names the mission, but the evidence title, summary, and URL do not.",
+        "confidence": "low",
         "matched_alias": "QBIT",
         "reason_codes": [
           "non_government_source",
@@ -5525,56 +5575,6 @@
       "summary": "Agency: HHS-NIH11 \u00b7 Opportunity: RFA-DK-27-119 \u00b7 Status: posted \u00b7 Matched search: Genesis Mission",
       "title": "Silvio O. Conte Digestive Diseases Research Core Centers (P30-Clinical Trial Optional)",
       "url": "https://www.grants.gov/search-results-detail/360436"
-    },
-    {
-      "admission": {
-        "basis": "The collector query names the mission, but the evidence title, summary, and URL do not.",
-        "confidence": "low",
-        "matched_alias": "Golden Dome",
-        "reason_codes": [
-          "official_source",
-          "query_metadata_only",
-          "no_contextual_match"
-        ],
-        "score": 25,
-        "status": "quarantined"
-      },
-      "date": "2026-06-16",
-      "key": "https://www.grants.gov/search-results-detail/362828",
-      "kind": "observed official update",
-      "mission_id": "golden-dome",
-      "mission_name": "Golden Dome for America",
-      "score": 0,
-      "source": "Grants.gov \u00b7 Golden Dome",
-      "stage": "mission evidence admission",
-      "summary": "Agency: DOS-ECA \u00b7 Opportunity: DFOP0018696 \u00b7 Status: posted \u00b7 Matched search: Golden Dome",
-      "title": "FY 2027 Fulbright Scholar Program",
-      "url": "https://www.grants.gov/search-results-detail/362828"
-    },
-    {
-      "admission": {
-        "basis": "The collector query names the mission, but the evidence title, summary, and URL do not.",
-        "confidence": "low",
-        "matched_alias": "Golden Dome",
-        "reason_codes": [
-          "official_source",
-          "query_metadata_only",
-          "no_contextual_match"
-        ],
-        "score": 25,
-        "status": "quarantined"
-      },
-      "date": "2026-06-16",
-      "key": "https://www.grants.gov/search-results-detail/362833",
-      "kind": "observed official update",
-      "mission_id": "golden-dome",
-      "mission_name": "Golden Dome for America",
-      "score": 0,
-      "source": "Grants.gov \u00b7 Golden Dome",
-      "stage": "mission evidence admission",
-      "summary": "Agency: DOS-ECA \u00b7 Opportunity: DFOP0018692 \u00b7 Status: posted \u00b7 Matched search: Golden Dome",
-      "title": "FY 2026 Congress-Bundestag Youth Exchange for Young Professionals and Congress-Bundestag/Bundesrat Staff Exchange",
-      "url": "https://www.grants.gov/search-results-detail/362833"
     }
   ],
   "scope_note": "Named, cross-agency or cross-sector federal science and technology missions, initiatives, and national efforts relevant to quantum technology, AI, cybersecurity, energy, discovery science, and national security. Routine agency mission statements and unrelated operational missions are excluded.",
@@ -5930,6 +5930,6 @@
       "title": "Double the productivity and impact of American research and engineering"
     }
   ],
-  "updated_at": "2026-12-14T11:54:00.577499+00:00",
+  "updated_at": "2026-12-15T00:05:48.094632+00:00",
   "version": 1
 }

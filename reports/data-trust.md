@@ -1,26 +1,26 @@
 # Data Trust and Evidence Admission
 
-_Updated 2026-12-14T11:54:00.577499+00:00_
+_Updated 2026-12-15T00:05:48.094632+00:00_
 
 Evidence must pass a deterministic admission gate before it can influence mission, funding, claim, relationship, or forecast intelligence.
 
 - Accepted evidence: **546**
-- Quarantined evidence or relationships: **146**
-- Acceptance rate: **78.9%**
+- Quarantined evidence or relationships: **147**
+- Acceptance rate: **78.8%**
 
 ## Admission Results
 
 | Scope | Accepted | Quarantined | Acceptance rate |
 |---|---:|---:|---:|
 | Federal missions | 46 | 100 | 31.5% |
-| Federal funding | 500 | 46 | 91.6% |
+| Federal funding | 500 | 47 | 91.4% |
 
 ## Quarantine Reasons
 
-- **Match appears only in collector query metadata**: 143
-- **No relevant term in the evidence itself**: 143
+- **Match appears only in collector query metadata**: 144
+- **No relevant term in the evidence itself**: 144
 - **Official government source**: 98
-- **Source is not an official .gov or .mil domain**: 45
+- **Source is not an official .gov or .mil domain**: 46
 - **Agency and technology inference only**: 3
 
 ## Quarantined Evidence
@@ -31,6 +31,27 @@ Evidence must pass a deterministic admission gate before it can influence missio
 - Stage: relationship admission
 - Reason: Agency and technology inference only
 - Admission score: 65
+
+### [Strengthening Community Colleges Training Grants (Round 7)](https://www.grants.gov/search-results-detail/364395)
+
+- Scope: Federal missions
+- Stage: mission evidence admission
+- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
+- Admission score: 25
+
+### [Strengthening Community Colleges Training Grants (Round 7)](https://www.grants.gov/search-results-detail/364395)
+
+- Scope: Federal funding
+- Stage: funding evidence admission
+- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
+- Admission score: 25
+
+### [Qtonic Quantum launches platform for US post-quantum security rules](https://quantumzeitgeist.com/qtonic-quantum-platform-post-security)
+
+- Scope: Federal missions
+- Stage: mission evidence admission
+- Reason: Source is not an official .gov or .mil domain, Match appears only in collector query metadata, No relevant term in the evidence itself
+- Admission score: 10
 
 ### [Google.org Provides $3 Million for Illinois Quantum and Technology Workforce Training](https://thequantuminsider.com/2026/12/11/google-org-3-million-illinois-quantum-technology-workforce-training)
 
@@ -701,27 +722,6 @@ Evidence must pass a deterministic admission gate before it can influence missio
 
 - Scope: Federal missions
 - Stage: mission evidence admission
-- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
-- Admission score: 25
-
-### [National Disaster Coverage Training for Indonesian Journalists](https://www.grants.gov/search-results-detail/363318)
-
-- Scope: Federal funding
-- Stage: funding evidence admission
-- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
-- Admission score: 25
-
-### [F27AS00008-NAWCA 2027-1 US Standard Grants](https://www.grants.gov/search-results-detail/363306)
-
-- Scope: Federal missions
-- Stage: mission evidence admission
-- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
-- Admission score: 25
-
-### [F27AS00008-NAWCA 2027-1 US Standard Grants](https://www.grants.gov/search-results-detail/363306)
-
-- Scope: Federal funding
-- Stage: funding evidence admission
 - Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
 - Admission score: 25
 

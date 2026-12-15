@@ -1113,9 +1113,9 @@
       "latest_seen": "2026-12-07",
       "momentum": "declining",
       "name": "NIST",
-      "prior_count": 2,
+      "prior_count": 3,
       "priority": "critical",
-      "recent_count": 1,
+      "recent_count": 0,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -1658,7 +1658,7 @@
       "latest_seen": "2026-12-04",
       "momentum": "declining",
       "name": "IBM",
-      "prior_count": 5,
+      "prior_count": 4,
       "priority": "high",
       "recent_count": 0,
       "status": "quiet",
@@ -2273,9 +2273,9 @@
       "latest_seen": "2026-12-07",
       "momentum": "declining",
       "name": "IonQ",
-      "prior_count": 3,
+      "prior_count": 4,
       "priority": "high",
-      "recent_count": 1,
+      "recent_count": 0,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -2998,9 +2998,9 @@
       "latest_seen": "2026-12-10",
       "momentum": "declining",
       "name": "QuSecure",
-      "prior_count": 12,
+      "prior_count": 13,
       "priority": "high",
-      "recent_count": 5,
+      "recent_count": 3,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -4183,9 +4183,9 @@
       "latest_seen": "2026-12-07",
       "momentum": "declining",
       "name": "Quantinuum",
-      "prior_count": 3,
+      "prior_count": 5,
       "priority": "high",
-      "recent_count": 2,
+      "recent_count": 0,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -5865,9 +5865,9 @@
       "latest_seen": "2026-12-07",
       "momentum": "declining",
       "name": "NSA",
-      "prior_count": 6,
+      "prior_count": 7,
       "priority": "high",
-      "recent_count": 1,
+      "recent_count": 0,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility"
@@ -5970,11 +5970,11 @@
       "first_seen": "2026-07-27",
       "historical_evidence_count": 0,
       "latest_seen": "2026-12-07",
-      "momentum": "stable",
+      "momentum": "declining",
       "name": "PQCA",
-      "prior_count": 1,
+      "prior_count": 2,
       "priority": "high",
-      "recent_count": 1,
+      "recent_count": 0,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility"
@@ -6635,9 +6635,9 @@
       "first_seen": "2026-09-03",
       "historical_evidence_count": 0,
       "latest_seen": "2026-11-30",
-      "momentum": "declining",
+      "momentum": "stable",
       "name": "CISA",
-      "prior_count": 1,
+      "prior_count": 0,
       "priority": "high",
       "recent_count": 0,
       "status": "quiet",
@@ -7072,9 +7072,9 @@
       "first_seen": "2026-09-24",
       "historical_evidence_count": 1,
       "latest_seen": "2026-11-30",
-      "momentum": "declining",
+      "momentum": "stable",
       "name": "ETSI",
-      "prior_count": 1,
+      "prior_count": 0,
       "priority": "high",
       "recent_count": 0,
       "status": "quiet",
@@ -8414,11 +8414,11 @@
       "first_seen": "2026-06-24",
       "historical_evidence_count": 0,
       "latest_seen": "2026-12-07",
-      "momentum": "stable",
+      "momentum": "declining",
       "name": "AWS",
-      "prior_count": 1,
+      "prior_count": 2,
       "priority": "medium",
-      "recent_count": 1,
+      "recent_count": 0,
       "status": "active",
       "themes": [
         "AI Security",
@@ -8688,8 +8688,32 @@
         "quantum LDPC"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 71,
+      "current_evidence_count": 73,
       "evidence": [
+        {
+          "date": "2026-12-14",
+          "key": "https://quantumzeitgeist.com/c12-quantum-error-correction-french-firm",
+          "report": "2026-12/2026-12-14-digest.md",
+          "score": 68,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "QEC / Fault Tolerance"
+          ],
+          "title": "French firm C12\u2019s nanotube qubits reach quantum error correction threshold",
+          "url": "https://quantumzeitgeist.com/c12-quantum-error-correction-french-firm"
+        },
+        {
+          "date": "2026-12-14",
+          "key": "https://thequantuminsider.com/2026/12/14/qedma-banana-codes-quantum-error-correction",
+          "report": "2026-12/2026-12-14-digest.md",
+          "score": 67,
+          "source": "The Quantum Insider",
+          "themes": [
+            "QEC / Fault Tolerance"
+          ],
+          "title": "Qedma Introduces Banana Codes for Quantum Error Correction",
+          "url": "https://thequantuminsider.com/2026/12/14/qedma-banana-codes-quantum-error-correction"
+        },
         {
           "date": "2026-12-09",
           "key": "https://quantum-journal.org/papers/q-2026-12-09-2292",
@@ -9157,41 +9181,17 @@
           ],
           "title": "Modular Neural Decoder for Surface Code Memory and Logic on Superconducting Processors",
           "url": "https://arxiv.org/abs/2610.03869"
-        },
-        {
-          "date": "2026-09-30",
-          "key": "https://quantum-journal.org/papers/q-2026-09-30-2219",
-          "report": "2026-09/2026-09-30-digest.md",
-          "score": 74,
-          "source": "Quantum Journal",
-          "themes": [
-            "QEC / Fault Tolerance"
-          ],
-          "title": "Performance of the spin qubit shuttling architecture for a surface code implementation",
-          "url": "https://quantum-journal.org/papers/q-2026-09-30-2219"
-        },
-        {
-          "date": "2026-09-29",
-          "key": "https://thequantuminsider.com/2026/09/29/infleqtion-riverlane-quantum-error-correction",
-          "report": "2026-09/2026-09-29-digest.md",
-          "score": 52,
-          "source": "The Quantum Insider",
-          "themes": [
-            "QEC / Fault Tolerance"
-          ],
-          "title": "Infleqtion and Riverlane Partner on Quantum Error Correction",
-          "url": "https://thequantuminsider.com/2026/09/29/infleqtion-riverlane-quantum-error-correction"
         }
       ],
-      "evidence_count": 72,
+      "evidence_count": 74,
       "first_seen": "2026-06-23",
       "historical_evidence_count": 1,
-      "latest_seen": "2026-12-09",
+      "latest_seen": "2026-12-14",
       "momentum": "declining",
       "name": "Quantum error correction",
-      "prior_count": 7,
+      "prior_count": 6,
       "priority": "critical",
-      "recent_count": 1,
+      "recent_count": 3,
       "status": "active",
       "themes": [
         "AI Security",
@@ -9206,8 +9206,20 @@
         "fault-tolerant quantum"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 45,
+      "current_evidence_count": 46,
       "evidence": [
+        {
+          "date": "2026-12-14",
+          "key": "https://quantumcomputingreport.com/microsoft-selected-as-quantum-software-provider-for-new-mexico-logical-qubit-initiative",
+          "report": "2026-12/2026-12-14-digest.md",
+          "score": 56,
+          "source": "Quantum Computing Report",
+          "themes": [
+            "Quantum Software / Tooling"
+          ],
+          "title": "Microsoft Selected as Quantum Software Provider for New Mexico Logical Qubit Initiative",
+          "url": "https://quantumcomputingreport.com/microsoft-selected-as-quantum-software-provider-for-new-mexico-logical-qubit-initiative"
+        },
         {
           "date": "2026-12-13",
           "key": "https://arxiv.org/abs/2612.17638",
@@ -9699,29 +9711,17 @@
           ],
           "title": "Pan and Colleagues Propose Hierarchical Logical Processor for Fault-Tolerant Quantum Computation",
           "url": "https://quantumzeitgeist.com/pan-colleagues-hierarchical-logical-processor-fault-tolerant-quantum"
-        },
-        {
-          "date": "2026-07-14",
-          "key": "https://thequantuminsider.com/2026/07/14/logical-qubit-technology-launches-quantum-cloud-platform-at-quantum-day-2026",
-          "report": "2026-07/2026-07-14-digest.md",
-          "score": 63,
-          "source": "The Quantum Insider",
-          "themes": [
-            "Quantum Hardware"
-          ],
-          "title": "Logical Qubit Technology Launches Quantum Cloud Platform for Superconducting Quantum Computing",
-          "url": "https://thequantuminsider.com/2026/07/14/logical-qubit-technology-launches-quantum-cloud-platform-at-quantum-day-2026"
         }
       ],
-      "evidence_count": 48,
+      "evidence_count": 49,
       "first_seen": "2026-03-16",
       "historical_evidence_count": 3,
-      "latest_seen": "2026-12-13",
-      "momentum": "stable",
+      "latest_seen": "2026-12-14",
+      "momentum": "rising",
       "name": "Logical qubits",
-      "prior_count": 4,
+      "prior_count": 3,
       "priority": "critical",
-      "recent_count": 4,
+      "recent_count": 5,
       "status": "active",
       "themes": [
         "Patent Intelligence",
@@ -9742,8 +9742,20 @@
         "cryptographic inventory"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 22,
+      "current_evidence_count": 23,
       "evidence": [
+        {
+          "date": "2026-12-14",
+          "key": "https://quantumzeitgeist.com/pqc-migration-utimaco-crypto-agility",
+          "report": "2026-12/2026-12-14-digest.md",
+          "score": 94,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Utimaco says crypto agility and PQC migration are vital",
+          "url": "https://quantumzeitgeist.com/pqc-migration-utimaco-crypto-agility"
+        },
         {
           "date": "2026-12-10",
           "key": "https://www.keyfactor.com/blog/traditional-x-509-vs-merkle-tree-certificates",
@@ -10415,39 +10427,15 @@
           ],
           "title": "Guide to Mastering Data Security in Post-Quantum World",
           "url": "https://www.fortanix.com/blog/guide-to-mastering-data-security-in-post-quantum-world"
-        },
-        {
-          "alert_eligible": false,
-          "category": "Crypto Agility",
-          "date": "2026-01-15",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "json_ld:datePublished",
-          "entities": [
-            "Fortanix"
-          ],
-          "historical": true,
-          "key": "https://www.fortanix.com/blog/how-crypto-agility-defines-the-next-gen-hsm",
-          "observed_at": "2026-12-13T16:55:23.524647+00:00",
-          "published_at": "2026-01-15T00:00:00+00:00",
-          "score": 55,
-          "source": "Fortanix Quantum Security",
-          "source_type": "watch",
-          "summary": "Learn how crypto agility and identity-first design define next-gen HSMs, enabling automated key lifecycles, cloud scale, observability, and PQC readiness.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "How Crypto Agility Defines the Next-Gen HSM",
-          "url": "https://www.fortanix.com/blog/how-crypto-agility-defines-the-next-gen-hsm"
         }
       ],
-      "evidence_count": 45,
+      "evidence_count": 46,
       "first_seen": "2025-08-06",
       "historical_evidence_count": 23,
-      "latest_seen": "2026-12-10",
+      "latest_seen": "2026-12-14",
       "momentum": "declining",
       "name": "Crypto-agility",
-      "prior_count": 11,
+      "prior_count": 12,
       "priority": "critical",
       "recent_count": 3,
       "status": "active",
@@ -10760,9 +10748,9 @@
       "latest_seen": "2026-12-07",
       "momentum": "declining",
       "name": "ML-KEM",
-      "prior_count": 5,
+      "prior_count": 6,
       "priority": "critical",
-      "recent_count": 1,
+      "recent_count": 0,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility"
@@ -10806,11 +10794,11 @@
       "first_seen": "2026-12-07",
       "historical_evidence_count": 1,
       "latest_seen": "2026-12-07",
-      "momentum": "rising",
+      "momentum": "declining",
       "name": "CNSA 2.0",
-      "prior_count": 0,
+      "prior_count": 1,
       "priority": "critical",
-      "recent_count": 1,
+      "recent_count": 0,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility"
@@ -11361,7 +11349,7 @@
       "latest_seen": "2026-12-04",
       "momentum": "declining",
       "name": "Quantum key distribution",
-      "prior_count": 5,
+      "prior_count": 4,
       "priority": "high",
       "recent_count": 0,
       "status": "quiet",
@@ -12010,9 +11998,9 @@
       "first_seen": "2026-06-24",
       "historical_evidence_count": 1,
       "latest_seen": "2026-11-30",
-      "momentum": "declining",
+      "momentum": "stable",
       "name": "Quantum sensing",
-      "prior_count": 1,
+      "prior_count": 0,
       "priority": "medium",
       "recent_count": 0,
       "status": "quiet",
@@ -12087,6 +12075,6 @@
       "type": "technology"
     }
   ],
-  "updated_at": "2026-12-14T12:08:54.952779+00:00",
+  "updated_at": "2026-12-15T00:16:03.993365+00:00",
   "version": 2
 }

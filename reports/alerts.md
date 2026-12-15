@@ -4,11 +4,11 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-14 12:08 UTC_
+_Updated 2026-12-15 00:16 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 46 | 2 | 11 | 9 | 26 |
+| 45 | 0 | 11 | 9 | 25 |
 
 ## 🔴 Critical theme: AI Security
 
@@ -35,7 +35,7 @@ _Updated 2026-12-14 12:08 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 QEC / Fault Tolerance has critical strategic importance and declining momentum.
+- 🔴 QEC / Fault Tolerance has critical strategic importance and stable momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Quantum Hardware
@@ -77,17 +77,17 @@ _Updated 2026-12-14 12:08 UTC_
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 91.3% reliability with 7 warning day(s).
+- 🔴 90.2% reliability with 8 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🔴 Source failing: ETSI Quantum Standards News
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 70.9% reliability with 17 warning day(s).
+- 🔴 70.2% reliability with 18 warning day(s).
 - [Open supporting view](source-health.md)
 
-## 🟠 Actionable signal: AI Security 🆕
+## 🟠 Actionable signal: AI Security
 
 - Severity: **high**
 - Status: **actionable**
@@ -128,11 +128,11 @@ _Updated 2026-12-14 12:08 UTC_
 
 - Severity: **high**
 - Status: **closing-soon**
-- 3 day(s) remain · radar score 79 · Review requirements and make a bid/no-bid decision immediately.
+- 2 day(s) remain · radar score 79 · Review requirements and make a bid/no-bid decision immediately.
 - [Open direct evidence](https://www.grants.gov/search-results-detail/361526)
 - [Open supporting view](federal-funding.md)
 
-## 🟠 Rising momentum: AI Security 🆕
+## 🟠 Rising momentum: AI Security
 
 - Severity: **high**
 - Status: **rising**
@@ -256,13 +256,6 @@ _Updated 2026-12-14 12:08 UTC_
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-07-14; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: Microsoft Quantum Blog
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-09-22; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
 ## 🟡 Source stale: NCSC UK Guidance

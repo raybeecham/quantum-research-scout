@@ -12109,6 +12109,25 @@
         }
       ]
     },
+    "https://quantumcomputingreport.com/microsoft-selected-as-quantum-software-provider-for-new-mexico-logical-qubit-initiative": {
+      "captures": [
+        {
+          "excerpts": [
+            "Microsoft has been selected as the exclusive quantum software and error correction provider for a New Mexico quantum ecosystem initiative alongside Lobo Catalyst, Inc. and the University of New Mexico, paired with..."
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-14",
+              "report_date": "2026-12-14",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/microsoft-selected-as-quantum-software-provider-for-new-mexico-logical-qubit-initiative"
+            }
+          ],
+          "title": "Microsoft Selected as Quantum Software Provider for New Mexico Logical Qubit Initiative"
+        }
+      ]
+    },
     "https://quantumcomputingreport.com/munich-quantum-researchers-realize-cavity-coupled-rydberg-atom-array-for-modular-quantum-processors": {
       "captures": [
         {
@@ -16485,6 +16504,26 @@
             }
           ],
           "title": "Quantum leaps forecast 25.8% growth for trapped-ion chips"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/c12-quantum-error-correction-french-firm": {
+      "captures": [
+        {
+          "excerpts": [
+            "C12, a French company building spin qubit quantum processors in carbon nanotubes, is presenting results that place its technology at the quantum error correction threshold",
+            "Charge noise, the main source of error for its qubits, already sits at the level required by quantum LDPC codes, with the lowest noise measured to date at 0.026 ± 0.002 µeV²/Hz"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-14",
+              "report_date": "2026-12-14",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/c12-quantum-error-correction-french-firm"
+            }
+          ],
+          "title": "French firm C12’s nanotube qubits reach quantum error correction threshold"
         }
       ]
     },
@@ -30957,6 +30996,61 @@
             }
           ],
           "title": "DWF Labs Makes $2.5 Million Investment in QMS Network"
+        },
+        {
+          "excerpts": [
+            "DWF Labs invested $2.5 million in QMS Network, a blockchain developer testing hybrid post-quantum security"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-14",
+              "report_date": "2026-12-14",
+              "sequence": 1,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/14/dwf-labs-makes-2-5-million-investment-in-qms-network"
+            }
+          ],
+          "title": "DWF Labs Makes $2.5 Million Investment in QMS Network"
+        }
+      ]
+    },
+    "https://thequantuminsider.com/2026/12/14/qedma-banana-codes-quantum-error-correction": {
+      "captures": [
+        {
+          "excerpts": [
+            "Qedma Quantum Computing researchers have introduced Banana Codes, a family of planar quantum error-correcting codes designed to improve logical qubit density while retaining local error correction",
+            "The proposed syndrome-extraction circuits achieve net encoding rates of 25% and approximately 18%, with up to six and four connections per qubit, respectively"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-14",
+              "report_date": "2026-12-14",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/14/qedma-banana-codes-quantum-error-correction"
+            }
+          ],
+          "title": "Qedma Introduces Banana Codes for Quantum Error Correction"
+        }
+      ]
+    },
+    "https://thequantuminsider.com/2026/12/14/quantum-art-compiler-reduce-clifford-operations": {
+      "captures": [
+        {
+          "excerpts": [
+            "Quantum Art has developed a compiler that reduces Clifford operations to four programmable multiqubit gates or fewer on its reconfigurable trapped-ion architecture",
+            "The compiler identifies cases where Clifford operations can be implemented using only one, two or three gates, building on the company’s earlier four-gate implementation method"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-14",
+              "report_date": "2026-12-14",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/14/quantum-art-compiler-reduce-clifford-operations"
+            }
+          ],
+          "title": "Quantum Art Develops Compiler to Reduce Clifford Operations to Four Gates or Fewer"
         }
       ]
     },

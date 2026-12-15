@@ -4,20 +4,20 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Alerts](alerts.md)
 
-_Updated 2026-12-14 12:08 UTC_
+_Updated 2026-12-15 00:16 UTC_
 
 ## Organizations
 
 | Watch item | Momentum | Priority | Status | First seen | Latest seen | Evidence | Historical |
 |---|---|---|---|---|---|---:|---:|
-| NIST | ↘️ declining (1 vs 2) | 🔴 critical | active | 2025-06-12 | 2026-12-07 | 27 | 3 |
-| IBM | ↘️ declining (0 vs 5) | 🟠 high | quiet | 2026-06-23 | 2026-12-04 | 65 | 3 |
-| IonQ | ↘️ declining (1 vs 3) | 🟠 high | active | 2026-06-22 | 2026-12-07 | 49 | 10 |
-| QuSecure | ↘️ declining (5 vs 12) | 🟠 high | active | 2026-07-07 | 2026-12-10 | 37 | 21 |
+| NIST | ↘️ declining (0 vs 3) | 🔴 critical | active | 2025-06-12 | 2026-12-07 | 27 | 3 |
+| IBM | ↘️ declining (0 vs 4) | 🟠 high | quiet | 2026-06-23 | 2026-12-04 | 65 | 3 |
+| IonQ | ↘️ declining (0 vs 4) | 🟠 high | active | 2026-06-22 | 2026-12-07 | 49 | 10 |
+| QuSecure | ↘️ declining (3 vs 13) | 🟠 high | active | 2026-07-07 | 2026-12-10 | 37 | 21 |
 | Cisco | ↘️ declining (1 vs 4) | 🟠 high | active | 2026-03-25 | 2026-12-10 | 26 | 1 |
 | Cloudflare | ↗️ rising (2 vs 1) | 🟠 high | active | 2026-06-23 | 2026-12-11 | 20 | 0 |
 | Keyfactor | ↘️ declining (2 vs 3) | 🟠 high | active | 2026-07-06 | 2026-12-10 | 20 | 4 |
-| Quantinuum | ↘️ declining (2 vs 3) | 🟠 high | active | 2026-06-22 | 2026-12-07 | 20 | 0 |
+| Quantinuum | ↘️ declining (0 vs 5) | 🟠 high | active | 2026-06-22 | 2026-12-07 | 20 | 0 |
 | Fortanix | ↘️ declining (0 vs 1) | 🟠 high | quiet | 2024-12-16 | 2026-12-03 | 18 | 18 |
 | PQShield | ↘️ declining (0 vs 3) | 🟠 high | quiet | 2026-07-03 | 2026-12-04 | 18 | 0 |
 | QuEra | ↗️ rising (1 vs 0) | 🟠 high | active | 2026-07-22 | 2026-12-12 | 17 | 1 |
@@ -25,18 +25,18 @@ _Updated 2026-12-14 12:08 UTC_
 | Atom Computing | ➡️ stable (0 vs 0) | 🟠 high | quiet | 2025-04-03 | 2026-11-14 | 8 | 4 |
 | Thales | ↗️ rising (1 vs 0) | 🟠 high | active | 2026-08-04 | 2026-12-08 | 8 | 0 |
 | D-Wave | ➡️ stable (0 vs 0) | 🟠 high | dormant | 2026-06-30 | 2026-11-10 | 7 | 0 |
-| NSA | ↘️ declining (1 vs 6) | 🟠 high | active | 2026-12-02 | 2026-12-07 | 7 | 4 |
-| PQCA | ➡️ stable (1 vs 1) | 🟠 high | active | 2026-07-27 | 2026-12-07 | 7 | 0 |
+| NSA | ↘️ declining (0 vs 7) | 🟠 high | active | 2026-12-02 | 2026-12-07 | 7 | 4 |
+| PQCA | ↘️ declining (0 vs 2) | 🟠 high | active | 2026-07-27 | 2026-12-07 | 7 | 0 |
 | Accenture / Accenture Federal Services | ➡️ stable (0 vs 0) | 🟠 high | dormant | 2025-03-31 | 2026-08-27 | 6 | 6 |
 | Google Quantum AI | ➡️ stable (0 vs 0) | 🟠 high | quiet | 2026-03-24 | 2026-11-19 | 6 | 1 |
 | PsiQuantum | ↗️ rising (1 vs 0) | 🟠 high | active | 2026-03-16 | 2026-12-09 | 6 | 4 |
 | Wiz | ↘️ declining (0 vs 2) | 🟠 high | quiet | 2026-01-08 | 2026-12-03 | 6 | 6 |
-| CISA | ↘️ declining (0 vs 1) | 🟠 high | quiet | 2026-09-03 | 2026-11-30 | 4 | 0 |
+| CISA | ➡️ stable (0 vs 0) | 🟠 high | quiet | 2026-09-03 | 2026-11-30 | 4 | 0 |
 | IETF | ➡️ stable (0 vs 0) | 🟠 high | dormant | 2026-08-27 | 2026-11-12 | 4 | 3 |
 | ISO/IEC | ➡️ stable (0 vs 0) | 🟠 high | dormant | 2026-06-25 | 2026-10-02 | 4 | 0 |
 | Lockheed Martin | ➡️ stable (0 vs 0) | 🟠 high | dormant | 2026-06-25 | 2026-07-14 | 4 | 2 |
 | Booz Allen Hamilton | ➡️ stable (0 vs 0) | 🟠 high | dormant | 2025-02-06 | 2026-09-29 | 3 | 2 |
-| ETSI | ↘️ declining (0 vs 1) | 🟠 high | quiet | 2026-09-24 | 2026-11-30 | 3 | 1 |
+| ETSI | ➡️ stable (0 vs 0) | 🟠 high | quiet | 2026-09-24 | 2026-11-30 | 3 | 1 |
 | Open Quantum Safe | ➡️ stable (1 vs 1) | 🟠 high | active | 2026-07-27 | 2026-12-09 | 3 | 0 |
 | Quantum Computing Inc. (QCi) | ➡️ stable (0 vs 0) | 🟠 high | documented | Unknown | Unknown | 3 | 3 |
 | ANSSI | ➡️ stable (0 vs 0) | 🟠 high | dormant | 2026-06-23 | 2026-09-03 | 2 | 0 |
@@ -44,7 +44,7 @@ _Updated 2026-12-14 12:08 UTC_
 | Deloitte | ➡️ stable (0 vs 0) | 🟠 high | documented | Unknown | Unknown | 1 | 1 |
 | Infleqtion | ↗️ rising (4 vs 1) | 🟡 medium | active | 2026-06-22 | 2026-12-12 | 40 | 0 |
 | Pasqal | ➡️ stable (0 vs 0) | 🟡 medium | quiet | 2026-06-29 | 2026-11-24 | 27 | 0 |
-| AWS | ➡️ stable (1 vs 1) | 🟡 medium | active | 2026-06-24 | 2026-12-07 | 12 | 0 |
+| AWS | ↘️ declining (0 vs 2) | 🟡 medium | active | 2026-06-24 | 2026-12-07 | 12 | 0 |
 | Rigetti | ↘️ declining (0 vs 2) | 🟡 medium | quiet | 2026-07-29 | 2026-12-05 | 10 | 0 |
 | Intel Quantum | ➡️ stable (0 vs 0) | 🟡 medium | documented | Unknown | Unknown | 2 | 2 |
 | Entrust | ➡️ stable (0 vs 0) | 🟡 medium | dormant | 2026-09-15 | 2026-09-15 | 1 | 0 |
@@ -55,16 +55,16 @@ _Updated 2026-12-14 12:08 UTC_
 
 | Watch item | Momentum | Priority | Status | First seen | Latest seen | Evidence | Historical |
 |---|---|---|---|---|---|---:|---:|
-| Quantum error correction | ↘️ declining (1 vs 7) | 🔴 critical | active | 2026-06-23 | 2026-12-09 | 72 | 1 |
-| Logical qubits | ➡️ stable (4 vs 4) | 🔴 critical | active | 2026-03-16 | 2026-12-13 | 48 | 3 |
-| Crypto-agility | ↘️ declining (3 vs 11) | 🔴 critical | active | 2025-08-06 | 2026-12-10 | 45 | 23 |
+| Quantum error correction | ↘️ declining (3 vs 6) | 🔴 critical | active | 2026-06-23 | 2026-12-14 | 74 | 1 |
+| Logical qubits | ↗️ rising (5 vs 3) | 🔴 critical | active | 2026-03-16 | 2026-12-14 | 49 | 3 |
+| Crypto-agility | ↘️ declining (3 vs 12) | 🔴 critical | active | 2025-08-06 | 2026-12-14 | 46 | 23 |
 | ML-DSA | ↘️ declining (0 vs 2) | 🔴 critical | quiet | 2026-06-29 | 2026-12-03 | 9 | 2 |
-| ML-KEM | ↘️ declining (1 vs 5) | 🔴 critical | active | 2026-09-21 | 2026-12-07 | 8 | 3 |
-| CNSA 2.0 | ↗️ rising (1 vs 0) | 🔴 critical | active | 2026-12-07 | 2026-12-07 | 1 | 1 |
-| Quantum key distribution | ↘️ declining (0 vs 5) | 🟠 high | quiet | 2026-06-29 | 2026-12-04 | 40 | 4 |
+| ML-KEM | ↘️ declining (0 vs 6) | 🔴 critical | active | 2026-09-21 | 2026-12-07 | 8 | 3 |
+| CNSA 2.0 | ↘️ declining (0 vs 1) | 🔴 critical | active | 2026-12-07 | 2026-12-07 | 1 | 1 |
+| Quantum key distribution | ↘️ declining (0 vs 4) | 🟠 high | quiet | 2026-06-29 | 2026-12-04 | 40 | 4 |
 | Quantum networking | ↘️ declining (2 vs 3) | 🟠 high | active | 2026-07-16 | 2026-12-11 | 26 | 0 |
 | Hybrid TLS | ↗️ rising (1 vs 0) | 🟠 high | active | 2026-10-08 | 2026-12-13 | 2 | 0 |
-| Quantum sensing | ↘️ declining (0 vs 1) | 🟡 medium | quiet | 2026-06-24 | 2026-11-30 | 19 | 1 |
+| Quantum sensing | ➡️ stable (0 vs 0) | 🟡 medium | quiet | 2026-06-24 | 2026-11-30 | 19 | 1 |
 
 **Configured, awaiting evidence (1):** SLH-DSA
 
