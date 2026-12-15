@@ -5752,6 +5752,66 @@
         }
       ]
     },
+    "https://arxiv.org/abs/2612.19602": {
+      "captures": [
+        {
+          "excerpts": [
+            "Fault-tolerant distributed quantum computers will require a steady supply of high-fidelity Bell pairs between quantum processing units, but hardware constraints limit the number of parallel interconnects",
+            "A central design question is how many interconnects a given entanglement distribution protocol and hardware configuration requires to produce distilled Bell pairs at a target rate and fidelity"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-14",
+              "report_date": "2026-12-15",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.19602"
+            }
+          ],
+          "title": "Multiplexing requirements for entanglement distribution in distributed quantum computing"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.20011": {
+      "captures": [
+        {
+          "excerpts": [
+            "Lattice surgery, the leading approach to fault-tolerant computation on surface codes, is naturally expressed by ZX diagrams, which makes ZX simplification a candidate first stage of lattice-surgery compilation",
+            "We present PandoraZX, which stores ZX diagrams in a relational database and implements the full\\_reduce routine of PyZX as set-based SQL procedures with candidate selection inside the queries"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-14",
+              "report_date": "2026-12-15",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.20011"
+            }
+          ],
+          "title": "PandoraZX: Scalable ZX-Calculus Simplification for Fault-Tolerant Quantum Compilation"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.20473": {
+      "captures": [
+        {
+          "excerpts": [
+            "The program follows the template of the open NIST competitions for AES, SHA-3, and post-quantum cryptography",
+            "On September 20, 2026, the Chinese Institute of Commercial Cryptography Standards published the 119 first-round candidates of its Next-generation Commercial Cryptographic Algorithms (NGCC) program: 34 signature..."
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-14",
+              "report_date": "2026-12-15",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.20473"
+            }
+          ],
+          "title": "Chinese NGCC Algorithms: The First Week of AI Cryptanalysis"
+        }
+      ]
+    },
     "https://aws.amazon.com/blogs/quantum-computing/combating-quantum-noise-with-aws-university-of-washington-capstone-project": {
       "captures": [
         {
@@ -31486,6 +31546,26 @@
             }
           ],
           "title": "UAE Cyber Security Council Partners with QuantumGate and CPX on PQC Migration"
+        }
+      ]
+    },
+    "https://thequantuminsider.com/2026/12/15/iqm-lead-14-million-uk-quantum-consortium": {
+      "captures": [
+        {
+          "excerpts": [
+            "The consortium will develop a programmable 150-qubit superconducting quantum computing testbed at EPCC for independent evaluation by the National Quantum Computing Centre",
+            "IQM Quantum Computers has been selected to lead the FabriQ consortium under Phase 1 of the UK Government’s ProQure programme, with a contract worth approximately GBP 14 million"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-15",
+              "report_date": "2026-12-15",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/15/iqm-lead-14-million-uk-quantum-consortium"
+            }
+          ],
+          "title": "IQM to Lead £14 Million UK Quantum Computing Consortium"
         }
       ]
     },
