@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-15 01:45 UTC_
+_Updated 2026-12-15 02:45 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -87,7 +87,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | PQCA Blog and News | rss | 100% | 0 | 0 | 2026-12-15 | 2026-12-07 | fresh | 🟢 healthy |
 | PQCA Readiness Tracking | rss | 100% | 0 | 0 | 2026-12-15 | 2026-12-05 | fresh | 🟢 healthy |
 | PQShield | rss | 100% | 0 | 0 | 2026-12-15 | 2026-12-07 | fresh | 🟢 healthy |
-| Palo Alto Networks LIVEcommunity Blogs | watch | 100% | 0 | 0 | 2026-12-15 | 2026-12-14 | fresh | 🟢 healthy |
+| Palo Alto Networks LIVEcommunity Blogs | watch | 100% | 0 | 0 | 2026-12-15 | 2026-12-15 | fresh | 🟢 healthy |
 | Post-Quantum Cryptography Patents | patent | 99% | 0 | 0 | 2026-12-15 | 2026-11-26 | stale | 🟢 healthy |
 | PsiQuantum News | watch | 100% | 0 | 0 | 2026-12-15 | 2026-12-09 | fresh | 🟢 healthy |
 | QCi Press Releases | watch | 100% | 0 | 0 | 2026-12-15 | 2026-12-07 | fresh | 🟢 healthy |
