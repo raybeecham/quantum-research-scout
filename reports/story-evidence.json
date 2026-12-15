@@ -13591,6 +13591,27 @@
         }
       ]
     },
+    "https://quantumcomputingreport.com/quantum-art-unveils-clifford-compiler-compressing-arbitrary-operations-to-four-or-fewer-multiqubit-gates": {
+      "captures": [
+        {
+          "excerpts": [
+            "Quantum Art has announced a new compiler for its trapped-ion quantum architecture that compresses arbitrary Clifford operations into four or fewer native multiqubit gates without using ancilla qubits",
+            "This innovation significantly reduces circuit depth and error rates for fault-tolerant workloads like quantum error correction",
+            "The technical advance is powered by efficient polynomial-time synthesis algorithms and leverages the hardware's collective Coulomb interactions"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-15",
+              "report_date": "2026-12-15",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/quantum-art-unveils-clifford-compiler-compressing-arbitrary-operations-to-four-or-fewer-multiqubit-gates"
+            }
+          ],
+          "title": "Quantum Art Unveils Clifford Compiler Compressing Arbitrary Operations to Four or Fewer Multiqubit Gates"
+        }
+      ]
+    },
     "https://quantumcomputingreport.com/quantum-art-unveils-geometric-quantum-algorithm-for-wave-propagation-bypassing-condition-number-bottlenecks": {
       "captures": [
         {
@@ -18086,6 +18107,22 @@
               "published_date": "2026-12-14",
               "report_date": "2026-12-15",
               "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/government-accountability-office-agencies-struggle-quantum"
+            }
+          ],
+          "title": "Agencies struggle to fund quantum security, Government Accountability Office warns"
+        },
+        {
+          "excerpts": [
+            "A U.S. Government Accountability Office (GAO) report published in October 2026 highlights the work required to turn awareness of cryptographic risk into an executable transition plan, finding that across 24 major...",
+            "UAE Cyber Security Council Partners with QuantumGate and CPX on PQC Migration — already featured in Strategic Signals. [Open item](https://thequantuminsider.com/2026/12/14/uae-cyber-security-council-quantumgate-cpx-pqc-migration)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-14",
+              "report_date": "2026-12-15",
+              "sequence": 1,
               "source": "Quantum Zeitgeist",
               "url": "https://quantumzeitgeist.com/government-accountability-office-agencies-struggle-quantum"
             }
@@ -23473,6 +23510,26 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/rowhammer-attack-recovers-keys-kyber-dilithium": {
+      "captures": [
+        {
+          "excerpts": [
+            "The CRYSTALS suite, standardized by NIST as FIPS 203 and FIPS 204, comprises the Kyber key encapsulation mechanism and the Dilithium digital signature algorithm",
+            "This paper presents the first unified Rowhammer fault injection attack targeting shared sampling logic in standard implementations, enabling full secret key recovery for both schemes"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-15",
+              "report_date": "2026-12-15",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/rowhammer-attack-recovers-keys-kyber-dilithium"
+            }
+          ],
+          "title": "Rowhammer attack recovers keys from Kyber and Dilithium schemes"
+        }
+      ]
+    },
     "https://quantumzeitgeist.com/rwth-aachen-fault-tolerant-qutrit-innsbruck": {
       "captures": [
         {
@@ -24265,6 +24322,26 @@
             }
           ],
           "title": "Hybrid Entanglement Based Long Distance Quantum Communication using Thin Film Lithium Niobate Photonic Chip"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/toronto-high-fidelity-entanglement-many-links": {
+      "captures": [
+        {
+          "excerpts": [
+            "Fault-tolerant distributed quantum computers will require high-fidelity Bell pairs between quantum processing units, but hardware constraints limit the number of parallel interconnects",
+            "Evaluating how many interconnects a given entanglement distribution protocol and hardware configuration requires to produce distilled Bell pairs at a target rate and fidelity is a central design question"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-15",
+              "report_date": "2026-12-15",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/toronto-high-fidelity-entanglement-many-links"
+            }
+          ],
+          "title": "How many links do quantum computers need for high-fidelity entanglement?"
         }
       ]
     },
@@ -31256,6 +31333,21 @@
             }
           ],
           "title": "BT and Ciena Deploy Quantum-Safe Connection Between Manchester and Croydon"
+        },
+        {
+          "excerpts": [
+            "BT and Ciena have introduced quantum-safe encryption across a 510 km UK fibre route, using ML-KEM to protect data in transit against future threats"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-14",
+              "report_date": "2026-12-15",
+              "sequence": 2,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/14/bt-quantum-safe-encryption-510km-uk-fibre-route"
+            }
+          ],
+          "title": "BT and Ciena Deploy Quantum-Safe Connection Between Manchester and Croydon"
         }
       ]
     },
@@ -31414,6 +31506,26 @@
             }
           ],
           "title": "New Mexico, Microsoft Announce Strategic Quantum Collaboration"
+        }
+      ]
+    },
+    "https://thequantuminsider.com/2026/12/15/qmill-joins-uk-quantum-consortium-fabriq": {
+      "captures": [
+        {
+          "excerpts": [
+            "QMill will contribute applications in quantum-safe cryptography and industrial optimisation to a consortium developing a 150-qubit superconducting quantum computing testbed",
+            "Finnish quantum software company QMill has established a UK subsidiary and joined the FabriQ consortium, supported by the UK Government’s ProQure programme"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-15",
+              "report_date": "2026-12-15",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/15/qmill-joins-uk-quantum-consortium-fabriq"
+            }
+          ],
+          "title": "QMill Joins UK Quantum Computing Consortium FabriQ"
         }
       ]
     },
