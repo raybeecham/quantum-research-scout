@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-15 19:45 UTC_
+_Updated 2026-12-15 20:46 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -15,9 +15,9 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Source | Type | Success rate | Failure days | Advisory days | Last checked | Latest item | Freshness | Status |
 |---|---|---:|---:|---:|---|---|---|---|
 | ETSI Quantum Standards News | watch | 69% | 18 | 0 | 2026-12-15 | 2026-09-24 | stale | 🔴 failing |
-| DOE Office of Science Updates | watch | 89% | 8 | 1 | 2026-12-15 | 2026-11-10 | stale | 🔴 failing |
+| DOE Office of Science Updates | watch | 88% | 8 | 1 | 2026-12-15 | 2026-11-10 | stale | 🔴 failing |
 | Department of War Strategic Technology News | watch | 90% | 4 | 0 | 2026-12-15 | 2026-12-15 | fresh | 🟢 healthy |
-| NIST CSRC News | url | 98% | 2 | 3 | 2026-12-15 | 2026-12-10 | fresh | 🟢 healthy |
+| NIST CSRC News | url | 98% | 2 | 3 | 2026-12-15 | 2026-12-10 | fresh | 🔴 failing |
 | SAM.gov Opportunities | procurement | 97% | 2 | 3 | 2026-12-15 | 2026-12-11 | fresh | 🟢 healthy |
 | Quantum Computing Patents | patent | 91% | 2 | 0 | 2026-12-15 | 2026-12-10 | fresh | 🟢 healthy |
 | Quantum Networking and Sensing Patents | patent | 98% | 1 | 0 | 2026-12-15 | 2026-12-03 | fresh | 🟢 healthy |
@@ -25,7 +25,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | arXiv RSS quant-ph | arxiv_rss | 96% | 0 | 13 | 2026-12-15 | 2026-12-15 | fresh | 🟠 partial |
 | ENISA Cryptography and PQC | watch | 100% | 0 | 10 | 2026-12-15 | 2024-03-12 | reference | 🟢 healthy |
 | DOE Federal Science Missions | watch | 100% | 0 | 1 | 2026-12-15 | 2026-11-10 | stale | 🟢 healthy |
-| AWS Quantum Technologies Blog | rss | 100% | 0 | 0 | 2026-12-15 | 2026-12-09 | fresh | 🟢 healthy |
+| AWS Quantum Technologies Blog | rss | 100% | 0 | 0 | 2026-12-15 | 2026-12-15 | fresh | 🟢 healthy |
 | AWS Security Blog | rss | 100% | 0 | 0 | 2026-12-15 | 2026-12-15 | fresh | 🟢 healthy |
 | Accenture Federal Services Quantum Readiness | watch | 100% | 0 | 0 | 2026-12-15 | 2026-08-04 | reference | 🟢 healthy |
 | Accenture Quantum and PQC News | watch | 100% | 0 | 0 | 2026-12-15 | 2025-10-20 | stale | 🟢 healthy |
@@ -134,7 +134,7 @@ RSS and API are measured separately. Standby means no API request was made; work
 ## Operational Coverage
 
 - Coverage status: **WATCH**
-- Healthy sources: **101** of **108**
+- Healthy sources: **100** of **108**
 - Partial-coverage sources: **2**
 - Critical sources failing: **0**
 - Partial coverage: arXiv RSS cs.CR, arXiv RSS quant-ph
