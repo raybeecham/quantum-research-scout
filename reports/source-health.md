@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-16 22:38 UTC_
+_Updated 2026-12-16 23:45 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -18,7 +18,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | DOE Office of Science Updates | watch | 88% | 8 | 1 | 2026-12-16 | 2026-12-15 | fresh | 🔴 failing |
 | Department of War Strategic Technology News | watch | 90% | 4 | 0 | 2026-12-16 | 2026-12-16 | fresh | 🟢 healthy |
 | SAM.gov Opportunities | procurement | 97% | 2 | 4 | 2026-12-16 | 2026-12-11 | fresh | 🟠 partial |
-| NIST CSRC News | url | 97% | 2 | 3 | 2026-12-16 | 2026-12-10 | fresh | 🟢 healthy |
+| NIST CSRC News | url | 97% | 2 | 3 | 2026-12-16 | 2026-12-10 | fresh | 🔴 failing |
 | Quantum Computing Patents | patent | 91% | 2 | 0 | 2026-12-16 | 2026-12-10 | fresh | 🟢 healthy |
 | Quantum Networking and Sensing Patents | patent | 98% | 1 | 0 | 2026-12-16 | 2026-12-03 | fresh | 🟢 healthy |
 | arXiv RSS cs.CR | arxiv_rss | 96% | 0 | 14 | 2026-12-16 | 2026-12-16 | fresh | 🟠 partial |
@@ -134,7 +134,7 @@ RSS and API are measured separately. Standby means no API request was made; work
 ## Operational Coverage
 
 - Coverage status: **WATCH**
-- Healthy sources: **99** of **108**
+- Healthy sources: **98** of **108**
 - Partial-coverage sources: **4**
 - Critical sources failing: **0**
 - Partial coverage: ENISA Cryptography and PQC, SAM.gov Opportunities, arXiv RSS cs.CR, arXiv RSS quant-ph
