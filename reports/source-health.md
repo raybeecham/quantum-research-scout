@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-16 00:52 UTC_
+_Updated 2026-12-16 01:47 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -16,9 +16,9 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 |---|---|---:|---:|---:|---|---|---|---|
 | ETSI Quantum Standards News | watch | 69% | 19 | 0 | 2026-12-16 | 2026-09-24 | stale | 🔴 failing |
 | DOE Office of Science Updates | watch | 89% | 8 | 1 | 2026-12-16 | 2026-12-15 | fresh | 🟢 healthy |
-| Department of War Strategic Technology News | watch | 90% | 4 | 0 | 2026-12-16 | 2026-12-15 | fresh | 🟢 healthy |
+| Department of War Strategic Technology News | watch | 90% | 4 | 0 | 2026-12-16 | 2026-12-15 | fresh | 🔴 failing |
 | SAM.gov Opportunities | procurement | 97% | 2 | 4 | 2026-12-16 | 2026-12-11 | fresh | 🟠 partial |
-| NIST CSRC News | url | 97% | 2 | 3 | 2026-12-16 | 2026-12-10 | fresh | 🟠 partial |
+| NIST CSRC News | url | 97% | 2 | 3 | 2026-12-16 | 2026-12-10 | fresh | 🔴 failing |
 | Quantum Computing Patents | patent | 91% | 2 | 0 | 2026-12-16 | 2026-12-10 | fresh | 🟢 healthy |
 | Quantum Networking and Sensing Patents | patent | 98% | 1 | 0 | 2026-12-16 | 2026-12-03 | fresh | 🟢 healthy |
 | arXiv RSS cs.CR | arxiv_rss | 96% | 0 | 14 | 2026-12-16 | 2026-12-15 | fresh | 🟠 partial |
@@ -40,7 +40,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Cybersecurity and Cryptography Patents | patent | 100% | 0 | 0 | 2026-12-16 | 2026-12-10 | fresh | 🟢 healthy |
 | DARPA Strategic Technology Missions | watch | 100% | 0 | 0 | 2026-12-16 | 2026-12-03 | fresh | 🟢 healthy |
 | Deloitte Quantum Cyber Readiness | watch | 100% | 0 | 0 | 2026-12-16 | — | reference | 🟢 healthy |
-| Department of War Strategic Technology Releases | watch | 100% | 0 | 0 | 2026-12-16 | 2026-12-11 | fresh | 🟢 healthy |
+| Department of War Strategic Technology Releases | watch | 100% | 0 | 0 | 2026-12-16 | 2026-12-11 | fresh | 🔴 failing |
 | DigiCert Blog | rss | 100% | 0 | 0 | 2026-12-16 | 2026-12-11 | fresh | 🟢 healthy |
 | Distributed Sensing and Smart Dust Patents | patent | 99% | 0 | 0 | 2026-12-16 | 2026-11-19 | stale | 🟢 healthy |
 | Fortanix Quantum Security | watch | 100% | 0 | 0 | 2026-12-16 | 2026-12-03 | fresh | 🟢 healthy |
@@ -62,7 +62,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Grants.gov · Quantum Technologies | grant_opportunity | 100% | 0 | 0 | 2026-12-16 | 2026-12-15 | fresh | 🟢 healthy |
 | Grants.gov · QuantumEAGLe | grant_opportunity | 100% | 0 | 0 | 2026-12-16 | — | unknown | 🟢 healthy |
 | Hugging Face Technical Blog | rss | 100% | 0 | 0 | 2026-12-16 | 2026-12-15 | fresh | 🟢 healthy |
-| IACR ePrint | iacr_eprint | 96% | 0 | 0 | 2026-12-16 | 2026-12-13 | fresh | 🔴 failing |
+| IACR ePrint | iacr_eprint | 96% | 0 | 0 | 2026-12-16 | 2026-12-13 | fresh | 🟢 healthy |
 | IBM Quantum Blog | url | 100% | 0 | 0 | 2026-12-16 | 2026-12-14 | fresh | 🟢 healthy |
 | IBM Research Quantum and Cryptography | watch | 100% | 0 | 0 | 2026-12-16 | 2026-12-14 | fresh | 🟢 healthy |
 | IETF PQUIP | watch | 100% | 0 | 0 | 2026-12-16 | — | reference | 🟢 healthy |
@@ -87,7 +87,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | PQCA Blog and News | rss | 100% | 0 | 0 | 2026-12-16 | 2026-12-07 | fresh | 🟢 healthy |
 | PQCA Readiness Tracking | rss | 100% | 0 | 0 | 2026-12-16 | 2026-12-15 | fresh | 🟢 healthy |
 | PQShield | rss | 100% | 0 | 0 | 2026-12-16 | 2026-12-07 | fresh | 🟢 healthy |
-| Palo Alto Networks LIVEcommunity Blogs | watch | 100% | 0 | 0 | 2026-12-16 | 2026-12-15 | fresh | 🟢 healthy |
+| Palo Alto Networks LIVEcommunity Blogs | watch | 100% | 0 | 0 | 2026-12-16 | 2026-12-16 | fresh | 🟢 healthy |
 | Post-Quantum Cryptography Patents | patent | 99% | 0 | 0 | 2026-12-16 | 2026-11-26 | stale | 🟢 healthy |
 | PsiQuantum News | watch | 100% | 0 | 0 | 2026-12-16 | 2026-12-09 | fresh | 🟢 healthy |
 | QCi Press Releases | watch | 100% | 0 | 0 | 2026-12-16 | 2026-12-07 | fresh | 🟢 healthy |
@@ -134,10 +134,10 @@ RSS and API are measured separately. Standby means no API request was made; work
 ## Operational Coverage
 
 - Coverage status: **WATCH**
-- Healthy sources: **98** of **108**
-- Partial-coverage sources: **5**
+- Healthy sources: **97** of **108**
+- Partial-coverage sources: **4**
 - Critical sources failing: **0**
-- Partial coverage: ENISA Cryptography and PQC, NIST CSRC News, SAM.gov Opportunities, arXiv RSS cs.CR, arXiv RSS quant-ph
+- Partial coverage: ENISA Cryptography and PQC, SAM.gov Opportunities, arXiv RSS cs.CR, arXiv RSS quant-ph
 
 ## Disabled Sources
 
