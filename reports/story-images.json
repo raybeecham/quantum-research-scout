@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T21:45:08.753853+00:00",
+  "updated_at": "2026-12-16T22:38:03.444366+00:00",
   "records": {
     "https://quantumzeitgeist.com/smallstep-post-quantum-certificates-acme-support": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/smallstep-launches-post-quantum-certificates-with-acme-support.jpg",
@@ -1289,6 +1289,12 @@
       "page_url": "https://www.usaspending.gov/award/CONT_AWD_191NLE27F0004_1900_19AQMM25D0182_1900",
       "status": "unavailable",
       "fetched_at": "2026-12-16T00:15:15.502603+00:00"
+    },
+    "https://www.war.gov/News/News-Stories/Article/Article/4679676/army-launches-first-theater-resupply-autonomous-surface-vessel": {
+      "page_url": "https://www.war.gov/News/News-Stories/Article/Article/4679676/army-launches-first-theater-resupply-autonomous-surface-vessel",
+      "fetched_at": "2026-12-16T22:38:03.444366+00:00",
+      "status": "failed",
+      "reason": "http_403"
     }
   }
 }
