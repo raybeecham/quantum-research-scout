@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-16 09:45 UTC_
+_Updated 2026-12-16 10:45 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -62,14 +62,14 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Grants.gov · Quantum Technologies | grant_opportunity | 100% | 0 | 0 | 2026-12-16 | 2026-12-15 | fresh | 🟢 healthy |
 | Grants.gov · QuantumEAGLe | grant_opportunity | 100% | 0 | 0 | 2026-12-16 | — | unknown | 🟢 healthy |
 | Hugging Face Technical Blog | rss | 100% | 0 | 0 | 2026-12-16 | 2026-12-15 | fresh | 🟢 healthy |
-| IACR ePrint | iacr_eprint | 95% | 0 | 0 | 2026-12-16 | 2026-12-13 | fresh | 🟢 healthy |
+| IACR ePrint | iacr_eprint | 95% | 0 | 0 | 2026-12-16 | 2026-12-13 | fresh | 🔴 failing |
 | IBM Quantum Blog | url | 100% | 0 | 0 | 2026-12-16 | 2026-12-14 | fresh | 🟢 healthy |
 | IBM Research Quantum and Cryptography | watch | 100% | 0 | 0 | 2026-12-16 | 2026-12-14 | fresh | 🟢 healthy |
 | IETF PQUIP | watch | 100% | 0 | 0 | 2026-12-16 | — | reference | 🟢 healthy |
 | IETF Post-Quantum Updates | watch | 100% | 0 | 0 | 2026-12-16 | 2026-11-12 | fresh | 🟢 healthy |
 | InfoQ Quantum Computing | rss | 100% | 0 | 0 | 2026-12-16 | 2026-11-09 | fresh | 🟢 healthy |
 | Intel Quantum Research | watch | 100% | 0 | 0 | 2026-12-16 | — | reference | 🟢 healthy |
-| IonQ News | rss | 100% | 0 | 0 | 2026-12-16 | 2026-12-14 | fresh | 🟢 healthy |
+| IonQ News | rss | 100% | 0 | 0 | 2026-12-16 | 2026-12-16 | fresh | 🟢 healthy |
 | IonQ Technical Blog | watch | 100% | 0 | 0 | 2026-12-16 | 2026-12-07 | fresh | 🟢 healthy |
 | Keyfactor Quantum and Crypto-Agility | watch | 100% | 0 | 0 | 2026-12-16 | 2026-12-15 | fresh | 🟢 healthy |
 | Kubernetes Blog | rss | 100% | 0 | 0 | 2026-12-16 | 2026-12-15 | fresh | 🟢 healthy |
@@ -85,7 +85,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Open Quantum Safe | rss | 100% | 0 | 0 | 2026-12-16 | 2026-12-09 | fresh | 🟢 healthy |
 | OpenSSL Library Releases | rss | 100% | 0 | 0 | 2026-12-16 | 2026-12-01 | fresh | 🟢 healthy |
 | PQCA Blog and News | rss | 100% | 0 | 0 | 2026-12-16 | 2026-12-07 | fresh | 🟢 healthy |
-| PQCA Readiness Tracking | rss | 100% | 0 | 0 | 2026-12-16 | 2026-12-15 | fresh | 🟢 healthy |
+| PQCA Readiness Tracking | rss | 100% | 0 | 0 | 2026-12-16 | 2026-12-16 | fresh | 🟢 healthy |
 | PQShield | rss | 100% | 0 | 0 | 2026-12-16 | 2026-12-07 | fresh | 🟢 healthy |
 | Palo Alto Networks LIVEcommunity Blogs | watch | 100% | 0 | 0 | 2026-12-16 | 2026-12-16 | fresh | 🟢 healthy |
 | Post-Quantum Cryptography Patents | patent | 99% | 0 | 0 | 2026-12-16 | 2026-11-26 | stale | 🟢 healthy |
@@ -134,7 +134,7 @@ RSS and API are measured separately. Standby means no API request was made; work
 ## Operational Coverage
 
 - Coverage status: **WATCH**
-- Healthy sources: **100** of **108**
+- Healthy sources: **99** of **108**
 - Partial-coverage sources: **4**
 - Critical sources failing: **0**
 - Partial coverage: ENISA Cryptography and PQC, SAM.gov Opportunities, arXiv RSS cs.CR, arXiv RSS quant-ph

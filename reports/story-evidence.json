@@ -8739,6 +8739,26 @@
         }
       ]
     },
+    "https://lists.pqca.org/g/wg-readiness-tracking/message/21": {
+      "captures": [
+        {
+          "excerpts": [
+            "Hello all, Following up on this proposal: I have opened a PR that adds a tracker page for TLS scanning tools: https://github.com/PQCA/wg-readiness-tracking/pull/79 It starts with four open-source scanners (pqaudit...",
+            "Because the template's status definitions do not fit scanners, the page proposes its own, so comments on the format are welcome before the next meeting"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-16",
+              "report_date": "2026-12-16",
+              "sequence": 0,
+              "source": "PQCA Readiness Tracking",
+              "url": "https://lists.pqca.org/g/wg-readiness-tracking/message/21"
+            }
+          ],
+          "title": "Re: Proposal: tracker for ML-KEM detection in TLS scanning tools"
+        }
+      ]
+    },
     "https://live.paloaltonetworks.com/t5/community-blogs/delivering-more-value-to-cyberark-machine-identity-saas/ba-p/1267315": {
       "captures": [
         {
@@ -21167,6 +21187,23 @@
             }
           ],
           "title": "Aviatrix 10.2 protects connections with hybrid post-quantum encryption"
+        },
+        {
+          "excerpts": [
+            "Aviatrix announced Cloud Native Security Fabric 10.2, which protects traffic within clouds, between clouds, and out to the edge with hybrid post-quantum key exchange (ML-KEM-1024) on by default, available Dec",
+            "Aviatrix encryption already protects 400 Gbps of production traffic, including for a Fortune 50 company",
+            "Re: Proposal: tracker for ML-KEM detection in TLS scanning tools — already featured in Strategic Signals. [Open item](https://lists.pqca.org/g/wg-readiness-tracking/message/21)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-15",
+              "report_date": "2026-12-16",
+              "sequence": 2,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/post-quantum-encryption-aviatrix-10-2-connections"
+            }
+          ],
+          "title": "Aviatrix 10.2 protects connections with hybrid post-quantum encryption"
         }
       ]
     },
@@ -32265,6 +32302,22 @@
               "published_date": "2026-12-16",
               "report_date": "2026-12-16",
               "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/16/us-air-force-opens-search-for-fundamentally-new-qubit-designs"
+            }
+          ],
+          "title": "US Air Force Opens Search for Fundamentally New Qubit Designs"
+        },
+        {
+          "excerpts": [
+            "The U.S. Air Force plans to fund up to eight research projects exploring new types of qubits that could help enable fault-tolerant quantum computing",
+            "The program will offer researchers up to $500,000 annually for three years to experimentally investigate new qubit technologies, with separate funding available for theoretical research"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-16",
+              "report_date": "2026-12-16",
+              "sequence": 1,
               "source": "The Quantum Insider",
               "url": "https://thequantuminsider.com/2026/12/16/us-air-force-opens-search-for-fundamentally-new-qubit-designs"
             }
