@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-16 04:45 UTC_
+_Updated 2026-12-16 05:45 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -21,8 +21,8 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | NIST CSRC News | url | 97% | 2 | 3 | 2026-12-16 | 2026-12-10 | fresh | 🟢 healthy |
 | Quantum Computing Patents | patent | 91% | 2 | 0 | 2026-12-16 | 2026-12-10 | fresh | 🟢 healthy |
 | Quantum Networking and Sensing Patents | patent | 98% | 1 | 0 | 2026-12-16 | 2026-12-03 | fresh | 🟢 healthy |
-| arXiv RSS cs.CR | arxiv_rss | 96% | 0 | 14 | 2026-12-16 | 2026-12-15 | fresh | 🟠 partial |
-| arXiv RSS quant-ph | arxiv_rss | 96% | 0 | 14 | 2026-12-16 | 2026-12-15 | fresh | 🟠 partial |
+| arXiv RSS cs.CR | arxiv_rss | 96% | 0 | 14 | 2026-12-16 | 2026-12-16 | fresh | 🟠 partial |
+| arXiv RSS quant-ph | arxiv_rss | 96% | 0 | 14 | 2026-12-16 | 2026-12-16 | fresh | 🟠 partial |
 | ENISA Cryptography and PQC | watch | 100% | 0 | 11 | 2026-12-16 | 2024-03-12 | reference | 🟠 partial |
 | DOE Federal Science Missions | watch | 100% | 0 | 1 | 2026-12-16 | 2026-11-19 | stale | 🟢 healthy |
 | AWS Quantum Technologies Blog | rss | 100% | 0 | 0 | 2026-12-16 | 2026-12-15 | fresh | 🟢 healthy |

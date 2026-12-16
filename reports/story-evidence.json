@@ -5812,6 +5812,46 @@
         }
       ]
     },
+    "https://arxiv.org/abs/2612.23715": {
+      "captures": [
+        {
+          "excerpts": [
+            "Encoding logical qubits in high-dimensional qudits provides a mechanism to reduce the resources needed to achieve fault-tolerant error correction",
+            "Here, we study the error structure of a $Z$-basis spin-cat encoded in the metastable D$_{5/2}$ manifold of a $^{40}$Ca$^+$ ion"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-15",
+              "report_date": "2026-12-15",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.23715"
+            }
+          ],
+          "title": "Single-ion logical qubit with strongly biased errors"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.24715": {
+      "captures": [
+        {
+          "excerpts": [
+            "Guardrails for large language model (LLM) chatbots must catch harmful requests and jailbreaks, avoid refusing safe prompts, and add little latency to every request",
+            "Lightweight classifiers are fast but brittle under distribution shift, while LLM-based guards are more robust but slow and billed per call"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-15",
+              "report_date": "2026-12-15",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.24715"
+            }
+          ],
+          "title": "Confidence-Routed Cascades From Encoders to Large Language Models for Fast Detection of Unsafe and Jailbreak Prompts"
+        }
+      ]
+    },
     "https://aws.amazon.com/blogs/quantum-computing/combating-quantum-noise-with-aws-university-of-washington-capstone-project": {
       "captures": [
         {
@@ -12301,6 +12341,26 @@
             }
           ],
           "title": "Microsoft Selected as Quantum Software Provider for New Mexico Logical Qubit Initiative"
+        }
+      ]
+    },
+    "https://quantumcomputingreport.com/monarch-quantum-secures-40-million-convertible-note-investment-from-quantinuum-to-scale-u-s-quantum-photonics-manufacturing": {
+      "captures": [
+        {
+          "excerpts": [
+            "The funding brings Monarch's total financing to $95 million and deepens their partnership to supply laser and integrated photonics subsystems for Quantinuum's upcoming fault-tolerant quantum processors",
+            "San Diego-based Monarch Quantum has secured a $40 million convertible note investment from Quantinuum to expand its U.S. quantum photonics manufacturing capabilities"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-15",
+              "report_date": "2026-12-15",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/monarch-quantum-secures-40-million-convertible-note-investment-from-quantinuum-to-scale-u-s-quantum-photonics-manufacturing"
+            }
+          ],
+          "title": "Monarch Quantum Secures $40 Million Convertible Note Investment from Quantinuum to Scale U.S. Quantum Photonics Manufacturing"
         }
       ]
     },
