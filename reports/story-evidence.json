@@ -5812,6 +5812,26 @@
         }
       ]
     },
+    "https://arxiv.org/abs/2612.23339": {
+      "captures": [
+        {
+          "excerpts": [
+            "Tool-using large language model (LLM) agents increasingly operate as stateful software systems, making safe execution of external actions a key reliability concern",
+            "Prompt-injection attacks can induce harmful tool calls, while runtime defenses based on exact model checking face state-space explosion"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-15",
+              "report_date": "2026-12-16",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.23339"
+            }
+          ],
+          "title": "Scalable Runtime Safety Enforcement for Tool-Using LLM Agents via Learned Safety Games"
+        }
+      ]
+    },
     "https://arxiv.org/abs/2612.23715": {
       "captures": [
         {
@@ -13547,6 +13567,13 @@
               "sequence": 0,
               "source": "Quantum Computing Report",
               "url": "https://quantumcomputingreport.com/qmill-establishes-uk-subsidiary-and-joins-iqm-led-fabriq-consortium-to-build-150-qubit-proqure-testbed"
+            },
+            {
+              "published_date": "2026-12-15",
+              "report_date": "2026-12-16",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/qmill-establishes-uk-subsidiary-and-joins-iqm-led-fabriq-consortium-to-build-150-qubit-proqure-testbed"
             }
           ],
           "title": "QMill Establishes UK Subsidiary and Joins IQM-Led FabriQ Consortium to Build 150-Qubit ProQure Testbed"
@@ -16620,6 +16647,25 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/bafin-sets27-german-banks-quantum-safe": {
+      "captures": [
+        {
+          "excerpts": [
+            "Germany’s BaFin issued Supervisory Notice 11/2026, demanding financial firms begin transitioning to post-quantum cryptography now, with a roadmap due June 30, 2027"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-16",
+              "report_date": "2026-12-16",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/bafin-sets27-german-banks-quantum-safe"
+            }
+          ],
+          "title": "BaFin sets27 for German banks’ quantum-safe roadmaps"
+        }
+      ]
+    },
     "https://quantumzeitgeist.com/beijing-posts-continuous-mode-cv-qkd": {
       "captures": [
         {
@@ -18156,6 +18202,25 @@
             }
           ],
           "title": "LLM designs fault-tolerant circuits for quantum error correction"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/fault-tolerant-computing-air-force-qubit": {
+      "captures": [
+        {
+          "excerpts": [
+            "The Air Force seeks novel qubit designs to advance robust, scalable quantum computing—specifically, technologies enabling quantum error correction"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-16",
+              "report_date": "2026-12-16",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/fault-tolerant-computing-air-force-qubit"
+            }
+          ],
+          "title": "Air Force seeks qubit science for fault-tolerant computing"
         }
       ]
     },
@@ -32033,6 +32098,21 @@
             {
               "published_date": "2026-12-14",
               "report_date": "2026-12-15",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/14/qedma-banana-codes-quantum-error-correction"
+            }
+          ],
+          "title": "Qedma Introduces Banana Codes for Quantum Error Correction"
+        },
+        {
+          "excerpts": [
+            "Qedma researchers introduce Banana Codes, a family of planar quantum error-correcting codes designed to improve logical qubit density and error correction"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-14",
+              "report_date": "2026-12-16",
               "sequence": 0,
               "source": "The Quantum Insider",
               "url": "https://thequantuminsider.com/2026/12/14/qedma-banana-codes-quantum-error-correction"
