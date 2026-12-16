@@ -65,3 +65,14 @@ def test_only_a_hang_gets_one_retry(tmp_path, first, second, expected, attempts)
     assert ("PUBLISH" in result.stdout) == (expected == 0)
     assert (tmp_path / "count").read_text().strip() == str(attempts)
     assert (tmp_path / "site/verification/gate/probe-hang.log").exists() == (attempts == 2)
+
+
+def test_every_browser_check_gets_the_hang_retry():
+    main = SCRIPT.read_text().split("main() {", 1)[1]
+    loop = next(line for line in main.splitlines() if line.strip().startswith("for check in"))
+    checks = loop.split(" in ", 1)[1].split(";", 1)[0].split()
+    assert {"frontier_round2", "accessibility"} <= set(checks)
+    for check in checks:
+        assert (SCRIPT.parent / f"verify_{check}_browser.py").exists()
+    assert 'run_check_retry_hang "$check" 5m' in main
+    assert "run_check publication 10m" in main

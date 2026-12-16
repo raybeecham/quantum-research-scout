@@ -90,7 +90,7 @@ jobs:
     timeout-minutes: 35
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment-retry.outputs.page_url }}
 
     steps:
       - name: Check out repository
@@ -111,6 +111,14 @@ jobs:
 
       - name: Build static dashboard
         run: python scripts/build_dashboard.py --output site --public
+
+      - name: Drop unused Microsoft package source
+        # Playwright's --with-deps runs apt-get update. packages.microsoft.com
+        # intermittently answers runners with 403 (Dec 14 and Dec 16), which
+        # failed the whole update although Chromium needs nothing from it.
+        run: |
+          grep -rl 'packages.microsoft.com' /etc/apt/sources.list.d/ 2>/dev/null \
+            | xargs -r sudo rm -f
 
       - name: Install browser runtime
         run: python -m playwright install --with-deps chromium
@@ -160,9 +168,36 @@ jobs:
 
       - name: Deploy to GitHub Pages
         id: deployment
+        # deploy-pages finds the artifact through the Actions results service,
+        # which can lag the REST listing checked above (Dec 14 and Dec 16:
+        # "No artifacts named github-pages"). That failure happens before any
+        # deployment is created, so it alone earns one later attempt below.
+        continue-on-error: true
         uses: actions/deploy-pages@v4
         with:
           artifact_name: github-pages
+
+      - name: Pause before the one Pages retry
+        # page_url is set only after a deployment was created. Empty means
+        # nothing was submitted, so a second attempt cannot double-deploy.
+        if: steps.deployment.outcome == 'failure' && steps.deployment.outputs.page_url == ''
+        run: |
+          echo "::warning::Pages deployment did not start; retrying once in 30s."
+          sleep 30
+
+      - name: Retry Pages deployment once
+        id: deployment-retry
+        if: steps.deployment.outcome == 'failure' && steps.deployment.outputs.page_url == ''
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages
+
+      - name: Require one successful Pages deployment
+        # A deployment that started and then failed is never retried.
+        if: steps.deployment.outcome == 'failure' && steps.deployment-retry.outcome != 'success'
+        run: |
+          echo "::error::Pages deployment failed. Publication did not complete."
+          exit 1
 
   scheduled-deploy-alert:
     needs: [publication-check, build-and-deploy]

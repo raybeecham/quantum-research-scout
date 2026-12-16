@@ -165,8 +165,8 @@ def test_workflow_preserves_single_deployment_and_gates():
     assert job["if"] == "needs.publication-check.outputs.deploy == 'true'"
     steps = job["steps"]
     deploys = [s for s in steps if s.get("uses", "").startswith("actions/deploy-pages@")]
-    assert len(deploys) == 1
-    deploy = deploys[0]
+    assert len(deploys) == 2
+    deploy, retry = deploys
     upload = next(s for s in steps if s.get("id") == "pages-upload")
     wait = next(s for s in steps if "wait_for_pages_artifact.py" in s.get("run", ""))
     gate = next(s for s in steps if "run_release_gate.sh" in s.get("run", ""))
@@ -174,12 +174,33 @@ def test_workflow_preserves_single_deployment_and_gates():
     assert steps.index(gate) < steps.index(package) < steps.index(upload)
     assert steps.index(upload) + 1 == steps.index(wait) == steps.index(deploy) - 1
     assert upload["with"]["name"] == deploy["with"]["artifact_name"] == "github-pages"
+    assert retry["with"]["artifact_name"] == "github-pages"
     assert wait["env"]["PAGES_ARTIFACT_ID"] == "${{ steps.pages-upload.outputs.artifact_id }}"
     assert wait["env"]["GH_TOKEN"] == "${{ github.token }}"
     assert wait["timeout-minutes"] == 3
-    for step in (gate, package, upload, wait, deploy):
+    for step in (gate, package, upload, wait):
         assert not step.get("continue-on-error")
         assert "if" not in step
+    # Only a deployment that was never created (no page_url) is retried, once,
+    # after a pause; any other failure still fails the job.
+    assert deploy["id"] == "deployment" and deploy["continue-on-error"] is True
+    assert "if" not in deploy
+    not_started = "steps.deployment.outcome == 'failure' && steps.deployment.outputs.page_url == ''"
+    pause = steps[steps.index(deploy) + 1]
+    assert pause["if"] == retry["if"] == not_started
+    assert "sleep 30" in pause["run"]
+    assert steps.index(retry) == steps.index(pause) + 1
+    assert retry["id"] == "deployment-retry" and not retry.get("continue-on-error")
+    guard = steps[steps.index(retry) + 1]
+    assert guard is steps[-1]
+    assert guard["if"] == (
+        "steps.deployment.outcome == 'failure' && steps.deployment-retry.outcome != 'success'"
+    )
+    assert "exit 1" in guard["run"]
+    assert "steps.deployment-retry.outputs.page_url" in job["environment"]["url"]
+    drop = next(s for s in steps if "packages.microsoft.com" in s.get("run", ""))
+    install = next(s for s in steps if "playwright install --with-deps" in s.get("run", ""))
+    assert steps.index(drop) + 1 == steps.index(install)
     alert = workflow["jobs"]["scheduled-deploy-alert"]
     assert "build-and-deploy" in alert["needs"]
     assert "always()" in alert["if"]
