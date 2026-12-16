@@ -4,7 +4,7 @@
 
 [Entity Watch](entity-watch.md) · [Historical Evidence](historical-evidence.md) · [Standards Timeline](standards-timeline.md)
 
-_Updated 2026-12-15 00:16 UTC_
+_Updated 2026-12-16 00:14 UTC_
 
 Public evidence indicates observed activity, not an audit of an organization's internal cryptographic posture.
 
@@ -22,11 +22,11 @@ Assessed **25 of 43** configured organizations.
 | Accenture / Accenture Federal Services | Planning | high | 4 | 2 | 4 | 2026-08-27 |
 | DigiCert | Planning | high | 7 | 4 | 0 | 2026-12-03 |
 | IBM | Planning | high | 8 | 4 | 1 | 2026-12-04 |
-| Keyfactor | Planning | high | 12 | 3 | 3 | 2026-12-10 |
-| NSA | Planning | high | 7 | 5 | 4 | 2026-12-07 |
+| Keyfactor | Planning | high | 13 | 3 | 3 | 2026-12-15 |
+| NSA | Planning | high | 9 | 6 | 4 | 2026-12-15 |
 | Thales | Planning | high | 5 | 3 | 0 | 2026-12-08 |
 | CISA | Planning | medium | 2 | 1 | 0 | 2026-11-05 |
-| PQCA | Inventory | medium | 3 | 1 | 0 | 2026-12-07 |
+| PQCA | Inventory | high | 4 | 2 | 0 | 2026-12-15 |
 | Deloitte | Inventory | low | 1 | 1 | 1 | Unknown |
 | Cloudflare | Awareness | high | 12 | 4 | 0 | 2026-12-03 |
 | IETF | Awareness | high | 4 | 3 | 3 | 2026-11-12 |

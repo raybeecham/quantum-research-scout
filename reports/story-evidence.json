@@ -5872,6 +5872,26 @@
         }
       ]
     },
+    "https://aws.amazon.com/blogs/quantum-computing/from-qubit-control-to-error-correction-building-an-open-source-fpga-system-for-sub-microsecond-decoding-feedback": {
+      "captures": [
+        {
+          "excerpts": [
+            "This guest post describes an academic research prototype developed at the University of Maryland in collaboration with the QubiC team [9] at Lawrence Berkeley National Laboratory",
+            "This post was contributed by Junyi Liu (University of Maryland), Yilun Xu (Lawrence Berkeley National Laboratory), and Xiaodi Wu (University of Maryland; Amazon Scholar)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-15",
+              "report_date": "2026-12-15",
+              "sequence": 0,
+              "source": "AWS Quantum Technologies Blog",
+              "url": "https://aws.amazon.com/blogs/quantum-computing/from-qubit-control-to-error-correction-building-an-open-source-fpga-system-for-sub-microsecond-decoding-feedback"
+            }
+          ],
+          "title": "From Qubit Control to Error Correction: Building an Open-Source FPGA System for Sub-Microsecond Decoding Feedback"
+        }
+      ]
+    },
     "https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography": {
       "captures": [
         {
@@ -13404,6 +13424,27 @@
         }
       ]
     },
+    "https://quantumcomputingreport.com/qmill-establishes-uk-subsidiary-and-joins-iqm-led-fabriq-consortium-to-build-150-qubit-proqure-testbed": {
+      "captures": [
+        {
+          "excerpts": [
+            "QMill will help develop a programmable 150-qubit superconducting quantum computing testbed hosted at EPCC",
+            "Finnish quantum software developer QMill has established a UK subsidiary and joined the IQM-led FabriQ consortium for the UK's ProQure program",
+            "Within the consortium, the company focuses on quantum-safe cryptography and industrial optimization workloads"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-15",
+              "report_date": "2026-12-15",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/qmill-establishes-uk-subsidiary-and-joins-iqm-led-fabriq-consortium-to-build-150-qubit-proqure-testbed"
+            }
+          ],
+          "title": "QMill Establishes UK Subsidiary and Joins IQM-Led FabriQ Consortium to Build 150-Qubit ProQure Testbed"
+        }
+      ]
+    },
     "https://quantumcomputingreport.com/qnu-labs-bisag-n-and-iit-gandhinagar-demonstrate-indias-first-5-56-km-free-space-qkd-link": {
       "captures": [
         {
@@ -20904,6 +20945,23 @@
               "published_date": "2026-12-15",
               "report_date": "2026-12-15",
               "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/post-quantum-encryption-aviatrix-10-2-connections"
+            }
+          ],
+          "title": "Aviatrix 10.2 protects connections with hybrid post-quantum encryption"
+        },
+        {
+          "excerpts": [
+            "Aviatrix announced Cloud Native Security Fabric 10.2, which protects traffic within clouds, between clouds, and out to the edge with hybrid post-quantum key exchange (ML-KEM-1024) on by default, available Dec",
+            "Aviatrix encryption already protects 400 Gbps of production traffic, including for a Fortune 50 company",
+            "A working blockchain prototype tested post-quantum signature schemes — already featured in Strategic Signals. [Open item](https://quantumzeitgeist.com/nist-post-quantum-signature-schemes-working)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-15",
+              "report_date": "2026-12-15",
+              "sequence": 1,
               "source": "Quantum Zeitgeist",
               "url": "https://quantumzeitgeist.com/post-quantum-encryption-aviatrix-10-2-connections"
             }
@@ -31783,6 +31841,26 @@
         }
       ]
     },
+    "https://thequantuminsider.com/2026/12/15/atom-computing-toronto-office-photonics-research": {
+      "captures": [
+        {
+          "excerpts": [
+            "Atom Computing will open a new office in Toronto, Canada, focused on developing photonics and optical technologies for its neutral-atom quantum computers",
+            "The new team will work on optical systems designed to support precise qubit control, hardware reliability and the development of utility-scale quantum computers"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-15",
+              "report_date": "2026-12-15",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/15/atom-computing-toronto-office-photonics-research"
+            }
+          ],
+          "title": "Atom Computing Opens Toronto Office for Photonics Research"
+        }
+      ]
+    },
     "https://thequantuminsider.com/2026/12/15/iqm-lead-14-million-uk-quantum-consortium": {
       "captures": [
         {
@@ -31820,6 +31898,26 @@
             }
           ],
           "title": "New Mexico, Microsoft Announce Strategic Quantum Collaboration"
+        }
+      ]
+    },
+    "https://thequantuminsider.com/2026/12/15/nvision-room-temperature-quantum-sensing-single-molecule": {
+      "captures": [
+        {
+          "excerpts": [
+            "NVision has demonstrated optical readout of the electron spin of a single custom-designed organic molecule at room temperature, advancing its molecular quantum sensing platform",
+            "The molecule combines ambient stability, a 27% photoluminescence quantum yield and approximately 12 GHz spin-state splitting, enabling room-temperature spin readout without cryogenic cooling"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-15",
+              "report_date": "2026-12-15",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/15/nvision-room-temperature-quantum-sensing-single-molecule"
+            }
+          ],
+          "title": "NVision Demonstrates Room-Temperature Quantum Sensing with a Single Molecule"
         }
       ]
     },
@@ -32585,6 +32683,25 @@
             }
           ],
           "title": "The 5 Stages of PQC Readiness: A Practical Framework for Enterprise Migration"
+        }
+      ]
+    },
+    "https://www.keyfactor.com/blog/the-nsas-six-immediate-actions-to-pqc-action-1": {
+      "captures": [
+        {
+          "excerpts": [
+            "The NSA's first recommended action to PQC is the one everything else depends on: take inventory of where cryptography is used"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-15",
+              "report_date": "2026-12-15",
+              "sequence": 0,
+              "source": "Keyfactor Quantum and Crypto-Agility",
+              "url": "https://www.keyfactor.com/blog/the-nsas-six-immediate-actions-to-pqc-action-1"
+            }
+          ],
+          "title": "The NSA's Six Immediate Actions to PQC: Action 1"
         }
       ]
     },

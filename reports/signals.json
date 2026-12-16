@@ -4720,13 +4720,94 @@
           "source": "The Quantum Insider",
           "title": "BT and Ciena Deploy Quantum-Safe Connection Between Manchester and Croydon",
           "url": "https://thequantuminsider.com/2026/12/14/bt-quantum-safe-encryption-510km-uk-fibre-route"
+        },
+        {
+          "date": "2026-12-15",
+          "key": "https://www.keyfactor.com/blog/the-nsas-six-immediate-actions-to-pqc-action-1",
+          "report": "2026-12/2026-12-15-digest.md",
+          "score": 42,
+          "source": "Keyfactor Quantum and Crypto-Agility",
+          "title": "The NSA's Six Immediate Actions to PQC: Action 1",
+          "url": "https://www.keyfactor.com/blog/the-nsas-six-immediate-actions-to-pqc-action-1"
+        },
+        {
+          "date": "2026-12-15",
+          "key": "https://quantumzeitgeist.com/eigenq-carahsoft-sell-quantum-safe-agencies",
+          "report": "2026-12/2026-12-15-digest.md",
+          "score": 100,
+          "source": "Quantum Zeitgeist",
+          "title": "EigenQ partners Carahsoft to sell quantum-safe tools to US agencies",
+          "url": "https://quantumzeitgeist.com/eigenq-carahsoft-sell-quantum-safe-agencies"
+        },
+        {
+          "date": "2026-12-15",
+          "key": "https://lists.pqca.org/g/wg-readiness-tracking/message/20",
+          "report": "2026-12/2026-12-15-digest.md",
+          "score": 100,
+          "source": "PQCA Readiness Tracking",
+          "title": "Introduction: Rosetta Quantum, external PQC measurement in Chile",
+          "url": "https://lists.pqca.org/g/wg-readiness-tracking/message/20"
+        },
+        {
+          "date": "2026-12-15",
+          "key": "https://quantumcomputingreport.com/telia-finland-nokia-and-qmill-demonstrate-hybrid-quantum-powered-ipsec-encryption-on-commercial-5g-base-station",
+          "report": "2026-12/2026-12-15-digest.md",
+          "score": 108,
+          "source": "Quantum Computing Report",
+          "title": "Telia Finland, Nokia, and QMill Demonstrate Hybrid Quantum-Powered IPsec Encryption on Commercial 5G Base Station",
+          "url": "https://quantumcomputingreport.com/telia-finland-nokia-and-qmill-demonstrate-hybrid-quantum-powered-ipsec-encryption-on-commercial-5g-base-station"
+        },
+        {
+          "date": "2026-12-15",
+          "key": "https://quantumzeitgeist.com/nist-post-quantum-signature-schemes-working",
+          "report": "2026-12/2026-12-15-digest.md",
+          "score": 111,
+          "source": "Quantum Zeitgeist",
+          "title": "A working blockchain prototype tested post-quantum signature schemes",
+          "url": "https://quantumzeitgeist.com/nist-post-quantum-signature-schemes-working"
+        },
+        {
+          "date": "2026-12-15",
+          "key": "https://quantumzeitgeist.com/post-quantum-encryption-aviatrix-10-2-connections",
+          "report": "2026-12/2026-12-15-digest.md",
+          "score": 111,
+          "source": "Quantum Zeitgeist",
+          "title": "Aviatrix 10.2 protects connections with hybrid post-quantum encryption",
+          "url": "https://quantumzeitgeist.com/post-quantum-encryption-aviatrix-10-2-connections"
+        },
+        {
+          "date": "2026-12-15",
+          "key": "https://quantumzeitgeist.com/post-quantum-feeds-redstone-securitize-fund",
+          "report": "2026-12/2026-12-15-digest.md",
+          "score": 111,
+          "source": "Quantum Zeitgeist",
+          "title": "RedStone and Securitize launch post-quantum feeds for fund values",
+          "url": "https://quantumzeitgeist.com/post-quantum-feeds-redstone-securitize-fund"
+        },
+        {
+          "date": "2026-12-15",
+          "key": "https://thequantuminsider.com/2026/12/15/redstone-to-deliver-post-quantum-signed-data-to-ethereum-starting-with-securitize-tokenized-funds",
+          "report": "2026-12/2026-12-15-digest.md",
+          "score": 154,
+          "source": "The Quantum Insider",
+          "title": "RedStone to Deliver Post-Quantum-Signed Data to Ethereum, Starting With Securitize Tokenized Funds",
+          "url": "https://thequantuminsider.com/2026/12/15/redstone-to-deliver-post-quantum-signed-data-to-ethereum-starting-with-securitize-tokenized-funds"
+        },
+        {
+          "date": "2026-12-15",
+          "key": "https://quantumzeitgeist.com/post-quantum-cryptography-finharbor-adopts-core",
+          "report": "2026-12/2026-12-15-digest.md",
+          "score": 195,
+          "source": "Quantum Zeitgeist",
+          "title": "FinHarbor adopts NSA\u2019s post-quantum cryptography for core platform",
+          "url": "https://quantumzeitgeist.com/post-quantum-cryptography-finharbor-adopts-core"
         }
       ],
       "first_seen": "2026-06-21",
       "follow_up": "Validate standards alignment and look for concrete migration, inventory, and deployment evidence.",
       "importance": "critical",
-      "latest_seen": "2026-12-14",
-      "momentum": "declining",
+      "latest_seen": "2026-12-15",
+      "momentum": "stable",
       "organizations": [
         "The Quantum Insider",
         "Quantum Zeitgeist",
@@ -4734,8 +4815,8 @@
         "Quantum Computing Report",
         "arXiv RSS cs.CR"
       ],
-      "prior_count": 42,
-      "recent_count": 25,
+      "prior_count": 38,
+      "recent_count": 33,
       "status": "watching"
     },
     "Patent Intelligence": {
@@ -6334,12 +6415,21 @@
           "source": "Quantum Zeitgeist",
           "title": "Qedma\u2019s codes use planar qubit connections for error correction",
           "url": "https://quantumzeitgeist.com/error-correction-qedma-codes-use-qubit"
+        },
+        {
+          "date": "2026-12-15",
+          "key": "https://quantumcomputingreport.com/quantum-art-unveils-clifford-compiler-compressing-arbitrary-operations-to-four-or-fewer-multiqubit-gates",
+          "report": "2026-12/2026-12-15-digest.md",
+          "score": 103,
+          "source": "Quantum Computing Report",
+          "title": "Quantum Art Unveils Clifford Compiler Compressing Arbitrary Operations to Four or Fewer Multiqubit Gates",
+          "url": "https://quantumcomputingreport.com/quantum-art-unveils-clifford-compiler-compressing-arbitrary-operations-to-four-or-fewer-multiqubit-gates"
         }
       ],
       "first_seen": "2026-06-23",
       "follow_up": "Track logical error rates, code overhead, decoder performance, and hardware demonstrations.",
       "importance": "critical",
-      "latest_seen": "2026-12-14",
+      "latest_seen": "2026-12-15",
       "momentum": "stable",
       "organizations": [
         "Quantum Zeitgeist",
@@ -6348,8 +6438,8 @@
         "The Quantum Insider",
         "QuantumNews.ai"
       ],
-      "prior_count": 9,
-      "recent_count": 8,
+      "prior_count": 7,
+      "recent_count": 9,
       "status": "watching"
     },
     "Quantum Hardware": {
@@ -10755,23 +10845,50 @@
           "source": "arXiv RSS quant-ph",
           "title": "Logical Encoding, Error Mitigation, and Optimization in Variational Eigensolvers: A Two-Qubit H$_2$ Case Study of the NISQ-to-Early-Fault-Tolerant Transition",
           "url": "https://arxiv.org/abs/2612.17841"
+        },
+        {
+          "date": "2026-12-15",
+          "key": "https://aws.amazon.com/blogs/quantum-computing/from-qubit-control-to-error-correction-building-an-open-source-fpga-system-for-sub-microsecond-decoding-feedback",
+          "report": "2026-12/2026-12-15-digest.md",
+          "score": 26,
+          "source": "AWS Quantum Technologies Blog",
+          "title": "From Qubit Control to Error Correction: Building an Open-Source FPGA System for Sub-Microsecond Decoding Feedback",
+          "url": "https://aws.amazon.com/blogs/quantum-computing/from-qubit-control-to-error-correction-building-an-open-source-fpga-system-for-sub-microsecond-decoding-feedback"
+        },
+        {
+          "date": "2026-12-15",
+          "key": "https://thequantuminsider.com/2026/12/15/atom-computing-toronto-office-photonics-research",
+          "report": "2026-12/2026-12-15-digest.md",
+          "score": 42,
+          "source": "The Quantum Insider",
+          "title": "Atom Computing Opens Toronto Office for Photonics Research",
+          "url": "https://thequantuminsider.com/2026/12/15/atom-computing-toronto-office-photonics-research"
+        },
+        {
+          "date": "2026-12-15",
+          "key": "https://thequantuminsider.com/2026/12/15/iqm-lead-14-million-uk-quantum-consortium",
+          "report": "2026-12/2026-12-15-digest.md",
+          "score": 100,
+          "source": "The Quantum Insider",
+          "title": "IQM to Lead \u00a314 Million UK Quantum Computing Consortium",
+          "url": "https://thequantuminsider.com/2026/12/15/iqm-lead-14-million-uk-quantum-consortium"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Compare scaling claims with error rates, manufacturability, integration, and delivered systems.",
       "importance": "critical",
-      "latest_seen": "2026-12-13",
-      "momentum": "rising",
+      "latest_seen": "2026-12-15",
+      "momentum": "stable",
       "organizations": [
-        "Quantum Zeitgeist",
         "The Quantum Insider",
+        "Quantum Zeitgeist",
         "QuantumNews.ai",
         "Quantum Computing Report",
         "arXiv RSS quant-ph"
       ],
-      "prior_count": 12,
-      "recent_count": 22,
-      "status": "actionable"
+      "prior_count": 15,
+      "recent_count": 21,
+      "status": "watching"
     },
     "Quantum Networking": {
       "confidence": "high",
@@ -13495,13 +13612,22 @@
           "source": "The Quantum Insider",
           "title": "Phantom Photonics Develops Quantum Sensors for Underwater Detection",
           "url": "https://thequantuminsider.com/2026/12/10/phantom-photonics-quantum-sensors-underwater-detection"
+        },
+        {
+          "date": "2026-12-15",
+          "key": "https://thequantuminsider.com/2026/12/15/nvision-room-temperature-quantum-sensing-single-molecule",
+          "report": "2026-12/2026-12-15-digest.md",
+          "score": 27,
+          "source": "The Quantum Insider",
+          "title": "NVision Demonstrates Room-Temperature Quantum Sensing with a Single Molecule",
+          "url": "https://thequantuminsider.com/2026/12/15/nvision-room-temperature-quantum-sensing-single-molecule"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Prioritize quantified sensitivity, field trials, integration milestones, and customer adoption.",
       "importance": "critical",
-      "latest_seen": "2026-12-10",
-      "momentum": "declining",
+      "latest_seen": "2026-12-15",
+      "momentum": "rising",
       "organizations": [
         "QuantumNews.ai",
         "The Quantum Insider",
@@ -13509,9 +13635,9 @@
         "Quantum Computing Report",
         "USAspending \u00b7 Quantum Technologies"
       ],
-      "prior_count": 3,
+      "prior_count": 1,
       "recent_count": 2,
-      "status": "watching"
+      "status": "actionable"
     },
     "Quantum Software / Tooling": {
       "confidence": "high",
@@ -14847,13 +14973,22 @@
           "source": "Quantum Computing Report",
           "title": "Microsoft Selected as Quantum Software Provider for New Mexico Logical Qubit Initiative",
           "url": "https://quantumcomputingreport.com/microsoft-selected-as-quantum-software-provider-for-new-mexico-logical-qubit-initiative"
+        },
+        {
+          "date": "2026-12-15",
+          "key": "https://quantumcomputingreport.com/qmill-establishes-uk-subsidiary-and-joins-iqm-led-fabriq-consortium-to-build-150-qubit-proqure-testbed",
+          "report": "2026-12/2026-12-15-digest.md",
+          "score": 63,
+          "source": "Quantum Computing Report",
+          "title": "QMill Establishes UK Subsidiary and Joins IQM-Led FabriQ Consortium to Build 150-Qubit ProQure Testbed",
+          "url": "https://quantumcomputingreport.com/qmill-establishes-uk-subsidiary-and-joins-iqm-led-fabriq-consortium-to-build-150-qubit-proqure-testbed"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Look for reproducible benchmarks, hardware targets, adoption, and production use.",
       "importance": "critical",
-      "latest_seen": "2026-12-14",
-      "momentum": "stable",
+      "latest_seen": "2026-12-15",
+      "momentum": "rising",
       "organizations": [
         "Quantum Zeitgeist",
         "The Quantum Insider",
@@ -14861,9 +14996,9 @@
         "Quantum Computing Report",
         "Quantum Journal"
       ],
-      "prior_count": 7,
-      "recent_count": 9,
-      "status": "watching"
+      "prior_count": 3,
+      "recent_count": 10,
+      "status": "actionable"
     },
     "Standards / Government": {
       "confidence": "high",
@@ -15838,6 +15973,6 @@
       "status": "watching"
     }
   },
-  "updated_at": "2026-12-15T00:16:03.973336+00:00",
+  "updated_at": "2026-12-16T00:14:31.175079+00:00",
   "version": 1
 }

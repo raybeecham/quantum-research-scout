@@ -27,7 +27,7 @@
           "type": "url"
         }
       ],
-      "evidence_count": 7,
+      "evidence_count": 9,
       "first_party_evidence_count": 0,
       "name": "NSA",
       "priority": "high",
@@ -177,7 +177,7 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 8,
+      "evidence_count": 9,
       "first_party_evidence_count": 4,
       "name": "Atom Computing",
       "priority": "high",
@@ -448,8 +448,8 @@
           "type": "rss"
         }
       ],
-      "evidence_count": 20,
-      "first_party_evidence_count": 16,
+      "evidence_count": 21,
+      "first_party_evidence_count": 17,
       "name": "Keyfactor",
       "priority": "high",
       "status": "covered",
@@ -517,8 +517,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 7,
-      "first_party_evidence_count": 7,
+      "evidence_count": 8,
+      "first_party_evidence_count": 8,
       "name": "PQCA",
       "priority": "high",
       "status": "covered",
@@ -708,8 +708,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 12,
-      "first_party_evidence_count": 9,
+      "evidence_count": 13,
+      "first_party_evidence_count": 10,
       "name": "AWS",
       "priority": "medium",
       "status": "covered",
@@ -1116,7 +1116,7 @@
       "prior_count": 3,
       "priority": "critical",
       "recent_count": 0,
-      "status": "active",
+      "status": "quiet",
       "themes": [
         "PQC / Crypto Agility",
         "Quantum Hardware",
@@ -1658,7 +1658,7 @@
       "latest_seen": "2026-12-04",
       "momentum": "declining",
       "name": "IBM",
-      "prior_count": 4,
+      "prior_count": 2,
       "priority": "high",
       "recent_count": 0,
       "status": "quiet",
@@ -2273,10 +2273,10 @@
       "latest_seen": "2026-12-07",
       "momentum": "declining",
       "name": "IonQ",
-      "prior_count": 4,
+      "prior_count": 3,
       "priority": "high",
       "recent_count": 0,
-      "status": "active",
+      "status": "quiet",
       "themes": [
         "PQC / Crypto Agility",
         "QEC / Fault Tolerance",
@@ -2998,9 +2998,9 @@
       "latest_seen": "2026-12-10",
       "momentum": "declining",
       "name": "QuSecure",
-      "prior_count": 13,
+      "prior_count": 12,
       "priority": "high",
-      "recent_count": 3,
+      "recent_count": 2,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -3360,272 +3360,20 @@
     {
       "aliases": [],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 20,
+      "current_evidence_count": 17,
       "evidence": [
         {
-          "date": "2026-12-11",
-          "key": "https://blog.cloudflare.com/pq-your-domain",
-          "report": "2026-12/2026-12-11-digest.md",
-          "score": 47,
-          "source": "Cloudflare Blog",
+          "date": "2026-12-15",
+          "key": "https://www.keyfactor.com/blog/the-nsas-six-immediate-actions-to-pqc-action-1",
+          "report": "2026-12/2026-12-15-digest.md",
+          "score": 42,
+          "source": "Keyfactor Quantum and Crypto-Agility",
           "themes": [
             "PQC / Crypto Agility"
           ],
-          "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
-          "url": "https://blog.cloudflare.com/pq-your-domain"
+          "title": "The NSA's Six Immediate Actions to PQC: Action 1",
+          "url": "https://www.keyfactor.com/blog/the-nsas-six-immediate-actions-to-pqc-action-1"
         },
-        {
-          "date": "2026-12-10",
-          "key": "https://blog.cloudflare.com/introducing-cloud-workload-security",
-          "report": "2026-12/2026-12-10-digest.md",
-          "score": 19,
-          "source": "Cloudflare Blog",
-          "themes": [
-            "Vendor / Industry"
-          ],
-          "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
-          "url": "https://blog.cloudflare.com/introducing-cloud-workload-security"
-        },
-        {
-          "date": "2026-12-03",
-          "key": "https://blog.cloudflare.com/project-quantum-leap",
-          "report": "2026-12/2026-12-03-digest.md",
-          "score": 55,
-          "source": "Cloudflare Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
-          "url": "https://blog.cloudflare.com/project-quantum-leap"
-        },
-        {
-          "date": "2026-11-09",
-          "key": "https://www.infoq.com/news/2026/11/cloudflare-merkle-certificates",
-          "report": "2026-11/2026-11-09-digest.md",
-          "score": 60,
-          "source": "InfoQ Quantum Computing",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Cloudflare Develops Public Certificate Authority for Post-Quantum Web Security",
-          "url": "https://www.infoq.com/news/2026/11/cloudflare-merkle-certificates"
-        },
-        {
-          "date": "2026-11-06",
-          "key": "https://blog.cloudflare.com/vole-mole",
-          "report": "2026-11/2026-11-06-digest.md",
-          "score": 55,
-          "source": "Cloudflare Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "The post-quantum future of web privacy",
-          "url": "https://blog.cloudflare.com/vole-mole"
-        },
-        {
-          "date": "2026-10-31",
-          "key": "https://www.infoq.com/news/2026/10/cf-pq-geokey-manager",
-          "report": "2026-10/2026-10-31-digest.md",
-          "score": 116,
-          "source": "InfoQ Quantum Computing",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Cloudflare\u2019s Post-Quantum GeoKey Manager Enters Closed Beta Without Attribute-Based Encryption",
-          "url": "https://www.infoq.com/news/2026/10/cf-pq-geokey-manager"
-        },
-        {
-          "date": "2026-10-23",
-          "key": "https://blog.cloudflare.com/post-quantum-geo-key-manager",
-          "report": "2026-10/2026-10-23-digest.md",
-          "score": 55,
-          "source": "Cloudflare Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Bringing post-quantum cryptography to geographically fenced key management",
-          "url": "https://blog.cloudflare.com/post-quantum-geo-key-manager"
-        },
-        {
-          "date": "2026-10-01",
-          "key": "https://blog.cloudflare.com/workers-ml-kem-ml-dsa-support",
-          "report": "2026-10/2026-10-01-digest.md",
-          "score": 169,
-          "source": "Cloudflare Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Support for modern cryptographic algorithms in Workers",
-          "url": "https://blog.cloudflare.com/workers-ml-kem-ml-dsa-support"
-        },
-        {
-          "date": "2026-09-29",
-          "key": "https://blog.cloudflare.com/pq-ca-with-mtcs",
-          "report": "2026-09/2026-09-29-digest.md",
-          "score": 69,
-          "source": "Cloudflare Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Building a post-quantum certificate authority with Merkle Tree Certificates",
-          "url": "https://blog.cloudflare.com/pq-ca-with-mtcs"
-        },
-        {
-          "date": "2026-09-29",
-          "key": "https://blog.cloudflare.com/cloudflare-certificate-authority",
-          "report": "2026-09/2026-09-29-digest.md",
-          "score": 47,
-          "source": "Cloudflare Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Building a certificate authority for the whole Internet",
-          "url": "https://blog.cloudflare.com/cloudflare-certificate-authority"
-        },
-        {
-          "date": "2026-09-29",
-          "key": "https://blog.cloudflare.com/ipsec-downgrade-protection",
-          "report": "2026-09/2026-09-29-digest.md",
-          "score": 47,
-          "source": "Cloudflare Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Preventing quantum downgrade attacks against IPsec",
-          "url": "https://blog.cloudflare.com/ipsec-downgrade-protection"
-        },
-        {
-          "date": "2026-09-10",
-          "key": "https://blog.cloudflare.com/post-quantum-dnssec-1111",
-          "report": "2026-09/2026-09-10-digest.md",
-          "score": 144,
-          "source": "Cloudflare Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "1.1.1.1 now supports post-quantum DNSSEC, all 2,420 bytes of it",
-          "url": "https://blog.cloudflare.com/post-quantum-dnssec-1111"
-        },
-        {
-          "date": "2026-09-08",
-          "key": "https://blog.cloudflare.com/automatic-key-exchange-for-origins",
-          "report": "2026-09/2026-09-08-digest.md",
-          "score": 69,
-          "source": "Cloudflare Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Automatic Key Exchange: faster, post-quantum secure origin handshakes for 45 billion daily connections (and counting)",
-          "url": "https://blog.cloudflare.com/automatic-key-exchange-for-origins"
-        },
-        {
-          "date": "2026-08-11",
-          "key": "https://quantumzeitgeist.com/quantum-fedramp-high-cloudflare-government",
-          "report": "2026-08/2026-08-11-digest.md",
-          "score": 100,
-          "source": "Quantum Zeitgeist",
-          "themes": [
-            "Standards / Government"
-          ],
-          "title": "Cloudflare achieves quantum-secure FedRAMP High for U.S. government work",
-          "url": "https://quantumzeitgeist.com/quantum-fedramp-high-cloudflare-government"
-        },
-        {
-          "date": "2026-08-10",
-          "key": "https://thequantuminsider.com/2026/08/10/cloudflare-quantum-safe-government-security-fedramp-high",
-          "report": "2026-08/2026-08-10-digest.md",
-          "score": 100,
-          "source": "The Quantum Insider",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Cloudflare Expands Quantum-Safe Government Security Platform With FedRAMP High Authorization",
-          "url": "https://thequantuminsider.com/2026/08/10/cloudflare-quantum-safe-government-security-fedramp-high"
-        },
-        {
-          "date": "2026-08-06",
-          "key": "https://blog.cloudflare.com/mcp-v2",
-          "report": "2026-08/2026-08-06-digest.md",
-          "score": 26,
-          "source": "Cloudflare Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "The next generation of MCP",
-          "url": "https://blog.cloudflare.com/mcp-v2"
-        },
-        {
-          "date": "2026-08-03",
-          "key": "https://blog.cloudflare.com/smaller-faster-safer-models",
-          "report": "2026-08/2026-08-03-digest.md",
-          "score": 22,
-          "source": "Cloudflare Blog",
-          "themes": [
-            "AI Security"
-          ],
-          "title": "Smaller, faster, safer: running Kimi and GLM at scale",
-          "url": "https://blog.cloudflare.com/smaller-faster-safer-models"
-        },
-        {
-          "date": "2026-07-29",
-          "key": "https://blog.cloudflare.com/post-quantum-authentication-to-origins",
-          "report": "2026-07/2026-07-29-digest.md",
-          "score": 55,
-          "source": "Cloudflare Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Post-quantum authentication to origins is now supported",
-          "url": "https://blog.cloudflare.com/post-quantum-authentication-to-origins"
-        },
-        {
-          "date": "2026-07-09",
-          "key": "https://blog.cloudflare.com/ml-dsa-will-have-to-do",
-          "report": "2026-07/2026-07-09-digest.md",
-          "score": 139,
-          "source": "Cloudflare Post-Quantum Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Why we cannot wait for better post-quantum signature algorithms",
-          "url": "https://blog.cloudflare.com/ml-dsa-will-have-to-do"
-        },
-        {
-          "date": "2026-06-23",
-          "key": "https://blog.cloudflare.com/post-quantum-eo-2026",
-          "report": "2026-06/2026-06-23-digest.md",
-          "score": 50,
-          "source": "Cloudflare Post-Quantum Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "The post-quantum EO is an important milestone. Now it\u2019s time to get to work",
-          "url": "https://blog.cloudflare.com/post-quantum-eo-2026"
-        }
-      ],
-      "evidence_count": 20,
-      "first_seen": "2026-06-23",
-      "historical_evidence_count": 0,
-      "latest_seen": "2026-12-11",
-      "momentum": "rising",
-      "name": "Cloudflare",
-      "prior_count": 1,
-      "priority": "high",
-      "recent_count": 2,
-      "status": "active",
-      "themes": [
-        "AI Security",
-        "PQC / Crypto Agility",
-        "Standards / Government",
-        "Vendor / Industry"
-      ],
-      "type": "company"
-    },
-    {
-      "aliases": [],
-      "case_sensitive_aliases": [],
-      "current_evidence_count": 16,
-      "evidence": [
         {
           "date": "2026-12-10",
           "key": "https://www.keyfactor.com/blog/traditional-x-509-vs-merkle-tree-certificates",
@@ -3915,19 +3663,283 @@
           "url": "https://thequantuminsider.com/2026/07/06/keyfactor-1b-growth-investment-summit-partners"
         }
       ],
-      "evidence_count": 20,
+      "evidence_count": 21,
       "first_seen": "2026-07-06",
       "historical_evidence_count": 4,
-      "latest_seen": "2026-12-10",
-      "momentum": "declining",
+      "latest_seen": "2026-12-15",
+      "momentum": "stable",
       "name": "Keyfactor",
       "prior_count": 3,
       "priority": "high",
-      "recent_count": 2,
+      "recent_count": 3,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
         "Standards / Government"
+      ],
+      "type": "company"
+    },
+    {
+      "aliases": [],
+      "case_sensitive_aliases": [],
+      "current_evidence_count": 20,
+      "evidence": [
+        {
+          "date": "2026-12-11",
+          "key": "https://blog.cloudflare.com/pq-your-domain",
+          "report": "2026-12/2026-12-11-digest.md",
+          "score": 47,
+          "source": "Cloudflare Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+          "url": "https://blog.cloudflare.com/pq-your-domain"
+        },
+        {
+          "date": "2026-12-10",
+          "key": "https://blog.cloudflare.com/introducing-cloud-workload-security",
+          "report": "2026-12/2026-12-10-digest.md",
+          "score": 19,
+          "source": "Cloudflare Blog",
+          "themes": [
+            "Vendor / Industry"
+          ],
+          "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+          "url": "https://blog.cloudflare.com/introducing-cloud-workload-security"
+        },
+        {
+          "date": "2026-12-03",
+          "key": "https://blog.cloudflare.com/project-quantum-leap",
+          "report": "2026-12/2026-12-03-digest.md",
+          "score": 55,
+          "source": "Cloudflare Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+          "url": "https://blog.cloudflare.com/project-quantum-leap"
+        },
+        {
+          "date": "2026-11-09",
+          "key": "https://www.infoq.com/news/2026/11/cloudflare-merkle-certificates",
+          "report": "2026-11/2026-11-09-digest.md",
+          "score": 60,
+          "source": "InfoQ Quantum Computing",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Cloudflare Develops Public Certificate Authority for Post-Quantum Web Security",
+          "url": "https://www.infoq.com/news/2026/11/cloudflare-merkle-certificates"
+        },
+        {
+          "date": "2026-11-06",
+          "key": "https://blog.cloudflare.com/vole-mole",
+          "report": "2026-11/2026-11-06-digest.md",
+          "score": 55,
+          "source": "Cloudflare Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "The post-quantum future of web privacy",
+          "url": "https://blog.cloudflare.com/vole-mole"
+        },
+        {
+          "date": "2026-10-31",
+          "key": "https://www.infoq.com/news/2026/10/cf-pq-geokey-manager",
+          "report": "2026-10/2026-10-31-digest.md",
+          "score": 116,
+          "source": "InfoQ Quantum Computing",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Cloudflare\u2019s Post-Quantum GeoKey Manager Enters Closed Beta Without Attribute-Based Encryption",
+          "url": "https://www.infoq.com/news/2026/10/cf-pq-geokey-manager"
+        },
+        {
+          "date": "2026-10-23",
+          "key": "https://blog.cloudflare.com/post-quantum-geo-key-manager",
+          "report": "2026-10/2026-10-23-digest.md",
+          "score": 55,
+          "source": "Cloudflare Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Bringing post-quantum cryptography to geographically fenced key management",
+          "url": "https://blog.cloudflare.com/post-quantum-geo-key-manager"
+        },
+        {
+          "date": "2026-10-01",
+          "key": "https://blog.cloudflare.com/workers-ml-kem-ml-dsa-support",
+          "report": "2026-10/2026-10-01-digest.md",
+          "score": 169,
+          "source": "Cloudflare Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Support for modern cryptographic algorithms in Workers",
+          "url": "https://blog.cloudflare.com/workers-ml-kem-ml-dsa-support"
+        },
+        {
+          "date": "2026-09-29",
+          "key": "https://blog.cloudflare.com/pq-ca-with-mtcs",
+          "report": "2026-09/2026-09-29-digest.md",
+          "score": 69,
+          "source": "Cloudflare Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Building a post-quantum certificate authority with Merkle Tree Certificates",
+          "url": "https://blog.cloudflare.com/pq-ca-with-mtcs"
+        },
+        {
+          "date": "2026-09-29",
+          "key": "https://blog.cloudflare.com/cloudflare-certificate-authority",
+          "report": "2026-09/2026-09-29-digest.md",
+          "score": 47,
+          "source": "Cloudflare Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Building a certificate authority for the whole Internet",
+          "url": "https://blog.cloudflare.com/cloudflare-certificate-authority"
+        },
+        {
+          "date": "2026-09-29",
+          "key": "https://blog.cloudflare.com/ipsec-downgrade-protection",
+          "report": "2026-09/2026-09-29-digest.md",
+          "score": 47,
+          "source": "Cloudflare Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Preventing quantum downgrade attacks against IPsec",
+          "url": "https://blog.cloudflare.com/ipsec-downgrade-protection"
+        },
+        {
+          "date": "2026-09-10",
+          "key": "https://blog.cloudflare.com/post-quantum-dnssec-1111",
+          "report": "2026-09/2026-09-10-digest.md",
+          "score": 144,
+          "source": "Cloudflare Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "1.1.1.1 now supports post-quantum DNSSEC, all 2,420 bytes of it",
+          "url": "https://blog.cloudflare.com/post-quantum-dnssec-1111"
+        },
+        {
+          "date": "2026-09-08",
+          "key": "https://blog.cloudflare.com/automatic-key-exchange-for-origins",
+          "report": "2026-09/2026-09-08-digest.md",
+          "score": 69,
+          "source": "Cloudflare Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Automatic Key Exchange: faster, post-quantum secure origin handshakes for 45 billion daily connections (and counting)",
+          "url": "https://blog.cloudflare.com/automatic-key-exchange-for-origins"
+        },
+        {
+          "date": "2026-08-11",
+          "key": "https://quantumzeitgeist.com/quantum-fedramp-high-cloudflare-government",
+          "report": "2026-08/2026-08-11-digest.md",
+          "score": 100,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "Standards / Government"
+          ],
+          "title": "Cloudflare achieves quantum-secure FedRAMP High for U.S. government work",
+          "url": "https://quantumzeitgeist.com/quantum-fedramp-high-cloudflare-government"
+        },
+        {
+          "date": "2026-08-10",
+          "key": "https://thequantuminsider.com/2026/08/10/cloudflare-quantum-safe-government-security-fedramp-high",
+          "report": "2026-08/2026-08-10-digest.md",
+          "score": 100,
+          "source": "The Quantum Insider",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Cloudflare Expands Quantum-Safe Government Security Platform With FedRAMP High Authorization",
+          "url": "https://thequantuminsider.com/2026/08/10/cloudflare-quantum-safe-government-security-fedramp-high"
+        },
+        {
+          "date": "2026-08-06",
+          "key": "https://blog.cloudflare.com/mcp-v2",
+          "report": "2026-08/2026-08-06-digest.md",
+          "score": 26,
+          "source": "Cloudflare Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "The next generation of MCP",
+          "url": "https://blog.cloudflare.com/mcp-v2"
+        },
+        {
+          "date": "2026-08-03",
+          "key": "https://blog.cloudflare.com/smaller-faster-safer-models",
+          "report": "2026-08/2026-08-03-digest.md",
+          "score": 22,
+          "source": "Cloudflare Blog",
+          "themes": [
+            "AI Security"
+          ],
+          "title": "Smaller, faster, safer: running Kimi and GLM at scale",
+          "url": "https://blog.cloudflare.com/smaller-faster-safer-models"
+        },
+        {
+          "date": "2026-07-29",
+          "key": "https://blog.cloudflare.com/post-quantum-authentication-to-origins",
+          "report": "2026-07/2026-07-29-digest.md",
+          "score": 55,
+          "source": "Cloudflare Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Post-quantum authentication to origins is now supported",
+          "url": "https://blog.cloudflare.com/post-quantum-authentication-to-origins"
+        },
+        {
+          "date": "2026-07-09",
+          "key": "https://blog.cloudflare.com/ml-dsa-will-have-to-do",
+          "report": "2026-07/2026-07-09-digest.md",
+          "score": 139,
+          "source": "Cloudflare Post-Quantum Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Why we cannot wait for better post-quantum signature algorithms",
+          "url": "https://blog.cloudflare.com/ml-dsa-will-have-to-do"
+        },
+        {
+          "date": "2026-06-23",
+          "key": "https://blog.cloudflare.com/post-quantum-eo-2026",
+          "report": "2026-06/2026-06-23-digest.md",
+          "score": 50,
+          "source": "Cloudflare Post-Quantum Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "The post-quantum EO is an important milestone. Now it\u2019s time to get to work",
+          "url": "https://blog.cloudflare.com/post-quantum-eo-2026"
+        }
+      ],
+      "evidence_count": 20,
+      "first_seen": "2026-06-23",
+      "historical_evidence_count": 0,
+      "latest_seen": "2026-12-11",
+      "momentum": "rising",
+      "name": "Cloudflare",
+      "prior_count": 1,
+      "priority": "high",
+      "recent_count": 2,
+      "status": "active",
+      "themes": [
+        "AI Security",
+        "PQC / Crypto Agility",
+        "Standards / Government",
+        "Vendor / Industry"
       ],
       "type": "company"
     },
@@ -4183,10 +4195,10 @@
       "latest_seen": "2026-12-07",
       "momentum": "declining",
       "name": "Quantinuum",
-      "prior_count": 5,
+      "prior_count": 4,
       "priority": "high",
       "recent_count": 0,
-      "status": "active",
+      "status": "quiet",
       "themes": [
         "PQC / Crypto Agility",
         "QEC / Fault Tolerance",
@@ -4880,7 +4892,7 @@
       "latest_seen": "2026-12-04",
       "momentum": "declining",
       "name": "PQShield",
-      "prior_count": 3,
+      "prior_count": 2,
       "priority": "high",
       "recent_count": 0,
       "status": "quiet",
@@ -5311,11 +5323,11 @@
       "first_seen": "2026-08-03",
       "historical_evidence_count": 0,
       "latest_seen": "2026-12-10",
-      "momentum": "rising",
+      "momentum": "declining",
       "name": "DigiCert",
-      "prior_count": 1,
+      "prior_count": 2,
       "priority": "high",
-      "recent_count": 2,
+      "recent_count": 1,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility"
@@ -5325,8 +5337,20 @@
     {
       "aliases": [],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 4,
+      "current_evidence_count": 5,
       "evidence": [
+        {
+          "date": "2026-12-15",
+          "key": "https://thequantuminsider.com/2026/12/15/atom-computing-toronto-office-photonics-research",
+          "report": "2026-12/2026-12-15-digest.md",
+          "score": 42,
+          "source": "The Quantum Insider",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "Atom Computing Opens Toronto Office for Photonics Research",
+          "url": "https://thequantuminsider.com/2026/12/15/atom-computing-toronto-office-photonics-research"
+        },
         {
           "date": "2026-11-14",
           "key": "https://quantumzeitgeist.com/atom-computing-fault-tolerant-100-million",
@@ -5472,16 +5496,16 @@
           "url": "https://atom-computing.com/atom-computing-selected-by-darpa-to-explore-near-term-utility-scale-quantum-computing-with-neutral-atoms/"
         }
       ],
-      "evidence_count": 8,
+      "evidence_count": 9,
       "first_seen": "2025-04-03",
       "historical_evidence_count": 4,
-      "latest_seen": "2026-11-14",
-      "momentum": "stable",
+      "latest_seen": "2026-12-15",
+      "momentum": "rising",
       "name": "Atom Computing",
       "prior_count": 0,
       "priority": "high",
-      "recent_count": 0,
-      "status": "quiet",
+      "recent_count": 1,
+      "status": "active",
       "themes": [
         "QEC / Fault Tolerance",
         "Quantum Hardware",
@@ -5491,241 +5515,35 @@
     },
     {
       "aliases": [
-        "Thales Group"
-      ],
-      "case_sensitive_aliases": [],
-      "current_evidence_count": 8,
-      "evidence": [
-        {
-          "date": "2026-12-08",
-          "key": "https://cpl.thalesgroup.com/blog/cybersecurity/ai-and-post-quantum-cryptography",
-          "report": "2026-12/2026-12-08-digest.md",
-          "score": 84,
-          "source": "Thales Cybersecurity Blog",
-          "themes": [
-            "AI Security"
-          ],
-          "title": "AI and Post-Quantum Cryptography: A Unified Cyber Strategy",
-          "url": "https://cpl.thalesgroup.com/blog/cybersecurity/ai-and-post-quantum-cryptography"
-        },
-        {
-          "date": "2026-11-24",
-          "key": "https://cpl.thalesgroup.com/blog/data-security/building-an-evidence-based-quantum-safe-migration-plan",
-          "report": "2026-11/2026-11-24-digest.md",
-          "score": 78,
-          "source": "Thales Cybersecurity Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Quantum-Safe Migration Planning: Singapore CSA & MAS Guidance | Thales",
-          "url": "https://cpl.thalesgroup.com/blog/data-security/building-an-evidence-based-quantum-safe-migration-plan"
-        },
-        {
-          "date": "2026-11-12",
-          "key": "https://cpl.thalesgroup.com/blog/encryption/crypto-agility-cost-of-security-updates",
-          "report": "2026-11/2026-11-12-digest.md",
-          "score": 45,
-          "source": "Thales Cybersecurity Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Crypto Agility: Cut the Cost of Security Updates | Thales",
-          "url": "https://cpl.thalesgroup.com/blog/encryption/crypto-agility-cost-of-security-updates"
-        },
-        {
-          "date": "2026-11-10",
-          "key": "https://cpl.thalesgroup.com/blog/encryption/building-trust-ai-sovereignty-quantum-thales-equinix",
-          "report": "2026-11/2026-11-10-digest.md",
-          "score": 50,
-          "source": "Thales Cybersecurity Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Secure AI Connectivity with Post-Quantum Encryption | Thales",
-          "url": "https://cpl.thalesgroup.com/blog/encryption/building-trust-ai-sovereignty-quantum-thales-equinix"
-        },
-        {
-          "date": "2026-10-29",
-          "key": "https://cpl.thalesgroup.com/blog/data-security/manufacturing-cybersecurity-agentic-ai-2026-data-threat-report",
-          "report": "2026-10/2026-10-29-digest.md",
-          "score": 29,
-          "source": "Thales Cybersecurity Blog",
-          "themes": [
-            "AI Security"
-          ],
-          "title": "Agentic AI Security Risks in Manufacturing | Thales",
-          "url": "https://cpl.thalesgroup.com/blog/data-security/manufacturing-cybersecurity-agentic-ai-2026-data-threat-report"
-        },
-        {
-          "date": "2026-10-19",
-          "key": "https://cpl.thalesgroup.com/blog/encryption/hkma-quantum-preparedness-index-hong-kong-banks",
-          "report": "2026-10/2026-10-19-digest.md",
-          "score": 67,
-          "source": "Thales Cybersecurity Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "HKMA Quantum Preparedness: What Hong Kong Banks Should Do Next",
-          "url": "https://cpl.thalesgroup.com/blog/encryption/hkma-quantum-preparedness-index-hong-kong-banks"
-        },
-        {
-          "date": "2026-08-05",
-          "key": "https://quantumcomputingreport.com/thales-introduces-luna-8-hardware-security-module-for-post-quantum-encryption",
-          "report": "2026-08/2026-08-05-digest.md",
-          "score": 64,
-          "source": "QuantumNews.ai",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Thales Introduces Luna 8 Hardware Security Module for Post-Quantum Encryption",
-          "url": "https://quantumcomputingreport.com/thales-introduces-luna-8-hardware-security-module-for-post-quantum-encryption"
-        },
-        {
-          "date": "2026-08-04",
-          "key": "https://thequantuminsider.com/2026/08/04/thales-cryptographic-security-ai-post-quantum-computing",
-          "report": "2026-08/2026-08-04-digest.md",
-          "score": 89,
-          "source": "The Quantum Insider",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Thales Launches Luna 8 Hardware Security Module for Post-Quantum Cryptography Readiness",
-          "url": "https://thequantuminsider.com/2026/08/04/thales-cryptographic-security-ai-post-quantum-computing"
-        }
-      ],
-      "evidence_count": 8,
-      "first_seen": "2026-08-04",
-      "historical_evidence_count": 0,
-      "latest_seen": "2026-12-08",
-      "momentum": "rising",
-      "name": "Thales",
-      "prior_count": 0,
-      "priority": "high",
-      "recent_count": 1,
-      "status": "active",
-      "themes": [
-        "AI Security",
-        "PQC / Crypto Agility"
-      ],
-      "type": "company"
-    },
-    {
-      "aliases": [
-        "D-Wave Quantum"
-      ],
-      "case_sensitive_aliases": [],
-      "current_evidence_count": 7,
-      "evidence": [
-        {
-          "date": "2026-11-10",
-          "key": "https://thequantuminsider.com/2026/11/10/d-wave-revenue-rises-21-as-customer-deployments-expand-and-chips-agreement-advances",
-          "report": "2026-11/2026-11-10-digest.md",
-          "score": 23,
-          "source": "The Quantum Insider",
-          "themes": [
-            "Standards / Government"
-          ],
-          "title": "D-Wave Revenue Rises 21% as Customer Deployments Expand And CHIPS Agreement Advances",
-          "url": "https://thequantuminsider.com/2026/11/10/d-wave-revenue-rises-21-as-customer-deployments-expand-and-chips-agreement-advances"
-        },
-        {
-          "date": "2026-10-01",
-          "key": "https://quantumcomputingreport.com/d-wave-launches-gate-model-simulator-beta-program-featuring-21-qubit-dual-rail-erasure-emulation",
-          "report": "2026-10/2026-10-01-digest.md",
-          "score": 42,
-          "source": "Quantum Computing Report",
-          "themes": [
-            "Quantum Software / Tooling"
-          ],
-          "title": "D-Wave Launches Gate-Model Simulator Beta Program Featuring 21-Qubit Dual-Rail Erasure Emulation",
-          "url": "https://quantumcomputingreport.com/d-wave-launches-gate-model-simulator-beta-program-featuring-21-qubit-dual-rail-erasure-emulation"
-        },
-        {
-          "date": "2026-10-01",
-          "key": "https://thequantuminsider.com/2026/10/01/d-wave-gate-model-quantum-simulator-beta",
-          "report": "2026-10/2026-10-01-digest.md",
-          "score": 24,
-          "source": "The Quantum Insider",
-          "themes": [
-            "Quantum Software / Tooling"
-          ],
-          "title": "D-Wave Launches Gate-Model Quantum Simulator Beta",
-          "url": "https://thequantuminsider.com/2026/10/01/d-wave-gate-model-quantum-simulator-beta"
-        },
-        {
-          "date": "2026-09-08",
-          "key": "https://thequantuminsider.com/2026/09/08/d-wave-signs-100m-us-government-agreement-quantum-computing-rd",
-          "report": "2026-09/2026-09-08-digest.md",
-          "score": 100,
-          "source": "The Quantum Insider",
-          "themes": [
-            "Standards / Government"
-          ],
-          "title": "D-Wave Finalizes $100M U.S. Government Agreement for Quantum Computing R&D",
-          "url": "https://thequantuminsider.com/2026/09/08/d-wave-signs-100m-us-government-agreement-quantum-computing-rd"
-        },
-        {
-          "date": "2026-08-05",
-          "key": "https://thequantuminsider.com/2026/08/05/d-wave-hardware-breakthrough-quantum-error-correction-fault-tolerant-computing",
-          "report": "2026-08/2026-08-05-digest.md",
-          "score": 91,
-          "source": "The Quantum Insider",
-          "themes": [
-            "QEC / Fault Tolerance"
-          ],
-          "title": "D-Wave Publishes Research on Dual-Rail Qubit Gate for Quantum Error Correction",
-          "url": "https://thequantuminsider.com/2026/08/05/d-wave-hardware-breakthrough-quantum-error-correction-fault-tolerant-computing"
-        },
-        {
-          "date": "2026-07-02",
-          "key": "https://quantumzeitgeist.com/d-wave-fault-tolerance-100-logical",
-          "report": "2026-07/2026-07-02-digest.md",
-          "score": 146,
-          "source": "Quantum Zeitgeist",
-          "themes": [
-            "QEC / Fault Tolerance"
-          ],
-          "title": "D-Wave Targets 100 Logical Qubits With Million-Operation Fault Tolerance",
-          "url": "https://quantumzeitgeist.com/d-wave-fault-tolerance-100-logical"
-        },
-        {
-          "date": "2026-06-30",
-          "key": "https://quantumcomputingreport.com/d-wave-selected-for-1-5-million-nsf-grant-to-provide-dual-rail-hardware-for-yale-led-fault-tolerant-erase-project",
-          "report": "2026-06/2026-06-30-digest.md",
-          "score": 66,
-          "source": "QuantumNews.ai",
-          "themes": [
-            "Quantum Hardware"
-          ],
-          "title": "D-Wave Selected for $1.5 Million NSF Grant to Provide Dual-Rail Hardware for Yale-Led Fault-Tolerant 'ERASE' Project",
-          "url": "https://quantumcomputingreport.com/d-wave-selected-for-1-5-million-nsf-grant-to-provide-dual-rail-hardware-for-yale-led-fault-tolerant-erase-project"
-        }
-      ],
-      "evidence_count": 7,
-      "first_seen": "2026-06-30",
-      "historical_evidence_count": 0,
-      "latest_seen": "2026-11-10",
-      "momentum": "stable",
-      "name": "D-Wave",
-      "prior_count": 0,
-      "priority": "high",
-      "recent_count": 0,
-      "status": "dormant",
-      "themes": [
-        "QEC / Fault Tolerance",
-        "Quantum Hardware",
-        "Quantum Software / Tooling",
-        "Standards / Government"
-      ],
-      "type": "company"
-    },
-    {
-      "aliases": [
         "National Security Agency"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 3,
+      "current_evidence_count": 5,
       "evidence": [
+        {
+          "date": "2026-12-15",
+          "key": "https://quantumzeitgeist.com/post-quantum-cryptography-finharbor-adopts-core",
+          "report": "2026-12/2026-12-15-digest.md",
+          "score": 195,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "FinHarbor adopts NSA\u2019s post-quantum cryptography for core platform",
+          "url": "https://quantumzeitgeist.com/post-quantum-cryptography-finharbor-adopts-core"
+        },
+        {
+          "date": "2026-12-15",
+          "key": "https://www.keyfactor.com/blog/the-nsas-six-immediate-actions-to-pqc-action-1",
+          "report": "2026-12/2026-12-15-digest.md",
+          "score": 42,
+          "source": "Keyfactor Quantum and Crypto-Agility",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "The NSA's Six Immediate Actions to PQC: Action 1",
+          "url": "https://www.keyfactor.com/blog/the-nsas-six-immediate-actions-to-pqc-action-1"
+        },
         {
           "alert_eligible": false,
           "category": "Crypto Agility",
@@ -5859,15 +5677,15 @@
           "url": "https://www.qusecure.com/nsa-post-quantum-cryptography-guidance/"
         }
       ],
-      "evidence_count": 7,
+      "evidence_count": 9,
       "first_seen": "2026-12-02",
       "historical_evidence_count": 4,
-      "latest_seen": "2026-12-07",
+      "latest_seen": "2026-12-15",
       "momentum": "declining",
       "name": "NSA",
       "prior_count": 7,
       "priority": "high",
-      "recent_count": 0,
+      "recent_count": 2,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility"
@@ -5879,8 +5697,20 @@
         "Post-Quantum Cryptography Alliance"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 7,
+      "current_evidence_count": 8,
       "evidence": [
+        {
+          "date": "2026-12-15",
+          "key": "https://lists.pqca.org/g/wg-readiness-tracking/message/20",
+          "report": "2026-12/2026-12-15-digest.md",
+          "score": 100,
+          "source": "PQCA Readiness Tracking",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Introduction: Rosetta Quantum, external PQC measurement in Chile",
+          "url": "https://lists.pqca.org/g/wg-readiness-tracking/message/20"
+        },
         {
           "date": "2026-12-07",
           "key": "https://pqca.org/blog/2026/post-quantum-cryptography-migration-explained-and-how-pqca-helps",
@@ -5966,20 +5796,250 @@
           "url": "https://pqca.org/blog/2026/member-spotlight-in-africa-pqcas-tools-meet-a-continents-backbone"
         }
       ],
-      "evidence_count": 7,
+      "evidence_count": 8,
       "first_seen": "2026-07-27",
       "historical_evidence_count": 0,
-      "latest_seen": "2026-12-07",
+      "latest_seen": "2026-12-15",
       "momentum": "declining",
       "name": "PQCA",
       "prior_count": 2,
       "priority": "high",
-      "recent_count": 0,
+      "recent_count": 1,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility"
       ],
       "type": "consortium"
+    },
+    {
+      "aliases": [
+        "Thales Group"
+      ],
+      "case_sensitive_aliases": [],
+      "current_evidence_count": 8,
+      "evidence": [
+        {
+          "date": "2026-12-08",
+          "key": "https://cpl.thalesgroup.com/blog/cybersecurity/ai-and-post-quantum-cryptography",
+          "report": "2026-12/2026-12-08-digest.md",
+          "score": 84,
+          "source": "Thales Cybersecurity Blog",
+          "themes": [
+            "AI Security"
+          ],
+          "title": "AI and Post-Quantum Cryptography: A Unified Cyber Strategy",
+          "url": "https://cpl.thalesgroup.com/blog/cybersecurity/ai-and-post-quantum-cryptography"
+        },
+        {
+          "date": "2026-11-24",
+          "key": "https://cpl.thalesgroup.com/blog/data-security/building-an-evidence-based-quantum-safe-migration-plan",
+          "report": "2026-11/2026-11-24-digest.md",
+          "score": 78,
+          "source": "Thales Cybersecurity Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Quantum-Safe Migration Planning: Singapore CSA & MAS Guidance | Thales",
+          "url": "https://cpl.thalesgroup.com/blog/data-security/building-an-evidence-based-quantum-safe-migration-plan"
+        },
+        {
+          "date": "2026-11-12",
+          "key": "https://cpl.thalesgroup.com/blog/encryption/crypto-agility-cost-of-security-updates",
+          "report": "2026-11/2026-11-12-digest.md",
+          "score": 45,
+          "source": "Thales Cybersecurity Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Crypto Agility: Cut the Cost of Security Updates | Thales",
+          "url": "https://cpl.thalesgroup.com/blog/encryption/crypto-agility-cost-of-security-updates"
+        },
+        {
+          "date": "2026-11-10",
+          "key": "https://cpl.thalesgroup.com/blog/encryption/building-trust-ai-sovereignty-quantum-thales-equinix",
+          "report": "2026-11/2026-11-10-digest.md",
+          "score": 50,
+          "source": "Thales Cybersecurity Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Secure AI Connectivity with Post-Quantum Encryption | Thales",
+          "url": "https://cpl.thalesgroup.com/blog/encryption/building-trust-ai-sovereignty-quantum-thales-equinix"
+        },
+        {
+          "date": "2026-10-29",
+          "key": "https://cpl.thalesgroup.com/blog/data-security/manufacturing-cybersecurity-agentic-ai-2026-data-threat-report",
+          "report": "2026-10/2026-10-29-digest.md",
+          "score": 29,
+          "source": "Thales Cybersecurity Blog",
+          "themes": [
+            "AI Security"
+          ],
+          "title": "Agentic AI Security Risks in Manufacturing | Thales",
+          "url": "https://cpl.thalesgroup.com/blog/data-security/manufacturing-cybersecurity-agentic-ai-2026-data-threat-report"
+        },
+        {
+          "date": "2026-10-19",
+          "key": "https://cpl.thalesgroup.com/blog/encryption/hkma-quantum-preparedness-index-hong-kong-banks",
+          "report": "2026-10/2026-10-19-digest.md",
+          "score": 67,
+          "source": "Thales Cybersecurity Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "HKMA Quantum Preparedness: What Hong Kong Banks Should Do Next",
+          "url": "https://cpl.thalesgroup.com/blog/encryption/hkma-quantum-preparedness-index-hong-kong-banks"
+        },
+        {
+          "date": "2026-08-05",
+          "key": "https://quantumcomputingreport.com/thales-introduces-luna-8-hardware-security-module-for-post-quantum-encryption",
+          "report": "2026-08/2026-08-05-digest.md",
+          "score": 64,
+          "source": "QuantumNews.ai",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Thales Introduces Luna 8 Hardware Security Module for Post-Quantum Encryption",
+          "url": "https://quantumcomputingreport.com/thales-introduces-luna-8-hardware-security-module-for-post-quantum-encryption"
+        },
+        {
+          "date": "2026-08-04",
+          "key": "https://thequantuminsider.com/2026/08/04/thales-cryptographic-security-ai-post-quantum-computing",
+          "report": "2026-08/2026-08-04-digest.md",
+          "score": 89,
+          "source": "The Quantum Insider",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Thales Launches Luna 8 Hardware Security Module for Post-Quantum Cryptography Readiness",
+          "url": "https://thequantuminsider.com/2026/08/04/thales-cryptographic-security-ai-post-quantum-computing"
+        }
+      ],
+      "evidence_count": 8,
+      "first_seen": "2026-08-04",
+      "historical_evidence_count": 0,
+      "latest_seen": "2026-12-08",
+      "momentum": "declining",
+      "name": "Thales",
+      "prior_count": 1,
+      "priority": "high",
+      "recent_count": 0,
+      "status": "active",
+      "themes": [
+        "AI Security",
+        "PQC / Crypto Agility"
+      ],
+      "type": "company"
+    },
+    {
+      "aliases": [
+        "D-Wave Quantum"
+      ],
+      "case_sensitive_aliases": [],
+      "current_evidence_count": 7,
+      "evidence": [
+        {
+          "date": "2026-11-10",
+          "key": "https://thequantuminsider.com/2026/11/10/d-wave-revenue-rises-21-as-customer-deployments-expand-and-chips-agreement-advances",
+          "report": "2026-11/2026-11-10-digest.md",
+          "score": 23,
+          "source": "The Quantum Insider",
+          "themes": [
+            "Standards / Government"
+          ],
+          "title": "D-Wave Revenue Rises 21% as Customer Deployments Expand And CHIPS Agreement Advances",
+          "url": "https://thequantuminsider.com/2026/11/10/d-wave-revenue-rises-21-as-customer-deployments-expand-and-chips-agreement-advances"
+        },
+        {
+          "date": "2026-10-01",
+          "key": "https://quantumcomputingreport.com/d-wave-launches-gate-model-simulator-beta-program-featuring-21-qubit-dual-rail-erasure-emulation",
+          "report": "2026-10/2026-10-01-digest.md",
+          "score": 42,
+          "source": "Quantum Computing Report",
+          "themes": [
+            "Quantum Software / Tooling"
+          ],
+          "title": "D-Wave Launches Gate-Model Simulator Beta Program Featuring 21-Qubit Dual-Rail Erasure Emulation",
+          "url": "https://quantumcomputingreport.com/d-wave-launches-gate-model-simulator-beta-program-featuring-21-qubit-dual-rail-erasure-emulation"
+        },
+        {
+          "date": "2026-10-01",
+          "key": "https://thequantuminsider.com/2026/10/01/d-wave-gate-model-quantum-simulator-beta",
+          "report": "2026-10/2026-10-01-digest.md",
+          "score": 24,
+          "source": "The Quantum Insider",
+          "themes": [
+            "Quantum Software / Tooling"
+          ],
+          "title": "D-Wave Launches Gate-Model Quantum Simulator Beta",
+          "url": "https://thequantuminsider.com/2026/10/01/d-wave-gate-model-quantum-simulator-beta"
+        },
+        {
+          "date": "2026-09-08",
+          "key": "https://thequantuminsider.com/2026/09/08/d-wave-signs-100m-us-government-agreement-quantum-computing-rd",
+          "report": "2026-09/2026-09-08-digest.md",
+          "score": 100,
+          "source": "The Quantum Insider",
+          "themes": [
+            "Standards / Government"
+          ],
+          "title": "D-Wave Finalizes $100M U.S. Government Agreement for Quantum Computing R&D",
+          "url": "https://thequantuminsider.com/2026/09/08/d-wave-signs-100m-us-government-agreement-quantum-computing-rd"
+        },
+        {
+          "date": "2026-08-05",
+          "key": "https://thequantuminsider.com/2026/08/05/d-wave-hardware-breakthrough-quantum-error-correction-fault-tolerant-computing",
+          "report": "2026-08/2026-08-05-digest.md",
+          "score": 91,
+          "source": "The Quantum Insider",
+          "themes": [
+            "QEC / Fault Tolerance"
+          ],
+          "title": "D-Wave Publishes Research on Dual-Rail Qubit Gate for Quantum Error Correction",
+          "url": "https://thequantuminsider.com/2026/08/05/d-wave-hardware-breakthrough-quantum-error-correction-fault-tolerant-computing"
+        },
+        {
+          "date": "2026-07-02",
+          "key": "https://quantumzeitgeist.com/d-wave-fault-tolerance-100-logical",
+          "report": "2026-07/2026-07-02-digest.md",
+          "score": 146,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "QEC / Fault Tolerance"
+          ],
+          "title": "D-Wave Targets 100 Logical Qubits With Million-Operation Fault Tolerance",
+          "url": "https://quantumzeitgeist.com/d-wave-fault-tolerance-100-logical"
+        },
+        {
+          "date": "2026-06-30",
+          "key": "https://quantumcomputingreport.com/d-wave-selected-for-1-5-million-nsf-grant-to-provide-dual-rail-hardware-for-yale-led-fault-tolerant-erase-project",
+          "report": "2026-06/2026-06-30-digest.md",
+          "score": 66,
+          "source": "QuantumNews.ai",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "D-Wave Selected for $1.5 Million NSF Grant to Provide Dual-Rail Hardware for Yale-Led Fault-Tolerant 'ERASE' Project",
+          "url": "https://quantumcomputingreport.com/d-wave-selected-for-1-5-million-nsf-grant-to-provide-dual-rail-hardware-for-yale-led-fault-tolerant-erase-project"
+        }
+      ],
+      "evidence_count": 7,
+      "first_seen": "2026-06-30",
+      "historical_evidence_count": 0,
+      "latest_seen": "2026-11-10",
+      "momentum": "stable",
+      "name": "D-Wave",
+      "prior_count": 0,
+      "priority": "high",
+      "recent_count": 0,
+      "status": "dormant",
+      "themes": [
+        "QEC / Fault Tolerance",
+        "Quantum Hardware",
+        "Quantum Software / Tooling",
+        "Standards / Government"
+      ],
+      "type": "company"
     },
     {
       "aliases": [
@@ -7134,9 +7194,9 @@
       "first_seen": "2026-07-27",
       "historical_evidence_count": 0,
       "latest_seen": "2026-12-09",
-      "momentum": "stable",
+      "momentum": "rising",
       "name": "Open Quantum Safe",
-      "prior_count": 1,
+      "prior_count": 0,
       "priority": "high",
       "recent_count": 1,
       "status": "active",
@@ -8263,8 +8323,20 @@
         "AWS Braket"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 12,
+      "current_evidence_count": 13,
       "evidence": [
+        {
+          "date": "2026-12-15",
+          "key": "https://aws.amazon.com/blogs/quantum-computing/from-qubit-control-to-error-correction-building-an-open-source-fpga-system-for-sub-microsecond-decoding-feedback",
+          "report": "2026-12/2026-12-15-digest.md",
+          "score": 26,
+          "source": "AWS Quantum Technologies Blog",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "From Qubit Control to Error Correction: Building an Open-Source FPGA System for Sub-Microsecond Decoding Feedback",
+          "url": "https://aws.amazon.com/blogs/quantum-computing/from-qubit-control-to-error-correction-building-an-open-source-fpga-system-for-sub-microsecond-decoding-feedback"
+        },
         {
           "date": "2026-12-07",
           "key": "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption",
@@ -8410,15 +8482,15 @@
           "url": "https://thequantuminsider.com/2026/06/24/classiq-and-hatch-advance-quantum-chemistry-in-singapore-running-on-aws"
         }
       ],
-      "evidence_count": 12,
+      "evidence_count": 13,
       "first_seen": "2026-06-24",
       "historical_evidence_count": 0,
-      "latest_seen": "2026-12-07",
+      "latest_seen": "2026-12-15",
       "momentum": "declining",
       "name": "AWS",
       "prior_count": 2,
       "priority": "medium",
-      "recent_count": 0,
+      "recent_count": 1,
       "status": "active",
       "themes": [
         "AI Security",
@@ -9189,7 +9261,7 @@
       "latest_seen": "2026-12-14",
       "momentum": "declining",
       "name": "Quantum error correction",
-      "prior_count": 6,
+      "prior_count": 5,
       "priority": "critical",
       "recent_count": 3,
       "status": "active",
@@ -9719,7 +9791,7 @@
       "latest_seen": "2026-12-14",
       "momentum": "rising",
       "name": "Logical qubits",
-      "prior_count": 3,
+      "prior_count": 2,
       "priority": "critical",
       "recent_count": 5,
       "status": "active",
@@ -9742,8 +9814,20 @@
         "cryptographic inventory"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 23,
+      "current_evidence_count": 24,
       "evidence": [
+        {
+          "date": "2026-12-15",
+          "key": "https://www.keyfactor.com/blog/the-nsas-six-immediate-actions-to-pqc-action-1",
+          "report": "2026-12/2026-12-15-digest.md",
+          "score": 42,
+          "source": "Keyfactor Quantum and Crypto-Agility",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "The NSA's Six Immediate Actions to PQC: Action 1",
+          "url": "https://www.keyfactor.com/blog/the-nsas-six-immediate-actions-to-pqc-action-1"
+        },
         {
           "date": "2026-12-14",
           "key": "https://quantumzeitgeist.com/pqc-migration-utimaco-crypto-agility",
@@ -10403,41 +10487,17 @@
           ],
           "title": "NIST Defines Crypto-Agility as Key to PQC Resilience Says Microsoft",
           "url": "https://quantumzeitgeist.com/microsoft-nist-defines-crypto-agility-key"
-        },
-        {
-          "alert_eligible": false,
-          "category": "Crypto Agility",
-          "date": "2026-02-04",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "json_ld:datePublished",
-          "entities": [
-            "Fortanix"
-          ],
-          "historical": true,
-          "key": "https://www.fortanix.com/blog/guide-to-mastering-data-security-in-post-quantum-world",
-          "observed_at": "2026-12-13T16:55:23.524647+00:00",
-          "published_at": "2026-02-04T00:00:00+00:00",
-          "score": 112,
-          "source": "Fortanix Quantum Security",
-          "source_type": "watch",
-          "summary": "Master data security for the post-quantum era: stop harvest-now attacks with PQC readiness, crypto-agility, and Fortanix assessment + remediation.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Guide to Mastering Data Security in Post-Quantum World",
-          "url": "https://www.fortanix.com/blog/guide-to-mastering-data-security-in-post-quantum-world"
         }
       ],
-      "evidence_count": 46,
+      "evidence_count": 47,
       "first_seen": "2025-08-06",
       "historical_evidence_count": 23,
-      "latest_seen": "2026-12-14",
+      "latest_seen": "2026-12-15",
       "momentum": "declining",
       "name": "Crypto-agility",
-      "prior_count": 12,
+      "prior_count": 10,
       "priority": "critical",
-      "recent_count": 3,
+      "recent_count": 4,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -10592,7 +10652,7 @@
       "latest_seen": "2026-12-03",
       "momentum": "declining",
       "name": "ML-DSA",
-      "prior_count": 2,
+      "prior_count": 1,
       "priority": "critical",
       "recent_count": 0,
       "status": "quiet",
@@ -10748,10 +10808,10 @@
       "latest_seen": "2026-12-07",
       "momentum": "declining",
       "name": "ML-KEM",
-      "prior_count": 6,
+      "prior_count": 4,
       "priority": "critical",
       "recent_count": 0,
-      "status": "active",
+      "status": "quiet",
       "themes": [
         "PQC / Crypto Agility"
       ],
@@ -10799,7 +10859,7 @@
       "prior_count": 1,
       "priority": "critical",
       "recent_count": 0,
-      "status": "active",
+      "status": "quiet",
       "themes": [
         "PQC / Crypto Agility"
       ],
@@ -11349,7 +11409,7 @@
       "latest_seen": "2026-12-04",
       "momentum": "declining",
       "name": "Quantum key distribution",
-      "prior_count": 4,
+      "prior_count": 3,
       "priority": "high",
       "recent_count": 0,
       "status": "quiet",
@@ -11685,9 +11745,9 @@
       "first_seen": "2026-07-16",
       "historical_evidence_count": 0,
       "latest_seen": "2026-12-11",
-      "momentum": "declining",
+      "momentum": "stable",
       "name": "Quantum networking",
-      "prior_count": 3,
+      "prior_count": 2,
       "priority": "high",
       "recent_count": 2,
       "status": "active",
@@ -11751,8 +11811,20 @@
         "quantum metrology"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 18,
+      "current_evidence_count": 19,
       "evidence": [
+        {
+          "date": "2026-12-15",
+          "key": "https://thequantuminsider.com/2026/12/15/nvision-room-temperature-quantum-sensing-single-molecule",
+          "report": "2026-12/2026-12-15-digest.md",
+          "score": 27,
+          "source": "The Quantum Insider",
+          "themes": [
+            "Quantum Sensing"
+          ],
+          "title": "NVision Demonstrates Room-Temperature Quantum Sensing with a Single Molecule",
+          "url": "https://thequantuminsider.com/2026/12/15/nvision-room-temperature-quantum-sensing-single-molecule"
+        },
         {
           "date": "2026-11-30",
           "key": "https://www.usaspending.gov/award/ASST_NON_N000142712090_097",
@@ -11994,16 +12066,16 @@
           "url": "https://www.lockheedmartin.com/en-us/news/features/2026/the-quantum-opportunity-beyond-computing.html"
         }
       ],
-      "evidence_count": 19,
+      "evidence_count": 20,
       "first_seen": "2026-06-24",
       "historical_evidence_count": 1,
-      "latest_seen": "2026-11-30",
-      "momentum": "stable",
+      "latest_seen": "2026-12-15",
+      "momentum": "rising",
       "name": "Quantum sensing",
       "prior_count": 0,
       "priority": "medium",
-      "recent_count": 0,
-      "status": "quiet",
+      "recent_count": 1,
+      "status": "active",
       "themes": [
         "Quantum Hardware",
         "Quantum Networking",
@@ -12075,6 +12147,6 @@
       "type": "technology"
     }
   ],
-  "updated_at": "2026-12-15T00:16:03.993365+00:00",
+  "updated_at": "2026-12-16T00:14:31.188410+00:00",
   "version": 2
 }

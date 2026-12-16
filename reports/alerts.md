@@ -4,11 +4,11 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-15 00:16 UTC_
+_Updated 2026-12-16 00:14 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 45 | 0 | 11 | 9 | 25 |
+| 44 | 5 | 10 | 11 | 23 |
 
 ## 🔴 Critical theme: AI Security
 
@@ -21,7 +21,7 @@ _Updated 2026-12-15 00:16 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 PQC / Crypto Agility has critical strategic importance and declining momentum.
+- 🔴 PQC / Crypto Agility has critical strategic importance and stable momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Patent Intelligence
@@ -42,7 +42,7 @@ _Updated 2026-12-15 00:16 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Quantum Hardware has critical strategic importance and rising momentum.
+- 🔴 Quantum Hardware has critical strategic importance and stable momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Quantum Networking
@@ -56,14 +56,14 @@ _Updated 2026-12-15 00:16 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Quantum Sensing has critical strategic importance and declining momentum.
+- 🔴 Quantum Sensing has critical strategic importance and rising momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Quantum Software / Tooling
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Quantum Software / Tooling has critical strategic importance and stable momentum.
+- 🔴 Quantum Software / Tooling has critical strategic importance and rising momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Standards / Government
@@ -73,18 +73,11 @@ _Updated 2026-12-15 00:16 UTC_
 - 🔴 Standards / Government has critical strategic importance and rising momentum.
 - [Open supporting view](signals.md)
 
-## 🔴 Source failing: DOE Office of Science Updates
-
-- Severity: **critical**
-- Status: **failing**
-- 🔴 90.2% reliability with 8 warning day(s).
-- [Open supporting view](source-health.md)
-
 ## 🔴 Source failing: ETSI Quantum Standards News
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 70.2% reliability with 18 warning day(s).
+- 🔴 68.7% reliability with 19 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🟠 Actionable signal: AI Security
@@ -94,11 +87,18 @@ _Updated 2026-12-15 00:16 UTC_
 - 🎯 AI Security is actionable with high confidence.
 - [Open supporting view](signals.md)
 
-## 🟠 Actionable signal: Quantum Hardware
+## 🟠 Actionable signal: Quantum Sensing 🆕
 
 - Severity: **high**
 - Status: **actionable**
-- 🎯 Quantum Hardware is actionable with high confidence.
+- 🎯 Quantum Sensing is actionable with high confidence.
+- [Open supporting view](signals.md)
+
+## 🟠 Actionable signal: Quantum Software / Tooling 🆕
+
+- Severity: **high**
+- Status: **actionable**
+- 🎯 Quantum Software / Tooling is actionable with high confidence.
 - [Open supporting view](signals.md)
 
 ## 🟠 Actionable signal: Standards / Government
@@ -128,7 +128,7 @@ _Updated 2026-12-15 00:16 UTC_
 
 - Severity: **high**
 - Status: **closing-soon**
-- 2 day(s) remain · radar score 79 · Review requirements and make a bid/no-bid decision immediately.
+- 1 day(s) remain · radar score 79 · Review requirements and make a bid/no-bid decision immediately.
 - [Open direct evidence](https://www.grants.gov/search-results-detail/361526)
 - [Open supporting view](federal-funding.md)
 
@@ -139,11 +139,18 @@ _Updated 2026-12-15 00:16 UTC_
 - ↗️ Recent evidence is 3 versus 1 in the prior period.
 - [Open supporting view](signals.md)
 
-## 🟠 Rising momentum: Quantum Hardware
+## 🟠 Rising momentum: Quantum Sensing 🆕
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 22 versus 12 in the prior period.
+- ↗️ Recent evidence is 2 versus 1 in the prior period.
+- [Open supporting view](signals.md)
+
+## 🟠 Rising momentum: Quantum Software / Tooling 🆕
+
+- Severity: **high**
+- Status: **rising**
+- ↗️ Recent evidence is 10 versus 3 in the prior period.
 - [Open supporting view](signals.md)
 
 ## 🟠 Rising momentum: Standards / Government
@@ -171,14 +178,7 @@ _Updated 2026-12-15 00:16 UTC_
 
 - Severity: **medium**
 - Status: **stale**
-- The latest dated item is from 2026-11-10; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: DOE Office of Science Updates
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-11-10; collection may be healthy but the content stream is stale.
+- The latest dated item is from 2026-11-19; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
 ## 🟡 Source stale: Distributed Sensing and Smart Dust Patents
@@ -209,13 +209,6 @@ _Updated 2026-12-15 00:16 UTC_
 - The latest dated item is from 2026-10-16; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: Grants.gov · Autonomy and Sensing
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-11-19; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
 ## 🟡 Source stale: Grants.gov · Military AI Pace-Setting Projects
 
 - Severity: **medium**
@@ -242,13 +235,6 @@ _Updated 2026-12-15 00:16 UTC_
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-06-30; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: Grants.gov · Quantum Technologies
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-10-28; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
 ## 🟡 Source stale: Lockheed Martin Quantum Technology
@@ -284,6 +270,13 @@ _Updated 2026-12-15 00:16 UTC_
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-09-28; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: USAspending · Advanced Computing 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-12-01; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
 ## 🟡 Source stale: USAspending · Autonomy and Sensing
