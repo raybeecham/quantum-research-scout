@@ -174,9 +174,9 @@
     },
     {
       "confidence": "high",
-      "evidence_count": 13,
+      "evidence_count": 14,
       "historical_evidence_count": 0,
-      "latest_evidence_at": "2026-12-04",
+      "latest_evidence_at": "2026-12-16",
       "name": "Cisco",
       "priority": "high",
       "source_count": 3,
@@ -228,6 +228,21 @@
           "source": "Cisco Quantum-Safe Updates",
           "title": "The Quantum Security Transition: A Policy Agenda for Post-Quantum Readiness in Asia Pacific",
           "url": "https://blogs.cisco.com/gov/the-quantum-security-transition-a-policy-agenda-for-post-quantum-readiness-in-asia-pacific"
+        },
+        {
+          "date": "2026-12-16",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "quantum-safe"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "Cisco Quantum-Safe Updates",
+          "title": "A Quantum-Safe Foundation for Storage Networking: Cisco MDS Modular Platforms and 64G Fabric Switches",
+          "url": "https://blogs.cisco.com/datacenter/a-quantum-safe-foundation-for-storage-networking-cisco-mds-modular-platforms-and-64g-fabric-switches"
         },
         {
           "date": "2026-12-04",
@@ -288,21 +303,6 @@
           "source": "Cisco Quantum-Safe Updates",
           "title": "PQC for Dummies\u2014Cisco Special Edition: Why we wrote it",
           "url": "https://blogs.cisco.com/networking/pqc-for-dummies-cisco-special-edition-why-we-wrote-it"
-        },
-        {
-          "date": "2026-09-01",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "Cisco Quantum-Safe Updates",
-          "title": "Post-Quantum Key Exchange on Cisco Routers \u2013 IPsec Series, Part 9",
-          "url": "https://blogs.cisco.com/developer/post-quantum-key-exchange-on-cisco-routers-ipsec-series-part-9"
         }
       ],
       "type": "company"
@@ -2547,6 +2547,6 @@
     "not_assessed": 18,
     "organizations": 43
   },
-  "updated_at": "2026-12-16T00:14:31.810201+00:00",
+  "updated_at": "2026-12-17T00:12:16.658712+00:00",
   "version": 1
 }

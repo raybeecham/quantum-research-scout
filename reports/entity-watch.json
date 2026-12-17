@@ -241,8 +241,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 26,
-      "first_party_evidence_count": 18,
+      "evidence_count": 27,
+      "first_party_evidence_count": 19,
       "name": "Cisco",
       "priority": "high",
       "status": "covered",
@@ -517,8 +517,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 8,
-      "first_party_evidence_count": 8,
+      "evidence_count": 10,
+      "first_party_evidence_count": 10,
       "name": "PQCA",
       "priority": "high",
       "status": "covered",
@@ -1113,7 +1113,7 @@
       "latest_seen": "2026-12-07",
       "momentum": "declining",
       "name": "NIST",
-      "prior_count": 3,
+      "prior_count": 2,
       "priority": "critical",
       "recent_count": 0,
       "status": "quiet",
@@ -1658,7 +1658,7 @@
       "latest_seen": "2026-12-04",
       "momentum": "declining",
       "name": "IBM",
-      "prior_count": 2,
+      "prior_count": 1,
       "priority": "high",
       "recent_count": 0,
       "status": "quiet",
@@ -2998,9 +2998,9 @@
       "latest_seen": "2026-12-10",
       "momentum": "declining",
       "name": "QuSecure",
-      "prior_count": 12,
+      "prior_count": 10,
       "priority": "high",
-      "recent_count": 2,
+      "recent_count": 1,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -3013,8 +3013,20 @@
         "Cisco Systems"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 25,
+      "current_evidence_count": 26,
       "evidence": [
+        {
+          "date": "2026-12-16",
+          "key": "https://blogs.cisco.com/datacenter/a-quantum-safe-foundation-for-storage-networking-cisco-mds-modular-platforms-and-64g-fabric-switches",
+          "report": "2026-12/2026-12-16-digest.md",
+          "score": 84,
+          "source": "Cisco Quantum-Safe Updates",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "A Quantum-Safe Foundation for Storage Networking: Cisco MDS Modular Platforms and 64G Fabric Switches",
+          "url": "https://blogs.cisco.com/datacenter/a-quantum-safe-foundation-for-storage-networking-cisco-mds-modular-platforms-and-64g-fabric-switches"
+        },
         {
           "date": "2026-12-10",
           "key": "https://blogs.cisco.com/customerexperience/from-are-we-ready-to-heres-our-plan-quantum-readiness-roadmap-with-cisco-iq",
@@ -3340,15 +3352,15 @@
           "url": "https://atom-computing.com/atom-computing-announces-strategic-collaboration-with-cisco-to-advance-scalable-networked-and-distributed-quantum-computing/"
         }
       ],
-      "evidence_count": 26,
+      "evidence_count": 27,
       "first_seen": "2026-03-25",
       "historical_evidence_count": 1,
-      "latest_seen": "2026-12-10",
+      "latest_seen": "2026-12-16",
       "momentum": "declining",
       "name": "Cisco",
       "prior_count": 4,
       "priority": "high",
-      "recent_count": 1,
+      "recent_count": 2,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -4892,7 +4904,7 @@
       "latest_seen": "2026-12-04",
       "momentum": "declining",
       "name": "PQShield",
-      "prior_count": 2,
+      "prior_count": 1,
       "priority": "high",
       "recent_count": 0,
       "status": "quiet",
@@ -5335,6 +5347,149 @@
       "type": "company"
     },
     {
+      "aliases": [
+        "Post-Quantum Cryptography Alliance"
+      ],
+      "case_sensitive_aliases": [],
+      "current_evidence_count": 10,
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "key": "https://lists.pqca.org/g/wg-readiness-tracking/message/21",
+          "report": "2026-12/2026-12-16-digest.md",
+          "score": 109,
+          "source": "PQCA Readiness Tracking",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Re: Proposal: tracker for ML-KEM detection in TLS scanning tools",
+          "url": "https://lists.pqca.org/g/wg-readiness-tracking/message/21"
+        },
+        {
+          "date": "2026-12-16",
+          "key": "https://pqca.org/blog/2026/agility-expectations-for-2027-and-beyond",
+          "report": "2026-12/2026-12-16-digest.md",
+          "score": 97,
+          "source": "PQCA Blog and News",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Agility Expectations for 2027 and Beyond",
+          "url": "https://pqca.org/blog/2026/agility-expectations-for-2027-and-beyond"
+        },
+        {
+          "date": "2026-12-15",
+          "key": "https://lists.pqca.org/g/wg-readiness-tracking/message/20",
+          "report": "2026-12/2026-12-15-digest.md",
+          "score": 100,
+          "source": "PQCA Readiness Tracking",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Introduction: Rosetta Quantum, external PQC measurement in Chile",
+          "url": "https://lists.pqca.org/g/wg-readiness-tracking/message/20"
+        },
+        {
+          "date": "2026-12-07",
+          "key": "https://pqca.org/blog/2026/post-quantum-cryptography-migration-explained-and-how-pqca-helps",
+          "report": "2026-12/2026-12-07-digest.md",
+          "score": 65,
+          "source": "PQCA Blog and News",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Post-Quantum Cryptography Migration Explained\u2014and How PQCA Helps",
+          "url": "https://pqca.org/blog/2026/post-quantum-cryptography-migration-explained-and-how-pqca-helps"
+        },
+        {
+          "date": "2026-12-05",
+          "key": "https://lists.pqca.org/g/wg-readiness-tracking/message/19",
+          "report": "2026-12/2026-12-05-digest.md",
+          "score": 109,
+          "source": "PQCA Readiness Tracking",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Proposal: tracker for ML-KEM detection in TLS scanning tools",
+          "url": "https://lists.pqca.org/g/wg-readiness-tracking/message/19"
+        },
+        {
+          "date": "2026-10-14",
+          "key": "https://pqca.org/blog/2026/lfx-mentorship-adding-c-c-javascript-typescript-cryptographic-detection-to-sonar-cryptography",
+          "report": "2026-10/2026-10-14-digest.md",
+          "score": 52,
+          "source": "PQCA Blog and News",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "LFX Mentorship: Adding C/C++, Javascript/Typescript Cryptographic Detection to Sonar Cryptography",
+          "url": "https://pqca.org/blog/2026/lfx-mentorship-adding-c-c-javascript-typescript-cryptographic-detection-to-sonar-cryptography"
+        },
+        {
+          "date": "2026-10-07",
+          "key": "https://pqca.org/webinars/2026/from-discovery-to-remediation-operationalizing-cbom-for-quantum-safe-transformation",
+          "report": "2026-10/2026-10-07-digest.md",
+          "score": 138,
+          "source": "PQCA Blog and News",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "From Discovery to Remediation: Operationalizing CBOM for Quantum-Safe Transformation",
+          "url": "https://pqca.org/webinars/2026/from-discovery-to-remediation-operationalizing-cbom-for-quantum-safe-transformation"
+        },
+        {
+          "date": "2026-09-08",
+          "key": "https://pqca.org/blog/2026/sonar-cryptography-plugin",
+          "report": "2026-09/2026-09-08-digest.md",
+          "score": 52,
+          "source": "PQCA Blog and News",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Sonar Cryptography Plugin",
+          "url": "https://pqca.org/blog/2026/sonar-cryptography-plugin"
+        },
+        {
+          "date": "2026-07-27",
+          "key": "https://pqca.org/blog/2026/leadership-spotlight-qa-with-rodrigo-martin-sanchez-ledesma-oqs-tsc-co-chair",
+          "report": "2026-07/2026-07-27-digest.md",
+          "score": 63,
+          "source": "PQCA Blog and News",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Leadership Spotlight: Q&A With Rodrigo Mart\u00edn S\u00e1nchez-Ledesma, OQS TSC Co-Chair",
+          "url": "https://pqca.org/blog/2026/leadership-spotlight-qa-with-rodrigo-martin-sanchez-ledesma-oqs-tsc-co-chair"
+        },
+        {
+          "date": "2026-07-27",
+          "key": "https://pqca.org/blog/2026/member-spotlight-in-africa-pqcas-tools-meet-a-continents-backbone",
+          "report": "2026-07/2026-07-27-digest.md",
+          "score": 57,
+          "source": "PQCA Blog and News",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Member Spotlight: In Africa, PQCA\u2019s Tools Meet a Continent\u2019s Backbone",
+          "url": "https://pqca.org/blog/2026/member-spotlight-in-africa-pqcas-tools-meet-a-continents-backbone"
+        }
+      ],
+      "evidence_count": 10,
+      "first_seen": "2026-07-27",
+      "historical_evidence_count": 0,
+      "latest_seen": "2026-12-16",
+      "momentum": "rising",
+      "name": "PQCA",
+      "prior_count": 2,
+      "priority": "high",
+      "recent_count": 3,
+      "status": "active",
+      "themes": [
+        "PQC / Crypto Agility"
+      ],
+      "type": "consortium"
+    },
+    {
       "aliases": [],
       "case_sensitive_aliases": [],
       "current_evidence_count": 5,
@@ -5683,7 +5838,7 @@
       "latest_seen": "2026-12-15",
       "momentum": "declining",
       "name": "NSA",
-      "prior_count": 7,
+      "prior_count": 5,
       "priority": "high",
       "recent_count": 2,
       "status": "active",
@@ -5691,125 +5846,6 @@
         "PQC / Crypto Agility"
       ],
       "type": "government"
-    },
-    {
-      "aliases": [
-        "Post-Quantum Cryptography Alliance"
-      ],
-      "case_sensitive_aliases": [],
-      "current_evidence_count": 8,
-      "evidence": [
-        {
-          "date": "2026-12-15",
-          "key": "https://lists.pqca.org/g/wg-readiness-tracking/message/20",
-          "report": "2026-12/2026-12-15-digest.md",
-          "score": 100,
-          "source": "PQCA Readiness Tracking",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Introduction: Rosetta Quantum, external PQC measurement in Chile",
-          "url": "https://lists.pqca.org/g/wg-readiness-tracking/message/20"
-        },
-        {
-          "date": "2026-12-07",
-          "key": "https://pqca.org/blog/2026/post-quantum-cryptography-migration-explained-and-how-pqca-helps",
-          "report": "2026-12/2026-12-07-digest.md",
-          "score": 65,
-          "source": "PQCA Blog and News",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Post-Quantum Cryptography Migration Explained\u2014and How PQCA Helps",
-          "url": "https://pqca.org/blog/2026/post-quantum-cryptography-migration-explained-and-how-pqca-helps"
-        },
-        {
-          "date": "2026-12-05",
-          "key": "https://lists.pqca.org/g/wg-readiness-tracking/message/19",
-          "report": "2026-12/2026-12-05-digest.md",
-          "score": 109,
-          "source": "PQCA Readiness Tracking",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Proposal: tracker for ML-KEM detection in TLS scanning tools",
-          "url": "https://lists.pqca.org/g/wg-readiness-tracking/message/19"
-        },
-        {
-          "date": "2026-10-14",
-          "key": "https://pqca.org/blog/2026/lfx-mentorship-adding-c-c-javascript-typescript-cryptographic-detection-to-sonar-cryptography",
-          "report": "2026-10/2026-10-14-digest.md",
-          "score": 52,
-          "source": "PQCA Blog and News",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "LFX Mentorship: Adding C/C++, Javascript/Typescript Cryptographic Detection to Sonar Cryptography",
-          "url": "https://pqca.org/blog/2026/lfx-mentorship-adding-c-c-javascript-typescript-cryptographic-detection-to-sonar-cryptography"
-        },
-        {
-          "date": "2026-10-07",
-          "key": "https://pqca.org/webinars/2026/from-discovery-to-remediation-operationalizing-cbom-for-quantum-safe-transformation",
-          "report": "2026-10/2026-10-07-digest.md",
-          "score": 138,
-          "source": "PQCA Blog and News",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "From Discovery to Remediation: Operationalizing CBOM for Quantum-Safe Transformation",
-          "url": "https://pqca.org/webinars/2026/from-discovery-to-remediation-operationalizing-cbom-for-quantum-safe-transformation"
-        },
-        {
-          "date": "2026-09-08",
-          "key": "https://pqca.org/blog/2026/sonar-cryptography-plugin",
-          "report": "2026-09/2026-09-08-digest.md",
-          "score": 52,
-          "source": "PQCA Blog and News",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Sonar Cryptography Plugin",
-          "url": "https://pqca.org/blog/2026/sonar-cryptography-plugin"
-        },
-        {
-          "date": "2026-07-27",
-          "key": "https://pqca.org/blog/2026/leadership-spotlight-qa-with-rodrigo-martin-sanchez-ledesma-oqs-tsc-co-chair",
-          "report": "2026-07/2026-07-27-digest.md",
-          "score": 63,
-          "source": "PQCA Blog and News",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Leadership Spotlight: Q&A With Rodrigo Mart\u00edn S\u00e1nchez-Ledesma, OQS TSC Co-Chair",
-          "url": "https://pqca.org/blog/2026/leadership-spotlight-qa-with-rodrigo-martin-sanchez-ledesma-oqs-tsc-co-chair"
-        },
-        {
-          "date": "2026-07-27",
-          "key": "https://pqca.org/blog/2026/member-spotlight-in-africa-pqcas-tools-meet-a-continents-backbone",
-          "report": "2026-07/2026-07-27-digest.md",
-          "score": 57,
-          "source": "PQCA Blog and News",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Member Spotlight: In Africa, PQCA\u2019s Tools Meet a Continent\u2019s Backbone",
-          "url": "https://pqca.org/blog/2026/member-spotlight-in-africa-pqcas-tools-meet-a-continents-backbone"
-        }
-      ],
-      "evidence_count": 8,
-      "first_seen": "2026-07-27",
-      "historical_evidence_count": 0,
-      "latest_seen": "2026-12-15",
-      "momentum": "declining",
-      "name": "PQCA",
-      "prior_count": 2,
-      "priority": "high",
-      "recent_count": 1,
-      "status": "active",
-      "themes": [
-        "PQC / Crypto Agility"
-      ],
-      "type": "consortium"
     },
     {
       "aliases": [
@@ -5924,7 +5960,7 @@
       "prior_count": 1,
       "priority": "high",
       "recent_count": 0,
-      "status": "active",
+      "status": "quiet",
       "themes": [
         "AI Security",
         "PQC / Crypto Agility"
@@ -6455,11 +6491,11 @@
       "first_seen": "2026-03-16",
       "historical_evidence_count": 4,
       "latest_seen": "2026-12-09",
-      "momentum": "rising",
+      "momentum": "declining",
       "name": "PsiQuantum",
-      "prior_count": 0,
+      "prior_count": 1,
       "priority": "high",
-      "recent_count": 1,
+      "recent_count": 0,
       "status": "active",
       "themes": [
         "Quantum Hardware",
@@ -7194,11 +7230,11 @@
       "first_seen": "2026-07-27",
       "historical_evidence_count": 0,
       "latest_seen": "2026-12-09",
-      "momentum": "rising",
+      "momentum": "declining",
       "name": "Open Quantum Safe",
-      "prior_count": 0,
+      "prior_count": 1,
       "priority": "high",
-      "recent_count": 1,
+      "recent_count": 0,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -7954,11 +7990,11 @@
       "first_seen": "2026-06-22",
       "historical_evidence_count": 0,
       "latest_seen": "2026-12-12",
-      "momentum": "rising",
+      "momentum": "declining",
       "name": "Infleqtion",
-      "prior_count": 1,
+      "prior_count": 3,
       "priority": "medium",
-      "recent_count": 4,
+      "recent_count": 2,
       "status": "active",
       "themes": [
         "QEC / Fault Tolerance",
@@ -8486,9 +8522,9 @@
       "first_seen": "2026-06-24",
       "historical_evidence_count": 0,
       "latest_seen": "2026-12-15",
-      "momentum": "declining",
+      "momentum": "stable",
       "name": "AWS",
-      "prior_count": 2,
+      "prior_count": 1,
       "priority": "medium",
       "recent_count": 1,
       "status": "active",
@@ -9263,7 +9299,7 @@
       "name": "Quantum error correction",
       "prior_count": 5,
       "priority": "critical",
-      "recent_count": 3,
+      "recent_count": 2,
       "status": "active",
       "themes": [
         "AI Security",
@@ -9278,8 +9314,20 @@
         "fault-tolerant quantum"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 46,
+      "current_evidence_count": 47,
       "evidence": [
+        {
+          "date": "2026-12-16",
+          "key": "https://thequantuminsider.com/2026/12/16/xanadu-releases-pennylane-2-fault-tolerant-quantum-computing",
+          "report": "2026-12/2026-12-16-digest.md",
+          "score": 76,
+          "source": "The Quantum Insider",
+          "themes": [
+            "Quantum Software / Tooling"
+          ],
+          "title": "Xanadu Releases PennyLane 2.0 for Fault-Tolerant Quantum Computing",
+          "url": "https://thequantuminsider.com/2026/12/16/xanadu-releases-pennylane-2-fault-tolerant-quantum-computing"
+        },
         {
           "date": "2026-12-14",
           "key": "https://quantumcomputingreport.com/microsoft-selected-as-quantum-software-provider-for-new-mexico-logical-qubit-initiative",
@@ -9771,27 +9819,15 @@
           ],
           "title": "C12 Unveils Roadmap to Useful Fault-Tolerant Quantum Computing by 2033",
           "url": "https://www.insidequantumtechnology.com/news-archive/c12-unveils-roadmap-to-useful-fault-tolerant-quantum-computing-by-2033"
-        },
-        {
-          "date": "2026-07-14",
-          "key": "https://quantumzeitgeist.com/pan-colleagues-hierarchical-logical-processor-fault-tolerant-quantum",
-          "report": "2026-07/2026-07-14-digest.md",
-          "score": 110,
-          "source": "Quantum Zeitgeist",
-          "themes": [
-            "QEC / Fault Tolerance"
-          ],
-          "title": "Pan and Colleagues Propose Hierarchical Logical Processor for Fault-Tolerant Quantum Computation",
-          "url": "https://quantumzeitgeist.com/pan-colleagues-hierarchical-logical-processor-fault-tolerant-quantum"
         }
       ],
-      "evidence_count": 49,
+      "evidence_count": 50,
       "first_seen": "2026-03-16",
       "historical_evidence_count": 3,
-      "latest_seen": "2026-12-14",
+      "latest_seen": "2026-12-16",
       "momentum": "rising",
       "name": "Logical qubits",
-      "prior_count": 2,
+      "prior_count": 3,
       "priority": "critical",
       "recent_count": 5,
       "status": "active",
@@ -10495,7 +10531,7 @@
       "latest_seen": "2026-12-15",
       "momentum": "declining",
       "name": "Crypto-agility",
-      "prior_count": 10,
+      "prior_count": 9,
       "priority": "critical",
       "recent_count": 4,
       "status": "active",
@@ -10667,8 +10703,20 @@
         "Kyber"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 5,
+      "current_evidence_count": 6,
       "evidence": [
+        {
+          "date": "2026-12-16",
+          "key": "https://lists.pqca.org/g/wg-readiness-tracking/message/21",
+          "report": "2026-12/2026-12-16-digest.md",
+          "score": 109,
+          "source": "PQCA Readiness Tracking",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Re: Proposal: tracker for ML-KEM detection in TLS scanning tools",
+          "url": "https://lists.pqca.org/g/wg-readiness-tracking/message/21"
+        },
         {
           "date": "2026-12-07",
           "key": "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption",
@@ -10802,16 +10850,16 @@
           "url": "https://eprint.iacr.org/2026/2137"
         }
       ],
-      "evidence_count": 8,
+      "evidence_count": 9,
       "first_seen": "2026-09-21",
       "historical_evidence_count": 3,
-      "latest_seen": "2026-12-07",
+      "latest_seen": "2026-12-16",
       "momentum": "declining",
       "name": "ML-KEM",
-      "prior_count": 4,
+      "prior_count": 3,
       "priority": "critical",
-      "recent_count": 0,
-      "status": "quiet",
+      "recent_count": 1,
+      "status": "active",
       "themes": [
         "PQC / Crypto Agility"
       ],
@@ -11745,11 +11793,11 @@
       "first_seen": "2026-07-16",
       "historical_evidence_count": 0,
       "latest_seen": "2026-12-11",
-      "momentum": "stable",
+      "momentum": "declining",
       "name": "Quantum networking",
       "prior_count": 2,
       "priority": "high",
-      "recent_count": 2,
+      "recent_count": 1,
       "status": "active",
       "themes": [
         "Patent Intelligence",
@@ -12147,6 +12195,6 @@
       "type": "technology"
     }
   ],
-  "updated_at": "2026-12-16T00:14:31.188410+00:00",
+  "updated_at": "2026-12-17T00:12:16.010835+00:00",
   "version": 2
 }

@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Federal Missions](federal-missions.md) · [Patent Intelligence](patents.md)
 
-_Updated 2026-12-16 00:05 UTC_
+_Updated 2026-12-17 00:05 UTC_
 
 Official federal awards and opportunities admitted through explicit mission-name or in-scope technology evidence. Weak query and agency/domain inferences are quarantined.
 
@@ -13,7 +13,7 @@ USAspending records describe reported awards; Grants.gov and SAM.gov records des
 - Tracked records: **500**
 - Awards / grant opportunities / procurement opportunities: **491 / 3 / 3**
 - Open opportunities: **3** (including 0 BAA and 2 RFI records)
-- Opportunity radar: **3 mission-linked**, **2 closing within 30 days**, **0 new since yesterday**
+- Opportunity radar: **3 mission-linked**, **1 closing within 30 days**, **0 new since yesterday**
 - Mission-linked records: **23**
 - Missions with activity: **5 of 10**
 - Named recipients and contractors: **327**
@@ -25,7 +25,7 @@ Open grants, BAAs, RFIs, and procurement notices ranked by mission fit, deadline
 
 | Rank | Opportunity | Type | Close | Mission | Technology | Score | Recommended action |
 |---:|---|---|---|---|---|---:|---|
-| 1 | [The Genesis Mission: Transforming Science and Energy with AI](https://www.grants.gov/search-results-detail/361526) | GRANT_OPPORTUNITY | 12/17/2026 | Genesis Mission | quantum | **79 · HIGH PRIORITY** | Review requirements and make a bid/no-bid decision immediately. |
+| 1 | [The Genesis Mission: Transforming Science and Energy with AI](https://www.grants.gov/search-results-detail/361526) | GRANT_OPPORTUNITY | 09/30/2027 | Genesis Mission | quantum | **71 · HIGH PRIORITY** | Review technical fit, eligibility, and submission requirements. |
 | 2 | [Genesis Mission Graduate Fellowship Pilot](https://www.grants.gov/search-results-detail/364033) | GRANT_OPPORTUNITY | 01/12/2027 | Genesis Mission | General | **70 · HIGH PRIORITY** | Qualify fit, identify partners, and prepare the response. |
 | 3 | [Golden Dome for America Commercial Solutions Opening](https://sam.gov/workspace/contract/opp/6150c7f02584434a9ea90adeb8260b15/view) | PROCUREMENT_OPPORTUNITY | 2031-04-01T23:59:00-04:00 | Golden Dome for America | General | **63 · HIGH PRIORITY** | Review technical fit, eligibility, and submission requirements. |
 
@@ -48,7 +48,7 @@ Open grants, BAAs, RFIs, and procurement notices ranked by mission fit, deadline
 
 | Opportunity | Type | Agency | Close | Mission link | Significance |
 |---|---|---|---|---|---:|
-| [The Genesis Mission: Transforming Science and Energy with AI](https://www.grants.gov/search-results-detail/361526) | GRANT_OPPORTUNITY | PAMS-SC | 12/17/2026 | Genesis Mission (high) | **54 · NOTABLE** |
+| [The Genesis Mission: Transforming Science and Energy with AI](https://www.grants.gov/search-results-detail/361526) | GRANT_OPPORTUNITY | PAMS-SC | 09/30/2027 | Genesis Mission (high) | **54 · NOTABLE** |
 | [Genesis Mission Graduate Fellowship Pilot](https://www.grants.gov/search-results-detail/364033) | GRANT_OPPORTUNITY | PAMS-SC | 01/12/2027 | Genesis Mission (high) | **49 · NOTABLE** |
 | [Golden Dome for America Commercial Solutions Opening](https://sam.gov/workspace/contract/opp/6150c7f02584434a9ea90adeb8260b15/view) | PROCUREMENT_OPPORTUNITY | DEPT OF DEFENSE.IMMEDIATE OFFICE OF THE SECRETARY OF DEFENSE.DIRECTOR OF GOLDEN DOME | 2031-04-01T23:59:00-04:00 | Golden Dome for America (high) | **47 · NOTABLE** |
 

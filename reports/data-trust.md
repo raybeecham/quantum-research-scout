@@ -1,25 +1,25 @@
 # Data Trust and Evidence Admission
 
-_Updated 2026-12-16T00:05:42.221704+00:00_
+_Updated 2026-12-17T00:05:46.432460+00:00_
 
 Evidence must pass a deterministic admission gate before it can influence mission, funding, claim, relationship, or forecast intelligence.
 
 - Accepted evidence: **547**
-- Quarantined evidence or relationships: **147**
-- Acceptance rate: **78.8%**
+- Quarantined evidence or relationships: **148**
+- Acceptance rate: **78.7%**
 
 ## Admission Results
 
 | Scope | Accepted | Quarantined | Acceptance rate |
 |---|---:|---:|---:|
 | Federal missions | 47 | 100 | 32.0% |
-| Federal funding | 500 | 47 | 91.4% |
+| Federal funding | 500 | 48 | 91.2% |
 
 ## Quarantine Reasons
 
-- **Match appears only in collector query metadata**: 144
-- **No relevant term in the evidence itself**: 144
-- **Official government source**: 98
+- **Match appears only in collector query metadata**: 145
+- **No relevant term in the evidence itself**: 145
+- **Official government source**: 99
 - **Source is not an official .gov or .mil domain**: 46
 - **Agency and technology inference only**: 3
 
@@ -31,6 +31,20 @@ Evidence must pass a deterministic admission gate before it can influence missio
 - Stage: relationship admission
 - Reason: Agency and technology inference only
 - Admission score: 65
+
+### [Fiscal Year 2027 NOAA B-WET Program Competition for Multiple Regions](https://www.grants.gov/search-results-detail/364424)
+
+- Scope: Federal missions
+- Stage: mission evidence admission
+- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
+- Admission score: 25
+
+### [Fiscal Year 2027 NOAA B-WET Program Competition for Multiple Regions](https://www.grants.gov/search-results-detail/364424)
+
+- Scope: Federal funding
+- Stage: funding evidence admission
+- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
+- Admission score: 25
 
 ### [Strengthening Community Colleges Training Grants (Round 7)](https://www.grants.gov/search-results-detail/364395)
 
@@ -705,20 +719,6 @@ Evidence must pass a deterministic admission gate before it can influence missio
 - Admission score: 25
 
 ### [U.S.-Argentina Alumni Summit](https://www.grants.gov/search-results-detail/363320)
-
-- Scope: Federal missions
-- Stage: mission evidence admission
-- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
-- Admission score: 25
-
-### [Subnational Industrial Innovation and Resilient Entrepreneurship Accelerator](https://www.grants.gov/search-results-detail/363319)
-
-- Scope: Federal missions
-- Stage: mission evidence admission
-- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
-- Admission score: 25
-
-### [National Disaster Coverage Training for Indonesian Journalists](https://www.grants.gov/search-results-detail/363318)
 
 - Scope: Federal missions
 - Stage: mission evidence admission

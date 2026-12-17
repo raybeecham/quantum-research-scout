@@ -4,11 +4,11 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-16 00:14 UTC_
+_Updated 2026-12-17 00:12 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 44 | 5 | 10 | 11 | 23 |
+| 45 | 2 | 11 | 11 | 23 |
 
 ## 🔴 Critical theme: AI Security
 
@@ -49,7 +49,7 @@ _Updated 2026-12-16 00:14 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Quantum Networking has critical strategic importance and stable momentum.
+- 🔴 Quantum Networking has critical strategic importance and declining momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Quantum Sensing
@@ -73,11 +73,18 @@ _Updated 2026-12-16 00:14 UTC_
 - 🔴 Standards / Government has critical strategic importance and rising momentum.
 - [Open supporting view](signals.md)
 
+## 🔴 Source failing: DOE Office of Science Updates 🆕
+
+- Severity: **critical**
+- Status: **failing**
+- 🔴 88.1% reliability with 9 warning day(s).
+- [Open supporting view](source-health.md)
+
 ## 🔴 Source failing: ETSI Quantum Standards News
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 68.7% reliability with 19 warning day(s).
+- 🔴 67.3% reliability with 20 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🟠 Actionable signal: AI Security
@@ -87,14 +94,14 @@ _Updated 2026-12-16 00:14 UTC_
 - 🎯 AI Security is actionable with high confidence.
 - [Open supporting view](signals.md)
 
-## 🟠 Actionable signal: Quantum Sensing 🆕
+## 🟠 Actionable signal: Quantum Sensing
 
 - Severity: **high**
 - Status: **actionable**
 - 🎯 Quantum Sensing is actionable with high confidence.
 - [Open supporting view](signals.md)
 
-## 🟠 Actionable signal: Quantum Software / Tooling 🆕
+## 🟠 Actionable signal: Quantum Software / Tooling
 
 - Severity: **high**
 - Status: **actionable**
@@ -116,6 +123,14 @@ _Updated 2026-12-16 00:14 UTC_
 - [Open direct evidence](https://www.grants.gov/search-results-detail/364033)
 - [Open supporting view](intelligence-changes.md)
 
+## 🟠 Changed: The Genesis Mission: Transforming Science and Energy with AI 🆕
+
+- Severity: **high**
+- Status: **changed**
+- deadline · authority authoritative · 09/30/2027
+- [Open direct evidence](https://www.grants.gov/search-results-detail/361526)
+- [Open supporting view](intelligence-changes.md)
+
 ## 🟠 Changed: The Genesis Mission: Transforming Science and Energy with AI
 
 - Severity: **high**
@@ -124,14 +139,6 @@ _Updated 2026-12-16 00:14 UTC_
 - [Open direct evidence](https://www.grants.gov/search-results-detail/361526)
 - [Open supporting view](intelligence-changes.md)
 
-## 🟠 Federal opportunity closing soon: The Genesis Mission: Transforming Science and Energy with AI
-
-- Severity: **high**
-- Status: **closing-soon**
-- 1 day(s) remain · radar score 79 · Review requirements and make a bid/no-bid decision immediately.
-- [Open direct evidence](https://www.grants.gov/search-results-detail/361526)
-- [Open supporting view](federal-funding.md)
-
 ## 🟠 Rising momentum: AI Security
 
 - Severity: **high**
@@ -139,18 +146,18 @@ _Updated 2026-12-16 00:14 UTC_
 - ↗️ Recent evidence is 3 versus 1 in the prior period.
 - [Open supporting view](signals.md)
 
-## 🟠 Rising momentum: Quantum Sensing 🆕
+## 🟠 Rising momentum: Quantum Sensing
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 2 versus 1 in the prior period.
+- ↗️ Recent evidence is 3 versus 1 in the prior period.
 - [Open supporting view](signals.md)
 
-## 🟠 Rising momentum: Quantum Software / Tooling 🆕
+## 🟠 Rising momentum: Quantum Software / Tooling
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 10 versus 3 in the prior period.
+- ↗️ Recent evidence is 9 versus 4 in the prior period.
 - [Open supporting view](signals.md)
 
 ## 🟠 Rising momentum: Standards / Government
@@ -272,7 +279,7 @@ _Updated 2026-12-16 00:14 UTC_
 - The latest dated item is from 2026-09-28; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: USAspending · Advanced Computing 🆕
+## 🟡 Source stale: USAspending · Advanced Computing
 
 - Severity: **medium**
 - Status: **stale**
