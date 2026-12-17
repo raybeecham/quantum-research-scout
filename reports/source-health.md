@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-17 00:12 UTC_
+_Updated 2026-12-17 00:45 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -16,7 +16,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 |---|---|---:|---:|---:|---|---|---|---|
 | ETSI Quantum Standards News | watch | 67% | 20 | 0 | 2026-12-17 | 2026-09-24 | stale | 🔴 failing |
 | DOE Office of Science Updates | watch | 88% | 9 | 1 | 2026-12-17 | 2026-12-15 | fresh | 🔴 failing |
-| Department of War Strategic Technology News | watch | 90% | 4 | 0 | 2026-12-17 | 2026-12-16 | fresh | 🟢 healthy |
+| Department of War Strategic Technology News | watch | 91% | 4 | 0 | 2026-12-17 | 2026-12-16 | fresh | 🟢 healthy |
 | SAM.gov Opportunities | procurement | 97% | 2 | 4 | 2026-12-17 | 2026-12-16 | fresh | 🟢 healthy |
 | NIST CSRC News | url | 97% | 2 | 3 | 2026-12-17 | 2026-12-10 | fresh | 🟢 healthy |
 | Quantum Computing Patents | patent | 91% | 2 | 0 | 2026-12-17 | 2026-12-10 | fresh | 🟢 healthy |
@@ -94,7 +94,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | QuEra Press Releases | watch | 100% | 0 | 0 | 2026-12-17 | 2026-11-10 | stale | 🟢 healthy |
 | QuSecure Press Releases | watch | 100% | 0 | 0 | 2026-12-17 | 2026-12-15 | fresh | 🟢 healthy |
 | Quantinuum News | url | 100% | 0 | 0 | 2026-12-17 | 2026-12-15 | fresh | 🟢 healthy |
-| Quantum Computing Report | rss | 97% | 0 | 0 | 2026-12-17 | 2026-12-15 | fresh | 🟢 healthy |
+| Quantum Computing Report | rss | 97% | 0 | 0 | 2026-12-17 | 2026-12-17 | fresh | 🟢 healthy |
 | Quantum Journal | rss | 96% | 0 | 0 | 2026-12-17 | 2026-12-16 | fresh | 🟢 healthy |
 | Quantum Zeitgeist | rss | 99% | 0 | 0 | 2026-12-17 | 2026-12-16 | fresh | 🟢 healthy |
 | SandboxAQ Blog | url | 100% | 0 | 0 | 2026-12-17 | 2026-12-05 | fresh | 🟢 healthy |
