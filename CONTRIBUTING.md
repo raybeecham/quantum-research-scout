@@ -1,6 +1,7 @@
 # Contributing
 
-Thanks for your interest in Quantum Research Scout. This document covers the local
+Thanks for your interest in Frontier Signal (formerly Quantum Research Scout; the
+repository keeps the `quantum-research-scout` name). This document covers the local
 setup, the checks that run in CI, and the conventions the project expects.
 
 ## Local setup

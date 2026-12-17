@@ -1,3 +1,12 @@
+<p align="center">
+  <a href="https://raybeecham.github.io/quantum-research-scout/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="dashboard/brand/lockup-dark.svg" />
+      <img src="dashboard/brand/lockup-light.svg" alt="Frontier Signal" width="420" />
+    </picture>
+  </a>
+</p>
+
 # Frontier Signal
 
 ### Emerging technology. Evidence. Perspective.
@@ -6,8 +15,6 @@ An emerging-technology intelligence desk for **cybersecurity, PQC, quantum compu
 Follow consequential developments, see what they could affect, and choose a useful next step. Research tools remain available when you want to dig deeper, not as a prerequisite for using the briefing.
 
 **[Open the intelligence desk →](https://raybeecham.github.io/quantum-research-scout/)** · [Browse reports](reports/README.md) · [How it works](docs/METHODOLOGY.md)
-
-[![Frontier Signal: Emerging technology. Evidence. Perspective.](docs/assets/frontier-signal.svg)](https://raybeecham.github.io/quantum-research-scout/)
 
 Formerly Quantum Research Scout. Existing repository and site URLs remain unchanged, and saved readings, follows, and notebook backups remain compatible.
 
@@ -74,7 +81,7 @@ python -m http.server 8765 --bind 127.0.0.1 --directory site
 
 Open [localhost:8765](http://localhost:8765). The dashboard is static HTML, CSS, and JavaScript; no frontend build system or paid AI service required.
 
-News collection is scheduled **every hour at :43**, with a 48-hour overlapping window to catch delayed stories. Successful refreshes rebuild the site after publication checks. The homepage shows the actual news-check time, not just the build time. Patent, procurement, and full intelligence updates remain daily at **7 p.m. CDT / 6 p.m. CST** (`00:00 UTC`). Weekly synthesis stays on **Friday at 8:00 a.m. America/Chicago**, covering Monday through that cutoff; monthly reports provide the longer view. Daily and weekly catch-up checks remain in place. GitHub schedules and deployment are best effort, not guaranteed deadlines or a real-time feed. See [schedules and recovery](docs/OPERATIONS.md#publication-reliability-and-recovery).
+News collection runs **once an hour** (request slots at :13 and :43, so one can back up the other), with a 48-hour overlapping window to catch delayed stories. Successful refreshes rebuild the site after publication checks. The homepage shows the actual news-check time, not just the build time. Patent, procurement, and full intelligence updates remain daily at **7 p.m. CDT / 6 p.m. CST** (`00:00 UTC`). Weekly synthesis stays on **Friday at 8:00 a.m. America/Chicago**, covering Monday through that cutoff; monthly reports provide the longer view. Because GitHub's scheduler can run hours late, a small Cloudflare Worker ([`cron-trigger/`](cron-trigger/)) also requests the hourly, daily (6:05 p.m. Central in winter) and weekly (Friday 8:05 a.m. Central) runs; each workflow's due check keeps a slot from running twice. Daily and weekly catch-up checks remain in place. GitHub schedules and deployment are best effort, not guaranteed deadlines or a real-time feed. See [schedules and recovery](docs/OPERATIONS.md#publication-reliability-and-recovery).
 
 [Collection, schedules & API keys](docs/OPERATIONS.md) · [Reading-desk guide](docs/READING-DESK.md) · [Development & tests](CONTRIBUTING.md)
 
