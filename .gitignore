@@ -1,5 +1,9 @@
 __pycache__/
 *.py[cod]
+# pip install . regenerates package metadata from README.md; tracking it leaves
+# the checkout dirty and stops publish steps at git pull --rebase.
+*.egg-info/
+build/
 .pytest_cache/
 .ruff_cache/
 .mypy_cache/
