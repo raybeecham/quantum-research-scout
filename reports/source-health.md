@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-17 20:33 UTC_
+_Updated 2026-12-17 21:45 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -62,7 +62,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Grants.gov · Quantum Technologies | grant_opportunity | 100% | 0 | 0 | 2026-12-17 | 2026-12-15 | fresh | 🟢 healthy |
 | Grants.gov · QuantumEAGLe | grant_opportunity | 100% | 0 | 0 | 2026-12-17 | — | unknown | 🟢 healthy |
 | Hugging Face Technical Blog | rss | 100% | 0 | 0 | 2026-12-17 | 2026-12-17 | fresh | 🟢 healthy |
-| IACR ePrint | iacr_eprint | 95% | 0 | 0 | 2026-12-17 | 2026-12-13 | fresh | 🟢 healthy |
+| IACR ePrint | iacr_eprint | 95% | 0 | 0 | 2026-12-17 | 2026-12-13 | fresh | 🔴 failing |
 | IBM Quantum Blog | url | 100% | 0 | 0 | 2026-12-17 | 2026-12-17 | fresh | 🟢 healthy |
 | IBM Research Quantum and Cryptography | watch | 100% | 0 | 0 | 2026-12-17 | 2026-12-17 | fresh | 🟢 healthy |
 | IETF PQUIP | watch | 100% | 0 | 0 | 2026-12-17 | — | reference | 🟢 healthy |
@@ -75,9 +75,9 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Kubernetes Blog | rss | 100% | 0 | 0 | 2026-12-17 | 2026-12-16 | fresh | 🟢 healthy |
 | Lockheed Martin Quantum Technology | watch | 100% | 0 | 0 | 2026-12-17 | 2026-07-14 | stale | 🟢 healthy |
 | Microsoft Quantum Blog | watch | 100% | 0 | 0 | 2026-12-17 | 2026-12-14 | fresh | 🟢 healthy |
-| NCSC UK Guidance | rss | 100% | 0 | 0 | 2026-12-17 | 2026-10-15 | stale | 🔴 failing |
-| NCSC UK News | rss | 100% | 0 | 0 | 2026-12-17 | 2026-12-09 | fresh | 🔴 failing |
-| NCSC UK Reports | rss | 100% | 0 | 0 | 2026-12-17 | 2026-11-03 | fresh | 🔴 failing |
+| NCSC UK Guidance | rss | 100% | 0 | 0 | 2026-12-17 | 2026-10-15 | stale | 🟢 healthy |
+| NCSC UK News | rss | 100% | 0 | 0 | 2026-12-17 | 2026-12-09 | fresh | 🟢 healthy |
+| NCSC UK Reports | rss | 100% | 0 | 0 | 2026-12-17 | 2026-11-03 | fresh | 🟢 healthy |
 | NIST Cybersecurity Insights | watch | 100% | 0 | 0 | 2026-12-17 | 2026-12-09 | fresh | 🟢 healthy |
 | NIST Post-Quantum Cryptography Project | watch | 100% | 0 | 0 | 2026-12-17 | 2025-03-07 | reference | 🟢 healthy |
 | NIST Research News | watch | 100% | 0 | 0 | 2026-12-17 | 2026-12-08 | fresh | 🟢 healthy |
@@ -134,7 +134,7 @@ RSS and API are measured separately. Standby means no API request was made; work
 ## Operational Coverage
 
 - Coverage status: **WATCH**
-- Healthy sources: **97** of **108**
+- Healthy sources: **99** of **108**
 - Partial-coverage sources: **3**
 - Critical sources failing: **0**
 - Partial coverage: ENISA Cryptography and PQC, arXiv RSS cs.CR, arXiv RSS quant-ph
