@@ -5886,6 +5886,46 @@
         }
       ]
     },
+    "https://arxiv.org/abs/2612.25871": {
+      "captures": [
+        {
+          "excerpts": [
+            "Quantum error correction (QEC) bridges the gap between fragile physical qubits and long-lived logical qubits, providing a feasible framework for fault-tolerant quantum architectures",
+            "This chapter introduces the concepts and terminology needed to follow the modern QEC literature, including subsequent chapters"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-16",
+              "report_date": "2026-12-16",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.25871"
+            }
+          ],
+          "title": "Quantum Error Correction for Reliable Quantum Memory"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.26575": {
+      "captures": [
+        {
+          "excerpts": [
+            "The transition to post-quantum cryptography has moved from standardization to deployment, and hardware accelerators for the NIST standards FIPS 203 (ML-KEM) and FIPS 204 (ML-DSA) are now becoming available",
+            "To resist side-channel analysis, these designs usually adopt the masking countermeasure, which splits every sensitive value into shares so that no single share depends on the secret"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-16",
+              "report_date": "2026-12-16",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.26575"
+            }
+          ],
+          "title": "An Absorbing Problem: Second-Order Key Recovery from the Masked Keccak Absorption of a Unified ML-KEM/ML-DSA FPGA Implementation"
+        }
+      ]
+    },
     "https://aws.amazon.com/blogs/quantum-computing/combating-quantum-noise-with-aws-university-of-washington-capstone-project": {
       "captures": [
         {
@@ -8810,6 +8850,23 @@
               "published_date": "2026-12-16",
               "report_date": "2026-12-16",
               "sequence": 0,
+              "source": "PQCA Readiness Tracking",
+              "url": "https://lists.pqca.org/g/wg-readiness-tracking/message/21"
+            }
+          ],
+          "title": "Re: Proposal: tracker for ML-KEM detection in TLS scanning tools"
+        },
+        {
+          "excerpts": [
+            "Hello all, Following up on this proposal: I have opened a PR that adds a tracker page for TLS scanning tools: https://github.com/PQCA/wg-readiness-tracking/pull/79 It starts with four open-source scanners (pqaudit...",
+            "Because the template's status definitions do not fit scanners, the page proposes its own, so comments on the format are welcome before the next meeting",
+            "Telia Finland, Nokia, and QMill Demonstrate Hybrid Quantum-Powered IPsec Encryption on Commercial 5G Base Station — already featured in Strategic Signals. [Open item](https://quantumcomputingreport.com/telia-finland-nokia-and-qmill-demonstrate-hybrid-quantum-powered-ipsec-encryption-on-commercial-5g-base-station)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-16",
+              "report_date": "2026-12-16",
+              "sequence": 1,
               "source": "PQCA Readiness Tracking",
               "url": "https://lists.pqca.org/g/wg-readiness-tracking/message/21"
             }
