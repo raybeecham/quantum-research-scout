@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from "vitest";
-import { dispatch, type TriggerEnv } from "../src/index";
+import worker, { dispatch, type TriggerEnv } from "../src/index";
 
 const env = {
   REPOSITORY: "owner/repo",
@@ -49,7 +49,7 @@ describe("workflowFor", () => {
     expect(crons.sort()).toEqual(Object.keys(SLOTS).sort());
     expect(workflowFor("13,43 * * * *", env)).toBe("hourly-news.yml");
     expect(workflowFor("5 0 * * *", env)).toBe("daily-research-scout.yml");
-    expect(workflowFor("5 13,14 * * 5", env)).toBe("weekly-research-synthesis.yml");
+    expect(workflowFor("5 13,14 * * FRI", env)).toBe("weekly-research-synthesis.yml");
   });
 
   it("refuses an unmapped cron instead of dispatching the wrong workflow", async () => {
@@ -63,5 +63,34 @@ describe("workflowFor", () => {
     const [url, init] = fetcher.mock.calls[0] as unknown as [string, RequestInit];
     expect(url).toContain("/actions/workflows/daily-research-scout.yml/dispatches");
     expect(JSON.parse(init.body as string)).toEqual({ ref: "main", inputs: { trigger: "cron" } });
+  });
+});
+
+describe("Friday scheduled event", () => {
+  it("uses Friday in Cloudflare and dispatches weekly synthesis from the Worker handler", async () => {
+    const { readFileSync } = await import("node:fs");
+    const config = readFileSync(new URL("../wrangler.jsonc", import.meta.url), "utf-8");
+    const crons = JSON.parse(config.match(/"crons":\s*(\[[^\]]*\])/)![1]) as string[];
+    const cron = crons.find((expression) => expression.startsWith("5 13,14 "));
+    // Cloudflare numbers Sunday as 1; require the unambiguous day name.
+    expect(cron).toBe("5 13,14 * * FRI");
+    const fetcher = vi.fn(async () => new Response(null, { status: 204 }));
+    vi.stubGlobal("fetch", fetcher);
+    try {
+      await worker.scheduled(
+        { cron: cron!, scheduledTime: Date.parse("2026-12-18T14:05:00Z"), noRetry() {} },
+        env,
+      );
+      expect(fetcher).toHaveBeenCalledTimes(1);
+      expect(fetcher).toHaveBeenCalledWith(
+        "https://api.github.com/repos/owner/repo/actions/workflows/weekly-research-synthesis.yml/dispatches",
+        expect.objectContaining({
+          method: "POST",
+          body: JSON.stringify({ ref: "main", inputs: { trigger: "cron" } }),
+        }),
+      );
+    } finally {
+      vi.unstubAllGlobals();
+    }
   });
 });
