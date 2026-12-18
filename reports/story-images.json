@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T16:45:33.555584+00:00",
+  "updated_at": "2026-12-18T17:45:37.034984+00:00",
   "records": {
     "https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws": {
       "image_url": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/11/18/automated-triage-hero-1260x630.jpg",
@@ -58,6 +58,22 @@
       "fetched_at": "2026-12-17T21:45:55.547229+00:00",
       "status": "ok"
     },
+    "https://quantumzeitgeist.com/ibm-infrastructure-shields-data-quantum-attacks": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/ibm-infrastructure-delivers-pqc-capabilities-in-production-1200x630.jpg",
+      "page_url": "https://quantumzeitgeist.com/ibm-infrastructure-shields-data-quantum-attacks",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-18T16:45:33.555584+00:00",
+      "status": "ok"
+    },
+    "https://thequantuminsider.com/2026/12/18/alice-bob-reduces-logical-qubits-rsa-2048-factoring": {
+      "image_url": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-18_15-35.png",
+      "page_url": "https://thequantuminsider.com/2026/12/18/alice-bob-reduces-logical-qubits-rsa-2048-factoring",
+      "publisher": "The Quantum Insider",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-18T16:45:33.555584+00:00",
+      "status": "ok"
+    },
     "https://pqshield.com/why-critical-infrastructure-cant-afford-to-wait-on-cryptographic-resilience": {
       "image_url": "https://pqshield.com/wp-content/uploads/2026/12/PQS_Blog_Critical-Infrastructure.jpg",
       "page_url": "https://pqshield.com/why-critical-infrastructure-cant-afford-to-wait-on-cryptographic-resilience",
@@ -105,6 +121,11 @@
       "status": "unavailable",
       "fetched_at": "2026-12-17T18:45:22.727963+00:00"
     },
+    "https://ionq.com/blog/encryption-in-depth-what-it-is-how-it-breaks-and-what-comes-next": {
+      "page_url": "https://ionq.com/blog/encryption-in-depth-what-it-is-how-it-breaks-and-what-comes-next",
+      "status": "failed",
+      "fetched_at": "2026-12-18T15:45:31.070157+00:00"
+    },
     "https://thequantuminsider.com/2026/12/18/classiq-inserimex-vietnam-quantum-programme-partnership": {
       "image_url": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-18_15-48.png",
       "page_url": "https://thequantuminsider.com/2026/12/18/classiq-inserimex-vietnam-quantum-programme-partnership",
@@ -120,11 +141,6 @@
       "provenance": "og:image",
       "fetched_at": "2026-12-17T04:45:23.228648+00:00",
       "status": "ok"
-    },
-    "https://ionq.com/blog/encryption-in-depth-what-it-is-how-it-breaks-and-what-comes-next": {
-      "page_url": "https://ionq.com/blog/encryption-in-depth-what-it-is-how-it-breaks-and-what-comes-next",
-      "status": "failed",
-      "fetched_at": "2026-12-18T15:45:31.070157+00:00"
     },
     "https://quantumzeitgeist.com/diting-decoder-reduces-quantum-logic-errors": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/diting-decoder-cuts-quantum-logic-errors-by-roughly-20-at-d-1200x630.jpeg",
@@ -1198,20 +1214,12 @@
       "fetched_at": "2026-12-12T05:44:55.243590+00:00",
       "status": "ok"
     },
-    "https://quantumzeitgeist.com/ibm-infrastructure-shields-data-quantum-attacks": {
-      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/ibm-infrastructure-delivers-pqc-capabilities-in-production-1200x630.jpg",
-      "page_url": "https://quantumzeitgeist.com/ibm-infrastructure-shields-data-quantum-attacks",
+    "https://quantumzeitgeist.com/titan-pqc-upgrade-ellipal-uses": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/ellipals-titan-pqc-upgrade-uses-quantum-1200x630.png",
+      "page_url": "https://quantumzeitgeist.com/titan-pqc-upgrade-ellipal-uses",
       "publisher": "Quantum Zeitgeist",
       "provenance": "og:image",
-      "fetched_at": "2026-12-18T16:45:33.555584+00:00",
-      "status": "ok"
-    },
-    "https://thequantuminsider.com/2026/12/18/alice-bob-reduces-logical-qubits-rsa-2048-factoring": {
-      "image_url": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-18_15-35.png",
-      "page_url": "https://thequantuminsider.com/2026/12/18/alice-bob-reduces-logical-qubits-rsa-2048-factoring",
-      "publisher": "The Quantum Insider",
-      "provenance": "og:image",
-      "fetched_at": "2026-12-18T16:45:33.555584+00:00",
+      "fetched_at": "2026-12-18T17:45:37.034984+00:00",
       "status": "ok"
     }
   }
