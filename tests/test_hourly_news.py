@@ -282,7 +282,7 @@ def test_worker_dispatches_daily_and_weekly_as_gated_cron_slots():
     source = (ROOT / "cron-trigger/src/index.ts").read_text(encoding="utf-8")
     for name, cron in (
         ("daily-research-scout.yml", "5 0 * * *"),
-        ("weekly-research-synthesis.yml", "5 13,14 * * 5"),
+        ("weekly-research-synthesis.yml", "5 13,14 * * FRI"),
     ):
         assert cron in crons and f'"{cron}": "{name}"' in source
         flow = yaml.safe_load((ROOT / ".github/workflows" / name).read_text(encoding="utf-8"))
