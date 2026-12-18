@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Federal Funding](federal-funding.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-17T00:05:46.432460+00:00_
+_Updated 2026-12-18T00:06:00.550185+00:00_
 
 Patent publications are early intelligence indicators, not proof of implementation, validity, deployment, commercial readiness, infringement, or freedom to operate.
 
@@ -13,11 +13,11 @@ Patent publications are early intelligence indicators, not proof of implementati
 - Tracked publications: **250**
 - Curated notable patents: **2**
 - Automated recent discoveries: **248**
-- Published in the last 30 days: **22**
-- Unique named assignees: **138**
-- Patent families: **301**
+- Published in the last 30 days: **24**
+- Unique named assignees: **140**
+- Patent families: **304**
 - Applications / grants: **242 / 8**
-- Known legal status: **231 of 250**
+- Known legal status: **232 of 250**
 - Publications with citation evidence: **0**
 
 ## Highest-Significance Patent Families
@@ -69,6 +69,7 @@ The rolling two-year discovery ledger is populated by the USPTO Open Data Portal
 | [METHOD AND APPARATUS FOR PROTECTING CRYPTOGRAPHIC KEYS IN THE PROCESS OF MIGRATION TO POST-QUANTUM CRYPTOGRAPHY](https://data.uspto.gov/patent-file-wrapper/search/details/19336026/application-data)<br><small>US20260088983A1</small> | Application · Pending | ARRIS Enterprises LLC | 2 member(s) · 0 citation(s) | **76 · HIGH** |
 | [METHOD AND SYSTEM FOR SECURING POST-QUANTUM BLOCKCHAINS](https://data.uspto.gov/patent-file-wrapper/search/details/19404287/application-data)<br><small>12640949</small> | Grant · Granted | King Fahd University of Petroleum and Minerals | 1 member(s) · 0 citation(s) | **75 · HIGH** |
 | [POST-QUANTUM VERIFIABLE JOINT-WATERMARKING FOR MULTIPARTY ARTIFICIAL INTELLIGENCE MODELS](https://data.uspto.gov/patent-file-wrapper/search/details/19360921/application-data)<br><small>Publication number unavailable</small> | Application · Pending | Circle Internet Group, Inc. | 2 member(s) · 0 citation(s) | **74 · HIGH** |
+| [SECURE SERVER DIGITAL SIGNATURE GENERATION FOR POST-QUANTUM CRYPTOGRAPHY KEY ENCAPSULATIONS](https://data.uspto.gov/patent-file-wrapper/search/details/19660652/application-data)<br><small>US20260407774A1</small> | Application · Pending | Adeia Emerging Technologies Inc. | 1 member(s) · 0 citation(s) | **73 · HIGH** |
 | [METHOD FOR DATA COMMUNICATION AND COMPUTER PROGRAM FOR POST-QUANTUM CRYPTOGRAPHIC PROXYING](https://data.uspto.gov/patent-file-wrapper/search/details/19682568/application-data)<br><small>US20260379652A1</small> | Application · Pending | SEQURE SpA | 1 member(s) · 0 citation(s) | **73 · HIGH** |
 | [QUANTUM-RESISTANT ATTESTED KEY AND MODEL LIFECYCLE MANAGEMENT SYSTEM](https://data.uspto.gov/patent-file-wrapper/search/details/19714456/application-data)<br><small>US20260352451A1</small> | Application · Pending | Not listed | 2 member(s) · 0 citation(s) | **73 · HIGH** |
 | [METHOD AND SYSTEM FOR STRATEGIZING NETWORK MIGRATION IN ADAPTATION TO POST QUANTUM CRYPTOGRAPHY](https://data.uspto.gov/patent-file-wrapper/search/details/19568917/application-data)<br><small>US20260352463A1</small> | Application · Pending | Tata Consultancy Services Limited | 1 member(s) · 0 citation(s) | **73 · HIGH** |
@@ -124,6 +125,7 @@ The rolling two-year discovery ledger is populated by the USPTO Open Data Portal
 | [SOFTWARE SYSTEMS AND METHODS FOR A-OALP AMBIGUITY MITIGATION, ADVANCED SCHEDULING, AND QUANTUM RESISTANT ENCRYPTION](https://data.uspto.gov/patent-file-wrapper/search/details/63949547/application-data)<br><small>Publication number unavailable</small> | Application · Pending | Not listed | 1 member(s) · 0 citation(s) | **65 · HIGH** |
 | [Post-Quantum Cryptographic Caller Identity Verification System and Method](https://data.uspto.gov/patent-file-wrapper/search/details/64042158/application-data)<br><small>Publication number unavailable</small> | Application · Pending | Not listed | 1 member(s) · 0 citation(s) | **65 · HIGH** |
 | [FAULT-TOLERANT POST-SELECTION FOR LOGICAL QUBIT PREPARATION](https://data.uspto.gov/patent-file-wrapper/search/details/19751842/application-data)<br><small>US20260397911A1</small> | Application · Pending | PsiQuantum, Corp. | 1 member(s) · 0 citation(s) | **65 · HIGH** |
+| [METHOD FOR TIME SYNCHRONIZATION OF TWO RECEIVERS FOR QUANTUM COMMUNICATION](https://data.uspto.gov/patent-file-wrapper/search/details/19706771/application-data)<br><small>US20260407686A1</small> | Application · Pending | Quantum Technology Laboratories GmbH, zerothird GmbH | 1 member(s) · 0 citation(s) | **65 · HIGH** |
 | [CYBERSECURITY COMPONENTS COMMUNICATING AND COOPERATING WITH ONE OR MORE LARGE LANGUAGE MODELS](https://data.uspto.gov/patent-file-wrapper/search/details/19775465/application-data)<br><small>US20260390226A1</small> | Application · Pending | Darktrace Holdings Limited | 1 member(s) · 0 citation(s) | **65 · HIGH** |
 | [APPARATUS AND METHOD FOR QUANTUM COMMUNICATION USING GHOST IMAGES](https://data.uspto.gov/patent-file-wrapper/search/details/19677437/application-data)<br><small>US20260368594A1</small> | Application · Pending | KOREA AEROSPACE RESEARCH INSTITUTE | 1 member(s) · 0 citation(s) | **65 · HIGH** |
 | [QUANTUM SENSING AND METROLOGY WITH FREE ELECTRONS](https://data.uspto.gov/patent-file-wrapper/search/details/19668527/application-data)<br><small>US20260358724A1</small> | Application · Pending | INSTITUCIÓ CATALANA DE RECERCA I ESTUDIS AVANÇATS, FUNDACIÓ INSTITUT DE CIÈNCIES FOTÒNIQUES | 1 member(s) · 0 citation(s) | **65 · HIGH** |
@@ -308,5 +310,3 @@ The rolling two-year discovery ledger is populated by the USPTO Open Data Portal
 | [ARTIFICIAL INTELLIGENCE-BASED SYSTEM FOR HIGH-AVAILABILITY ENTERPRISE OPERATIONS IN MULTI-CLOUD ENVIRONMENTS](https://data.uspto.gov/patent-file-wrapper/search/details/19542585/application-data)<br><small>US20260178377A1</small> | Application · Pending | Not listed | 1 member(s) · 0 citation(s) | **58 · NOTABLE** |
 | [CYBERSECURITY ENGINE IN A SECURITY MANAGEMENT SYSTEM](https://data.uspto.gov/patent-file-wrapper/search/details/19460088/application-data)<br><small>US20260156141A1</small> | Application · Pending | Not listed | 1 member(s) · 0 citation(s) | **58 · NOTABLE** |
 | [SYSTEM AND METHOD FOR ADAPTIVE CYBER THREAT DETECTION USING MULTI-LAYER BEHAVIORAL ANALYSIS](https://data.uspto.gov/patent-file-wrapper/search/details/19446624/application-data)<br><small>US20260142995A1</small> | Application · Pending | Not listed | 1 member(s) · 0 citation(s) | **58 · NOTABLE** |
-| [Deterministic Zero-Trust System For Enforcing Progressive Decision Irreversibility In Distributed Computing Environments](https://data.uspto.gov/patent-file-wrapper/search/details/19442502/application-data)<br><small>US20260134115A1</small> | Application · Pending | Not listed | 1 member(s) · 0 citation(s) | **58 · NOTABLE** |
-| [3D PRINTING OF FUNCTIONALIZED QUANTUM SILICON CARBIDE WITH COLOR CENTERS FOR QUANTUM SENSING](https://data.uspto.gov/patent-file-wrapper/search/details/19054447/application-data)<br><small>US20260243659A1</small> | Application · Unknown | Toyota Motor Engineering & Manufacturing North America, Inc. | 1 member(s) · 0 citation(s) | **57 · NOTABLE** |

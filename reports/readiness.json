@@ -569,9 +569,9 @@
     },
     {
       "confidence": "high",
-      "evidence_count": 30,
+      "evidence_count": 32,
       "historical_evidence_count": 21,
-      "latest_evidence_at": "2026-12-10",
+      "latest_evidence_at": "2026-12-17",
       "name": "QuSecure",
       "priority": "high",
       "source_count": 4,
@@ -1425,9 +1425,9 @@
     },
     {
       "confidence": "high",
-      "evidence_count": 9,
+      "evidence_count": 10,
       "historical_evidence_count": 4,
-      "latest_evidence_at": "2026-12-15",
+      "latest_evidence_at": "2026-12-17",
       "name": "NSA",
       "priority": "high",
       "source_count": 6,
@@ -1464,6 +1464,21 @@
           "source": "QuSecure Press Releases",
           "title": "Upgrade to Post-Quantum Cryptography and Crypto-Agility Today: QuSecure Responds to NSA's Call for Immediate Transition",
           "url": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition"
+        },
+        {
+          "date": "2026-12-17",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "Quantum Zeitgeist",
+          "title": "Peter Shor joins QuSecure as NSA urges post-quantum shift",
+          "url": "https://quantumzeitgeist.com/peter-shor-joins-qusecure-nsa-post"
         },
         {
           "date": "2026-12-15",
@@ -1541,21 +1556,6 @@
           "source": "Fortanix Quantum Security",
           "title": "Post Quantum Cryptography Migration Accelerates Amid Cryptanalytic Findings",
           "url": "https://www.fortanix.com/blog/post-quantum-cryptography-migration-accelerates-amid-cryptanalytic-findings"
-        },
-        {
-          "date": "2026-12-03",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "quantum-safe"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "Quantum Zeitgeist",
-          "title": "NSA says buyers must demand quantum-safe systems",
-          "url": "https://quantumzeitgeist.com/quantum-safe-systems-nsa-buyers-must"
         }
       ],
       "type": "government"
@@ -2547,6 +2547,6 @@
     "not_assessed": 18,
     "organizations": 43
   },
-  "updated_at": "2026-12-17T00:12:16.658712+00:00",
+  "updated_at": "2026-12-18T00:16:42.552905+00:00",
   "version": 1
 }

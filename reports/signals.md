@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-17 00:12 UTC_
+_Updated 2026-12-18 00:16 UTC_
 
 Signals are deduplicated across retained reports and preserved in `signals.json` as the durable evidence ledger.
 
@@ -12,13 +12,13 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 |---|---|---|---|---|---|---|---:|
 | AI Security | ↗️ rising (3 vs 1) | 🔴 critical | high | 🎯 actionable | 2026-07-01 | 2026-12-13 | 44 |
 | Quantum Sensing | ↗️ rising (3 vs 1) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-16 | 63 |
-| Quantum Software / Tooling | ↗️ rising (9 vs 4) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-16 | 150 |
-| Standards / Government | ↗️ rising (8 vs 5) | 🔴 critical | high | 🎯 actionable | 2026-07-21 | 2026-12-10 | 103 |
-| PQC / Crypto Agility | ➡️ stable (38 vs 36) | 🔴 critical | high | 👁️ watching | 2026-06-21 | 2026-12-16 | 495 |
+| Quantum Software / Tooling | ↗️ rising (10 vs 3) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-17 | 151 |
+| PQC / Crypto Agility | ➡️ stable (38 vs 32) | 🔴 critical | high | 👁️ watching | 2026-06-21 | 2026-12-17 | 501 |
 | Patent Intelligence | ↘️ declining (2 vs 8) | 🔴 critical | high | 👁️ watching | 2026-12-02 | 2026-12-09 | 10 |
 | QEC / Fault Tolerance | ➡️ stable (9 vs 7) | 🔴 critical | high | 👁️ watching | 2026-06-23 | 2026-12-15 | 166 |
-| Quantum Hardware | ➡️ stable (21 vs 19) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-16 | 496 |
-| Quantum Networking | ↘️ declining (7 vs 11) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-16 | 240 |
+| Quantum Hardware | ➡️ stable (23 vs 20) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-17 | 500 |
+| Quantum Networking | ➡️ stable (8 vs 8) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-17 | 241 |
+| Standards / Government | ↘️ declining (2 vs 8) | 🔴 critical | high | 👁️ watching | 2026-07-21 | 2026-12-17 | 105 |
 | Vendor / Industry | ↗️ rising (1 vs 0) | 🟡 medium | low | 👁️ watching | 2026-12-10 | 2026-12-10 | 1 |
 
 ## AI Security
@@ -45,36 +45,25 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 
 ## Quantum Software / Tooling
 
-- Organizations/sources: The Quantum Insider, Quantum Zeitgeist, QuantumNews.ai, Quantum Computing Report, Quantum Journal
+- Organizations/sources: Quantum Zeitgeist, The Quantum Insider, QuantumNews.ai, Quantum Computing Report, Quantum Journal
 - Recommended follow-up: Look for reproducible benchmarks, hardware targets, adoption, and production use.
 - Recent supporting evidence:
+  - 2026-12-17 — [Quote.Trade adds post-quantum API keys for trading](https://quantumzeitgeist.com/post-quantum-api-keys-quotetrade-trading) (Quantum Zeitgeist, score 88)
   - 2026-12-16 — [Xanadu Releases PennyLane 2.0 for Fault-Tolerant Quantum Computing](https://thequantuminsider.com/2026/12/16/xanadu-releases-pennylane-2-fault-tolerant-quantum-computing) (The Quantum Insider, score 76)
   - 2026-12-15 — [QMill Establishes UK Subsidiary and Joins IQM-Led FabriQ Consortium to Build 150-Qubit ProQure Testbed](https://quantumcomputingreport.com/qmill-establishes-uk-subsidiary-and-joins-iqm-led-fabriq-consortium-to-build-150-qubit-proqure-testbed) (Quantum Computing Report, score 63)
   - 2026-12-14 — [Microsoft Selected as Quantum Software Provider for New Mexico Logical Qubit Initiative](https://quantumcomputingreport.com/microsoft-selected-as-quantum-software-provider-for-new-mexico-logical-qubit-initiative) (Quantum Computing Report, score 56)
   - 2026-12-14 — [Quantum Art Develops Compiler to Reduce Clifford Operations to Four Gates or Fewer](https://thequantuminsider.com/2026/12/14/quantum-art-compiler-reduce-clifford-operations) (The Quantum Insider, score 40)
-  - 2026-12-13 — [Cost-Optimal Interpolation Between Biased and Unbiased Hamiltonian Simulation](https://arxiv.org/abs/2612.17988) (arXiv RSS quant-ph, score 69)
-
-## Standards / Government
-
-- Organizations/sources: The Quantum Insider, USAspending · Quantum Technologies, QuantumNews.ai, Quantum Zeitgeist, Quantum Computing Report
-- Recommended follow-up: Monitor deadlines, procurement language, final standards, and implementation guidance.
-- Recent supporting evidence:
-  - 2026-12-10 — [NEW DELIVERY ORDER IN THE AMOUNT OF $1,090,628.00 FOR UAS WITH A DELIVERY DATE OF 07/19/27. THIS REQUIREMENT IS IN SUPPORT OF THE INL SECTION AT THE U.S. EMBASSY ISLAMABAD.](https://www.usaspending.gov/award/CONT_AWD_191NLE27F0004_1900_19AQMM25D0182_1900) (USAspending · Quantum Technologies, score 100)
-  - 2026-12-10 — [Erasing Photon-Number Correlations through Hong-Ou-Mandel Interference](https://quantum-journal.org/papers/q-2026-12-10-2302) (Quantum Journal, score 21)
-  - 2026-12-07 — [EPB Secures $4.2 Million NIST Grant to Expand Quantum Computing Fellowship and Grid Optimization Program](https://quantumcomputingreport.com/epb-secures-4-2-million-nist-grant-to-expand-quantum-computing-fellowship-and-grid-optimization-program) (Quantum Computing Report, score 66)
-  - 2026-12-06 — [UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing](https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing) (The Quantum Insider, score 100)
-  - 2026-12-05 — [Diraq Expands Into UK With £14 Million Quantum Computing Contract](https://thequantuminsider.com/2026/12/05/diraq-expands-into-uk-with-14-million-quantum-computing-contract) (The Quantum Insider, score 100)
 
 ## PQC / Crypto Agility
 
 - Organizations/sources: The Quantum Insider, Quantum Zeitgeist, QuantumNews.ai, Quantum Computing Report, arXiv RSS cs.CR
 - Recommended follow-up: Validate standards alignment and look for concrete migration, inventory, and deployment evidence.
 - Recent supporting evidence:
-  - 2026-12-16 — [Smallstep launches post-quantum certificates with ACME support](https://quantumzeitgeist.com/smallstep-post-quantum-certificates-acme-support) (Quantum Zeitgeist, score 123)
-  - 2026-12-16 — [Silo Pharma’s QwikAgents hires Scryptin for quantum-safe encryption](https://quantumzeitgeist.com/silo-pharma-qwikagents-hires-scryptin) (Quantum Zeitgeist, score 116)
-  - 2026-12-16 — [Re: Proposal: tracker for ML-KEM detection in TLS scanning tools](https://lists.pqca.org/g/wg-readiness-tracking/message/21) (PQCA Readiness Tracking, score 109)
-  - 2026-12-16 — [Codegic says firms lack a plan for quantum-safe key migration](https://quantumzeitgeist.com/quantum-safe-key-migration-codegic-plan) (Quantum Zeitgeist, score 107)
-  - 2026-12-16 — [Agility Expectations for 2027 and Beyond](https://pqca.org/blog/2026/agility-expectations-for-2027-and-beyond) (PQCA Blog and News, score 97)
+  - 2026-12-17 — [Peter Shor joins QuSecure as NSA urges post-quantum shift](https://quantumzeitgeist.com/peter-shor-joins-qusecure-nsa-post) (Quantum Zeitgeist, score 88)
+  - 2026-12-17 — [01 Quantum launches $100,000 test of quantum-safe vault](https://quantumzeitgeist.com/qvault-xyz-quantum-safe-vault-100000) (Quantum Zeitgeist, score 83)
+  - 2026-12-17 — [Peter Shor Joins QuSecure’s Scientific Advisory Board as PQC Migration Accelerates](https://thequantuminsider.com/2026/12/17/peter-shor-joins-qusecure-scientific-advisory-board) (The Quantum Insider, score 82)
+  - 2026-12-17 — [Waxell launches quantum-resistant AI governance for enterprise agents](https://quantumzeitgeist.com/waxell-quantum-resistant-governance-enterprise-agents) (Quantum Zeitgeist, score 67)
+  - 2026-12-17 — [liboqs 0.17.0: every Round 3 on-ramp signature, ready to test](https://pqca.org/blog/2026/liboqs-0-17-0-every-round-3-on-ramp-signature-ready-to-test) (PQCA Blog and News, score 63)
 
 ## Patent Intelligence
 
@@ -103,22 +92,33 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 - Organizations/sources: The Quantum Insider, Quantum Zeitgeist, QuantumNews.ai, Quantum Computing Report, arXiv RSS quant-ph
 - Recommended follow-up: Compare scaling claims with error rates, manufacturability, integration, and delivered systems.
 - Recent supporting evidence:
+  - 2026-12-17 — [Ten Years After AlphaGo, Moth Turns Go Into a Test for Quantum Computers](https://thequantuminsider.com/2026/12/17/ten-years-after-alphago-moth-turns-go-into-a-test-for-quantum-computers) (The Quantum Insider, score 43)
+  - 2026-12-17 — [ORCA Computing Closes £32 ($40.9M USD) Million Series B, Appoints Graham Cairns as CTO, and Advances ProQure Nonlinear Photonic System](https://quantumcomputingreport.com/orca-computing-closes-32-40-9m-usd-million-series-b-appoints-graham-cairns-as-cto-and-advances-proqure-nonlinear-photonic-system) (Quantum Computing Report, score 28)
+  - 2026-12-17 — [SEEQC and Great Sky Partner on Superconducting Neuromorphic Chips](https://thequantuminsider.com/2026/12/17/seeqc-great-sky-foundry-agreement-ai-chip-prototyping) (The Quantum Insider, score 28)
+  - 2026-12-17 — [Spin Qubit Pioneer Daniel Loss Joins Qifrost as Scientific Advisor](https://thequantuminsider.com/2026/12/17/spin-qubit-pioneer-daniel-loss-joins-qifrost-as-scientific-advisor) (The Quantum Insider, score 28)
   - 2026-12-16 — [US Air Force Opens Search for Fundamentally New Qubit Designs](https://thequantuminsider.com/2026/12/16/us-air-force-opens-search-for-fundamentally-new-qubit-designs) (The Quantum Insider, score 67)
-  - 2026-12-16 — [MemStera Raises €2.5 Million to Build Photonic Memory Technology](https://thequantuminsider.com/2026/12/16/memstera-raises-e2-5-million-to-build-photonic-memory-technology) (The Quantum Insider, score 28)
-  - 2026-12-16 — [SQC Partners with Maybell Quantum on Cryogenic Cooling Infrastructure](https://thequantuminsider.com/2026/12/16/sqc-maybell-quantum-cryogenic-cooling-infrastructure) (The Quantum Insider, score 28)
-  - 2026-12-16 — [The 27-qubit Counterexample to the LU-LC Conjecture is Minimal](https://quantum-journal.org/papers/q-2026-12-16-2306) (Quantum Journal, score 28)
-  - 2026-12-15 — [IQM to Lead £14 Million UK Quantum Computing Consortium](https://thequantuminsider.com/2026/12/15/iqm-lead-14-million-uk-quantum-consortium) (The Quantum Insider, score 100)
 
 ## Quantum Networking
 
 - Organizations/sources: Quantum Zeitgeist, The Quantum Insider, QuantumNews.ai, Quantum Computing Report, arXiv RSS quant-ph
 - Recommended follow-up: Watch for measured entanglement distance, fidelity, repeater progress, and deployed links.
 - Recent supporting evidence:
+  - 2026-12-17 — [Entanglement Barriers from Computational Complexity: Matrix-Product-State Approach to Satisfiability](https://quantum-journal.org/papers/q-2026-12-17-2311) (Quantum Journal, score 27)
   - 2026-12-16 — [QphoX Announces €25 Million Series A to Connect and Scale Quantum Computers](https://thequantuminsider.com/2026/12/16/qphox-announces-e25-million-series-a-to-connect-and-scale-quantum-computers) (The Quantum Insider, score 52)
   - 2026-12-13 — [Replica trick cuts the cost of quantum entanglement measurements](https://quantumzeitgeist.com/umd-replica-trick-entanglement-cuts-cost) (Quantum Zeitgeist, score 27)
   - 2026-12-12 — [Lithium niobate waveguides could make purer photon pairs for quantum networks](https://quantumzeitgeist.com/physique-nice-lithium-niobate-waveguides-purer) (Quantum Zeitgeist, score 40)
   - 2026-12-11 — [University of Innsbruck Wins €3 Million ($3.2 Million USD) ERC Grant for Three-Node Neutral-Atom Quantum Network Following OTTER System Inauguration](https://quantumcomputingreport.com/university-of-innsbruck-wins-e3-million-3-2-million-usd-erc-grant-for-three-node-neutral-atom-quantum-network-following-otter-system-inauguration) (Quantum Computing Report, score 84)
-  - 2026-12-11 — [University of Cambridge Awarded Two ERC Grants for Three-Node Quantum Repeater Network and Diamond Spin Simulation](https://quantumcomputingreport.com/university-of-cambridge-awarded-two-erc-grants-for-three-node-quantum-repeater-network-and-diamond-spin-simulation) (Quantum Computing Report, score 74)
+
+## Standards / Government
+
+- Organizations/sources: The Quantum Insider, USAspending · Quantum Technologies, QuantumNews.ai, Quantum Zeitgeist, Quantum Computing Report
+- Recommended follow-up: Monitor deadlines, procurement language, final standards, and implementation guidance.
+- Recent supporting evidence:
+  - 2026-12-17 — [Northwest Quantum Nexus and PNWER Sign Two-Year Quantum Partnership](https://thequantuminsider.com/2026/12/17/northwest-quantum-nexus-pnwer-two-year-partnership) (The Quantum Insider, score 100)
+  - 2026-12-17 — [Terra Quantum Submits Confidential Form F-4 for $3.5 Billion Business Combination with Axiom Intelligence Acquisition Corp 1](https://quantumcomputingreport.com/terra-quantum-submits-confidential-form-f-4-for-3-5-billion-business-combination-with-axiom-intelligence-acquisition-corp-1) (Quantum Computing Report, score 21)
+  - 2026-12-10 — [NEW DELIVERY ORDER IN THE AMOUNT OF $1,090,628.00 FOR UAS WITH A DELIVERY DATE OF 07/19/27. THIS REQUIREMENT IS IN SUPPORT OF THE INL SECTION AT THE U.S. EMBASSY ISLAMABAD.](https://www.usaspending.gov/award/CONT_AWD_191NLE27F0004_1900_19AQMM25D0182_1900) (USAspending · Quantum Technologies, score 100)
+  - 2026-12-10 — [Erasing Photon-Number Correlations through Hong-Ou-Mandel Interference](https://quantum-journal.org/papers/q-2026-12-10-2302) (Quantum Journal, score 21)
+  - 2026-12-07 — [EPB Secures $4.2 Million NIST Grant to Expand Quantum Computing Fellowship and Grid Optimization Program](https://quantumcomputingreport.com/epb-secures-4-2-million-nist-grant-to-expand-quantum-computing-fellowship-and-grid-optimization-program) (Quantum Computing Report, score 66)
 
 ## Vendor / Industry
 

@@ -27,7 +27,7 @@
           "type": "url"
         }
       ],
-      "evidence_count": 9,
+      "evidence_count": 10,
       "first_party_evidence_count": 0,
       "name": "NSA",
       "priority": "high",
@@ -496,7 +496,7 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 3,
+      "evidence_count": 4,
       "first_party_evidence_count": 2,
       "name": "Open Quantum Safe",
       "priority": "high",
@@ -517,8 +517,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 10,
-      "first_party_evidence_count": 10,
+      "evidence_count": 11,
+      "first_party_evidence_count": 11,
       "name": "PQCA",
       "priority": "high",
       "status": "covered",
@@ -581,7 +581,7 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 37,
+      "evidence_count": 39,
       "first_party_evidence_count": 24,
       "name": "QuSecure",
       "priority": "high",
@@ -2293,8 +2293,32 @@
         "QuProtect"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 16,
+      "current_evidence_count": 18,
       "evidence": [
+        {
+          "date": "2026-12-17",
+          "key": "https://quantumzeitgeist.com/peter-shor-joins-qusecure-nsa-post",
+          "report": "2026-12/2026-12-17-digest.md",
+          "score": 88,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Peter Shor joins QuSecure as NSA urges post-quantum shift",
+          "url": "https://quantumzeitgeist.com/peter-shor-joins-qusecure-nsa-post"
+        },
+        {
+          "date": "2026-12-17",
+          "key": "https://thequantuminsider.com/2026/12/17/peter-shor-joins-qusecure-scientific-advisory-board",
+          "report": "2026-12/2026-12-17-digest.md",
+          "score": 82,
+          "source": "The Quantum Insider",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Peter Shor Joins QuSecure\u2019s Scientific Advisory Board as PQC Migration Accelerates",
+          "url": "https://thequantuminsider.com/2026/12/17/peter-shor-joins-qusecure-scientific-advisory-board"
+        },
         {
           "alert_eligible": false,
           "category": "PQC",
@@ -2992,15 +3016,15 @@
           "url": "https://newsroom.accenture.com/news/2025/accenture-invests-in-qusecure-to-protect-against-future-quantum-threats-with-crypto-agility"
         }
       ],
-      "evidence_count": 37,
+      "evidence_count": 39,
       "first_seen": "2026-07-07",
       "historical_evidence_count": 21,
-      "latest_seen": "2026-12-10",
+      "latest_seen": "2026-12-17",
       "momentum": "declining",
       "name": "QuSecure",
-      "prior_count": 10,
+      "prior_count": 8,
       "priority": "high",
-      "recent_count": 1,
+      "recent_count": 2,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -3358,9 +3382,9 @@
       "latest_seen": "2026-12-16",
       "momentum": "declining",
       "name": "Cisco",
-      "prior_count": 4,
+      "prior_count": 3,
       "priority": "high",
-      "recent_count": 2,
+      "recent_count": 1,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -3679,11 +3703,11 @@
       "first_seen": "2026-07-06",
       "historical_evidence_count": 4,
       "latest_seen": "2026-12-15",
-      "momentum": "stable",
+      "momentum": "declining",
       "name": "Keyfactor",
       "prior_count": 3,
       "priority": "high",
-      "recent_count": 3,
+      "recent_count": 1,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -3941,11 +3965,11 @@
       "first_seen": "2026-06-23",
       "historical_evidence_count": 0,
       "latest_seen": "2026-12-11",
-      "momentum": "rising",
+      "momentum": "stable",
       "name": "Cloudflare",
       "prior_count": 1,
       "priority": "high",
-      "recent_count": 2,
+      "recent_count": 1,
       "status": "active",
       "themes": [
         "AI Security",
@@ -4665,9 +4689,9 @@
       "first_seen": "2024-12-16",
       "historical_evidence_count": 18,
       "latest_seen": "2026-12-03",
-      "momentum": "declining",
+      "momentum": "stable",
       "name": "Fortanix",
-      "prior_count": 1,
+      "prior_count": 0,
       "priority": "high",
       "recent_count": 0,
       "status": "quiet",
@@ -5339,7 +5363,7 @@
       "name": "DigiCert",
       "prior_count": 2,
       "priority": "high",
-      "recent_count": 1,
+      "recent_count": 0,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility"
@@ -5351,8 +5375,20 @@
         "Post-Quantum Cryptography Alliance"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 10,
+      "current_evidence_count": 11,
       "evidence": [
+        {
+          "date": "2026-12-17",
+          "key": "https://pqca.org/blog/2026/liboqs-0-17-0-every-round-3-on-ramp-signature-ready-to-test",
+          "report": "2026-12/2026-12-17-digest.md",
+          "score": 63,
+          "source": "PQCA Blog and News",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "liboqs 0.17.0: every Round 3 on-ramp signature, ready to test",
+          "url": "https://pqca.org/blog/2026/liboqs-0-17-0-every-round-3-on-ramp-signature-ready-to-test"
+        },
         {
           "date": "2026-12-16",
           "key": "https://lists.pqca.org/g/wg-readiness-tracking/message/21",
@@ -5474,12 +5510,203 @@
           "url": "https://pqca.org/blog/2026/member-spotlight-in-africa-pqcas-tools-meet-a-continents-backbone"
         }
       ],
-      "evidence_count": 10,
+      "evidence_count": 11,
       "first_seen": "2026-07-27",
       "historical_evidence_count": 0,
-      "latest_seen": "2026-12-16",
+      "latest_seen": "2026-12-17",
       "momentum": "rising",
       "name": "PQCA",
+      "prior_count": 2,
+      "priority": "high",
+      "recent_count": 4,
+      "status": "active",
+      "themes": [
+        "PQC / Crypto Agility"
+      ],
+      "type": "consortium"
+    },
+    {
+      "aliases": [
+        "National Security Agency"
+      ],
+      "case_sensitive_aliases": [],
+      "current_evidence_count": 6,
+      "evidence": [
+        {
+          "date": "2026-12-17",
+          "key": "https://quantumzeitgeist.com/peter-shor-joins-qusecure-nsa-post",
+          "report": "2026-12/2026-12-17-digest.md",
+          "score": 88,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Peter Shor joins QuSecure as NSA urges post-quantum shift",
+          "url": "https://quantumzeitgeist.com/peter-shor-joins-qusecure-nsa-post"
+        },
+        {
+          "date": "2026-12-15",
+          "key": "https://quantumzeitgeist.com/post-quantum-cryptography-finharbor-adopts-core",
+          "report": "2026-12/2026-12-15-digest.md",
+          "score": 195,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "FinHarbor adopts NSA\u2019s post-quantum cryptography for core platform",
+          "url": "https://quantumzeitgeist.com/post-quantum-cryptography-finharbor-adopts-core"
+        },
+        {
+          "date": "2026-12-15",
+          "key": "https://www.keyfactor.com/blog/the-nsas-six-immediate-actions-to-pqc-action-1",
+          "report": "2026-12/2026-12-15-digest.md",
+          "score": 42,
+          "source": "Keyfactor Quantum and Crypto-Agility",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "The NSA's Six Immediate Actions to PQC: Action 1",
+          "url": "https://www.keyfactor.com/blog/the-nsas-six-immediate-actions-to-pqc-action-1"
+        },
+        {
+          "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2026-12-07",
+          "date_confidence": "high",
+          "date_kind": "unknown",
+          "date_source": "explicit_metadata:ionq_article_header",
+          "entities": [
+            "IonQ"
+          ],
+          "historical": true,
+          "key": "https://ionq.com/blog/the-post-quantum-perimeter-and-how-ionq-and-elisity-use-zero-trust-to-strengthen-enterprise-cybersecurity",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-07T00:00:00+00:00",
+          "score": 92,
+          "source": "IonQ Technical Blog",
+          "source_type": "watch",
+          "summary": "For CIOs and CISOs, enterprise risk is an ever-present threat. Whether it\u2019s AI-driven attacks, ransomware and polymorphic malware that compromise flat, non-segmented networks or \u201cQ-Day,\u201d the point when cryptographically relevant quantum computers break public-key standards like RSA and ECC \u2013 constant vigilance is required. Federal guidance including NSA\u2019s CNSA 2.0 and OMB Memorandum M-26-15, sets migration timelines for the federal systems each document covers.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "IonQ | The Post-Quantum Perimeter and How IonQ and Elisity Use \u201cZero Trust\u201d to Strengthen Enterprise Cybersecurity",
+          "url": "https://ionq.com/blog/the-post-quantum-perimeter-and-how-ionq-and-elisity-use-zero-trust-to-strengthen-enterprise-cybersecurity"
+        },
+        {
+          "date": "2026-12-04",
+          "key": "https://thequantuminsider.com/2026/12/04/ibm-supports-nsa-call-accelerate-post-quantum-cryptography-migration",
+          "report": "2026-12/2026-12-04-digest.md",
+          "score": 133,
+          "source": "The Quantum Insider",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "IBM Supports NSA Call to Accelerate Post-Quantum Cryptography Migration",
+          "url": "https://thequantuminsider.com/2026/12/04/ibm-supports-nsa-call-accelerate-post-quantum-cryptography-migration"
+        },
+        {
+          "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2026-12-03",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "json_ld:datePublished",
+          "entities": [
+            "Fortanix"
+          ],
+          "historical": true,
+          "key": "https://www.fortanix.com/blog/post-quantum-cryptography-migration-accelerates-amid-cryptanalytic-findings",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-03T00:00:00+00:00",
+          "score": 166,
+          "source": "Fortanix Quantum Security",
+          "source_type": "watch",
+          "summary": "New lattice cryptanalysis doesn't break ML-KEM or ML-DSA. Learn what experts and the NSA advise, and how Fortanix helps accelerate your PQC migration.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Post Quantum Cryptography Migration Accelerates Amid Cryptanalytic Findings",
+          "url": "https://www.fortanix.com/blog/post-quantum-cryptography-migration-accelerates-amid-cryptanalytic-findings"
+        },
+        {
+          "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2026-12-03",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "rss_feed_timestamp:watch",
+          "entities": [
+            "QuSecure"
+          ],
+          "historical": true,
+          "key": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-03T05:00:00+00:00",
+          "score": 128,
+          "source": "QuSecure Press Releases",
+          "source_type": "watch",
+          "summary": "QuSecure advises that organizations should upgrade their most critical systems to post-quantum cryptography (PQC) and crypto-agility now.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Upgrade to Post-Quantum Cryptography and Crypto-Agility Today: QuSecure Responds to NSA's Call for Immediate Transition",
+          "url": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition/"
+        },
+        {
+          "date": "2026-12-03",
+          "key": "https://quantumzeitgeist.com/quantum-safe-systems-nsa-buyers-must",
+          "report": "2026-12/2026-12-03-digest.md",
+          "score": 115,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "NSA says buyers must demand quantum-safe systems",
+          "url": "https://quantumzeitgeist.com/quantum-safe-systems-nsa-buyers-must"
+        },
+        {
+          "date": "2026-12-02",
+          "key": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition",
+          "report": "2026-12/2026-12-02-digest.md",
+          "score": 128,
+          "source": "QuSecure Press Releases",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Upgrade to Post-Quantum Cryptography and Crypto-Agility Today: QuSecure Responds to NSA's Call for Immediate Transition",
+          "url": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition"
+        },
+        {
+          "alert_eligible": false,
+          "category": "PQC",
+          "date": "2026-12-02",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "rss_feed_timestamp:watch",
+          "entities": [
+            "QuSecure"
+          ],
+          "historical": true,
+          "key": "https://www.qusecure.com/nsa-post-quantum-cryptography-guidance",
+          "observed_at": "2026-12-13T16:55:23.524647+00:00",
+          "published_at": "2026-12-02T09:00:00+00:00",
+          "score": 62,
+          "source": "QuSecure Press Releases",
+          "source_type": "watch",
+          "summary": "NSA advised an immediate move to post-quantum cryptography. What the guidance means, how to start this week, and what to tell the board.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "NSA's Immediate Post-Quantum Cryptography Guidance: What It Means and What to Do Now",
+          "url": "https://www.qusecure.com/nsa-post-quantum-cryptography-guidance/"
+        }
+      ],
+      "evidence_count": 10,
+      "first_seen": "2026-12-02",
+      "historical_evidence_count": 4,
+      "latest_seen": "2026-12-17",
+      "momentum": "rising",
+      "name": "NSA",
       "prior_count": 2,
       "priority": "high",
       "recent_count": 3,
@@ -5487,7 +5714,7 @@
       "themes": [
         "PQC / Crypto Agility"
       ],
-      "type": "consortium"
+      "type": "government"
     },
     {
       "aliases": [],
@@ -5667,185 +5894,6 @@
         "Quantum Networking"
       ],
       "type": "company"
-    },
-    {
-      "aliases": [
-        "National Security Agency"
-      ],
-      "case_sensitive_aliases": [],
-      "current_evidence_count": 5,
-      "evidence": [
-        {
-          "date": "2026-12-15",
-          "key": "https://quantumzeitgeist.com/post-quantum-cryptography-finharbor-adopts-core",
-          "report": "2026-12/2026-12-15-digest.md",
-          "score": 195,
-          "source": "Quantum Zeitgeist",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "FinHarbor adopts NSA\u2019s post-quantum cryptography for core platform",
-          "url": "https://quantumzeitgeist.com/post-quantum-cryptography-finharbor-adopts-core"
-        },
-        {
-          "date": "2026-12-15",
-          "key": "https://www.keyfactor.com/blog/the-nsas-six-immediate-actions-to-pqc-action-1",
-          "report": "2026-12/2026-12-15-digest.md",
-          "score": 42,
-          "source": "Keyfactor Quantum and Crypto-Agility",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "The NSA's Six Immediate Actions to PQC: Action 1",
-          "url": "https://www.keyfactor.com/blog/the-nsas-six-immediate-actions-to-pqc-action-1"
-        },
-        {
-          "alert_eligible": false,
-          "category": "Crypto Agility",
-          "date": "2026-12-07",
-          "date_confidence": "high",
-          "date_kind": "unknown",
-          "date_source": "explicit_metadata:ionq_article_header",
-          "entities": [
-            "IonQ"
-          ],
-          "historical": true,
-          "key": "https://ionq.com/blog/the-post-quantum-perimeter-and-how-ionq-and-elisity-use-zero-trust-to-strengthen-enterprise-cybersecurity",
-          "observed_at": "2026-12-13T16:55:23.524647+00:00",
-          "published_at": "2026-12-07T00:00:00+00:00",
-          "score": 92,
-          "source": "IonQ Technical Blog",
-          "source_type": "watch",
-          "summary": "For CIOs and CISOs, enterprise risk is an ever-present threat. Whether it\u2019s AI-driven attacks, ransomware and polymorphic malware that compromise flat, non-segmented networks or \u201cQ-Day,\u201d the point when cryptographically relevant quantum computers break public-key standards like RSA and ECC \u2013 constant vigilance is required. Federal guidance including NSA\u2019s CNSA 2.0 and OMB Memorandum M-26-15, sets migration timelines for the federal systems each document covers.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "IonQ | The Post-Quantum Perimeter and How IonQ and Elisity Use \u201cZero Trust\u201d to Strengthen Enterprise Cybersecurity",
-          "url": "https://ionq.com/blog/the-post-quantum-perimeter-and-how-ionq-and-elisity-use-zero-trust-to-strengthen-enterprise-cybersecurity"
-        },
-        {
-          "date": "2026-12-04",
-          "key": "https://thequantuminsider.com/2026/12/04/ibm-supports-nsa-call-accelerate-post-quantum-cryptography-migration",
-          "report": "2026-12/2026-12-04-digest.md",
-          "score": 133,
-          "source": "The Quantum Insider",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "IBM Supports NSA Call to Accelerate Post-Quantum Cryptography Migration",
-          "url": "https://thequantuminsider.com/2026/12/04/ibm-supports-nsa-call-accelerate-post-quantum-cryptography-migration"
-        },
-        {
-          "alert_eligible": false,
-          "category": "Crypto Agility",
-          "date": "2026-12-03",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "json_ld:datePublished",
-          "entities": [
-            "Fortanix"
-          ],
-          "historical": true,
-          "key": "https://www.fortanix.com/blog/post-quantum-cryptography-migration-accelerates-amid-cryptanalytic-findings",
-          "observed_at": "2026-12-13T16:55:23.524647+00:00",
-          "published_at": "2026-12-03T00:00:00+00:00",
-          "score": 166,
-          "source": "Fortanix Quantum Security",
-          "source_type": "watch",
-          "summary": "New lattice cryptanalysis doesn't break ML-KEM or ML-DSA. Learn what experts and the NSA advise, and how Fortanix helps accelerate your PQC migration.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Post Quantum Cryptography Migration Accelerates Amid Cryptanalytic Findings",
-          "url": "https://www.fortanix.com/blog/post-quantum-cryptography-migration-accelerates-amid-cryptanalytic-findings"
-        },
-        {
-          "alert_eligible": false,
-          "category": "Crypto Agility",
-          "date": "2026-12-03",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "rss_feed_timestamp:watch",
-          "entities": [
-            "QuSecure"
-          ],
-          "historical": true,
-          "key": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition",
-          "observed_at": "2026-12-13T16:55:23.524647+00:00",
-          "published_at": "2026-12-03T05:00:00+00:00",
-          "score": 128,
-          "source": "QuSecure Press Releases",
-          "source_type": "watch",
-          "summary": "QuSecure advises that organizations should upgrade their most critical systems to post-quantum cryptography (PQC) and crypto-agility now.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Upgrade to Post-Quantum Cryptography and Crypto-Agility Today: QuSecure Responds to NSA's Call for Immediate Transition",
-          "url": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition/"
-        },
-        {
-          "date": "2026-12-03",
-          "key": "https://quantumzeitgeist.com/quantum-safe-systems-nsa-buyers-must",
-          "report": "2026-12/2026-12-03-digest.md",
-          "score": 115,
-          "source": "Quantum Zeitgeist",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "NSA says buyers must demand quantum-safe systems",
-          "url": "https://quantumzeitgeist.com/quantum-safe-systems-nsa-buyers-must"
-        },
-        {
-          "date": "2026-12-02",
-          "key": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition",
-          "report": "2026-12/2026-12-02-digest.md",
-          "score": 128,
-          "source": "QuSecure Press Releases",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Upgrade to Post-Quantum Cryptography and Crypto-Agility Today: QuSecure Responds to NSA's Call for Immediate Transition",
-          "url": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition"
-        },
-        {
-          "alert_eligible": false,
-          "category": "PQC",
-          "date": "2026-12-02",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "rss_feed_timestamp:watch",
-          "entities": [
-            "QuSecure"
-          ],
-          "historical": true,
-          "key": "https://www.qusecure.com/nsa-post-quantum-cryptography-guidance",
-          "observed_at": "2026-12-13T16:55:23.524647+00:00",
-          "published_at": "2026-12-02T09:00:00+00:00",
-          "score": 62,
-          "source": "QuSecure Press Releases",
-          "source_type": "watch",
-          "summary": "NSA advised an immediate move to post-quantum cryptography. What the guidance means, how to start this week, and what to tell the board.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "NSA's Immediate Post-Quantum Cryptography Guidance: What It Means and What to Do Now",
-          "url": "https://www.qusecure.com/nsa-post-quantum-cryptography-guidance/"
-        }
-      ],
-      "evidence_count": 9,
-      "first_seen": "2026-12-02",
-      "historical_evidence_count": 4,
-      "latest_seen": "2026-12-15",
-      "momentum": "declining",
-      "name": "NSA",
-      "prior_count": 5,
-      "priority": "high",
-      "recent_count": 2,
-      "status": "active",
-      "themes": [
-        "PQC / Crypto Agility"
-      ],
-      "type": "government"
     },
     {
       "aliases": [
@@ -6496,7 +6544,7 @@
       "prior_count": 1,
       "priority": "high",
       "recent_count": 0,
-      "status": "active",
+      "status": "quiet",
       "themes": [
         "Quantum Hardware",
         "Quantum Software / Tooling",
@@ -6660,9 +6708,9 @@
       "first_seen": "2026-01-08",
       "historical_evidence_count": 6,
       "latest_seen": "2026-12-03",
-      "momentum": "declining",
+      "momentum": "stable",
       "name": "Wiz",
-      "prior_count": 2,
+      "prior_count": 0,
       "priority": "high",
       "recent_count": 0,
       "status": "quiet",
@@ -7024,6 +7072,79 @@
     },
     {
       "aliases": [
+        "OQS",
+        "liboqs"
+      ],
+      "case_sensitive_aliases": [],
+      "current_evidence_count": 4,
+      "evidence": [
+        {
+          "date": "2026-12-17",
+          "key": "https://pqca.org/blog/2026/liboqs-0-17-0-every-round-3-on-ramp-signature-ready-to-test",
+          "report": "2026-12/2026-12-17-digest.md",
+          "score": 63,
+          "source": "PQCA Blog and News",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "liboqs 0.17.0: every Round 3 on-ramp signature, ready to test",
+          "url": "https://pqca.org/blog/2026/liboqs-0-17-0-every-round-3-on-ramp-signature-ready-to-test"
+        },
+        {
+          "date": "2026-12-09",
+          "key": "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0",
+          "report": "2026-12/2026-12-09-digest.md",
+          "score": 68,
+          "source": "Open Quantum Safe",
+          "themes": [
+            "Quantum Software / Tooling"
+          ],
+          "title": "liboqs version 0.17.0",
+          "url": "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0"
+        },
+        {
+          "date": "2026-12-01",
+          "key": "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0-rc1",
+          "report": "2026-12/2026-12-01-digest.md",
+          "score": 68,
+          "source": "Open Quantum Safe",
+          "themes": [
+            "Quantum Software / Tooling"
+          ],
+          "title": "liboqs version 0.17.0-rc1",
+          "url": "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0-rc1"
+        },
+        {
+          "date": "2026-07-27",
+          "key": "https://pqca.org/blog/2026/leadership-spotlight-qa-with-rodrigo-martin-sanchez-ledesma-oqs-tsc-co-chair",
+          "report": "2026-07/2026-07-27-digest.md",
+          "score": 63,
+          "source": "PQCA Blog and News",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Leadership Spotlight: Q&A With Rodrigo Mart\u00edn S\u00e1nchez-Ledesma, OQS TSC Co-Chair",
+          "url": "https://pqca.org/blog/2026/leadership-spotlight-qa-with-rodrigo-martin-sanchez-ledesma-oqs-tsc-co-chair"
+        }
+      ],
+      "evidence_count": 4,
+      "first_seen": "2026-07-27",
+      "historical_evidence_count": 0,
+      "latest_seen": "2026-12-17",
+      "momentum": "stable",
+      "name": "Open Quantum Safe",
+      "prior_count": 1,
+      "priority": "high",
+      "recent_count": 1,
+      "status": "active",
+      "themes": [
+        "PQC / Crypto Agility",
+        "Quantum Software / Tooling"
+      ],
+      "type": "open-source"
+    },
+    {
+      "aliases": [
         "Booz Allen"
       ],
       "case_sensitive_aliases": [
@@ -7180,67 +7301,6 @@
         "Standards / Government"
       ],
       "type": "standards"
-    },
-    {
-      "aliases": [
-        "OQS",
-        "liboqs"
-      ],
-      "case_sensitive_aliases": [],
-      "current_evidence_count": 3,
-      "evidence": [
-        {
-          "date": "2026-12-09",
-          "key": "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0",
-          "report": "2026-12/2026-12-09-digest.md",
-          "score": 68,
-          "source": "Open Quantum Safe",
-          "themes": [
-            "Quantum Software / Tooling"
-          ],
-          "title": "liboqs version 0.17.0",
-          "url": "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0"
-        },
-        {
-          "date": "2026-12-01",
-          "key": "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0-rc1",
-          "report": "2026-12/2026-12-01-digest.md",
-          "score": 68,
-          "source": "Open Quantum Safe",
-          "themes": [
-            "Quantum Software / Tooling"
-          ],
-          "title": "liboqs version 0.17.0-rc1",
-          "url": "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0-rc1"
-        },
-        {
-          "date": "2026-07-27",
-          "key": "https://pqca.org/blog/2026/leadership-spotlight-qa-with-rodrigo-martin-sanchez-ledesma-oqs-tsc-co-chair",
-          "report": "2026-07/2026-07-27-digest.md",
-          "score": 63,
-          "source": "PQCA Blog and News",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Leadership Spotlight: Q&A With Rodrigo Mart\u00edn S\u00e1nchez-Ledesma, OQS TSC Co-Chair",
-          "url": "https://pqca.org/blog/2026/leadership-spotlight-qa-with-rodrigo-martin-sanchez-ledesma-oqs-tsc-co-chair"
-        }
-      ],
-      "evidence_count": 3,
-      "first_seen": "2026-07-27",
-      "historical_evidence_count": 0,
-      "latest_seen": "2026-12-09",
-      "momentum": "declining",
-      "name": "Open Quantum Safe",
-      "prior_count": 1,
-      "priority": "high",
-      "recent_count": 0,
-      "status": "active",
-      "themes": [
-        "PQC / Crypto Agility",
-        "Quantum Software / Tooling"
-      ],
-      "type": "open-source"
     },
     {
       "aliases": [
@@ -7992,9 +8052,9 @@
       "latest_seen": "2026-12-12",
       "momentum": "declining",
       "name": "Infleqtion",
-      "prior_count": 3,
+      "prior_count": 4,
       "priority": "medium",
-      "recent_count": 2,
+      "recent_count": 1,
       "status": "active",
       "themes": [
         "QEC / Fault Tolerance",
@@ -9825,11 +9885,11 @@
       "first_seen": "2026-03-16",
       "historical_evidence_count": 3,
       "latest_seen": "2026-12-16",
-      "momentum": "rising",
+      "momentum": "stable",
       "name": "Logical qubits",
-      "prior_count": 3,
+      "prior_count": 4,
       "priority": "critical",
-      "recent_count": 5,
+      "recent_count": 4,
       "status": "active",
       "themes": [
         "Patent Intelligence",
@@ -10531,9 +10591,9 @@
       "latest_seen": "2026-12-15",
       "momentum": "declining",
       "name": "Crypto-agility",
-      "prior_count": 9,
+      "prior_count": 6,
       "priority": "critical",
-      "recent_count": 4,
+      "recent_count": 2,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -10686,9 +10746,9 @@
       "first_seen": "2026-06-29",
       "historical_evidence_count": 2,
       "latest_seen": "2026-12-03",
-      "momentum": "declining",
+      "momentum": "stable",
       "name": "ML-DSA",
-      "prior_count": 1,
+      "prior_count": 0,
       "priority": "critical",
       "recent_count": 0,
       "status": "quiet",
@@ -10856,7 +10916,7 @@
       "latest_seen": "2026-12-16",
       "momentum": "declining",
       "name": "ML-KEM",
-      "prior_count": 3,
+      "prior_count": 2,
       "priority": "critical",
       "recent_count": 1,
       "status": "active",
@@ -11457,7 +11517,7 @@
       "latest_seen": "2026-12-04",
       "momentum": "declining",
       "name": "Quantum key distribution",
-      "prior_count": 3,
+      "prior_count": 1,
       "priority": "high",
       "recent_count": 0,
       "status": "quiet",
@@ -12195,6 +12255,6 @@
       "type": "technology"
     }
   ],
-  "updated_at": "2026-12-17T00:12:16.010835+00:00",
+  "updated_at": "2026-12-18T00:16:41.379491+00:00",
   "version": 2
 }

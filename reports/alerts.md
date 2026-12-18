@@ -4,11 +4,11 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-17 00:12 UTC_
+_Updated 2026-12-18 00:16 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 45 | 2 | 11 | 11 | 23 |
+| 46 | 4 | 13 | 9 | 24 |
 
 ## 🔴 Critical theme: AI Security
 
@@ -49,7 +49,7 @@ _Updated 2026-12-17 00:12 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Quantum Networking has critical strategic importance and declining momentum.
+- 🔴 Quantum Networking has critical strategic importance and stable momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Quantum Sensing
@@ -70,22 +70,37 @@ _Updated 2026-12-17 00:12 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Standards / Government has critical strategic importance and rising momentum.
+- 🔴 Standards / Government has critical strategic importance and declining momentum.
 - [Open supporting view](signals.md)
 
-## 🔴 Source failing: DOE Office of Science Updates 🆕
+## 🔴 Source failing: DOE Office of Science Updates
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 88.1% reliability with 9 warning day(s).
+- 🔴 87.1% reliability with 10 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🔴 Source failing: ETSI Quantum Standards News
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 67.3% reliability with 20 warning day(s).
+- 🔴 66.6% reliability with 21 warning day(s).
 - [Open supporting view](source-health.md)
+
+## 🔴 Source failing: IACR ePrint 🆕
+
+- Severity: **critical**
+- Status: **failing**
+- 🔴 95.3% reliability with 1 warning day(s).
+- [Open supporting view](source-health.md)
+
+## 🔴 Vulnerability: QuSecure 🆕
+
+- Severity: **critical**
+- Status: **vulnerability**
+- QuSecure matched a vulnerability event: Peter Shor Joins QuSecure’s Scientific Advisory Board as PQC Migration Accelerates
+- [Open direct evidence](https://thequantuminsider.com/2026/12/17/peter-shor-joins-qusecure-scientific-advisory-board)
+- [Open supporting view](entity-watch.md)
 
 ## 🟠 Actionable signal: AI Security
 
@@ -108,13 +123,6 @@ _Updated 2026-12-17 00:12 UTC_
 - 🎯 Quantum Software / Tooling is actionable with high confidence.
 - [Open supporting view](signals.md)
 
-## 🟠 Actionable signal: Standards / Government
-
-- Severity: **high**
-- Status: **actionable**
-- 🎯 Standards / Government is actionable with high confidence.
-- [Open supporting view](signals.md)
-
 ## 🟠 Changed: Genesis Mission Graduate Fellowship Pilot
 
 - Severity: **high**
@@ -123,7 +131,7 @@ _Updated 2026-12-17 00:12 UTC_
 - [Open direct evidence](https://www.grants.gov/search-results-detail/364033)
 - [Open supporting view](intelligence-changes.md)
 
-## 🟠 Changed: The Genesis Mission: Transforming Science and Energy with AI 🆕
+## 🟠 Changed: The Genesis Mission: Transforming Science and Energy with AI
 
 - Severity: **high**
 - Status: **changed**
@@ -157,14 +165,7 @@ _Updated 2026-12-17 00:12 UTC_
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 9 versus 4 in the prior period.
-- [Open supporting view](signals.md)
-
-## 🟠 Rising momentum: Standards / Government
-
-- Severity: **high**
-- Status: **rising**
-- ↗️ Recent evidence is 8 versus 5 in the prior period.
+- ↗️ Recent evidence is 10 versus 3 in the prior period.
 - [Open supporting view](signals.md)
 
 ## 🟡 Source stale: Accenture Quantum and PQC News
@@ -202,6 +203,13 @@ _Updated 2026-12-17 00:12 UTC_
 - The latest dated item is from 2026-09-24; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
+## 🟡 Source stale: Fortanix Quantum Security 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-12-03; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
 ## 🟡 Source stale: Grants.gov · AI Forge
 
 - Severity: **medium**
@@ -214,6 +222,13 @@ _Updated 2026-12-17 00:12 UTC_
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-10-16; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: Grants.gov · Genesis Mission 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-12-03; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
 ## 🟡 Source stale: Grants.gov · Military AI Pace-Setting Projects
@@ -256,13 +271,6 @@ _Updated 2026-12-17 00:12 UTC_
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-10-15; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: Post-Quantum Cryptography Patents
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-11-26; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
 ## 🟡 Source stale: QuEra Press Releases
