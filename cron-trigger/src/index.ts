@@ -13,7 +13,7 @@ export const SLOTS: Readonly<Record<string, string>> = {
   "5 0 * * *": "daily-research-scout.yml",
   // Weekly synthesis: 8:05 AM Central on Fridays in either CDT (13:05 UTC) or
   // CST (14:05 UTC); the slot before the 8 AM cutoff skips as already published.
-  "5 13,14 * * 5": "weekly-research-synthesis.yml",
+  "5 13,14 * * FRI": "weekly-research-synthesis.yml",
 };
 
 export function workflowFor(cron: string, env: TriggerEnv): string {
