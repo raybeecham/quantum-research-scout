@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-18 19:46 UTC_
+_Updated 2026-12-18 20:45 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -33,7 +33,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Atom Computing News and Research | watch | 100% | 0 | 0 | 2026-12-18 | 2026-12-15 | fresh | 🟢 healthy |
 | BSI Germany Quantum-Safe Guidance | watch | 100% | 0 | 0 | 2026-12-18 | 2026-10-21 | reference | 🟢 healthy |
 | Booz Allen Quantum and PQC | watch | 100% | 0 | 0 | 2026-12-18 | 2026-09-29 | stale | 🟢 healthy |
-| CISA Cybersecurity Advisories | rss | 98% | 0 | 0 | 2026-12-18 | 2026-12-17 | fresh | 🟢 healthy |
+| CISA Cybersecurity Advisories | rss | 98% | 0 | 0 | 2026-12-18 | 2026-12-18 | fresh | 🟢 healthy |
 | Cisco Quantum-Safe Updates | watch | 100% | 0 | 0 | 2026-12-18 | 2026-12-16 | fresh | 🟢 healthy |
 | Cloud and Edge Infrastructure Patents | patent | 100% | 0 | 0 | 2026-12-18 | 2026-12-17 | fresh | 🟢 healthy |
 | Cloudflare Blog | rss | 100% | 0 | 0 | 2026-12-18 | 2026-12-18 | fresh | 🟢 healthy |
@@ -70,7 +70,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | InfoQ Quantum Computing | rss | 100% | 0 | 0 | 2026-12-18 | 2026-11-09 | fresh | 🟢 healthy |
 | Intel Quantum Research | watch | 100% | 0 | 0 | 2026-12-18 | — | reference | 🟢 healthy |
 | IonQ News | rss | 100% | 0 | 0 | 2026-12-18 | 2026-12-16 | fresh | 🟢 healthy |
-| IonQ Technical Blog | watch | 100% | 0 | 0 | 2026-12-18 | 2026-12-17 | fresh | 🟢 healthy |
+| IonQ Technical Blog | watch | 100% | 0 | 0 | 2026-12-18 | 2026-12-18 | fresh | 🟢 healthy |
 | Keyfactor Quantum and Crypto-Agility | watch | 100% | 0 | 0 | 2026-12-18 | 2026-12-15 | fresh | 🟢 healthy |
 | Kubernetes Blog | rss | 100% | 0 | 0 | 2026-12-18 | 2026-12-17 | fresh | 🟢 healthy |
 | Lockheed Martin Quantum Technology | watch | 100% | 0 | 0 | 2026-12-18 | 2026-07-14 | stale | 🟢 healthy |
@@ -118,7 +118,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | USAspending · Quantum Technologies | federal_award | 100% | 0 | 0 | 2026-12-18 | 2026-12-11 | fresh | 🟢 healthy |
 | USAspending · QuantumEAGLe | federal_award | 100% | 0 | 0 | 2026-12-18 | — | unknown | 🟢 healthy |
 | White House Science and Technology Missions | watch | 97% | 0 | 0 | 2026-12-18 | 2026-09-29 | stale | 🟢 healthy |
-| Wiz Post-Quantum Security | watch | 100% | 0 | 0 | 2026-12-18 | 2026-12-03 | fresh | 🟢 healthy |
+| Wiz Post-Quantum Security | watch | 100% | 0 | 0 | 2026-12-18 | 2026-12-03 | stale | 🟢 healthy |
 | arXiv PQC and Quantum-Safe Cryptography | arxiv | 61% | 0 | 0 | 2026-11-10 | 2026-10-28 | standby | ⚪ standby |
 | arXiv Quantum Computing | arxiv | 61% | 0 | 0 | 2026-11-10 | 2026-10-29 | standby | ⚪ standby |
 | arXiv Quantum Networking and Sensing | arxiv | 62% | 0 | 0 | 2026-11-10 | 2026-10-29 | standby | ⚪ standby |
