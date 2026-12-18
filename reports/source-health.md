@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-18 20:45 UTC_
+_Updated 2026-12-18 21:45 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -14,8 +14,8 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 
 | Source | Type | Success rate | Failure days | Advisory days | Last checked | Latest item | Freshness | Status |
 |---|---|---:|---:|---:|---|---|---|---|
-| ETSI Quantum Standards News | watch | 66% | 21 | 0 | 2026-12-18 | 2026-09-24 | stale | 🔴 failing |
-| DOE Office of Science Updates | watch | 86% | 10 | 1 | 2026-12-18 | 2026-12-15 | fresh | 🔴 failing |
+| ETSI Quantum Standards News | watch | 65% | 21 | 0 | 2026-12-18 | 2026-09-24 | stale | 🔴 failing |
+| DOE Office of Science Updates | watch | 85% | 10 | 1 | 2026-12-18 | 2026-12-15 | fresh | 🔴 failing |
 | Department of War Strategic Technology News | watch | 91% | 3 | 0 | 2026-12-18 | 2026-12-16 | fresh | 🟢 healthy |
 | SAM.gov Opportunities | procurement | 97% | 2 | 5 | 2026-12-18 | 2026-12-17 | fresh | 🟠 partial |
 | NIST CSRC News | url | 97% | 2 | 3 | 2026-12-18 | 2026-12-10 | fresh | 🟢 healthy |
@@ -45,7 +45,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | DigiCert Blog | rss | 100% | 0 | 0 | 2026-12-18 | 2026-12-18 | fresh | 🟢 healthy |
 | Distributed Sensing and Smart Dust Patents | patent | 99% | 0 | 0 | 2026-12-18 | 2026-11-19 | stale | 🟢 healthy |
 | Fortanix Quantum Security | watch | 100% | 0 | 0 | 2026-12-18 | 2026-12-03 | stale | 🟢 healthy |
-| Google Quantum AI | watch | 74% | 0 | 0 | 2026-12-18 | 2026-10-15 | fresh | 🟢 healthy |
+| Google Quantum AI | watch | 75% | 0 | 0 | 2026-12-18 | 2026-10-15 | fresh | 🟢 healthy |
 | Google Security Blog | rss | 100% | 0 | 0 | 2026-12-18 | 2026-12-10 | fresh | 🟢 healthy |
 | Grants.gov · AI Forge | grant_opportunity | 100% | 0 | 0 | 2026-12-18 | 2026-07-22 | stale | 🟢 healthy |
 | Grants.gov · Advanced Computing | grant_opportunity | 100% | 0 | 0 | 2026-12-18 | 2026-10-16 | stale | 🟢 healthy |
