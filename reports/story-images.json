@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T21:45:42.828580+00:00",
+  "updated_at": "2026-12-18T22:45:49.637402+00:00",
   "records": {
     "https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws": {
       "image_url": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/11/18/automated-triage-hero-1260x630.jpg",
@@ -205,11 +205,6 @@
       "provenance": "og:image",
       "fetched_at": "2026-12-17T18:45:22.727963+00:00",
       "status": "ok"
-    },
-    "https://www.war.gov/News/News-Stories/Article/Article/4679676/army-launches-first-theater-resupply-autonomous-surface-vessel": {
-      "page_url": "https://www.war.gov/News/News-Stories/Article/Article/4679676/army-launches-first-theater-resupply-autonomous-surface-vessel",
-      "status": "failed",
-      "fetched_at": "2026-12-17T22:45:22.016317+00:00"
     },
     "https://quantumzeitgeist.com/ml-dsa-65-keys-near-accounts": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/near-adds-ml-dsa-65-keys-to-accounts-1200x630.png",
@@ -1229,6 +1224,36 @@
       "provenance": "og:image",
       "fetched_at": "2026-12-12T05:44:55.243590+00:00",
       "status": "ok"
+    },
+    "https://quantumzeitgeist.com/google-quantum-post-security-ships-pixel": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/google-ships-pixel-11-with-post-quantum-security-1000x630.png",
+      "page_url": "https://quantumzeitgeist.com/google-quantum-post-security-ships-pixel",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-18T22:45:49.637402+00:00",
+      "status": "ok"
+    },
+    "https://quantumzeitgeist.com/eigenq-quantum-safe-cybersecurity-carahsoft-distribute": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/carahsoft-distribute-eigenqs-quantum-safe-cybersecurity-1200x630.png",
+      "page_url": "https://quantumzeitgeist.com/eigenq-quantum-safe-cybersecurity-carahsoft-distribute",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-18T22:45:49.637402+00:00",
+      "status": "ok"
+    },
+    "https://quantumzeitgeist.com/universite-grenoble-qec-coherence-scales-quartically": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/quantum-error-correction-coherence-scales-quartically-1200x630.jpg",
+      "page_url": "https://quantumzeitgeist.com/universite-grenoble-qec-coherence-scales-quartically",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-18T22:45:49.637402+00:00",
+      "status": "ok"
+    },
+    "https://www.war.gov/News/News-Stories/Article/Article/4679676/army-launches-first-theater-resupply-autonomous-surface-vessel": {
+      "page_url": "https://www.war.gov/News/News-Stories/Article/Article/4679676/army-launches-first-theater-resupply-autonomous-surface-vessel",
+      "fetched_at": "2026-12-18T22:45:49.637402+00:00",
+      "status": "failed",
+      "reason": "http_403"
     }
   }
 }
