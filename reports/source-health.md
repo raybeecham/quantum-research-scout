@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-18 14:46 UTC_
+_Updated 2026-12-18 15:45 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -70,7 +70,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | InfoQ Quantum Computing | rss | 100% | 0 | 0 | 2026-12-18 | 2026-11-09 | fresh | 🟢 healthy |
 | Intel Quantum Research | watch | 100% | 0 | 0 | 2026-12-18 | — | reference | 🟢 healthy |
 | IonQ News | rss | 100% | 0 | 0 | 2026-12-18 | 2026-12-16 | fresh | 🟢 healthy |
-| IonQ Technical Blog | watch | 100% | 0 | 0 | 2026-12-18 | 2026-12-07 | fresh | 🟢 healthy |
+| IonQ Technical Blog | watch | 100% | 0 | 0 | 2026-12-18 | 2026-12-17 | fresh | 🟢 healthy |
 | Keyfactor Quantum and Crypto-Agility | watch | 100% | 0 | 0 | 2026-12-18 | 2026-12-15 | fresh | 🟢 healthy |
 | Kubernetes Blog | rss | 100% | 0 | 0 | 2026-12-18 | 2026-12-17 | fresh | 🟢 healthy |
 | Lockheed Martin Quantum Technology | watch | 100% | 0 | 0 | 2026-12-18 | 2026-07-14 | stale | 🟢 healthy |

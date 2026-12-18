@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T14:46:16.252998+00:00",
+  "updated_at": "2026-12-18T15:45:31.070157+00:00",
   "records": {
     "https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws": {
       "image_url": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/11/18/automated-triage-hero-1260x630.jpg",
@@ -1167,6 +1167,36 @@
       "publisher": "Quantum Computing Report",
       "provenance": "og:image",
       "fetched_at": "2026-12-12T05:44:55.243590+00:00",
+      "status": "ok"
+    },
+    "https://quantumzeitgeist.com/qbit-post-quantum-cryptography-nist-validates": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/nist-validates-qbit-chip-post-quantum-1200x630.png",
+      "page_url": "https://quantumzeitgeist.com/qbit-post-quantum-cryptography-nist-validates",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-18T15:45:31.070157+00:00",
+      "status": "ok"
+    },
+    "https://ionq.com/blog/encryption-in-depth-what-it-is-how-it-breaks-and-what-comes-next": {
+      "page_url": "https://ionq.com/blog/encryption-in-depth-what-it-is-how-it-breaks-and-what-comes-next",
+      "fetched_at": "2026-12-18T15:45:31.070157+00:00",
+      "status": "failed",
+      "reason": "http_404"
+    },
+    "https://quantumzeitgeist.com/diting-decoder-reduces-quantum-logic-errors": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/diting-decoder-cuts-quantum-logic-errors-by-roughly-20-at-d-1200x630.jpeg",
+      "page_url": "https://quantumzeitgeist.com/diting-decoder-reduces-quantum-logic-errors",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-18T15:45:31.070157+00:00",
+      "status": "ok"
+    },
+    "https://quantumzeitgeist.com/quantum-brilliance-distributed-computing-ways": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/quantum-brilliance-says-it-shows-3-ways-distributed-1200x630.jpg",
+      "page_url": "https://quantumzeitgeist.com/quantum-brilliance-distributed-computing-ways",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-18T15:45:31.070157+00:00",
       "status": "ok"
     }
   }
