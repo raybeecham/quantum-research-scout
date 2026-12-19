@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T04:45:36.441970+00:00",
+  "updated_at": "2026-12-19T05:45:25.905330+00:00",
   "records": {
     "https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws": {
       "image_url": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/11/18/automated-triage-hero-1260x630.jpg",
@@ -222,6 +222,14 @@
       "fetched_at": "2026-12-18T05:44:50.662573+00:00",
       "status": "ok"
     },
+    "https://pqca.org/blog/2026/liboqs-0-17-0-every-round-3-on-ramp-signature-ready-to-test": {
+      "image_url": "https://pqca.org/wp-content/uploads/sites/6/2026/12/PQCA_-Blog-Post-oqs-release-12-15-2026.png",
+      "page_url": "https://pqca.org/blog/2026/liboqs-0-17-0-every-round-3-on-ramp-signature-ready-to-test",
+      "publisher": "PQCA Blog and News",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-18T00:17:22.610024+00:00",
+      "status": "ok"
+    },
     "https://quantumcomputingreport.com/silicon-quantum-computing-and-maybell-quantum-partner-on-modular-cryogenic-infrastructure-for-2027-sydney-deployment": {
       "image_url": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-228-1024x523.png",
       "page_url": "https://quantumcomputingreport.com/silicon-quantum-computing-and-maybell-quantum-partner-on-modular-cryogenic-infrastructure-for-2027-sydney-deployment",
@@ -326,14 +334,6 @@
       "page_url": "https://arxiv.org/abs/2612.26769",
       "status": "unavailable",
       "fetched_at": "2026-12-18T18:45:56.993153+00:00"
-    },
-    "https://pqca.org/blog/2026/liboqs-0-17-0-every-round-3-on-ramp-signature-ready-to-test": {
-      "image_url": "https://pqca.org/wp-content/uploads/sites/6/2026/12/PQCA_-Blog-Post-oqs-release-12-15-2026.png",
-      "page_url": "https://pqca.org/blog/2026/liboqs-0-17-0-every-round-3-on-ramp-signature-ready-to-test",
-      "publisher": "PQCA Blog and News",
-      "provenance": "og:image",
-      "fetched_at": "2026-12-18T00:17:22.610024+00:00",
-      "status": "ok"
     },
     "https://quantumzeitgeist.com/dell-technologies-data-protection-onefs-917": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/dell-plans-post-quantum-data-protection-1200x630.png",
@@ -634,11 +634,6 @@
       "page_url": "https://arxiv.org/abs/2612.23339",
       "status": "unavailable",
       "fetched_at": "2026-12-18T18:45:56.993153+00:00"
-    },
-    "https://www.darpa.mil/news/2026/turning-up-power-amped": {
-      "page_url": "https://www.darpa.mil/news/2026/turning-up-power-amped",
-      "status": "unavailable",
-      "fetched_at": "2026-12-18T04:45:37.814075+00:00"
     },
     "https://arxiv.org/abs/2612.23993": {
       "page_url": "https://arxiv.org/abs/2612.23993",
@@ -1293,6 +1288,11 @@
       "provenance": "og:image",
       "fetched_at": "2026-12-12T05:44:55.243590+00:00",
       "status": "ok"
+    },
+    "https://www.darpa.mil/news/2026/turning-up-power-amped": {
+      "page_url": "https://www.darpa.mil/news/2026/turning-up-power-amped",
+      "fetched_at": "2026-12-19T05:45:25.905330+00:00",
+      "status": "unavailable"
     }
   }
 }
