@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T23:46:06.988362+00:00",
+  "updated_at": "2026-12-19T00:10:45.814174+00:00",
   "records": {
     "https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws": {
       "image_url": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/11/18/automated-triage-hero-1260x630.jpg",
@@ -145,11 +145,6 @@
       "fetched_at": "2026-12-18T22:45:49.637402+00:00",
       "status": "ok"
     },
-    "https://ionq.com/blog/encryption-in-depth-what-it-is-how-it-breaks-and-what-comes-next": {
-      "page_url": "https://ionq.com/blog/encryption-in-depth-what-it-is-how-it-breaks-and-what-comes-next",
-      "status": "failed",
-      "fetched_at": "2026-12-18T15:45:31.070157+00:00"
-    },
     "https://thequantuminsider.com/2026/12/18/classiq-inserimex-vietnam-quantum-programme-partnership": {
       "image_url": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-18_15-48.png",
       "page_url": "https://thequantuminsider.com/2026/12/18/classiq-inserimex-vietnam-quantum-programme-partnership",
@@ -157,6 +152,11 @@
       "provenance": "og:image",
       "fetched_at": "2026-12-18T11:45:16.626151+00:00",
       "status": "ok"
+    },
+    "https://ionq.com/blog/encryption-in-depth-what-it-is-how-it-breaks-and-what-comes-next": {
+      "page_url": "https://ionq.com/blog/encryption-in-depth-what-it-is-how-it-breaks-and-what-comes-next",
+      "status": "failed",
+      "fetched_at": "2026-12-18T15:45:31.070157+00:00"
     },
     "https://quantumcomputingreport.com/planqc-uk-leads-nearly-14-million-17-9m-usd-proqure-consortium-to-construct-1000-qubit-ytterbium-171-neutral-atom-testbed": {
       "image_url": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-214.png",
@@ -1252,6 +1252,46 @@
       "publisher": "Quantum Computing Report",
       "provenance": "og:image",
       "fetched_at": "2026-12-12T05:44:55.243590+00:00",
+      "status": "ok"
+    },
+    "https://quantumcomputingreport.com/silicon-quantum-computing-and-maybell-quantum-partner-on-modular-cryogenic-infrastructure-for-2027-sydney-deployment": {
+      "image_url": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-228-1024x523.png",
+      "page_url": "https://quantumcomputingreport.com/silicon-quantum-computing-and-maybell-quantum-partner-on-modular-cryogenic-infrastructure-for-2027-sydney-deployment",
+      "publisher": "Quantum Computing Report",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-19T00:10:45.814174+00:00",
+      "status": "ok"
+    },
+    "https://quantumcomputingreport.com/sparrow-quantum-completes-first-asian-hardware-installation-at-singapores-centre-for-quantum-technologies": {
+      "image_url": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-224-1024x667.png",
+      "page_url": "https://quantumcomputingreport.com/sparrow-quantum-completes-first-asian-hardware-installation-at-singapores-centre-for-quantum-technologies",
+      "publisher": "Quantum Computing Report",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-19T00:10:45.814174+00:00",
+      "status": "ok"
+    },
+    "https://pqshield.com/events/pqshield-at-ces-2027-closing-the-readiness-gap-through-collaboration": {
+      "image_url": "https://pqshield.com/wp-content/uploads/2026/12/PQS_LI_CES.jpg",
+      "page_url": "https://pqshield.com/events/pqshield-at-ces-2027-closing-the-readiness-gap-through-collaboration",
+      "publisher": "PQShield",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-19T00:10:45.814174+00:00",
+      "status": "ok"
+    },
+    "https://quantumcomputingreport.com/google-quantum-ai-and-kth-estimate-parallelized-quantum-fleet-could-cut-secp256k1-on-spend-attack-time-to-21-seconds": {
+      "image_url": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-226-1024x576.png",
+      "page_url": "https://quantumcomputingreport.com/google-quantum-ai-and-kth-estimate-parallelized-quantum-fleet-could-cut-secp256k1-on-spend-attack-time-to-21-seconds",
+      "publisher": "Quantum Computing Report",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-19T00:10:45.814174+00:00",
+      "status": "ok"
+    },
+    "https://thequantuminsider.com/2026/12/18/quantum-machines-elevate-quantum-ibm-chip-testbed-new-mexico": {
+      "image_url": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-18_19-26.png",
+      "page_url": "https://thequantuminsider.com/2026/12/18/quantum-machines-elevate-quantum-ibm-chip-testbed-new-mexico",
+      "publisher": "The Quantum Insider",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-19T00:10:45.814174+00:00",
       "status": "ok"
     }
   }

@@ -309,12 +309,12 @@
     },
     {
       "confidence": "high",
-      "evidence_count": 7,
+      "evidence_count": 8,
       "historical_evidence_count": 6,
-      "latest_evidence_at": "2026-12-07",
+      "latest_evidence_at": "2026-12-18",
       "name": "IonQ",
       "priority": "high",
-      "source_count": 2,
+      "source_count": 3,
       "stage": "pilot",
       "stage_label": "Pilot / Testing",
       "stage_rank": 4,
@@ -333,6 +333,21 @@
           "source": "IonQ Technical Blog",
           "title": "IonQ | Innovating, Manufacturing, and Scaling: Highlights from IonQ Investor Day 2026",
           "url": "https://ionq.com/blog/innovating-manufacturing-and-scaling-highlights-from-ionq-investor-day-2026"
+        },
+        {
+          "date": "2026-12-18",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "pqc"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "Quantum Computing Report",
+          "title": "Help AG Partners with IonQ to Integrate PQC and QKD into Quantum 360 Managed Security Offering",
+          "url": "https://quantumcomputingreport.com/help-ag-partners-with-ionq-to-integrate-pqc-and-qkd-into-quantum-360-managed-security-offering"
         },
         {
           "date": "2026-12-07",
@@ -434,9 +449,9 @@
     },
     {
       "confidence": "high",
-      "evidence_count": 12,
+      "evidence_count": 13,
       "historical_evidence_count": 0,
-      "latest_evidence_at": "2026-12-04",
+      "latest_evidence_at": "2026-12-18",
       "name": "PQShield",
       "priority": "high",
       "source_count": 2,
@@ -505,6 +520,21 @@
           "url": "https://pqshield.com/eudi-wallet-security-and-quantum-readiness"
         },
         {
+          "date": "2026-12-18",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "cryptographic resilience"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "PQShield",
+          "title": "Why critical infrastructure can\u2019t afford to wait on cryptographic resilience",
+          "url": "https://pqshield.com/why-critical-infrastructure-cant-afford-to-wait-on-cryptographic-resilience"
+        },
+        {
           "date": "2026-12-02",
           "date_confidence": "unknown",
           "date_kind": "unknown",
@@ -548,21 +578,6 @@
           "source": "PQShield",
           "title": "How to evaluate a post-quantum cryptography provider: 10 questions to ask",
           "url": "https://pqshield.com/post-quantum-cryptography-provider"
-        },
-        {
-          "date": "2026-10-19",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "PQShield",
-          "title": "The BSI\u2019s new post-quantum roadmap \u2013 a race against quantum and AI",
-          "url": "https://pqshield.com/the-bsis-new-post-quantum-roadmap-a-race-against-quantum-and-ai"
         }
       ],
       "type": "company"
@@ -2547,6 +2562,6 @@
     "not_assessed": 18,
     "organizations": 43
   },
-  "updated_at": "2026-12-18T00:16:42.552905+00:00",
+  "updated_at": "2026-12-19T00:10:04.029242+00:00",
   "version": 1
 }

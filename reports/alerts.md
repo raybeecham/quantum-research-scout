@@ -4,11 +4,11 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-18 00:16 UTC_
+_Updated 2026-12-19 00:10 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 46 | 4 | 13 | 9 | 24 |
+| 49 | 4 | 12 | 12 | 25 |
 
 ## 🔴 Critical theme: AI Security
 
@@ -77,24 +77,17 @@ _Updated 2026-12-18 00:16 UTC_
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 87.1% reliability with 10 warning day(s).
+- 🔴 85.3% reliability with 11 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🔴 Source failing: ETSI Quantum Standards News
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 66.6% reliability with 21 warning day(s).
+- 🔴 65.3% reliability with 22 warning day(s).
 - [Open supporting view](source-health.md)
 
-## 🔴 Source failing: IACR ePrint 🆕
-
-- Severity: **critical**
-- Status: **failing**
-- 🔴 95.3% reliability with 1 warning day(s).
-- [Open supporting view](source-health.md)
-
-## 🔴 Vulnerability: QuSecure 🆕
+## 🔴 Vulnerability: QuSecure
 
 - Severity: **critical**
 - Status: **vulnerability**
@@ -123,6 +116,14 @@ _Updated 2026-12-18 00:16 UTC_
 - 🎯 Quantum Software / Tooling is actionable with high confidence.
 - [Open supporting view](signals.md)
 
+## 🟠 Changed: (C5ISRT), INTEGRATED TECHNOLOGY, AUTOMATION, UNCREWED AUTONOMOUS SYSTEM (UXS), COUNTER UNCREWED AUTONOMOUS SYSTEM (CUXS), SECURITY, AND NETWORK TECHNOLOGY SUPPORT 🆕
+
+- Severity: **high**
+- Status: **changed**
+- reported amount · authority authoritative · 600838.0
+- [Open direct evidence](https://www.usaspending.gov/award/CONT_AWD_N6133126F0075_9700_N6133126D0008_9700)
+- [Open supporting view](intelligence-changes.md)
+
 ## 🟠 Changed: Genesis Mission Graduate Fellowship Pilot
 
 - Severity: **high**
@@ -147,6 +148,22 @@ _Updated 2026-12-18 00:16 UTC_
 - [Open direct evidence](https://www.grants.gov/search-results-detail/361526)
 - [Open supporting view](intelligence-changes.md)
 
+## 🟠 Partnership: IonQ 🆕
+
+- Severity: **high**
+- Status: **partnership**
+- IonQ matched a partnership event: Help AG Partners with IonQ to Integrate PQC and QKD into Quantum 360 Managed Security Offering
+- [Open direct evidence](https://quantumcomputingreport.com/help-ag-partners-with-ionq-to-integrate-pqc-and-qkd-into-quantum-360-managed-security-offering)
+- [Open supporting view](entity-watch.md)
+
+## 🟠 Partnership: PQShield 🆕
+
+- Severity: **high**
+- Status: **partnership**
+- PQShield matched a partnership event: PQShield at CES 2027 – closing the readiness gap through collaboration
+- [Open direct evidence](https://pqshield.com/events/pqshield-at-ces-2027-closing-the-readiness-gap-through-collaboration)
+- [Open supporting view](entity-watch.md)
+
 ## 🟠 Rising momentum: AI Security
 
 - Severity: **high**
@@ -165,7 +182,7 @@ _Updated 2026-12-18 00:16 UTC_
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 10 versus 3 in the prior period.
+- ↗️ Recent evidence is 11 versus 3 in the prior period.
 - [Open supporting view](signals.md)
 
 ## 🟡 Source stale: Accenture Quantum and PQC News
@@ -203,7 +220,7 @@ _Updated 2026-12-18 00:16 UTC_
 - The latest dated item is from 2026-09-24; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: Fortanix Quantum Security 🆕
+## 🟡 Source stale: Fortanix Quantum Security
 
 - Severity: **medium**
 - Status: **stale**
@@ -224,7 +241,7 @@ _Updated 2026-12-18 00:16 UTC_
 - The latest dated item is from 2026-10-16; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: Grants.gov · Genesis Mission 🆕
+## 🟡 Source stale: Grants.gov · Genesis Mission
 
 - Severity: **medium**
 - Status: **stale**
@@ -334,4 +351,11 @@ _Updated 2026-12-18 00:16 UTC_
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-09-29; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: Wiz Post-Quantum Security 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-12-03; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)

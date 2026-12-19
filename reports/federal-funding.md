@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Federal Missions](federal-missions.md) · [Patent Intelligence](patents.md)
 
-_Updated 2026-12-18 00:06 UTC_
+_Updated 2026-12-19 00:06 UTC_
 
 Official federal awards and opportunities admitted through explicit mission-name or in-scope technology evidence. Weak query and agency/domain inferences are quarantined.
 
@@ -16,8 +16,8 @@ USAspending records describe reported awards; Grants.gov and SAM.gov records des
 - Opportunity radar: **3 mission-linked**, **1 closing within 30 days**, **0 new since yesterday**
 - Mission-linked records: **23**
 - Missions with activity: **5 of 10**
-- Named recipients and contractors: **325**
-- Known reported award value: **$1.71B**
+- Named recipients and contractors: **326**
+- Known reported award value: **$1.72B**
 
 ## Opportunity Radar
 
@@ -119,6 +119,7 @@ Momentum compares collected awards in the latest 365 days with the preceding 365
 | DELOITTE CONSULTING LLP | UEI CKV2L9GZKJK3 | **40 · DEVELOPING** | Established Incumbent | Rising | 3 | $2.8M | Department of Health and Human Services, Pension Benefit Guaranty Corporation | Not linked | 0 |
 | REGENTS OF THE UNIVERSITY OF CALIFORNIA, THE | UEI GS3YEVSS12N6 | **40 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $2.5M | Department of Energy, National Science Foundation | Not linked | 1 |
 | UNIVERSITY OF ILLINOIS | UEI Y8CWNJRCNN91 | **39 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $2.7M | National Science Foundation | Not linked | 0 |
+| FCN, INC. | UEI JEANDJTZ8HJ3 | **38 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $16.8M | Department of Homeland Security, Department of the Treasury | Not linked | 0 |
 | UNIVERSITY OF TEXAS AT AUSTIN | UEI V6AFQPN18437 | **38 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $5.7M | National Science Foundation | Not linked | 0 |
 | UNIVERSITY OF ALABAMA | UEI RCNJEHZ83EV6 | **38 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $2.1M | National Science Foundation | Not linked | 0 |
 | SCIENCE APPLICATIONS INTERNATIONAL CORPORATION | UEI MMLKPW9JLX64 | **37 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $10.6M | Department of Commerce, Department of Homeland Security | Not linked | 0 |
@@ -132,7 +133,6 @@ Momentum compares collected awards in the latest 365 days with the preceding 365
 | MASSACHUSETTS INSTITUTE OF TECHNOLOGY | UEI E2NYLCDML6V1 | **34 · DEVELOPING** | Emerging Entrant | New Entrant | 2 | $1.2M | National Science Foundation | Not linked | 1 |
 | ACCENTURE FEDERAL SERVICES LLC | UEI C47BNA8GM833 | **33 · DEVELOPING** | Emerging Entrant | New Entrant | 2 | $28.7M | Department of Energy, General Services Administration | Not linked | 0 |
 | DELOITTE & TOUCHE LLP | UEI F9KSDU7L9VP6 | **33 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $2.8M | Department of the Treasury, Social Security Administration | Not linked | 0 |
-| NORTH CAROLINA STATE UNIVERSITY | UEI U3NVH931QJJ3 | **33 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $1.2M | National Science Foundation | Not linked | 0 |
 
 ## Recipient and Contractor Patent Connections
 
