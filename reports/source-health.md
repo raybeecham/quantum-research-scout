@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-19 09:45 UTC_
+_Updated 2026-12-19 10:46 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -15,7 +15,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Source | Type | Success rate | Failure days | Advisory days | Last checked | Latest item | Freshness | Status |
 |---|---|---:|---:|---:|---|---|---|---|
 | ETSI Quantum Standards News | watch | 65% | 22 | 0 | 2026-12-19 | 2026-09-24 | stale | 🔴 failing |
-| DOE Office of Science Updates | watch | 85% | 11 | 1 | 2026-12-19 | 2026-12-15 | fresh | 🔴 failing |
+| DOE Office of Science Updates | watch | 84% | 11 | 1 | 2026-12-19 | 2026-12-15 | fresh | 🔴 failing |
 | SAM.gov Opportunities | procurement | 97% | 2 | 4 | 2026-12-19 | 2026-12-17 | fresh | 🟢 healthy |
 | NIST CSRC News | url | 97% | 2 | 3 | 2026-12-19 | 2026-12-10 | fresh | 🟢 healthy |
 | Department of War Strategic Technology News | watch | 91% | 2 | 0 | 2026-12-19 | 2026-12-16 | fresh | 🟢 healthy |
@@ -95,7 +95,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | QuSecure Press Releases | watch | 100% | 0 | 0 | 2026-12-19 | 2026-12-17 | fresh | 🟢 healthy |
 | Quantinuum News | url | 100% | 0 | 0 | 2026-12-19 | 2026-12-15 | fresh | 🟢 healthy |
 | Quantum Computing Report | rss | 97% | 0 | 0 | 2026-12-19 | 2026-12-19 | fresh | 🟢 healthy |
-| Quantum Journal | rss | 96% | 0 | 0 | 2026-12-19 | 2026-12-18 | fresh | 🟢 healthy |
+| Quantum Journal | rss | 96% | 0 | 0 | 2026-12-19 | 2026-12-18 | fresh | 🔴 failing |
 | Quantum Zeitgeist | rss | 99% | 0 | 0 | 2026-12-19 | 2026-12-19 | fresh | 🟢 healthy |
 | SandboxAQ Blog | url | 100% | 0 | 0 | 2026-12-19 | 2026-12-17 | fresh | 🟢 healthy |
 | Strategic AI Systems Patents | patent | 99% | 0 | 0 | 2026-12-19 | 2026-12-17 | fresh | 🟢 healthy |
@@ -134,7 +134,7 @@ RSS and API are measured separately. Standby means no API request was made; work
 ## Operational Coverage
 
 - Coverage status: **WATCH**
-- Healthy sources: **103** of **108**
+- Healthy sources: **102** of **108**
 - Partial-coverage sources: **0**
 - Critical sources failing: **0**
 
