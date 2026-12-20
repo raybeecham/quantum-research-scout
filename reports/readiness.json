@@ -174,8 +174,8 @@
     },
     {
       "confidence": "high",
-      "evidence_count": 14,
-      "historical_evidence_count": 0,
+      "evidence_count": 27,
+      "historical_evidence_count": 13,
       "latest_evidence_at": "2026-12-16",
       "name": "Cisco",
       "priority": "high",
@@ -290,27 +290,27 @@
           "url": "https://blogs.cisco.com/developer/automating-post-quantum-ipsec-on-cisco-routers-ipsec-series-part-12"
         },
         {
-          "date": "2026-09-22",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
+          "date": "2026-09-28",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "historical": true,
           "matched_patterns": [
-            "pqc"
+            "post-quantum"
           ],
           "observed_stage": "awareness",
           "observed_stage_label": "Awareness",
           "rank": 1,
           "source": "Cisco Quantum-Safe Updates",
-          "title": "PQC for Dummies\u2014Cisco Special Edition: Why we wrote it",
-          "url": "https://blogs.cisco.com/networking/pqc-for-dummies-cisco-special-edition-why-we-wrote-it"
+          "title": "Automating Post-Quantum IPsec on Cisco Routers - IPsec Series, Part 12",
+          "url": "https://blogs.cisco.com/cisco-devnet/automating-post-quantum-ipsec-on-cisco-routers-ipsec-series-part-12"
         }
       ],
       "type": "company"
     },
     {
       "confidence": "high",
-      "evidence_count": 8,
-      "historical_evidence_count": 6,
+      "evidence_count": 9,
+      "historical_evidence_count": 7,
       "latest_evidence_at": "2026-12-18",
       "name": "IonQ",
       "priority": "high",
@@ -333,6 +333,21 @@
           "source": "IonQ Technical Blog",
           "title": "IonQ | Innovating, Manufacturing, and Scaling: Highlights from IonQ Investor Day 2026",
           "url": "https://ionq.com/blog/innovating-manufacturing-and-scaling-highlights-from-ionq-investor-day-2026"
+        },
+        {
+          "date": "2026-12-18",
+          "date_confidence": "high",
+          "date_kind": "unknown",
+          "historical": true,
+          "matched_patterns": [
+            "quantum-safe"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "IonQ Technical Blog",
+          "title": "IonQ | Quantum-Safe Security Is Becoming a Core Skill for Security Teams",
+          "url": "https://ionq.com/blog/quantum-safe-security-is-becoming-a-core-skill-for-security-teams"
         },
         {
           "date": "2026-12-18",
@@ -428,21 +443,6 @@
           "source": "IonQ Technical Blog",
           "title": "IonQ | PQC Migration Timelines: The Four Clocks That Don't Agree",
           "url": "https://ionq.com/blog/the-four-clocks-of-pqc-migration-and-why-they-dont-agree"
-        },
-        {
-          "date": "2026-09-08",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "quantum-safe"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "QuantumNews.ai",
-          "title": "IonQ and Congruity360 Execute $8.18 Million Commercial Quantum-Safe Network Agreement",
-          "url": "https://quantumcomputingreport.com/ionq-and-congruity360-execute-8-18-million-commercial-quantum-safe-network-agreement"
         }
       ],
       "type": "company"
@@ -584,8 +584,8 @@
     },
     {
       "confidence": "high",
-      "evidence_count": 32,
-      "historical_evidence_count": 21,
+      "evidence_count": 31,
+      "historical_evidence_count": 20,
       "latest_evidence_at": "2026-12-17",
       "name": "QuSecure",
       "priority": "high",
@@ -623,22 +623,6 @@
           "source": "QuSecure Press Releases",
           "title": "When Encryption Breaks: Why Cryptographic Agility Is the Answer",
           "url": "https://www.qusecure.com/when-encryption-breaks/"
-        },
-        {
-          "date": "2026-08-28",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "historical": true,
-          "matched_patterns": [
-            "pilot",
-            "trial"
-          ],
-          "observed_stage": "pilot",
-          "observed_stage_label": "Pilot / Testing",
-          "rank": 4,
-          "source": "QuSecure Press Releases",
-          "title": "Case Study: Oil and Gas Operator Validates Post-Quantum Encryption on Systems With No Migration Path",
-          "url": "https://www.qusecure.com/oil-gas-critical-infrastructure-post-quantum-case-study/"
         },
         {
           "date": "2026-12-07",
@@ -714,14 +698,30 @@
           "source": "QuSecure Press Releases",
           "title": "Upgrade to Post-Quantum Cryptography and Crypto-Agility Today: QuSecure Responds to NSA's Call for Immediate Transition",
           "url": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition"
+        },
+        {
+          "date": "2026-09-02",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "historical": true,
+          "matched_patterns": [
+            "readiness",
+            "crypto-agility"
+          ],
+          "observed_stage": "planning",
+          "observed_stage_label": "Planning",
+          "rank": 3,
+          "source": "QuSecure Press Releases",
+          "title": "QuSecure Delivers Field-Ready Post-Quantum Cryptography and Crypto-Agility for U.S. Army at Project Convergence Capstone 6",
+          "url": "https://www.qusecure.com/qusecure-army-project-convergence-capstone-6-trl-7/"
         }
       ],
       "type": "company"
     },
     {
       "confidence": "medium",
-      "evidence_count": 18,
-      "historical_evidence_count": 18,
+      "evidence_count": 17,
+      "historical_evidence_count": 17,
       "latest_evidence_at": "2026-12-03",
       "name": "Fortanix",
       "priority": "high",
@@ -967,83 +967,6 @@
         }
       ],
       "type": "company"
-    },
-    {
-      "confidence": "high",
-      "evidence_count": 4,
-      "historical_evidence_count": 4,
-      "latest_evidence_at": "2026-08-27",
-      "name": "Accenture / Accenture Federal Services",
-      "priority": "high",
-      "source_count": 2,
-      "stage": "planning",
-      "stage_label": "Planning",
-      "stage_rank": 3,
-      "supporting_evidence": [
-        {
-          "date": null,
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": true,
-          "matched_patterns": [
-            "crypto-agility"
-          ],
-          "observed_stage": "planning",
-          "observed_stage_label": "Planning",
-          "rank": 3,
-          "source": "Accenture Quantum and PQC News",
-          "title": "QuSecure and Accenture Team in First Successful Multi-Orbit Communications Link Showcasing Post-Quantum Crypto Modernization",
-          "url": "https://newsroom.accenture.com/news/2023/qusecure-and-accenture-team-in-first-successful-multi-orbit-communications-link-showcasing-post-quantum-crypto-modernization"
-        },
-        {
-          "date": null,
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": true,
-          "matched_patterns": [
-            "crypto agility"
-          ],
-          "observed_stage": "planning",
-          "observed_stage_label": "Planning",
-          "rank": 3,
-          "source": "Accenture Quantum and PQC News",
-          "title": "Accenture Invests in QuSecure to Protect Against Future Quantum Threats with Crypto Agility",
-          "url": "https://newsroom.accenture.com/news/2025/accenture-invests-in-qusecure-to-protect-against-future-quantum-threats-with-crypto-agility"
-        },
-        {
-          "date": "2026-08-27",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "historical": true,
-          "matched_patterns": [
-            "pqc"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "QuSecure Press Releases",
-          "title": "World Economic Forum Cites QuSecure's Multi-Orbit Link in Its Quantum Roadmap for ICT Leaders",
-          "url": "https://www.qusecure.com/wef-quantum-technologies-ict-leaders/"
-        },
-        {
-          "date": null,
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": true,
-          "matched_patterns": [
-            "post-quantum",
-            "pqc",
-            "quantum safe"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "Accenture Quantum and PQC News",
-          "title": "Banco Sabadell Collaborates with Accenture and QuSecure to Advance Quantum Safe Infrastructure",
-          "url": "https://newsroom.accenture.com/news/2024/banco-sabadell-collaborates-with-accenture-and-qusecure-to-advance-quantum-safe-infrastructure"
-        }
-      ],
-      "type": "consulting"
     },
     {
       "confidence": "high",
@@ -1305,8 +1228,8 @@
     },
     {
       "confidence": "high",
-      "evidence_count": 13,
-      "historical_evidence_count": 3,
+      "evidence_count": 14,
+      "historical_evidence_count": 4,
       "latest_evidence_at": "2026-12-15",
       "name": "Keyfactor",
       "priority": "high",
@@ -1421,27 +1344,27 @@
           "url": "https://www.keyfactor.com/blog/the-nsas-six-immediate-actions-to-pqc-action-1"
         },
         {
-          "date": "2026-12-10",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
+          "date": "2026-12-15",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "historical": true,
           "matched_patterns": [
-            "post-quantum"
+            "pqc"
           ],
           "observed_stage": "awareness",
           "observed_stage_label": "Awareness",
           "rank": 1,
           "source": "Keyfactor Quantum and Crypto-Agility",
-          "title": "Traditional X.509 vs Merkle Tree Certificates: What Changes in a Post-Quantum World",
-          "url": "https://www.keyfactor.com/blog/traditional-x-509-vs-merkle-tree-certificates"
+          "title": "The NSA's Six Immediate Actions to PQC: Action 1",
+          "url": "https://www.keyfactor.com/blog/the-nsas-six-immediate-actions-to-pqc-action-1/"
         }
       ],
       "type": "company"
     },
     {
       "confidence": "high",
-      "evidence_count": 10,
-      "historical_evidence_count": 4,
+      "evidence_count": 12,
+      "historical_evidence_count": 6,
       "latest_evidence_at": "2026-12-17",
       "name": "NSA",
       "priority": "high",
@@ -1496,6 +1419,22 @@
           "url": "https://quantumzeitgeist.com/peter-shor-joins-qusecure-nsa-post"
         },
         {
+          "date": "2026-12-17",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "historical": true,
+          "matched_patterns": [
+            "post-quantum",
+            "pqc"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "QuSecure Press Releases",
+          "title": "MIT Mathematician and Quantum Codebreaking Pioneer Peter Shor Joins QuSecure as NSA Calls for Immediate Post-Quantum Migration",
+          "url": "https://www.qusecure.com/peter-shor-joins-qusecure-scientific-advisory-board/"
+        },
+        {
           "date": "2026-12-15",
           "date_confidence": "unknown",
           "date_kind": "unknown",
@@ -1509,6 +1448,21 @@
           "source": "Keyfactor Quantum and Crypto-Agility",
           "title": "The NSA's Six Immediate Actions to PQC: Action 1",
           "url": "https://www.keyfactor.com/blog/the-nsas-six-immediate-actions-to-pqc-action-1"
+        },
+        {
+          "date": "2026-12-15",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "historical": true,
+          "matched_patterns": [
+            "pqc"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "Keyfactor Quantum and Crypto-Agility",
+          "title": "The NSA's Six Immediate Actions to PQC: Action 1",
+          "url": "https://www.keyfactor.com/blog/the-nsas-six-immediate-actions-to-pqc-action-1/"
         },
         {
           "date": "2026-12-15",
@@ -1540,37 +1494,6 @@
           "source": "IonQ Technical Blog",
           "title": "IonQ | The Post-Quantum Perimeter and How IonQ and Elisity Use \u201cZero Trust\u201d to Strengthen Enterprise Cybersecurity",
           "url": "https://ionq.com/blog/the-post-quantum-perimeter-and-how-ionq-and-elisity-use-zero-trust-to-strengthen-enterprise-cybersecurity"
-        },
-        {
-          "date": "2026-12-04",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "The Quantum Insider",
-          "title": "IBM Supports NSA Call to Accelerate Post-Quantum Cryptography Migration",
-          "url": "https://thequantuminsider.com/2026/12/04/ibm-supports-nsa-call-accelerate-post-quantum-cryptography-migration"
-        },
-        {
-          "date": "2026-12-03",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "historical": true,
-          "matched_patterns": [
-            "post quantum",
-            "pqc"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "Fortanix Quantum Security",
-          "title": "Post Quantum Cryptography Migration Accelerates Amid Cryptanalytic Findings",
-          "url": "https://www.fortanix.com/blog/post-quantum-cryptography-migration-accelerates-amid-cryptanalytic-findings"
         }
       ],
       "type": "government"
@@ -1664,6 +1587,68 @@
         }
       ],
       "type": "company"
+    },
+    {
+      "confidence": "medium",
+      "evidence_count": 3,
+      "historical_evidence_count": 3,
+      "latest_evidence_at": null,
+      "name": "Accenture / Accenture Federal Services",
+      "priority": "high",
+      "source_count": 1,
+      "stage": "planning",
+      "stage_label": "Planning",
+      "stage_rank": 3,
+      "supporting_evidence": [
+        {
+          "date": null,
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": true,
+          "matched_patterns": [
+            "crypto-agility"
+          ],
+          "observed_stage": "planning",
+          "observed_stage_label": "Planning",
+          "rank": 3,
+          "source": "Accenture Quantum and PQC News",
+          "title": "QuSecure and Accenture Team in First Successful Multi-Orbit Communications Link Showcasing Post-Quantum Crypto Modernization",
+          "url": "https://newsroom.accenture.com/news/2023/qusecure-and-accenture-team-in-first-successful-multi-orbit-communications-link-showcasing-post-quantum-crypto-modernization"
+        },
+        {
+          "date": null,
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": true,
+          "matched_patterns": [
+            "crypto agility"
+          ],
+          "observed_stage": "planning",
+          "observed_stage_label": "Planning",
+          "rank": 3,
+          "source": "Accenture Quantum and PQC News",
+          "title": "Accenture Invests in QuSecure to Protect Against Future Quantum Threats with Crypto Agility",
+          "url": "https://newsroom.accenture.com/news/2025/accenture-invests-in-qusecure-to-protect-against-future-quantum-threats-with-crypto-agility"
+        },
+        {
+          "date": null,
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": true,
+          "matched_patterns": [
+            "post-quantum",
+            "pqc",
+            "quantum safe"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "Accenture Quantum and PQC News",
+          "title": "Banco Sabadell Collaborates with Accenture and QuSecure to Advance Quantum Safe Infrastructure",
+          "url": "https://newsroom.accenture.com/news/2024/banco-sabadell-collaborates-with-accenture-and-qusecure-to-advance-quantum-safe-infrastructure"
+        }
+      ],
+      "type": "consulting"
     },
     {
       "confidence": "medium",
@@ -2562,6 +2547,6 @@
     "not_assessed": 18,
     "organizations": 43
   },
-  "updated_at": "2026-12-20T00:11:21.785915+00:00",
+  "updated_at": "2026-12-20T08:56:49.784980+00:00",
   "version": 1
 }

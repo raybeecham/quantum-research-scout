@@ -1,5 +1,5 @@
 {
-  "as_of_date": "2026-12-19",
+  "as_of_date": "2026-12-20",
   "milestones": [
     {
       "authority": "NIST",
@@ -113,7 +113,7 @@
       "configured_status": "planned",
       "date_label": "2026-07-22",
       "date_precision": "exact",
-      "days_remaining": -150,
+      "days_remaining": -151,
       "id": "federal-pqc-leads",
       "kind": "deadline",
       "source_url": "https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/",
@@ -130,7 +130,7 @@
       "configured_status": "planned",
       "date_label": "2026-10-22",
       "date_precision": "exact",
-      "days_remaining": -58,
+      "days_remaining": -59,
       "id": "federal-pqc-migration-plans",
       "kind": "deadline",
       "source_url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf",
@@ -148,7 +148,7 @@
       "configured_status": "planned",
       "date_label": "2026-12-19",
       "date_precision": "exact",
-      "days_remaining": 0,
+      "days_remaining": -1,
       "id": "far-pqc-proposed-rule",
       "kind": "procurement",
       "source_url": "https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/",
@@ -159,7 +159,7 @@
         "FIPS 204",
         "FIPS 205"
       ],
-      "timing": "due_soon",
+      "timing": "overdue",
       "title": "Proposed FAR rule for PQC-capable covered contractors"
     },
     {
@@ -167,7 +167,7 @@
       "configured_status": "planned",
       "date_label": "2027-03-19",
       "date_precision": "exact",
-      "days_remaining": 90,
+      "days_remaining": 89,
       "id": "cisa-cbom-minimum-elements",
       "kind": "guidance",
       "source_url": "https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/",
@@ -185,7 +185,7 @@
       "configured_status": "estimated",
       "date_label": "2027",
       "date_precision": "year",
-      "days_remaining": 377,
+      "days_remaining": 376,
       "id": "nist-hqc-final-estimate",
       "kind": "standard",
       "source_url": "https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption",
@@ -202,7 +202,7 @@
       "configured_status": "planned",
       "date_label": "2027-12-31",
       "date_precision": "exact",
-      "days_remaining": 377,
+      "days_remaining": 376,
       "id": "nist-federal-pilot-complete",
       "kind": "implementation",
       "source_url": "https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/",
@@ -221,7 +221,7 @@
       "configured_status": "planned",
       "date_label": "2030-12-31",
       "date_precision": "exact",
-      "days_remaining": 1473,
+      "days_remaining": 1472,
       "id": "federal-key-establishment-migration",
       "kind": "deadline",
       "source_url": "https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/",
@@ -239,7 +239,7 @@
       "configured_status": "planned",
       "date_label": "2031-12-31",
       "date_precision": "exact",
-      "days_remaining": 1838,
+      "days_remaining": 1837,
       "id": "federal-signature-migration",
       "kind": "deadline",
       "source_url": "https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/",
@@ -259,7 +259,7 @@
       "configured_status": "planned",
       "date_label": "2035",
       "date_precision": "year",
-      "days_remaining": 3299,
+      "days_remaining": 3298,
       "id": "federal-full-migration",
       "kind": "deadline",
       "source_url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf",
@@ -275,33 +275,32 @@
     }
   ],
   "next_milestone": {
-    "authority": "FAR Council",
+    "authority": "CISA / NIST",
     "configured_status": "planned",
-    "date_label": "2026-12-19",
+    "date_label": "2027-03-19",
     "date_precision": "exact",
-    "days_remaining": 0,
-    "id": "far-pqc-proposed-rule",
-    "kind": "procurement",
+    "days_remaining": 89,
+    "id": "cisa-cbom-minimum-elements",
+    "kind": "guidance",
     "source_url": "https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/",
-    "summary": "Executive Order 14412 directs a proposed procurement rule within 180 days.",
-    "target_date": "2026-12-19",
+    "summary": "Executive Order 14412 directs public guidance on minimum cryptographic bill-of-materials elements within 270 days.",
+    "target_date": "2027-03-19",
     "technologies": [
-      "FIPS 203",
-      "FIPS 204",
-      "FIPS 205"
+      "CBOM",
+      "Cryptographic inventory"
     ],
     "timing": "due_soon",
-    "title": "Proposed FAR rule for PQC-capable covered contractors"
+    "title": "CISA guidance for minimum CBOM elements"
   },
   "summary": {
     "completed": 6,
-    "due_soon": 2,
+    "due_soon": 1,
     "estimated": 1,
     "milestones": 15,
-    "overdue": 2,
+    "overdue": 3,
     "upcoming": 4
   },
   "timezone": "America/Chicago",
-  "updated_at": "2026-12-20T00:11:21.796776+00:00",
+  "updated_at": "2026-12-20T08:56:49.784980+00:00",
   "version": 1
 }
