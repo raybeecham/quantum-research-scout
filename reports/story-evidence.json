@@ -17043,6 +17043,26 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/alice-bob-reduced-cost-quantum-factoring": {
+      "captures": [
+        {
+          "excerpts": [
+            "Alice & Bob released research, “Shor Cuts: Factoring RSA-2048 with Fewer Logical Qubits and Fewer Shots,” which reduces the logical resources needed to break the most widely deployed public-key encryption",
+            "The improvements address each of the algorithm’s three main stages, saving about 11 qubits in pre-processing, 34 qubits in quantum exponentiation, and cutting the average number of runs from 9.2 to about 8"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-18",
+              "report_date": "2026-12-20",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/alice-bob-reduced-cost-quantum-factoring"
+            }
+          ],
+          "title": "How Alice & Bob reduced the cost of quantum factoring"
+        }
+      ]
+    },
     "https://quantumzeitgeist.com/aliro-technologies-three-parties-share-quantum": {
       "captures": [
         {
@@ -19426,6 +19446,23 @@
             }
           ],
           "title": "GitLab.com now supports 6 steps to quantum-resistant SSH connections"
+        },
+        {
+          "excerpts": [
+            "GitLab.com now supports post-quantum SSH keys, resisting attacks from future quantum computers",
+            "With OpenSSH 10.6 or later, every part of the SSH connection can now use these keys to protect against vulnerabilities in current RSA, ECDSA, or Ed25519 algorithms",
+            "Elastic enables post-quantum key exchange across most products now — already featured in Strategic Signals. [Open item](https://quantumzeitgeist.com/key-exchange-elastic-post-quantum-products)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-19",
+              "report_date": "2026-12-20",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/gitlab-com-gitlabcom-supports-steps"
+            }
+          ],
+          "title": "GitLab.com now supports 6 steps to quantum-resistant SSH connections"
         }
       ]
     },
@@ -20548,6 +20585,26 @@
             }
           ],
           "title": "Researchers Build Qubit Gates with 99.69% Fidelity"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/key-exchange-elastic-post-quantum-products": {
+      "captures": [
+        {
+          "excerpts": [
+            "Hybrid post-quantum key exchange is on by default in most Elastic products, including Elasticsearch and Kibana, protecting connections that support it today, with no configuration needed",
+            "This work began early, aligning with the NSA’s recent call to accelerate the move to post-quantum cryptography"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-18",
+              "report_date": "2026-12-20",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/key-exchange-elastic-post-quantum-products"
+            }
+          ],
+          "title": "Elastic enables post-quantum key exchange across most products now"
         }
       ]
     },
