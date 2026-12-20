@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-20 00:11 UTC_
+_Updated 2026-12-20 00:45 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -21,7 +21,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Quantum Computing Patents | patent | 92% | 2 | 0 | 2026-12-20 | 2026-12-10 | fresh | 🟢 healthy |
 | Department of War Strategic Technology News | watch | 91% | 1 | 0 | 2026-12-20 | 2026-12-16 | fresh | 🟢 healthy |
 | IACR ePrint | iacr_eprint | 95% | 1 | 0 | 2026-12-20 | 2026-12-14 | fresh | 🟢 healthy |
-| Quantum Journal | rss | 96% | 1 | 0 | 2026-12-20 | 2026-12-18 | fresh | 🔴 failing |
+| Quantum Journal | rss | 96% | 1 | 0 | 2026-12-20 | 2026-12-18 | fresh | 🟢 healthy |
 | Quantum Networking and Sensing Patents | patent | 98% | 1 | 0 | 2026-12-20 | 2026-12-17 | fresh | 🟢 healthy |
 | arXiv RSS cs.CR | arxiv_rss | 97% | 0 | 15 | 2026-12-20 | 2026-12-18 | fresh | 🟢 healthy |
 | arXiv RSS quant-ph | arxiv_rss | 97% | 0 | 15 | 2026-12-20 | 2026-12-18 | fresh | 🟢 healthy |
@@ -134,7 +134,7 @@ RSS and API are measured separately. Standby means no API request was made; work
 ## Operational Coverage
 
 - Coverage status: **WATCH**
-- Healthy sources: **102** of **108**
+- Healthy sources: **103** of **108**
 - Partial-coverage sources: **0**
 - Critical sources failing: **0**
 
