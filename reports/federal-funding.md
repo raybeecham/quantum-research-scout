@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Federal Missions](federal-missions.md) · [Patent Intelligence](patents.md)
 
-_Updated 2026-12-19 00:06 UTC_
+_Updated 2026-12-20 00:05 UTC_
 
 Official federal awards and opportunities admitted through explicit mission-name or in-scope technology evidence. Weak query and agency/domain inferences are quarantined.
 
@@ -131,7 +131,7 @@ Momentum compares collected awards in the latest 365 days with the preceding 365
 | UNIVERSITY OF WISCONSIN SYSTEM | UEI LCLSJAGTNZQ7 | **36 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $2.0M | National Science Foundation | Not linked | 0 |
 | PARAGON MICRO INC | UEI E41LV9AJGHQ1 | **35 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $3.0M | Department of Health and Human Services | Not linked | 0 |
 | MASSACHUSETTS INSTITUTE OF TECHNOLOGY | UEI E2NYLCDML6V1 | **34 · DEVELOPING** | Emerging Entrant | New Entrant | 2 | $1.2M | National Science Foundation | Not linked | 1 |
-| ACCENTURE FEDERAL SERVICES LLC | UEI C47BNA8GM833 | **33 · DEVELOPING** | Emerging Entrant | New Entrant | 2 | $28.7M | Department of Energy, General Services Administration | Not linked | 0 |
+| ACCENTURE FEDERAL SERVICES LLC | UEI C47BNA8GM833 | **33 · DEVELOPING** | Emerging Entrant | New Entrant | 2 | $28.8M | Department of Energy, General Services Administration | Not linked | 0 |
 | DELOITTE & TOUCHE LLP | UEI F9KSDU7L9VP6 | **33 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $2.8M | Department of the Treasury, Social Security Administration | Not linked | 0 |
 
 ## Recipient and Contractor Patent Connections

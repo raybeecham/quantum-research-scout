@@ -4,11 +4,11 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-19 00:10 UTC_
+_Updated 2026-12-20 00:11 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 49 | 4 | 12 | 12 | 25 |
+| 50 | 2 | 13 | 13 | 24 |
 
 ## 🔴 Critical theme: AI Security
 
@@ -77,14 +77,21 @@ _Updated 2026-12-19 00:10 UTC_
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 85.3% reliability with 11 warning day(s).
+- 🔴 83.5% reliability with 12 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🔴 Source failing: ETSI Quantum Standards News
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 65.3% reliability with 22 warning day(s).
+- 🔴 64.0% reliability with 23 warning day(s).
+- [Open supporting view](source-health.md)
+
+## 🔴 Source failing: Quantum Journal 🆕
+
+- Severity: **critical**
+- Status: **failing**
+- 🔴 95.5% reliability with 1 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🔴 Vulnerability: QuSecure
@@ -116,7 +123,7 @@ _Updated 2026-12-19 00:10 UTC_
 - 🎯 Quantum Software / Tooling is actionable with high confidence.
 - [Open supporting view](signals.md)
 
-## 🟠 Changed: (C5ISRT), INTEGRATED TECHNOLOGY, AUTOMATION, UNCREWED AUTONOMOUS SYSTEM (UXS), COUNTER UNCREWED AUTONOMOUS SYSTEM (CUXS), SECURITY, AND NETWORK TECHNOLOGY SUPPORT 🆕
+## 🟠 Changed: (C5ISRT), INTEGRATED TECHNOLOGY, AUTOMATION, UNCREWED AUTONOMOUS SYSTEM (UXS), COUNTER UNCREWED AUTONOMOUS SYSTEM (CUXS), SECURITY, AND NETWORK TECHNOLOGY SUPPORT
 
 - Severity: **high**
 - Status: **changed**
@@ -130,6 +137,14 @@ _Updated 2026-12-19 00:10 UTC_
 - Status: **changed**
 - qualification gate · authority analytical · qualify
 - [Open direct evidence](https://www.grants.gov/search-results-detail/364033)
+- [Open supporting view](intelligence-changes.md)
+
+## 🟠 Changed: NEW BPA ORDER UNDER CHIEF INFORMATION OFFICER (CIO) BUSINESS OPERATIONS SUPPORT SERVICES (CBOSS) 2.0 FOR IM30 OFFICE OF CYBERSECURITY PROGRAMS AND OPERATIONS. 🆕
+
+- Severity: **high**
+- Status: **changed**
+- reported amount · authority authoritative · 11078102.98
+- [Open direct evidence](https://www.usaspending.gov/award/CONT_AWD_89303027FIM000232_8900_89303025AIM000023_8900)
 - [Open supporting view](intelligence-changes.md)
 
 ## 🟠 Changed: The Genesis Mission: Transforming Science and Energy with AI
@@ -148,7 +163,7 @@ _Updated 2026-12-19 00:10 UTC_
 - [Open direct evidence](https://www.grants.gov/search-results-detail/361526)
 - [Open supporting view](intelligence-changes.md)
 
-## 🟠 Partnership: IonQ 🆕
+## 🟠 Partnership: IonQ
 
 - Severity: **high**
 - Status: **partnership**
@@ -156,7 +171,7 @@ _Updated 2026-12-19 00:10 UTC_
 - [Open direct evidence](https://quantumcomputingreport.com/help-ag-partners-with-ionq-to-integrate-pqc-and-qkd-into-quantum-360-managed-security-offering)
 - [Open supporting view](entity-watch.md)
 
-## 🟠 Partnership: PQShield 🆕
+## 🟠 Partnership: PQShield
 
 - Severity: **high**
 - Status: **partnership**
@@ -351,11 +366,4 @@ _Updated 2026-12-19 00:10 UTC_
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-09-29; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: Wiz Post-Quantum Security 🆕
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-12-03; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)

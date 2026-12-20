@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Federal Funding](federal-funding.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-19T00:06:07.180487+00:00_
+_Updated 2026-12-20T00:05:52.419990+00:00_
 
 Patent publications are early intelligence indicators, not proof of implementation, validity, deployment, commercial readiness, infringement, or freedom to operate.
 
@@ -13,11 +13,11 @@ Patent publications are early intelligence indicators, not proof of implementati
 - Tracked publications: **250**
 - Curated notable patents: **2**
 - Automated recent discoveries: **248**
-- Published in the last 30 days: **25**
+- Published in the last 30 days: **20**
 - Unique named assignees: **141**
-- Patent families: **303**
+- Patent families: **300**
 - Applications / grants: **242 / 8**
-- Known legal status: **230 of 250**
+- Known legal status: **229 of 250**
 - Publications with citation evidence: **0**
 
 ## Highest-Significance Patent Families
@@ -118,7 +118,6 @@ The rolling two-year discovery ledger is populated by the USPTO Open Data Portal
 | [Mechanism for Post-Quantum Cryptographic Key Material Resilience](https://data.uspto.gov/patent-file-wrapper/search/details/63915370/application-data)<br><small>Publication number unavailable</small> | Application · Pending | Not listed | 2 member(s) · 0 citation(s) | **68 · HIGH** |
 | [DEVICE AND METHOD FOR CARRYING OUT LINK SET CONFIGURATION-BASED QUANTUM RESOURCE ALLOCATION IN QUANTUM COMMUNICATION SYSTEM](https://data.uspto.gov/patent-file-wrapper/search/details/19147275/application-data)<br><small>US20260408518A1</small> | Application · Pending | LG ELECTRONICS INC. | 2 member(s) · 0 citation(s) | **68 · HIGH** |
 | [QUANTUM COMMUNICATION OF DATA USING A DISTRIBUTED ENTANGLEMENT STATE](https://data.uspto.gov/patent-file-wrapper/search/details/19491890/application-data)<br><small>US20260389882A1</small> | Application · Pending | Bundesdruckerei GmbH | 2 member(s) · 0 citation(s) | **68 · HIGH** |
-| [SYSTEMS AND METHODS FOR NON-INVASIVE DETECTION OF NEURONAL FIRINGS IN HUMANS VIA QUANTUM SENSING MAGNETIC RESONANCE IMAGING](https://data.uspto.gov/patent-file-wrapper/search/details/19485192/application-data)<br><small>US20260314933A1</small> | Application · Pending | NEW YORK UNIVERSITY | 2 member(s) · 0 citation(s) | **68 · HIGH** |
 | [SCALABLE QUANTUM ERROR CORRECTION ARCHITECTURE USING DUAL-FUNCTION TRANSMON COUPLERS IN A FLUXONIUM QUBIT ARRAY](https://data.uspto.gov/patent-file-wrapper/search/details/19464062/application-data)<br><small>12699915</small> | Grant · Granted | QpiAI India Private Limited | 1 member(s) · 0 citation(s) | **67 · HIGH** |
 | [SYSTEMS AND METHODS FOR FACILITATING QUANTUM-RESISTANT ENCRYPTION OF DATA](https://data.uspto.gov/patent-file-wrapper/search/details/19415455/application-data)<br><small>US20260342552A1</small> | Application · Unknown | Not listed | 2 member(s) · 0 citation(s) | **65 · HIGH** |
 | [Systems and Methods for AI Directed Tiered Post Quantum Protection of Multimodal Data](https://data.uspto.gov/patent-file-wrapper/search/details/19366133/application-data)<br><small>US20260149567A1</small> | Application · Granted | University of Central Florida Research Foundation, Inc. | 1 member(s) · 0 citation(s) | **65 · HIGH** |
@@ -287,6 +286,7 @@ The rolling two-year discovery ledger is populated by the USPTO Open Data Portal
 | [METHOD FOR OPTIMIZING AN EXECUTION OF A GENERATION OF A CRYSTALS-DILITHIUM POST-QUANTUM SIGNATURE](https://data.uspto.gov/patent-file-wrapper/search/details/19157393/application-data)<br><small>Publication number unavailable</small> | Application · Unknown | THALES DIS FRANCE SAS | 1 member(s) · 0 citation(s) | **60 · HIGH** |
 | [METHOD AND SYSTEM FOR LOSSLESS COMPRESSION OF ML-KEM CRYPTOGRAPHIC DATA USING MINIMUM BIT REPRESENTATION](https://data.uspto.gov/patent-file-wrapper/search/details/PCTUS2026030781/application-data)<br><small>Publication number unavailable</small> | Application · Unknown | AMBIT INC DBA AMERICAN BINARY | 1 member(s) · 0 citation(s) | **60 · HIGH** |
 | [AI-DRIVEN CROSS-CHANNEL FINANCIAL FRAUD DETECTION SYSTEM WITH QUANTUM-RESISTANT ENCRYPTION AND BLOCKCHAIN INTEGRATION](https://data.uspto.gov/patent-file-wrapper/search/details/PCTUS2025043982/application-data)<br><small>Publication number unavailable</small> | Application · Unknown | CYBERSMARTS.AI LLC | 1 member(s) · 0 citation(s) | **60 · HIGH** |
+| [SYSTEMS AND METHODS FOR NON-INVASIVE DETECTION OF NEURONAL FIRINGS IN HUMANS VIA QUANTUM SENSING MAGNETIC RESONANCE IMAGING](https://data.uspto.gov/patent-file-wrapper/search/details/19485192/application-data)<br><small>US20260314933A1</small> | Application · Unknown | NEW YORK UNIVERSITY | 2 member(s) · 0 citation(s) | **60 · HIGH** |
 | [SECURITY PROOF OF QUANTUM COMMUNICATION PROTOCOLS](https://data.uspto.gov/patent-file-wrapper/search/details/19521019/application-data)<br><small>Publication number unavailable</small> | Application · Pending | JoS QUANTUM GmbH, Bundesdruckerei GmbH | 1 member(s) · 0 citation(s) | **60 · HIGH** |
 | [QUBIT INITIALISATION METHOD AND DEVICE](https://data.uspto.gov/patent-file-wrapper/search/details/19497230/application-data)<br><small>Publication number unavailable</small> | Application · Pending | Diraq Pty Ltd | 1 member(s) · 0 citation(s) | **60 · HIGH** |
 | [QUANTUM STATE CODING DEVICE, METHOD, AND SOFTWARE-DEFINED QUANTUM COMMUNICATION SYSTEM](https://data.uspto.gov/patent-file-wrapper/search/details/19480652/application-data)<br><small>Publication number unavailable</small> | Application · Pending | CHINA ACADEMY OF ELECTRONICS AND INFORMATION TECHNOLOGY OF CETC | 1 member(s) · 0 citation(s) | **60 · HIGH** |

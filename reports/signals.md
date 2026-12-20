@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-19 00:10 UTC_
+_Updated 2026-12-20 00:11 UTC_
 
 Signals are deduplicated across retained reports and preserved in `signals.json` as the durable evidence ledger.
 
@@ -13,11 +13,11 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 | AI Security | ↗️ rising (3 vs 1) | 🔴 critical | high | 🎯 actionable | 2026-07-01 | 2026-12-13 | 44 |
 | Quantum Sensing | ↗️ rising (3 vs 1) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-16 | 63 |
 | Quantum Software / Tooling | ↗️ rising (11 vs 3) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-18 | 152 |
-| PQC / Crypto Agility | ➡️ stable (38 vs 29) | 🔴 critical | high | 👁️ watching | 2026-06-21 | 2026-12-18 | 506 |
+| PQC / Crypto Agility | ➡️ stable (40 vs 28) | 🔴 critical | high | 👁️ watching | 2026-06-21 | 2026-12-19 | 509 |
 | Patent Intelligence | ↘️ declining (2 vs 8) | 🔴 critical | high | 👁️ watching | 2026-12-02 | 2026-12-09 | 10 |
 | QEC / Fault Tolerance | ➡️ stable (9 vs 8) | 🔴 critical | high | 👁️ watching | 2026-06-23 | 2026-12-18 | 168 |
-| Quantum Hardware | ➡️ stable (23 vs 24) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-18 | 505 |
-| Quantum Networking | ➡️ stable (6 vs 8) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-18 | 243 |
+| Quantum Hardware | ➡️ stable (22 vs 23) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-19 | 509 |
+| Quantum Networking | ➡️ stable (8 vs 9) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-19 | 246 |
 | Standards / Government | ↘️ declining (2 vs 8) | 🔴 critical | high | 👁️ watching | 2026-07-21 | 2026-12-17 | 105 |
 | Vendor / Industry | ↗️ rising (1 vs 0) | 🟡 medium | low | 👁️ watching | 2026-12-10 | 2026-12-10 | 1 |
 
@@ -59,11 +59,11 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 - Organizations/sources: The Quantum Insider, Quantum Zeitgeist, QuantumNews.ai, Quantum Computing Report, arXiv RSS cs.CR
 - Recommended follow-up: Validate standards alignment and look for concrete migration, inventory, and deployment evidence.
 - Recent supporting evidence:
+  - 2026-12-19 — [GitLab.com now supports 6 steps to quantum-resistant SSH connections](https://quantumzeitgeist.com/gitlab-com-gitlabcom-supports-steps) (Quantum Zeitgeist, score 67)
+  - 2026-12-19 — [Microsoft Accelerates Post-Quantum Cryptography Transition to End of 2027, Citing AI-Driven Cryptographic Threats](https://quantumcomputingreport.com/microsoft-accelerates-post-quantum-cryptography-transition-to-end-of-2027-citing-ai-driven-cryptographic-threats) (Quantum Computing Report, score 67)
+  - 2026-12-19 — [A new metric shows entanglement reduces crypto complexity](https://quantumzeitgeist.com/nist-entanglement-reduces-crypto-complexity-metric) (Quantum Zeitgeist, score 55)
   - 2026-12-18 — [Carahsoft to distribute EigenQ’s quantum-safe cybersecurity solutions](https://quantumzeitgeist.com/eigenq-quantum-safe-cybersecurity-carahsoft-distribute) (Quantum Zeitgeist, score 100)
   - 2026-12-18 — [Ellipal’s Titan PQC upgrade uses quantum-safe keys offline in 2027](https://quantumzeitgeist.com/titan-pqc-upgrade-ellipal-uses) (Quantum Zeitgeist, score 95)
-  - 2026-12-18 — [Why critical infrastructure can’t afford to wait on cryptographic resilience](https://pqshield.com/why-critical-infrastructure-cant-afford-to-wait-on-cryptographic-resilience) (PQShield, score 71)
-  - 2026-12-18 — [Google Quantum AI and KTH Estimate Parallelized Quantum Fleet Could Cut secp256k1 On-Spend Attack Time to 21 Seconds](https://quantumcomputingreport.com/google-quantum-ai-and-kth-estimate-parallelized-quantum-fleet-could-cut-secp256k1-on-spend-attack-time-to-21-seconds) (Quantum Computing Report, score 59)
-  - 2026-12-18 — [PQShield at CES 2027 – closing the readiness gap through collaboration](https://pqshield.com/events/pqshield-at-ces-2027-closing-the-readiness-gap-through-collaboration) (PQShield, score 59)
 
 ## Patent Intelligence
 
@@ -92,22 +92,22 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 - Organizations/sources: The Quantum Insider, Quantum Zeitgeist, QuantumNews.ai, Quantum Computing Report, arXiv RSS quant-ph
 - Recommended follow-up: Compare scaling claims with error rates, manufacturability, integration, and delivered systems.
 - Recent supporting evidence:
+  - 2026-12-19 — [Alice & Bob’s “Shor Cuts” Paper Trims Logical Qubits, Toffoli Gates, and Shots for Factoring RSA-2048](https://quantumcomputingreport.com/alice-bobs-shor-cuts-paper-trims-logical-qubits-toffoli-gates-and-shots-for-factoring-rsa-2048) (Quantum Computing Report, score 71)
+  - 2026-12-19 — [Photonic interferometer simulates qubit dynamics](https://quantumzeitgeist.com/universita-degli-photonic-interferometer-qubit-dynamics) (Quantum Zeitgeist, score 39)
+  - 2026-12-19 — [Université de Sherbrooke maps qubit interactions for larger superconducting chips](https://quantumzeitgeist.com/universite-sherbrooke-mapping-qubit-interactions-helps) (Quantum Zeitgeist, score 39)
+  - 2026-12-19 — [Delft University of Technology’s T center links to silicon qubits](https://quantumzeitgeist.com/tu-delft-optical-interface-center-acts) (Quantum Zeitgeist, score 28)
   - 2026-12-18 — [Google ships Pixel 11 with post-quantum security built into chip](https://quantumzeitgeist.com/google-quantum-post-security-ships-pixel) (Quantum Zeitgeist, score 150)
-  - 2026-12-18 — [AFOSR and LPS Open FY2027 INQS Solicitation Targeting Up to Eight Novel Qubit Awards for Fault-Tolerant Systems](https://quantumcomputingreport.com/afosr-and-lps-open-fy2027-inqs-solicitation-targeting-up-to-eight-novel-qubit-awards-for-fault-tolerant-systems) (Quantum Computing Report, score 78)
-  - 2026-12-18 — [Alice & Bob Reduces Logical Qubit Requirements for RSA-2048 Factoring](https://thequantuminsider.com/2026/12/18/alice-bob-reduces-logical-qubits-rsa-2048-factoring) (The Quantum Insider, score 74)
-  - 2026-12-18 — [Silicon Quantum Computing and Maybell Quantum Partner on Modular Cryogenic Infrastructure for 2027 Sydney Deployment](https://quantumcomputingreport.com/silicon-quantum-computing-and-maybell-quantum-partner-on-modular-cryogenic-infrastructure-for-2027-sydney-deployment) (Quantum Computing Report, score 63)
-  - 2026-12-18 — [Quantum Machines and Elevate Quantum Plan IBM Falcon Testbed in New Mexico](https://thequantuminsider.com/2026/12/18/quantum-machines-elevate-quantum-ibm-chip-testbed-new-mexico) (The Quantum Insider, score 44)
 
 ## Quantum Networking
 
 - Organizations/sources: Quantum Zeitgeist, The Quantum Insider, QuantumNews.ai, Quantum Computing Report, arXiv RSS quant-ph
 - Recommended follow-up: Watch for measured entanglement distance, fidelity, repeater progress, and deployed links.
 - Recent supporting evidence:
+  - 2026-12-19 — [Germany Launches €9.08 Million ($9.7 Million USD) OrQa Consortium to Accelerate Quantum Communication Technology Transfer](https://quantumcomputingreport.com/germany-launches-e9-08-million-9-7-million-usd-orqa-consortium-to-accelerate-quantum-communication-technology-transfer) (Quantum Computing Report, score 107)
+  - 2026-12-19 — [German Industry Association DIVQSec Publishes Position Paper Advocating Phased Hybrid PQC and QKD Deployment](https://quantumcomputingreport.com/german-industry-association-divqsec-publishes-position-paper-advocating-phased-hybrid-pqc-and-qkd-deployment) (Quantum Computing Report, score 75)
+  - 2026-12-19 — [Germany Commissions QUBE II Quantum Key Distribution CubeSat and Launches 2029 QUBE III Follow-On Mission](https://quantumcomputingreport.com/germany-commissions-qube-ii-quantum-key-distribution-cubesat-and-launches-2029-qube-iii-follow-on-mission) (Quantum Computing Report, score 47)
   - 2026-12-18 — [Help AG Partners with IonQ to Integrate PQC and QKD into Quantum 360 Managed Security Offering](https://quantumcomputingreport.com/help-ag-partners-with-ionq-to-integrate-pqc-and-qkd-into-quantum-360-managed-security-offering) (Quantum Computing Report, score 111)
   - 2026-12-18 — [Sparrow Quantum Completes First Asian Hardware Installation at Singapore’s Centre for Quantum Technologies](https://quantumcomputingreport.com/sparrow-quantum-completes-first-asian-hardware-installation-at-singapores-centre-for-quantum-technologies) (Quantum Computing Report, score 61)
-  - 2026-12-17 — [Entanglement Barriers from Computational Complexity: Matrix-Product-State Approach to Satisfiability](https://quantum-journal.org/papers/q-2026-12-17-2311) (Quantum Journal, score 27)
-  - 2026-12-16 — [QphoX Announces €25 Million Series A to Connect and Scale Quantum Computers](https://thequantuminsider.com/2026/12/16/qphox-announces-e25-million-series-a-to-connect-and-scale-quantum-computers) (The Quantum Insider, score 52)
-  - 2026-12-13 — [Replica trick cuts the cost of quantum entanglement measurements](https://quantumzeitgeist.com/umd-replica-trick-entanglement-cuts-cost) (Quantum Zeitgeist, score 27)
 
 ## Standards / Government
 

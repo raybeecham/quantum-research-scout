@@ -2273,7 +2273,7 @@
       "latest_seen": "2026-12-18",
       "momentum": "declining",
       "name": "IonQ",
-      "prior_count": 3,
+      "prior_count": 2,
       "priority": "high",
       "recent_count": 1,
       "status": "active",
@@ -3705,7 +3705,7 @@
       "latest_seen": "2026-12-15",
       "momentum": "declining",
       "name": "Keyfactor",
-      "prior_count": 3,
+      "prior_count": 2,
       "priority": "high",
       "recent_count": 1,
       "status": "active",
@@ -3970,7 +3970,7 @@
       "prior_count": 2,
       "priority": "high",
       "recent_count": 0,
-      "status": "active",
+      "status": "quiet",
       "themes": [
         "AI Security",
         "PQC / Crypto Agility",
@@ -4493,7 +4493,7 @@
       "latest_seen": "2026-12-07",
       "momentum": "declining",
       "name": "Quantinuum",
-      "prior_count": 4,
+      "prior_count": 3,
       "priority": "high",
       "recent_count": 0,
       "status": "quiet",
@@ -5190,11 +5190,11 @@
       "first_seen": "2026-07-22",
       "historical_evidence_count": 1,
       "latest_seen": "2026-12-12",
-      "momentum": "rising",
+      "momentum": "declining",
       "name": "QuEra",
-      "prior_count": 0,
+      "prior_count": 1,
       "priority": "high",
-      "recent_count": 1,
+      "recent_count": 0,
       "status": "active",
       "themes": [
         "AI Security",
@@ -5540,7 +5540,7 @@
       "latest_seen": "2026-12-17",
       "momentum": "rising",
       "name": "PQCA",
-      "prior_count": 2,
+      "prior_count": 1,
       "priority": "high",
       "recent_count": 4,
       "status": "active",
@@ -8089,9 +8089,9 @@
       "latest_seen": "2026-12-12",
       "momentum": "declining",
       "name": "Infleqtion",
-      "prior_count": 4,
+      "prior_count": 5,
       "priority": "medium",
-      "recent_count": 1,
+      "recent_count": 0,
       "status": "active",
       "themes": [
         "QEC / Fault Tolerance",
@@ -8764,9 +8764,9 @@
       "first_seen": "2026-07-29",
       "historical_evidence_count": 0,
       "latest_seen": "2026-12-05",
-      "momentum": "declining",
+      "momentum": "stable",
       "name": "Rigetti",
-      "prior_count": 2,
+      "prior_count": 0,
       "priority": "medium",
       "recent_count": 0,
       "status": "quiet",
@@ -9392,9 +9392,9 @@
       "first_seen": "2026-06-23",
       "historical_evidence_count": 1,
       "latest_seen": "2026-12-18",
-      "momentum": "declining",
+      "momentum": "stable",
       "name": "Quantum error correction",
-      "prior_count": 5,
+      "prior_count": 4,
       "priority": "critical",
       "recent_count": 3,
       "status": "active",
@@ -9411,8 +9411,20 @@
         "fault-tolerant quantum"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 48,
+      "current_evidence_count": 49,
       "evidence": [
+        {
+          "date": "2026-12-19",
+          "key": "https://quantumcomputingreport.com/alice-bobs-shor-cuts-paper-trims-logical-qubits-toffoli-gates-and-shots-for-factoring-rsa-2048",
+          "report": "2026-12/2026-12-19-digest.md",
+          "score": 71,
+          "source": "Quantum Computing Report",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "Alice & Bob\u2019s \u201cShor Cuts\u201d Paper Trims Logical Qubits, Toffoli Gates, and Shots for Factoring RSA-2048",
+          "url": "https://quantumcomputingreport.com/alice-bobs-shor-cuts-paper-trims-logical-qubits-toffoli-gates-and-shots-for-factoring-rsa-2048"
+        },
         {
           "date": "2026-12-18",
           "key": "https://thequantuminsider.com/2026/12/18/alice-bob-reduces-logical-qubits-rsa-2048-factoring",
@@ -9904,27 +9916,15 @@
           ],
           "title": "UCLA-Led Consortium Secures $4 Million NSF Grant for 60 Logical Qubit Trapped-Ion Architecture",
           "url": "https://quantumcomputingreport.com/ucla-led-consortium-secures-4-million-nsf-grant-for-60-logical-qubit-trapped-ion-architecture"
-        },
-        {
-          "date": "2026-08-06",
-          "key": "https://thequantuminsider.com/2026/08/06/photons-for-reach-atoms-for-entanglement-compound-photon-atom-blueprint-fault-tolerant-quantum-computing",
-          "report": "2026-08/2026-08-06-digest.md",
-          "score": 74,
-          "source": "QuantumNews.ai",
-          "themes": [
-            "Quantum Networking"
-          ],
-          "title": "Photons for Reach, Atoms for Entanglement: A Compound Photon-Atom Blueprint for Fault-Tolerant Quantum Computing",
-          "url": "https://thequantuminsider.com/2026/08/06/photons-for-reach-atoms-for-entanglement-compound-photon-atom-blueprint-fault-tolerant-quantum-computing"
         }
       ],
-      "evidence_count": 51,
+      "evidence_count": 52,
       "first_seen": "2026-03-16",
       "historical_evidence_count": 3,
-      "latest_seen": "2026-12-18",
-      "momentum": "rising",
+      "latest_seen": "2026-12-19",
+      "momentum": "stable",
       "name": "Logical qubits",
-      "prior_count": 3,
+      "prior_count": 4,
       "priority": "critical",
       "recent_count": 5,
       "status": "active",
@@ -10628,7 +10628,7 @@
       "latest_seen": "2026-12-15",
       "momentum": "declining",
       "name": "Crypto-agility",
-      "prior_count": 6,
+      "prior_count": 5,
       "priority": "critical",
       "recent_count": 2,
       "status": "active",
@@ -10951,9 +10951,9 @@
       "first_seen": "2026-09-21",
       "historical_evidence_count": 3,
       "latest_seen": "2026-12-16",
-      "momentum": "declining",
+      "momentum": "stable",
       "name": "ML-KEM",
-      "prior_count": 2,
+      "prior_count": 1,
       "priority": "critical",
       "recent_count": 1,
       "status": "active",
@@ -11017,8 +11017,32 @@
       "case_sensitive_aliases": [
         "QKD"
       ],
-      "current_evidence_count": 37,
+      "current_evidence_count": 39,
       "evidence": [
+        {
+          "date": "2026-12-19",
+          "key": "https://quantumcomputingreport.com/german-industry-association-divqsec-publishes-position-paper-advocating-phased-hybrid-pqc-and-qkd-deployment",
+          "report": "2026-12/2026-12-19-digest.md",
+          "score": 75,
+          "source": "Quantum Computing Report",
+          "themes": [
+            "Quantum Networking"
+          ],
+          "title": "German Industry Association DIVQSec Publishes Position Paper Advocating Phased Hybrid PQC and QKD Deployment",
+          "url": "https://quantumcomputingreport.com/german-industry-association-divqsec-publishes-position-paper-advocating-phased-hybrid-pqc-and-qkd-deployment"
+        },
+        {
+          "date": "2026-12-19",
+          "key": "https://quantumcomputingreport.com/germany-commissions-qube-ii-quantum-key-distribution-cubesat-and-launches-2029-qube-iii-follow-on-mission",
+          "report": "2026-12/2026-12-19-digest.md",
+          "score": 47,
+          "source": "Quantum Computing Report",
+          "themes": [
+            "Quantum Networking"
+          ],
+          "title": "Germany Commissions QUBE II Quantum Key Distribution CubeSat and Launches 2029 QUBE III Follow-On Mission",
+          "url": "https://quantumcomputingreport.com/germany-commissions-qube-ii-quantum-key-distribution-cubesat-and-launches-2029-qube-iii-follow-on-mission"
+        },
         {
           "date": "2026-12-18",
           "key": "https://quantumcomputingreport.com/help-ag-partners-with-ionq-to-integrate-pqc-and-qkd-into-quantum-360-managed-security-offering",
@@ -11510,41 +11534,17 @@
           ],
           "title": "Tsinghua University Team Proposes Geometrical-Configuration Modulation Framework for Free-Space QKD",
           "url": "https://quantumzeitgeist.com/tsinghua-university-proposes-geometrical-configuration-modulation"
-        },
-        {
-          "date": "2026-07-01",
-          "key": "https://quantumnews.ai/cryptography/monetizing-quantum-safe-networks-telecom-giants-2026-qkd-pqc-strategies",
-          "report": "2026-07/2026-07-01-digest.md",
-          "score": 66,
-          "source": "QuantumNews.ai",
-          "themes": [
-            "Quantum Networking"
-          ],
-          "title": "Monetizing Quantum Safe Networks: Telecom Giants' 2026 QKD & PQC Strategies",
-          "url": "https://quantumnews.ai/cryptography/monetizing-quantum-safe-networks-telecom-giants-2026-qkd-pqc-strategies"
-        },
-        {
-          "date": "2026-06-29",
-          "key": "https://thequantuminsider.com/2026/06/29/wimi-neural-networks-dual-field-quantum-key-distribution-optimization",
-          "report": "2026-06/2026-06-29-digest.md",
-          "score": 50,
-          "source": "QuantumNews.ai",
-          "themes": [
-            "Quantum Networking"
-          ],
-          "title": "WiMi Explores Neural Networks for Twin-Field Quantum Key Distribution Optimization",
-          "url": "https://thequantuminsider.com/2026/06/29/wimi-neural-networks-dual-field-quantum-key-distribution-optimization"
         }
       ],
-      "evidence_count": 41,
+      "evidence_count": 43,
       "first_seen": "2026-06-29",
       "historical_evidence_count": 4,
-      "latest_seen": "2026-12-18",
+      "latest_seen": "2026-12-19",
       "momentum": "rising",
       "name": "Quantum key distribution",
       "prior_count": 0,
       "priority": "high",
-      "recent_count": 1,
+      "recent_count": 3,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -11883,7 +11883,7 @@
       "prior_count": 2,
       "priority": "high",
       "recent_count": 0,
-      "status": "active",
+      "status": "quiet",
       "themes": [
         "Patent Intelligence",
         "Quantum Networking"
@@ -12280,6 +12280,6 @@
       "type": "technology"
     }
   ],
-  "updated_at": "2026-12-19T00:10:03.324054+00:00",
+  "updated_at": "2026-12-20T00:11:20.911667+00:00",
   "version": 2
 }

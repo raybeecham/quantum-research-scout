@@ -3178,7 +3178,7 @@
         "Business or Organization",
         "For Profit Organization"
       ],
-      "cache_status": "refreshed",
+      "cache_status": "fresh",
       "cage_code": "0WU14",
       "checked_at": "2026-12-19T00:06:07.180487+00:00",
       "contractor_name": "FCN, INC.",
@@ -3470,7 +3470,7 @@
         "State Controlled Institution of Higher Learning",
         "U.S. State Government"
       ],
-      "cache_status": "refreshed",
+      "cache_status": "fresh",
       "cage_code": "3T624",
       "checked_at": "2026-12-19T00:06:07.180487+00:00",
       "contractor_name": "UNIVERSITY OF UTAH",
@@ -6853,9 +6853,9 @@
         "Non-Profit Organization",
         "Private University or College"
       ],
-      "cache_status": "fresh",
+      "cache_status": "refreshed",
       "cage_code": "0SWS3",
-      "checked_at": "2026-11-15T04:12:35.301684+00:00",
+      "checked_at": "2026-12-20T00:05:52.419990+00:00",
       "contractor_name": "ROCHESTER INSTITUTE OF TECHNOLOGY",
       "contractor_score": 30,
       "dba_name": null,
@@ -6930,9 +6930,9 @@
         "Non-Profit Organization",
         "Private University or College"
       ],
-      "cache_status": "fresh",
+      "cache_status": "refreshed",
       "cage_code": "72061",
-      "checked_at": "2026-11-15T04:12:35.301684+00:00",
+      "checked_at": "2026-12-20T00:05:52.419990+00:00",
       "contractor_name": "NEW YORK UNIVERSITY",
       "contractor_score": 30,
       "dba_name": null,
@@ -6946,7 +6946,25 @@
       "legal_business_name": "NEW YORK UNIVERSITY",
       "naics": [
         {
-          "code": "541110",
+          "code": "541714",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "621210",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "541715",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "712110",
           "name": null,
           "primary": null,
           "small_business": null
@@ -6958,7 +6976,19 @@
           "small_business": null
         },
         {
-          "code": "541714",
+          "code": "611310",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "541715",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "541110",
           "name": null,
           "primary": null,
           "small_business": null
@@ -6976,19 +7006,7 @@
           "small_business": null
         },
         {
-          "code": "611310",
-          "name": null,
-          "primary": null,
-          "small_business": null
-        },
-        {
-          "code": "621210",
-          "name": null,
-          "primary": null,
-          "small_business": null
-        },
-        {
-          "code": "712110",
+          "code": "541715",
           "name": null,
           "primary": null,
           "small_business": null
@@ -7002,7 +7020,7 @@
         }
       ],
       "purpose_of_registration": "All Awards",
-      "registration_expiration_date": "2026-12-12",
+      "registration_expiration_date": "2027-11-30",
       "registration_status": "Active",
       "resolution_basis": "exact UEI match",
       "resolution_confidence": "high",
@@ -7155,7 +7173,7 @@
         "Business or Organization",
         "For Profit Organization"
       ],
-      "cache_status": "refreshed",
+      "cache_status": "fresh",
       "cage_code": "7QEG9",
       "checked_at": "2026-12-19T00:06:07.180487+00:00",
       "contractor_name": "KPMG LLP",
@@ -7352,9 +7370,9 @@
         "Non-Profit Organization",
         "Private University or College"
       ],
-      "cache_status": "fresh",
+      "cache_status": "refreshed",
       "cage_code": "8B088",
-      "checked_at": "2026-11-14T04:27:25.885161+00:00",
+      "checked_at": "2026-12-20T00:05:52.419990+00:00",
       "contractor_name": "ILLINOIS INSTITUTE OF TECHNOLOGY",
       "contractor_score": 30,
       "dba_name": null,
@@ -8760,7 +8778,7 @@
         "U.S. State Government",
         "Veterinary College"
       ],
-      "cache_status": "fresh",
+      "cache_status": "retained",
       "cage_code": "5J949",
       "checked_at": "2026-11-29T04:57:24.864756+00:00",
       "contractor_name": "IOWA STATE UNIVERSITY OF SCIENCE AND TECHNOLOGY",
@@ -15345,7 +15363,7 @@
     "ambiguous": 7,
     "api_key_configured": true,
     "name_only": 122,
-    "newly_resolved": 1,
+    "newly_resolved": 0,
     "no_match": 1,
     "pending": 114,
     "queries_remaining": 0,
@@ -15353,6 +15371,6 @@
     "tracked_contractors": 75,
     "uei_coverage_percent": 148.0
   },
-  "updated_at": "2026-12-19T00:06:07.180487+00:00",
+  "updated_at": "2026-12-20T00:05:52.419990+00:00",
   "version": 1
 }

@@ -11358,6 +11358,26 @@
         }
       ]
     },
+    "https://quantumcomputingreport.com/germany-commissions-qube-ii-quantum-key-distribution-cubesat-and-launches-2029-qube-iii-follow-on-mission": {
+      "captures": [
+        {
+          "excerpts": [
+            "Germany has commissioned the QUBE II quantum key distribution CubeSat at OHB System AG to begin in-orbit optical key exchanges following its May 2026 launch",
+            "Additionally, funding has been announced for the QUBE III follow-on mission, scheduled for 2029 to test operational space-based quantum communication technologies for European networks"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-19",
+              "report_date": "2026-12-19",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/germany-commissions-qube-ii-quantum-key-distribution-cubesat-and-launches-2029-qube-iii-follow-on-mission"
+            }
+          ],
+          "title": "Germany Commissions QUBE II Quantum Key Distribution CubeSat and Launches 2029 QUBE III Follow-On Mission"
+        }
+      ]
+    },
     "https://quantumcomputingreport.com/germany-issues-joint-federal-pqc-migration-guidelines-to-align-with-eu-post-quantum-roadmap": {
       "captures": [
         {
@@ -19326,6 +19346,26 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/gitlab-com-gitlabcom-supports-steps": {
+      "captures": [
+        {
+          "excerpts": [
+            "GitLab.com now supports post-quantum SSH keys, resisting attacks from future quantum computers",
+            "With OpenSSH 10.6 or later, every part of the SSH connection can now use these keys to protect against vulnerabilities in current RSA, ECDSA, or Ed25519 algorithms"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-19",
+              "report_date": "2026-12-19",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/gitlab-com-gitlabcom-supports-steps"
+            }
+          ],
+          "title": "GitLab.com now supports 6 steps to quantum-resistant SSH connections"
+        }
+      ]
+    },
     "https://quantumzeitgeist.com/google-quantum-post-security-ships-pixel": {
       "captures": [
         {
@@ -21402,6 +21442,25 @@
             }
           ],
           "title": "Niagara Networks launches 90 Gbps TLS decryption with post-quantum crypto"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/nist-entanglement-reduces-crypto-complexity-metric": {
+      "captures": [
+        {
+          "excerpts": [
+            "A new analysis demonstrates how entanglement-assisted decryption in hybrid post-quantum cryptosystems lowers decryption complexity from O(n² log q) to O(n log q), improving scalability"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-19",
+              "report_date": "2026-12-19",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/nist-entanglement-reduces-crypto-complexity-metric"
+            }
+          ],
+          "title": "A new metric shows entanglement reduces crypto complexity"
         }
       ]
     },
@@ -26604,6 +26663,27 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/tu-delft-optical-interface-center-acts": {
+      "captures": [
+        {
+          "excerpts": [
+            "Gate-defined quantum dot spin qubits in silicon lack a native optical interface, making long-range photonic connectivity difficult",
+            "Researchers study a hybrid T center-quantum-dot system, where an optically addressable T center is exchange-coupled to a nearby gate-defined quantum-dot spin, to address this challenge",
+            "The work comes from researchers at Delft University of Technology"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-19",
+              "report_date": "2026-12-19",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/tu-delft-optical-interface-center-acts"
+            }
+          ],
+          "title": "Delft University of Technology’s T center links to silicon qubits"
+        }
+      ]
+    },
     "https://quantumzeitgeist.com/two-qubit-code-distills-quantum-states": {
       "captures": [
         {
@@ -26757,6 +26837,27 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/universita-degli-photonic-interferometer-qubit-dynamics": {
+      "captures": [
+        {
+          "excerpts": [
+            "Researchers propose a photonic platform, using a single photon in an open Mach–Zehnder interferometer, for simulating arbitrary single-qubit open-system dynamics",
+            "A birefringent quartz plate couples polarization and frequency degrees of freedom, allowing for tunable optical protocols to reproduce target single-qubit states",
+            "The work comes from researchers at the University of Turku and Università degli Studi di Palermo"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-19",
+              "report_date": "2026-12-19",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/universita-degli-photonic-interferometer-qubit-dynamics"
+            }
+          ],
+          "title": "Photonic interferometer simulates qubit dynamics"
+        }
+      ]
+    },
     "https://quantumzeitgeist.com/universite-grenoble-qec-coherence-scales-quartically": {
       "captures": [
         {
@@ -26781,6 +26882,26 @@
             }
           ],
           "title": "Quantum error correction shows coherence scales quartically with qubits"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/universite-sherbrooke-mapping-qubit-interactions-helps": {
+      "captures": [
+        {
+          "excerpts": [
+            "Modeling larger superconducting chips requires understanding residual couplings, a challenge as the Hilbert space grows exponentially with each added qubit",
+            "The work comes from researchers at Université de Sherbrooke"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-19",
+              "report_date": "2026-12-19",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/universite-sherbrooke-mapping-qubit-interactions-helps"
+            }
+          ],
+          "title": "Université de Sherbrooke maps qubit interactions for larger superconducting chips"
         }
       ]
     },
