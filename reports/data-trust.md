@@ -1,6 +1,6 @@
 # Data Trust and Evidence Admission
 
-_Updated 2026-12-20T00:05:52.419990+00:00_
+_Updated 2026-12-21T00:05:55.652674+00:00_
 
 Evidence must pass a deterministic admission gate before it can influence mission, funding, claim, relationship, or forecast intelligence.
 
@@ -19,8 +19,8 @@ Evidence must pass a deterministic admission gate before it can influence missio
 
 - **Match appears only in collector query metadata**: 145
 - **No relevant term in the evidence itself**: 145
-- **Official government source**: 99
-- **Source is not an official .gov or .mil domain**: 46
+- **Official government source**: 98
+- **Source is not an official .gov or .mil domain**: 47
 - **Agency and technology inference only**: 3
 
 ## Quarantined Evidence
@@ -31,6 +31,13 @@ Evidence must pass a deterministic admission gate before it can influence missio
 - Stage: relationship admission
 - Reason: Agency and technology inference only
 - Admission score: 65
+
+### [AMD powers Lux supercomputer for US science and sovereign AI](https://quantumzeitgeist.com/lux-supercomputer-amd-powers-science-sovereign)
+
+- Scope: Federal missions
+- Stage: mission evidence admission
+- Reason: Source is not an official .gov or .mil domain, Match appears only in collector query metadata, No relevant term in the evidence itself
+- Admission score: 10
 
 ### [Fiscal Year 2027 NOAA B-WET Program Competition for Multiple Regions](https://www.grants.gov/search-results-detail/364424)
 
@@ -715,13 +722,6 @@ Evidence must pass a deterministic admission gate before it can influence missio
 
 - Scope: Federal missions
 - Stage: mission evidence admission
-- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
-- Admission score: 25
-
-### [NIOSH Centers of Excellence for Total Worker Health® (U19)](https://www.grants.gov/search-results-detail/363369)
-
-- Scope: Federal funding
-- Stage: funding evidence admission
 - Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
 - Admission score: 25
 

@@ -4,11 +4,11 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-20 00:11 UTC_
+_Updated 2026-12-21 00:13 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 50 | 2 | 13 | 13 | 24 |
+| 48 | 3 | 11 | 13 | 24 |
 
 ## 🔴 Critical theme: AI Security
 
@@ -21,7 +21,7 @@ _Updated 2026-12-20 00:11 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 PQC / Crypto Agility has critical strategic importance and stable momentum.
+- 🔴 PQC / Crypto Agility has critical strategic importance and rising momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Patent Intelligence
@@ -63,7 +63,7 @@ _Updated 2026-12-20 00:11 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Quantum Software / Tooling has critical strategic importance and rising momentum.
+- 🔴 Quantum Software / Tooling has critical strategic importance and stable momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Standards / Government
@@ -77,30 +77,15 @@ _Updated 2026-12-20 00:11 UTC_
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 83.5% reliability with 12 warning day(s).
+- 🔴 81.8% reliability with 13 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🔴 Source failing: ETSI Quantum Standards News
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 64.0% reliability with 23 warning day(s).
+- 🔴 62.8% reliability with 24 warning day(s).
 - [Open supporting view](source-health.md)
-
-## 🔴 Source failing: Quantum Journal 🆕
-
-- Severity: **critical**
-- Status: **failing**
-- 🔴 95.5% reliability with 1 warning day(s).
-- [Open supporting view](source-health.md)
-
-## 🔴 Vulnerability: QuSecure
-
-- Severity: **critical**
-- Status: **vulnerability**
-- QuSecure matched a vulnerability event: Peter Shor Joins QuSecure’s Scientific Advisory Board as PQC Migration Accelerates
-- [Open direct evidence](https://thequantuminsider.com/2026/12/17/peter-shor-joins-qusecure-scientific-advisory-board)
-- [Open supporting view](entity-watch.md)
 
 ## 🟠 Actionable signal: AI Security
 
@@ -109,18 +94,18 @@ _Updated 2026-12-20 00:11 UTC_
 - 🎯 AI Security is actionable with high confidence.
 - [Open supporting view](signals.md)
 
+## 🟠 Actionable signal: PQC / Crypto Agility 🆕
+
+- Severity: **high**
+- Status: **actionable**
+- 🎯 PQC / Crypto Agility is actionable with high confidence.
+- [Open supporting view](signals.md)
+
 ## 🟠 Actionable signal: Quantum Sensing
 
 - Severity: **high**
 - Status: **actionable**
 - 🎯 Quantum Sensing is actionable with high confidence.
-- [Open supporting view](signals.md)
-
-## 🟠 Actionable signal: Quantum Software / Tooling
-
-- Severity: **high**
-- Status: **actionable**
-- 🎯 Quantum Software / Tooling is actionable with high confidence.
 - [Open supporting view](signals.md)
 
 ## 🟠 Changed: (C5ISRT), INTEGRATED TECHNOLOGY, AUTOMATION, UNCREWED AUTONOMOUS SYSTEM (UXS), COUNTER UNCREWED AUTONOMOUS SYSTEM (CUXS), SECURITY, AND NETWORK TECHNOLOGY SUPPORT
@@ -139,7 +124,7 @@ _Updated 2026-12-20 00:11 UTC_
 - [Open direct evidence](https://www.grants.gov/search-results-detail/364033)
 - [Open supporting view](intelligence-changes.md)
 
-## 🟠 Changed: NEW BPA ORDER UNDER CHIEF INFORMATION OFFICER (CIO) BUSINESS OPERATIONS SUPPORT SERVICES (CBOSS) 2.0 FOR IM30 OFFICE OF CYBERSECURITY PROGRAMS AND OPERATIONS. 🆕
+## 🟠 Changed: NEW BPA ORDER UNDER CHIEF INFORMATION OFFICER (CIO) BUSINESS OPERATIONS SUPPORT SERVICES (CBOSS) 2.0 FOR IM30 OFFICE OF CYBERSECURITY PROGRAMS AND OPERATIONS.
 
 - Severity: **high**
 - Status: **changed**
@@ -186,18 +171,18 @@ _Updated 2026-12-20 00:11 UTC_
 - ↗️ Recent evidence is 3 versus 1 in the prior period.
 - [Open supporting view](signals.md)
 
+## 🟠 Rising momentum: PQC / Crypto Agility 🆕
+
+- Severity: **high**
+- Status: **rising**
+- ↗️ Recent evidence is 38 versus 25 in the prior period.
+- [Open supporting view](signals.md)
+
 ## 🟠 Rising momentum: Quantum Sensing
 
 - Severity: **high**
 - Status: **rising**
 - ↗️ Recent evidence is 3 versus 1 in the prior period.
-- [Open supporting view](signals.md)
-
-## 🟠 Rising momentum: Quantum Software / Tooling
-
-- Severity: **high**
-- Status: **rising**
-- ↗️ Recent evidence is 11 versus 3 in the prior period.
 - [Open supporting view](signals.md)
 
 ## 🟡 Source stale: Accenture Quantum and PQC News
@@ -319,13 +304,6 @@ _Updated 2026-12-20 00:11 UTC_
 - The latest dated item is from 2026-09-28; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: USAspending · Advanced Computing
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-12-01; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
 ## 🟡 Source stale: USAspending · Autonomy and Sensing
 
 - Severity: **medium**
@@ -366,4 +344,11 @@ _Updated 2026-12-20 00:11 UTC_
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-09-29; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: Wiz Post-Quantum Security 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-12-03; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)

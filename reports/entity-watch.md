@@ -4,21 +4,21 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Alerts](alerts.md)
 
-_Updated 2026-12-20 08:56 UTC_
+_Updated 2026-12-21 00:13 UTC_
 
 ## Organizations
 
 | Watch item | Momentum | Priority | Status | First seen | Latest seen | Evidence | Historical |
 |---|---|---|---|---|---|---:|---:|
-| NIST | ↘️ declining (0 vs 2) | 🔴 critical | quiet | 2025-06-12 | 2026-12-07 | 27 | 3 |
+| NIST | ↘️ declining (0 vs 1) | 🔴 critical | quiet | 2025-06-12 | 2026-12-07 | 27 | 3 |
 | IBM | ↗️ rising (3 vs 0) | 🟠 high | active | 2026-06-23 | 2026-12-18 | 66 | 3 |
-| IonQ | ↗️ rising (3 vs 2) | 🟠 high | active | 2026-06-22 | 2026-12-18 | 52 | 12 |
+| IonQ | ↗️ rising (3 vs 1) | 🟠 high | active | 2026-06-22 | 2026-12-18 | 52 | 12 |
 | Cisco | ➡️ stable (1 vs 1) | 🟠 high | active | 2026-03-25 | 2026-12-16 | 40 | 14 |
-| QuSecure | ↘️ declining (3 vs 8) | 🟠 high | active | 2026-07-07 | 2026-12-17 | 38 | 20 |
+| QuSecure | ↘️ declining (3 vs 5) | 🟠 high | active | 2026-07-07 | 2026-12-17 | 38 | 20 |
 | Keyfactor | ➡️ stable (2 vs 2) | 🟠 high | active | 2026-07-06 | 2026-12-15 | 22 | 5 |
 | Cloudflare | ↘️ declining (0 vs 2) | 🟠 high | quiet | 2026-06-23 | 2026-12-11 | 20 | 0 |
 | PQShield | ↗️ rising (2 vs 0) | 🟠 high | active | 2026-07-03 | 2026-12-18 | 20 | 0 |
-| Quantinuum | ↘️ declining (0 vs 3) | 🟠 high | quiet | 2026-06-22 | 2026-12-07 | 20 | 0 |
+| Quantinuum | ↘️ declining (0 vs 2) | 🟠 high | quiet | 2026-06-22 | 2026-12-07 | 20 | 0 |
 | Fortanix | ➡️ stable (0 vs 0) | 🟠 high | quiet | 2025-05-06 | 2026-12-03 | 17 | 17 |
 | QuEra | ↘️ declining (0 vs 1) | 🟠 high | quiet | 2026-07-22 | 2026-12-12 | 17 | 1 |
 | DigiCert | ↘️ declining (0 vs 2) | 🟠 high | quiet | 2026-08-03 | 2026-12-10 | 14 | 0 |
@@ -42,7 +42,7 @@ _Updated 2026-12-20 08:56 UTC_
 | Quantum Computing Inc. (QCi) | ➡️ stable (0 vs 0) | 🟠 high | documented | Unknown | Unknown | 3 | 3 |
 | ANSSI | ➡️ stable (0 vs 0) | 🟠 high | dormant | 2026-06-23 | 2026-09-03 | 2 | 0 |
 | Deloitte | ➡️ stable (0 vs 0) | 🟠 high | documented | Unknown | Unknown | 1 | 1 |
-| Infleqtion | ↘️ declining (0 vs 5) | 🟡 medium | quiet | 2026-06-22 | 2026-12-12 | 40 | 0 |
+| Infleqtion | ↘️ declining (0 vs 4) | 🟡 medium | quiet | 2026-06-22 | 2026-12-12 | 40 | 0 |
 | Pasqal | ➡️ stable (0 vs 0) | 🟡 medium | quiet | 2026-06-29 | 2026-11-24 | 27 | 0 |
 | AWS | ➡️ stable (1 vs 1) | 🟡 medium | active | 2026-06-24 | 2026-12-15 | 13 | 0 |
 | Rigetti | ➡️ stable (0 vs 0) | 🟡 medium | quiet | 2026-07-29 | 2026-12-05 | 10 | 0 |
@@ -55,15 +55,15 @@ _Updated 2026-12-20 08:56 UTC_
 
 | Watch item | Momentum | Priority | Status | First seen | Latest seen | Evidence | Historical |
 |---|---|---|---|---|---|---:|---:|
-| Quantum error correction | ➡️ stable (3 vs 4) | 🔴 critical | active | 2026-06-23 | 2026-12-18 | 74 | 0 |
-| Logical qubits | ➡️ stable (5 vs 4) | 🔴 critical | active | 2026-03-16 | 2026-12-19 | 50 | 1 |
-| Crypto-agility | ↘️ declining (3 vs 5) | 🔴 critical | active | 2025-08-06 | 2026-12-15 | 48 | 24 |
+| Quantum error correction | ↗️ rising (3 vs 1) | 🔴 critical | active | 2026-06-23 | 2026-12-18 | 74 | 0 |
+| Logical qubits | ➡️ stable (4 vs 4) | 🔴 critical | active | 2026-03-16 | 2026-12-19 | 50 | 1 |
+| Crypto-agility | ➡️ stable (3 vs 3) | 🔴 critical | active | 2025-08-06 | 2026-12-15 | 48 | 24 |
 | ML-KEM | ➡️ stable (1 vs 1) | 🔴 critical | active | 2026-07-27 | 2026-12-16 | 14 | 8 |
 | ML-DSA | ➡️ stable (0 vs 0) | 🔴 critical | quiet | 2026-06-29 | 2026-12-03 | 12 | 5 |
 | CNSA 2.0 | ↘️ declining (0 vs 1) | 🔴 critical | quiet | 2026-12-07 | 2026-12-07 | 1 | 1 |
 | Quantum key distribution | ↗️ rising (3 vs 0) | 🟠 high | active | 2026-06-29 | 2026-12-19 | 42 | 3 |
 | Quantum networking | ↘️ declining (0 vs 2) | 🟠 high | quiet | 2026-07-16 | 2026-12-11 | 26 | 0 |
-| Hybrid TLS | ↗️ rising (1 vs 0) | 🟠 high | active | 2026-10-08 | 2026-12-13 | 2 | 0 |
+| Hybrid TLS | ↘️ declining (0 vs 1) | 🟠 high | active | 2026-10-08 | 2026-12-13 | 2 | 0 |
 | SLH-DSA | ➡️ stable (0 vs 0) | 🟠 high | dormant | 2026-08-10 | 2026-08-10 | 1 | 1 |
 | Quantum sensing | ↗️ rising (1 vs 0) | 🟡 medium | active | 2026-06-24 | 2026-12-15 | 20 | 1 |
 

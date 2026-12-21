@@ -39,6 +39,29 @@
       "admission": {
         "basis": "The collector query names the mission, but the evidence title, summary, and URL do not.",
         "confidence": "low",
+        "matched_alias": "Genesis Mission",
+        "reason_codes": [
+          "non_government_source",
+          "query_metadata_only",
+          "no_contextual_match"
+        ],
+        "score": 10,
+        "status": "quarantined"
+      },
+      "date": "2026-12-20",
+      "key": "https://quantumzeitgeist.com/lux-supercomputer-amd-powers-science-sovereign",
+      "mission_id": "genesis-mission",
+      "mission_name": "Genesis Mission",
+      "scope": "Federal missions",
+      "source": "Quantum Zeitgeist",
+      "stage": "mission evidence admission",
+      "title": "AMD powers Lux supercomputer for US science and sovereign AI",
+      "url": "https://quantumzeitgeist.com/lux-supercomputer-amd-powers-science-sovereign"
+    },
+    {
+      "admission": {
+        "basis": "The collector query names the mission, but the evidence title, summary, and URL do not.",
+        "confidence": "low",
         "matched_alias": "Golden Dome",
         "reason_codes": [
           "official_source",
@@ -2262,28 +2285,6 @@
       "stage": "mission evidence admission",
       "title": "NIOSH Centers of Excellence for Total Worker Health\u00ae (U19)",
       "url": "https://www.grants.gov/search-results-detail/363369"
-    },
-    {
-      "admission": {
-        "basis": "The search configuration supplied context that the returned record does not contain.",
-        "confidence": "low",
-        "reason_codes": [
-          "official_source",
-          "query_metadata_only",
-          "no_contextual_match"
-        ],
-        "score": 25,
-        "status": "quarantined"
-      },
-      "date": "2026-07-28",
-      "key": "grants_gov:RFA-OH-27-049",
-      "mission_id": null,
-      "mission_name": null,
-      "scope": "Federal funding",
-      "source": "Grants.gov \u00b7 Project Triad",
-      "stage": "funding evidence admission",
-      "title": "NIOSH Centers of Excellence for Total Worker Health\u00ae (U19)",
-      "url": "https://www.grants.gov/search-results-detail/363369"
     }
   ],
   "reason_counts": [
@@ -2299,12 +2300,12 @@
     },
     {
       "code": "official_source",
-      "count": 99,
+      "count": 98,
       "label": "Official government source"
     },
     {
       "code": "non_government_source",
-      "count": 46,
+      "count": 47,
       "label": "Source is not an official .gov or .mil domain"
     },
     {
@@ -2323,6 +2324,6 @@
     "quarantined": 148,
     "relationship_quarantine": 3
   },
-  "updated_at": "2026-12-20T00:05:52.419990+00:00",
+  "updated_at": "2026-12-21T00:05:55.652674+00:00",
   "version": 1
 }

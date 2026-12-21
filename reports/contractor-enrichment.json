@@ -8,9 +8,9 @@
         "Business or Organization",
         "Non-Profit Organization"
       ],
-      "cache_status": "fresh",
+      "cache_status": "refreshed",
       "cage_code": "7L030",
-      "checked_at": "2026-11-20T05:12:24.457646+00:00",
+      "checked_at": "2026-12-21T00:05:55.652674+00:00",
       "contractor_name": "THE MITRE CORPORATION",
       "contractor_score": 55,
       "dba_name": "MITRE CORP",
@@ -6610,9 +6610,9 @@
         "Non-Profit Organization",
         "Private University or College"
       ],
-      "cache_status": "fresh",
+      "cache_status": "refreshed",
       "cage_code": "4B478",
-      "checked_at": "2026-11-20T05:12:24.457646+00:00",
+      "checked_at": "2026-12-21T00:05:55.652674+00:00",
       "contractor_name": "DUKE UNIVERSITY",
       "contractor_score": 31,
       "dba_name": null,
@@ -7668,6 +7668,83 @@
       "sba_business_types": [],
       "source_url": "https://sam.gov/entity/RSWNKK6J8CF3/coreData",
       "uei": "RSWNKK6J8CF3",
+      "ultimate_parent": {
+        "name": null,
+        "uei": null
+      }
+    },
+    {
+      "aliases": [
+        "UNIVERSITY OF KANSAS CENTER FOR RESEARCH INC"
+      ],
+      "business_types": [
+        "Business or Organization",
+        "Educational Institution",
+        "Non-Profit Organization",
+        "State Controlled Institution of Higher Learning"
+      ],
+      "cache_status": "refreshed",
+      "cage_code": "0A198",
+      "checked_at": "2026-12-21T00:05:55.652674+00:00",
+      "contractor_name": "UNIVERSITY OF KANSAS CENTER FOR RESEARCH INC",
+      "contractor_score": 29,
+      "dba_name": null,
+      "entity_structure": "Corporate Entity (Tax Exempt)",
+      "exclusion_status": "N",
+      "identity_id": "uei:SSUJB3GSH8A5",
+      "immediate_parent": {
+        "name": null,
+        "uei": null
+      },
+      "legal_business_name": "UNIVERSITY OF KANSAS CENTER FOR RESEARCH INC",
+      "naics": [
+        {
+          "code": "541511",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "541690",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "541715",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "541720",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "611310",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        }
+      ],
+      "organization_structure": null,
+      "psc": [
+        {
+          "code": null,
+          "name": null
+        }
+      ],
+      "purpose_of_registration": "All Awards",
+      "registration_expiration_date": "2027-07-13",
+      "registration_status": "Active",
+      "resolution_basis": "exact UEI match",
+      "resolution_confidence": "high",
+      "resolution_status": "resolved",
+      "sba_business_types": [],
+      "source_url": "https://sam.gov/entity/SSUJB3GSH8A5/coreData",
+      "uei": "SSUJB3GSH8A5",
       "ultimate_parent": {
         "name": null,
         "uei": null
@@ -13877,19 +13954,6 @@
     },
     {
       "aliases": [
-        "UNIVERSITY OF KANSAS CENTER FOR RESEARCH INC"
-      ],
-      "cache_status": "run_budget_exhausted",
-      "checked_at": null,
-      "contractor_name": "UNIVERSITY OF KANSAS CENTER FOR RESEARCH INC",
-      "contractor_score": 29,
-      "identity_id": "uei:SSUJB3GSH8A5",
-      "resolution_basis": "Queued for a future bounded enrichment batch",
-      "resolution_confidence": "unknown",
-      "resolution_status": "pending"
-    },
-    {
-      "aliases": [
         "OLD DOMINION UNIVERSITY RESEARCH FOUNDATION"
       ],
       "cache_status": "retained",
@@ -15362,15 +15426,15 @@
   "summary": {
     "ambiguous": 7,
     "api_key_configured": true,
-    "name_only": 122,
-    "newly_resolved": 0,
+    "name_only": 121,
+    "newly_resolved": 1,
     "no_match": 1,
-    "pending": 114,
+    "pending": 113,
     "queries_remaining": 0,
-    "resolved": 111,
+    "resolved": 112,
     "tracked_contractors": 75,
-    "uei_coverage_percent": 148.0
+    "uei_coverage_percent": 149.3
   },
-  "updated_at": "2026-12-20T08:56:49.784980+00:00",
+  "updated_at": "2026-12-21T00:05:55.652674+00:00",
   "version": 1
 }
