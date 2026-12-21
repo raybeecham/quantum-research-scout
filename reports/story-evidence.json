@@ -24255,6 +24255,27 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/quantum-error-correction-neutral-atom-loss-resilience": {
+      "captures": [
+        {
+          "excerpts": [
+            "A new decoder for neutral-atom quantum processors keeps the logical error rate per round below 10⁻⁹ over a million rounds in simulations with a physical error rate of 0.1% and atom loss",
+            "The tests used [[144,12,12]] gross-code memories, which hold twelve logical qubits",
+            "Called BLT, it combines belief propagation with a neural network and treats the possible locations of each detected atom loss as mutually exclusive, while keeping worst-case decoding time within the roughly one..."
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-21",
+              "report_date": "2026-12-21",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/quantum-error-correction-neutral-atom-loss-resilience"
+            }
+          ],
+          "title": "Decoder keeps logical errors below one in a billion despite neutral-atom loss"
+        }
+      ]
+    },
     "https://quantumzeitgeist.com/quantum-error-correction-partial-decoding-boost": {
       "captures": [
         {
@@ -26577,6 +26598,26 @@
             }
           ],
           "title": "Researchers Unlock Hidden Data Within Spin Simulations"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/stabilizer-codes-physical-qubit-error-detection-requirements": {
+      "captures": [
+        {
+          "excerpts": [
+            "Stabilizer codes that let logical qubits receive transversal T gates in independently addressable groups have a minimum length of 3k + 4g + 4 + 3ε for single-qubit error detection, where k is the number of logical...",
+            "The lower bound allows arbitrary one-qubit gates and any fixed encoding, and for individual control of every logical qubit it rises to at least 7k + 4 physical qubits"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-21",
+              "report_date": "2026-12-21",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/stabilizer-codes-physical-qubit-error-detection-requirements"
+            }
+          ],
+          "title": "Stabilizer codes could need 7k+4 physical qubits for error detection"
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T15:45:40.244858+00:00",
+  "updated_at": "2026-12-21T16:45:51.852689+00:00",
   "records": {
     "https://quantumzeitgeist.com/telefonica-germany-ericsson-roaming-quantum-safe": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/ericsson-telefonica-germany-5g-roaming-quantum-1200x630.webp",
@@ -96,6 +96,19 @@
       "status": "unavailable",
       "fetched_at": "2026-12-21T05:45:32.687283+00:00"
     },
+    "https://pqshield.com/explainer-articles/pqc-integration-checklist": {
+      "page_url": "https://pqshield.com/explainer-articles/pqc-integration-checklist",
+      "status": "unavailable",
+      "fetched_at": "2026-12-21T15:45:40.244858+00:00"
+    },
+    "https://quantumzeitgeist.com/zurich-instruments-proqure-programme-validate-quantum": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/uk-proqure-programme-to-validate-zurich-instruments-quantum-1200x630.jpg",
+      "page_url": "https://quantumzeitgeist.com/zurich-instruments-proqure-programme-validate-quantum",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-21T15:45:40.244858+00:00",
+      "status": "ok"
+    },
     "https://thequantuminsider.com/2026/12/21/ai-change-testing-post-quantum-cryptography": {
       "image_url": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-21_14-14.png",
       "page_url": "https://thequantuminsider.com/2026/12/21/ai-change-testing-post-quantum-cryptography",
@@ -131,6 +144,14 @@
       "page_url": "https://arxiv.org/abs/2612.29679",
       "status": "unavailable",
       "fetched_at": "2026-12-21T05:45:32.687283+00:00"
+    },
+    "https://quantumzeitgeist.com/quantum-x-entropy-evidence-israel-labs": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/israels-quantum-x-labs-entropy-evidence-1-1200x630.webp",
+      "page_url": "https://quantumzeitgeist.com/quantum-x-entropy-evidence-israel-labs",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-21T15:45:40.244858+00:00",
+      "status": "ok"
     },
     "https://quantumcomputingreport.com/researchers-release-qverbench-and-qverlink-to-automate-qiskit-code-migration-across-breaking-sdk-versions": {
       "image_url": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-255.png",
@@ -432,11 +453,6 @@
       "provenance": "og:image",
       "fetched_at": "2026-12-19T00:10:45.814174+00:00",
       "status": "ok"
-    },
-    "https://ionq.com/blog/quantum-safe-security-is-becoming-a-core-skill-for-security-teams": {
-      "page_url": "https://ionq.com/blog/quantum-safe-security-is-becoming-a-core-skill-for-security-teams",
-      "status": "unavailable",
-      "fetched_at": "2026-12-20T16:45:30.802992+00:00"
     },
     "https://quantumzeitgeist.com/tu-delft-optical-interface-center-acts": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/delft-university-technologys-t-center-links-1200x630.jpeg",
@@ -1168,26 +1184,34 @@
       "fetched_at": "2026-12-15T15:45:42.422830+00:00",
       "status": "ok"
     },
-    "https://pqshield.com/explainer-articles/pqc-integration-checklist": {
-      "page_url": "https://pqshield.com/explainer-articles/pqc-integration-checklist",
-      "fetched_at": "2026-12-21T15:45:40.244858+00:00",
+    "https://quantumzeitgeist.com/stabilizer-codes-physical-qubit-error-detection-requirements": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/stabilizer-codes-could-need-7k4-physical-qubits-for-error-detection-1200x630.jpg",
+      "page_url": "https://quantumzeitgeist.com/stabilizer-codes-physical-qubit-error-detection-requirements",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-21T16:45:51.852689+00:00",
+      "status": "ok"
+    },
+    "https://quantumzeitgeist.com/quantum-error-correction-neutral-atom-loss-resilience": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/quantum-code-corrects-errors-despite-01-atom-loss-could-scale-up-1200x630.webp",
+      "page_url": "https://quantumzeitgeist.com/quantum-error-correction-neutral-atom-loss-resilience",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-21T16:45:51.852689+00:00",
+      "status": "ok"
+    },
+    "https://quantumzeitgeist.com/surface-code-compilation-shelob-performance-improvements": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/surface-code-compilation-improves-by-up-to-272-times-with-maryland-teams-shelob-1200x630.jpg",
+      "page_url": "https://quantumzeitgeist.com/surface-code-compilation-shelob-performance-improvements",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-21T16:45:51.852689+00:00",
+      "status": "ok"
+    },
+    "https://ionq.com/blog/quantum-safe-security-is-becoming-a-core-skill-for-security-teams": {
+      "page_url": "https://ionq.com/blog/quantum-safe-security-is-becoming-a-core-skill-for-security-teams",
+      "fetched_at": "2026-12-21T16:45:51.852689+00:00",
       "status": "unavailable"
-    },
-    "https://quantumzeitgeist.com/zurich-instruments-proqure-programme-validate-quantum": {
-      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/uk-proqure-programme-to-validate-zurich-instruments-quantum-1200x630.jpg",
-      "page_url": "https://quantumzeitgeist.com/zurich-instruments-proqure-programme-validate-quantum",
-      "publisher": "Quantum Zeitgeist",
-      "provenance": "og:image",
-      "fetched_at": "2026-12-21T15:45:40.244858+00:00",
-      "status": "ok"
-    },
-    "https://quantumzeitgeist.com/quantum-x-entropy-evidence-israel-labs": {
-      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/israels-quantum-x-labs-entropy-evidence-1-1200x630.webp",
-      "page_url": "https://quantumzeitgeist.com/quantum-x-entropy-evidence-israel-labs",
-      "publisher": "Quantum Zeitgeist",
-      "provenance": "og:image",
-      "fetched_at": "2026-12-21T15:45:40.244858+00:00",
-      "status": "ok"
     }
   }
 }
