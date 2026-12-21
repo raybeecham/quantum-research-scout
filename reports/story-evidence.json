@@ -6018,6 +6018,166 @@
         }
       ]
     },
+    "https://arxiv.org/abs/2612.29683": {
+      "captures": [
+        {
+          "excerpts": [
+            "The shift from the standalone use of Large Language Models (LLMs) and Vision-Language Models (VLMs) to agentic deployment, in which models invoke tools and act on external information, introduces new attack surfaces",
+            "In agentic systems, tool invocation serves as a primary mechanism for performing actions"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-20",
+              "report_date": "2026-12-20",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.29683"
+            }
+          ],
+          "title": "When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.29725": {
+      "captures": [
+        {
+          "excerpts": [
+            "Quantum computing is entering a regime of fault-tolerant quantum computing (FTQC), characterized by performing reliable computation on inherently noisy quantum hardware by utilizing error-correction schemes such as..."
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-20",
+              "report_date": "2026-12-20",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.29725"
+            }
+          ],
+          "title": "Shelob: Optimized Semantically Correct Lattice Surgery Compilation with ZX"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.29768": {
+      "captures": [
+        {
+          "excerpts": [
+            "Scaling quantum networks requires protocols that tolerate environmental fluctuations with minimal alignment",
+            "Polarization-based protocols require tracking of polarization transformations during transmission, whereas energy-time encodings require interferometric phase stabilization between distant parties"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-20",
+              "report_date": "2026-12-20",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.29768"
+            }
+          ],
+          "title": "Robust Quantum Communication with Energy-Time Entanglement"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.29978": {
+      "captures": [
+        {
+          "excerpts": [
+            "For $k$ logical qubits in $g$ independently addressable groups, the minimum binary stabilizer code length for single-qubit error detection is $3k+4g+4+3\\epsilon$, where $\\epsilon=1$ if any group has odd size and...",
+            "A transversal $T$ gate on a whole block depends only on the logical Hamming weight modulo eight",
+            "Independent control of groups splits these eigenspaces"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-20",
+              "report_date": "2026-12-20",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.29978"
+            }
+          ],
+          "title": "Exact stabilizer lengths for addressable transversal phase gates"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.29986": {
+      "captures": [
+        {
+          "excerpts": [
+            "Quantum error correction safeguards computations through repeated correction rounds, although each round constitutes a noisy circuit",
+            "Determining the frequency of corrections is a fundamental design decision in fault-tolerant quantum computing"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-20",
+              "report_date": "2026-12-20",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.29986"
+            }
+          ],
+          "title": "A scaling law for logical gate error in color codes"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.30042": {
+      "captures": [
+        {
+          "excerpts": [
+            "Local Operations and Classical Communication (LOCC) protocols are fundamental to distributed quantum computation and quantum networking",
+            "Such protocols enable quantum-state transfer and entanglement-assisted gates between remote quantum processors",
+            "In LOCC, parties may share entangled qubits in advance, perform quantum operations on their own qubits, and coordinate only through classical messages"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-20",
+              "report_date": "2026-12-20",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.30042"
+            }
+          ],
+          "title": "A Framework for Compositional Verification of LOCC Quantum Protocols"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.30760": {
+      "captures": [
+        {
+          "excerpts": [
+            "As Large Language Models (LLMs) are increasingly trusted by users and companies, and employed in automated pipelines, undisclosed modifications to their parameters can have serious consequences",
+            "In particular, recent model editing techniques enable low-cost, targeted modifications to an LLM's behavior, making them an attractive mechanism for injecting misinformation or triggering targeted outputs upon..."
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-20",
+              "report_date": "2026-12-20",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.30760"
+            }
+          ],
+          "title": "EditForensics: Detection and Extraction of Edits in LLMs"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.30844": {
+      "captures": [
+        {
+          "excerpts": [
+            "Migration away from quantum-vulnerable public-key cryptography is planned against published fault-tolerant resource estimates, while hardware demonstrations of small Shor and Grover circuits are reported separately"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-20",
+              "report_date": "2026-12-20",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.30844"
+            }
+          ],
+          "title": "Measured quantum attack kernels on superconducting processors: a pre-registered prediction study and its pairing with code-level cryptographic inventories"
+        }
+      ]
+    },
     "https://aws.amazon.com/blogs/quantum-computing/combating-quantum-noise-with-aws-university-of-washington-capstone-project": {
       "captures": [
         {
