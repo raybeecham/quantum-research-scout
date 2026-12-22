@@ -1410,14 +1410,29 @@ def _event_match(left, right, left_features, right_features):
     ]
 
 
-# Exact, reviewed repository pairs for cross-posts with separately worded
-# abstracts. Both PCC records give the same four authors, method, and benchmark
-# values. The ePrint mirror provides the source evidence if its origin is down:
-# https://eprint.iacr.asia/2026/2992
+# Exact, reviewed repository pairs for cross-posts that the automatic rule
+# below cannot confirm (separately worded abstracts, or postings on different
+# days). Each entry keeps the manuscript title and the evidence that was reviewed.
 _REVIEWED_PREPRINT_CROSSPOSTS = {
-    frozenset(
-        {"https://arxiv.org/abs/2611.27250", "https://eprint.iacr.org/2026/2992"}
-    ): "PCC: Proof-Carrying Credentials for Enhanced Anonymity and Post-Quantum Delegation",
+    # Both PCC records give the same four authors, method, and benchmark values.
+    # The ePrint mirror provides the source evidence if its origin is down:
+    # https://eprint.iacr.asia/2026/2992
+    frozenset({"https://arxiv.org/abs/2611.27250", "https://eprint.iacr.org/2026/2992"}): (
+        "PCC: Proof-Carrying Credentials for Enhanced Anonymity and Post-Quantum Delegation",
+        "Reviewed arXiv and IACR ePrint records share the manuscript's title, authors, "
+        "method and reported benchmark values. These are two postings of one work, "
+        "not independent corroboration; excerpts and dates remain source-specific.",
+    ),
+    # Posted one day apart (ePrint Dec 20, arXiv Dec 21, 2026) with the same title
+    # and the same captured abstract opening, so the same-day rule kept them apart
+    # and the homepage repeated the headline, which blocked publication from Dec 22.
+    frozenset({"https://arxiv.org/abs/2612.33042", "https://eprint.iacr.org/2026/3486"}): (
+        "CryptoCTBench: Can LLMs Write Correct, Constant-Time Cryptography? "
+        "Evidence from ML-KEM and Ascon",
+        "Reviewed arXiv and IACR ePrint records share the manuscript's title and "
+        "captured abstract text, posted a day apart. These are two postings of one "
+        "work, not independent corroboration; excerpts and dates remain source-specific.",
+    ),
 }
 
 
@@ -1439,15 +1454,11 @@ def _preprint_crosspost_basis(left, right):
     title = normalize(left.get("title"))
     if not title or title != normalize(right.get("title")):
         return ""
-    reviewed_title = _REVIEWED_PREPRINT_CROSSPOSTS.get(
-        frozenset(row["url"] for row in (left, right))
+    reviewed_title, reviewed_basis = _REVIEWED_PREPRINT_CROSSPOSTS.get(
+        frozenset(row["url"] for row in (left, right)), ("", "")
     )
     if reviewed_title and title == normalize(reviewed_title):
-        return (
-            "Reviewed arXiv and IACR ePrint records share the manuscript's title, authors, "
-            "method and reported benchmark values. These are two postings of one work, "
-            "not independent corroboration; excerpts and dates remain source-specific."
-        )
+        return reviewed_basis
 
     if not _published(left) or _published(left) != _published(right):
         return ""
