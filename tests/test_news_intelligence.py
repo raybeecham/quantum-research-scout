@@ -1012,6 +1012,47 @@ def test_reviewed_pcc_crosspost_merges_only_the_exact_versionless_urls():
     assert len(build(arxiv, {**iacr, "url": "https://eprint.iacr.org/2026/2993"})["stories"]) == 2
 
 
+def test_reviewed_cryptoctbench_crosspost_merges_postings_a_day_apart():
+    # The same-day rule kept these apart and the homepage repeated the headline.
+    # Synthetic dates a day apart, inside the fixture edition's window.
+    title = (
+        "CryptoCTBench: Can LLMs Write Correct, Constant-Time Cryptography? "
+        "Evidence from ML-KEM and Ascon"
+    )
+    excerpt = "This synthetic abstract opening is identical in both repository feeds."
+    iacr = story(
+        title,
+        "https://eprint.iacr.org/2026/3486",
+        source="IACR ePrint",
+        source_kind="preprint",
+        date="2026-09-27",
+        key_points=[excerpt],
+    )
+    arxiv = story(
+        title,
+        "https://arxiv.org/abs/2612.33042",
+        source="arXiv RSS cs.CR",
+        source_kind="preprint",
+        date="2026-09-28",
+        key_points=[excerpt],
+    )
+    for items in [(arxiv, iacr), (iacr, arxiv)]:
+        result = build(*items)
+        assert len(result["stories"]) == 1
+        assert len(result["accounts"]) == 2
+        event = result["stories"][0]["news_event"]
+        assert {row["url"]: row["date"] for row in event["accounts"]} == {
+            row["url"]: row["date"] for row in items
+        }
+        assert "posted a day apart" in event["basis"][0]
+        assert "not independent corroboration" in event["basis"][0]
+        assert "authors" not in event["basis"][0]
+
+    assert len(build({**arxiv, "url": "https://arxiv.org/abs/2612.33042v2"}, iacr)["stories"]) == 2
+    assert len(build({**arxiv, "title": title + " (extended)"}, iacr)["stories"]) == 2
+    assert len(build(arxiv, {**iacr, "url": "https://eprint.iacr.org/2026/3487"})["stories"]) == 2
+
+
 def test_headline_only_has_no_invented_excerpt():
     detail = build(story(key_points=[], summary="Generic summary"))["stories"][0]["news_detail"]
     assert detail["what_happened"] == []
