@@ -7237,6 +7237,26 @@
         }
       ]
     },
+    "https://blogs.cisco.com/security/cisco-secure-access-post-quantum-cryptography-readiness": {
+      "captures": [
+        {
+          "excerpts": [
+            "Explanation of the Cisco Secure Access capabilities to protect against PQC risks",
+            "Overview of the current PQC challenges and attack types"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-22",
+              "report_date": "2026-12-22",
+              "sequence": 0,
+              "source": "Cisco Quantum-Safe Updates",
+              "url": "https://blogs.cisco.com/security/cisco-secure-access-post-quantum-cryptography-readiness"
+            }
+          ],
+          "title": "Cisco Secure Access Post-Quantum Cryptography (PQC) Readiness"
+        }
+      ]
+    },
     "https://blogs.cisco.com/security/last-mile-of-trust-post-quantum-cryptography-open-source": {
       "captures": [
         {
@@ -12040,6 +12060,13 @@
               "published_date": "2026-12-20",
               "report_date": "2026-12-21",
               "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/google-org-and-google-quantum-ai-award-16-academic-projects-targeting-early-fault-tolerant-algorithms-and-qpu-security"
+            },
+            {
+              "published_date": "2026-12-20",
+              "report_date": "2026-12-22",
+              "sequence": 1,
               "source": "Quantum Computing Report",
               "url": "https://quantumcomputingreport.com/google-org-and-google-quantum-ai-award-16-academic-projects-targeting-early-fault-tolerant-algorithms-and-qpu-security"
             }
@@ -19648,6 +19675,26 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/etsi-post-quantum-security-telecoms-standards": {
+      "captures": [
+        {
+          "excerpts": [
+            "Technical guides from the European standards body ETSI show organisations how to plan the move to post-quantum cryptography",
+            "The EU wants high-risk uses protected by 2030, although the guides themselves are not legally binding"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-22",
+              "report_date": "2026-12-22",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/etsi-post-quantum-security-telecoms-standards"
+            }
+          ],
+          "title": "ETSI guides give EU firms a route to quantum-safe security before 2030"
+        }
+      ]
+    },
     "https://quantumzeitgeist.com/euroqci-quantum-key-distribution-swedish-fibre": {
       "captures": [
         {
@@ -22273,6 +22320,26 @@
             }
           ],
           "title": "ParityQC, Pasqal and Thales win European defence fund for quantum"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/neutral-atom-quantum-memory-sustained-qubit-storage": {
+      "captures": [
+        {
+          "excerpts": [
+            "Simulations suggest a logical qubit could last about 18,000 seconds, with each round of upkeep taking 5 to 8 milliseconds",
+            "Theseus is a blueprint for a quantum memory that replaces lost atoms while it runs"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-22",
+              "report_date": "2026-12-22",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/neutral-atom-quantum-memory-sustained-qubit-storage"
+            }
+          ],
+          "title": "Neutral-atom memory design could hold a logical qubit for five hours"
         }
       ]
     },
@@ -25931,6 +25998,26 @@
             }
           ],
           "title": "Quantum Sky buys Sprezzatura to boost AI for VA clients"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/quantum-subspace-method-compresses-molecular-calculations": {
+      "captures": [
+        {
+          "excerpts": [
+            "Their estimates for a cytochrome P450 model need fewer gates and logical qubits than comparable earlier versions of the calculation",
+            "Researchers from QMatter, Boehringer Ingelheim, University College London and the University of Toronto have adapted a problem-shrinking technique for future error-corrected quantum computers"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-22",
+              "report_date": "2026-12-22",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/quantum-subspace-method-compresses-molecular-calculations"
+            }
+          ],
+          "title": "Quantum chemistry method trims the estimated cost of simulating a key enzyme"
         }
       ]
     },
