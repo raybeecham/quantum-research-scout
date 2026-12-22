@@ -9038,6 +9038,108 @@
         }
       ]
     },
+    "https://eprint.iacr.org/2026/3504": {
+      "captures": [
+        {
+          "excerpts": [
+            "ML-DSA (the new standard algorithm for post-quantum signatures) is no exception to this rule and even a tiny leakage about the nonce allows to recover the secret key",
+            "In ML-DSA, the signature contains $(\\textbf{z} = \\textbf{y} + c\\,\\textbf{s}_1,c)$, where $\\textbf{s}_1$ is part of the secret key and $\\textbf{y}$ is the nonce",
+            "In nearly all signature schemes, security relies heavily on the quality of the randomness used"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-21",
+              "report_date": "2026-12-22",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3504"
+            }
+          ],
+          "title": "Solving Concealed ILWE by Graduated Non-Convexity"
+        }
+      ]
+    },
+    "https://eprint.iacr.org/2026/3515": {
+      "captures": [
+        {
+          "excerpts": [
+            "The HAETAE post-quantum signature scheme (CHES '24), a candidate for the forthcoming Korean digital signature standard, uses a uniform hyperball sampler in its fixed-point, constant-time implementation"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-21",
+              "report_date": "2026-12-22",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3515"
+            }
+          ],
+          "title": "Rounding the Security in HAETAE’s Hyperball Sampler"
+        }
+      ]
+    },
+    "https://eprint.iacr.org/2026/3527": {
+      "captures": [
+        {
+          "excerpts": [
+            "ML-KEM is a cryptographic scheme that can be used to establish a shared secret key over insecure channels",
+            "Although designed to resist classical and quantum cryptanalysis, its implementations remain vulnerable to physical attacks",
+            "We present a practical clock-glitch fault-injection attack against the key-generation routine on an STM32F303 microcontroller using ChipWhisperer-Lite"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-22",
+              "report_date": "2026-12-22",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3527"
+            }
+          ],
+          "title": "Clock Glitching based Fault Injection Attack on ML-KEM Key Generation"
+        }
+      ]
+    },
+    "https://eprint.iacr.org/2026/3532": {
+      "captures": [
+        {
+          "excerpts": [
+            "Hardware signatures under the Coalition for Content Provenance and Authenticity (C2PA) standard authenticate photos at capture, but routine edits such as cropping, redaction, grayscale conversion, blurring, and...",
+            "Existing zero-knowledge provenance systems re-prove a camera hash in a large circuit, need gigabytes of camera RAM, or use pre-quantum elliptic curves",
+            "We present Stele, an image-edit provenance system without in-circuit hashing"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-22",
+              "report_date": "2026-12-22",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3532"
+            }
+          ],
+          "title": "Commit Once, Prove Every Edit: Post-Quantum Image Provenance from Signed Lattice Commitments"
+        }
+      ]
+    },
+    "https://eprint.iacr.org/2026/3534": {
+      "captures": [
+        {
+          "excerpts": [
+            "Lattice-based polynomial commitments have made post-quantum succinct arguments small and fast to verify: the Jolt zkVM compiled with the Akita polynomial commitment (ePrint 2026) proves RISC-V executions of up to...",
+            "But these arguments are not zero knowledge, and existing lattice-based zero-knowledge arguments have large proofs, slow verification, or hide the witness only computationally under Module-LWE"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-22",
+              "report_date": "2026-12-22",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3534"
+            }
+          ],
+          "title": "Whiteout: Low-Overhead Statistical Zero Knowledge for Lattice-Based Succinct Arguments"
+        }
+      ]
+    },
     "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0": {
       "captures": [
         {
@@ -19870,6 +19972,26 @@
             }
           ],
           "title": "ExeQuantum and SLEEX partner on AI for quantum-safe migration"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/experimentalphysik-three-photon-entanglement-created-using": {
+      "captures": [
+        {
+          "excerpts": [
+            "Physicists in Austria have used three trapped ions to produce three photons that share one entangled state",
+            "The method could supply a central hub that links several quantum computers at once"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-22",
+              "report_date": "2026-12-22",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/experimentalphysik-three-photon-entanglement-created-using"
+            }
+          ],
+          "title": "Trapped-ion processor entangles three photons for future quantum networks"
         }
       ]
     },
