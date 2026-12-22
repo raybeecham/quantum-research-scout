@@ -6234,6 +6234,128 @@
         }
       ]
     },
+    "https://arxiv.org/abs/2612.31381": {
+      "captures": [
+        {
+          "excerpts": [
+            "We experimentally benchmark both approaches using three-qubit repetition and nine-qubit Shor codes on IBM superconducting processors",
+            "Measurement-based (MB) quantum error correction employs syndrome measurements and classical feed-forward, whereas measurement-free (MF) recovery uses syndrome-conditioned coherent operations"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-21",
+              "report_date": "2026-12-22",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.31381"
+            }
+          ],
+          "title": "Benchmarking Measurement-Based and Measurement-Free Quantum Error Correction: Logical Correctness, Hardware Performance, and Fault Sensitivity"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.32281": {
+      "captures": [
+        {
+          "excerpts": [
+            "Combining signatures based on different hardness assumptions reduces dependence on any one of them, but independent composition adds their signature lengths",
+            "We introduce quantized-target recovery (QTR), which embeds auxiliary signature material into a lattice signing target",
+            "The verifier recovers the embedded bytes and the first response polynomial without either being transmitted"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-21",
+              "report_date": "2026-12-22",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.32281"
+            }
+          ],
+          "title": "Compact Assumption-Robust Post-Quantum Signatures"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.32380": {
+      "captures": [
+        {
+          "excerpts": [
+            "Recent works show that packet sizes and timing can reveal parts of a large language model (LLM) response or the topic of a conversation, even when the traffic is encrypted",
+            "Existing attacks operate on IP packets, on TLS records, or on the per-token timing of a stream"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-21",
+              "report_date": "2026-12-22",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.32380"
+            }
+          ],
+          "title": "Sniffing Large Language Models Over the Air"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.32459": {
+      "captures": [
+        {
+          "excerpts": [
+            "In quantum repeaters and memory-assisted quantum key distribution (QKD), a node may need to store a qubit until a classical signal arrives",
+            "During storage, environmental noise randomizes the qubit phase",
+            "We study a decoy-state BB84 receiver that stores every qubit for a fixed time $\\tau$ before measuring it"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-21",
+              "report_date": "2026-12-22",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.32459"
+            }
+          ],
+          "title": "Phase-error budgets and quantum memory control in decoy-state BB84 under temporally correlated noise"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.32569": {
+      "captures": [
+        {
+          "excerpts": [
+            "Large language model (LLM) assistants now read the user's Gmail, summarize it and draft replies",
+            "Prior work treats the risk as prompt injection, in which an email carries an instruction that hijacks the assistant, and defenses detect or demote such instructions",
+            "However, the assistant does not read the email that the user sees, and an email that asks for nothing can still mislead it"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-21",
+              "report_date": "2026-12-22",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.32569"
+            }
+          ],
+          "title": "PhantomMail: Misleading LLM Email Assistants with Hidden Text and Impostor Replies"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.33042": {
+      "captures": [
+        {
+          "excerpts": [
+            "Large language models now generate cryptographic code, and NIST has standardized the post-quantum ML-KEM as FIPS 203 and the lightweight Ascon as SP 800-232, replacing the round-three Kyber and Ascon v1.2 submissions"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-21",
+              "report_date": "2026-12-22",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.33042"
+            }
+          ],
+          "title": "CryptoCTBench: Can LLMs Write Correct, Constant-Time Cryptography? Evidence from ML-KEM and Ascon"
+        }
+      ]
+    },
     "https://aws.amazon.com/blogs/quantum-computing/combating-quantum-noise-with-aws-university-of-washington-capstone-project": {
       "captures": [
         {
@@ -22343,6 +22465,26 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/nist-standards-timeline-post-quantum-cryptography": {
+      "captures": [
+        {
+          "excerpts": [
+            "Governments spent 2026 putting dates on the switch to quantum-safe encryption",
+            "Singapore and Spain want plans in 2027, and high-risk systems in the US and EU face 2030 targets"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-22",
+              "report_date": "2026-12-22",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/nist-standards-timeline-post-quantum-cryptography"
+            }
+          ],
+          "title": "Post-quantum security now has deadlines, and the first fall in 2027"
+        }
+      ]
+    },
     "https://quantumzeitgeist.com/nsa-urges-faster-crypto-switch-quantum": {
       "captures": [
         {
@@ -22952,6 +23094,26 @@
             }
           ],
           "title": "Quote.Trade adds post-quantum API keys for trading"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/post-quantum-cold-wallet-digital-mexc": {
+      "captures": [
+        {
+          "excerpts": [
+            "The crypto exchange MEXC aims to finish the first phase of a cold wallet upgrade by the end of March 2027",
+            "Wallets used for everyday trading will take longer"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-22",
+              "report_date": "2026-12-22",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/post-quantum-cold-wallet-digital-mexc"
+            }
+          ],
+          "title": "MEXC plans to start moving cold wallets to quantum-safe security by March"
         }
       ]
     },
@@ -25637,6 +25799,26 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/quantum-security-prep-eurofiber-warns-awareness": {
+      "captures": [
+        {
+          "excerpts": [
+            "An audit found 71% of the Dutch central government bodies examined had not started preparing for quantum threats",
+            "The head of Eurofiber says companies are moving too slowly as well"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-22",
+              "report_date": "2026-12-22",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/quantum-security-prep-eurofiber-warns-awareness"
+            }
+          ],
+          "title": "Most Dutch government bodies had not begun quantum security plans, audit found"
+        }
+      ]
+    },
     "https://quantumzeitgeist.com/quantum-security-work-hospitals-suppliers-share": {
       "captures": [
         {
@@ -27671,6 +27853,26 @@
             }
           ],
           "title": "Half of US interviewed have no post-quantum plans"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/u-s-post-quantum-security-asus": {
+      "captures": [
+        {
+          "excerpts": [
+            "Most 2027 ExpertBook laptops and ExpertCenter desktops will check their own firmware with a quantum-resistant signature",
+            "Asus is aiming at buyers who face government deadlines"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-22",
+              "report_date": "2026-12-22",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/u-s-post-quantum-security-asus"
+            }
+          ],
+          "title": "Asus brings post-quantum firmware checks to most of its 2027 business PCs"
         }
       ]
     },
