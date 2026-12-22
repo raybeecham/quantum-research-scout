@@ -1168,10 +1168,10 @@
           "url": "https://data.uspto.gov/patent-file-wrapper/search/details/19752310/application-data"
         },
         {
-          "application_number": "19722507",
+          "application_number": "19722547",
           "document_type": "application",
-          "publication_number": "US20260329817A1",
-          "url": "https://data.uspto.gov/patent-file-wrapper/search/details/19722507/application-data"
+          "publication_number": "US20260329818A1",
+          "url": "https://data.uspto.gov/patent-file-wrapper/search/details/19722547/application-data"
         },
         {
           "application_number": "19722451",
@@ -1180,8 +1180,8 @@
           "url": "https://data.uspto.gov/patent-file-wrapper/search/details/19722451/application-data"
         }
       ],
-      "primary_publication_number": "US20260320008A1",
-      "primary_url": "https://data.uspto.gov/patent-file-wrapper/search/details/19722451/application-data",
+      "primary_publication_number": "US20260329818A1",
+      "primary_url": "https://data.uspto.gov/patent-file-wrapper/search/details/19722547/application-data",
       "significance_label": "high",
       "strategic_significance_score": 65,
       "title": "GENERATING STRUCTURED DATA FROM UNSTRUCTURED DATA USING A LARGE LANGUAGE MODEL"
@@ -5184,28 +5184,6 @@
     },
     {
       "application_count": 1,
-      "assignee": null,
-      "citation_count": 0,
-      "family_basis": "application number",
-      "family_key": "application:19546361",
-      "grant_count": 0,
-      "member_count": 1,
-      "members": [
-        {
-          "application_number": "19546361",
-          "document_type": "application",
-          "publication_number": "US20260189604A1",
-          "url": "https://data.uspto.gov/patent-file-wrapper/search/details/19546361/application-data"
-        }
-      ],
-      "primary_publication_number": "US20260189604A1",
-      "primary_url": "https://data.uspto.gov/patent-file-wrapper/search/details/19546361/application-data",
-      "significance_label": "notable",
-      "strategic_significance_score": 58,
-      "title": "Hardware-Anchored Diagnostic Genesis and Multimodal Sensor-Level Cryptographic Sealing System for Zero-Trust AI Acquisition"
-    },
-    {
-      "application_count": 1,
       "assignee": "Homatch.ai",
       "citation_count": 0,
       "family_basis": "continuation parent application",
@@ -5517,28 +5495,6 @@
       "assignee": "Palo Alto Networks, Inc.",
       "citation_count": 0,
       "family_basis": "continuation parent application",
-      "family_key": "application:18954288",
-      "grant_count": 0,
-      "member_count": 1,
-      "members": [
-        {
-          "application_number": "19735227",
-          "document_type": "application",
-          "publication_number": "US20260377462A1",
-          "url": "https://data.uspto.gov/patent-file-wrapper/search/details/19735227/application-data"
-        }
-      ],
-      "primary_publication_number": "US20260377462A1",
-      "primary_url": "https://data.uspto.gov/patent-file-wrapper/search/details/19735227/application-data",
-      "significance_label": "notable",
-      "strategic_significance_score": 57,
-      "title": "DYNAMIC AND PRECISE WEBSITE CATEGORIZATION USING A LARGE LANGUAGE MODEL"
-    },
-    {
-      "application_count": 1,
-      "assignee": "Palo Alto Networks, Inc.",
-      "citation_count": 0,
-      "family_basis": "continuation parent application",
       "family_key": "application:18913701",
       "grant_count": 0,
       "member_count": 1,
@@ -5555,6 +5511,28 @@
       "significance_label": "notable",
       "strategic_significance_score": 57,
       "title": "EVALUATING THE PERFORMANCE OF A LARGE LANGUAGE MODEL"
+    },
+    {
+      "application_count": 1,
+      "assignee": "Palo Alto Networks, Inc.",
+      "citation_count": 0,
+      "family_basis": "continuation parent application",
+      "family_key": "application:18954288",
+      "grant_count": 0,
+      "member_count": 1,
+      "members": [
+        {
+          "application_number": "19735227",
+          "document_type": "application",
+          "publication_number": "US20260377462A1",
+          "url": "https://data.uspto.gov/patent-file-wrapper/search/details/19735227/application-data"
+        }
+      ],
+      "primary_publication_number": "US20260377462A1",
+      "primary_url": "https://data.uspto.gov/patent-file-wrapper/search/details/19735227/application-data",
+      "significance_label": "notable",
+      "strategic_significance_score": 57,
+      "title": "DYNAMIC AND PRECISE WEBSITE CATEGORIZATION USING A LARGE LANGUAGE MODEL"
     },
     {
       "application_count": 1,
@@ -6757,22 +6735,22 @@
       "assignee": "Skyworks Solutions, Inc.",
       "citation_count": 0,
       "family_basis": "application number",
-      "family_key": "application:63764417",
+      "family_key": "application:63764415",
       "grant_count": 0,
       "member_count": 1,
       "members": [
         {
-          "application_number": "63764417",
+          "application_number": "63764415",
           "document_type": "application",
           "publication_number": null,
-          "url": "https://data.uspto.gov/patent-file-wrapper/search/details/63764417/application-data"
+          "url": "https://data.uspto.gov/patent-file-wrapper/search/details/63764415/application-data"
         }
       ],
       "primary_publication_number": null,
-      "primary_url": "https://data.uspto.gov/patent-file-wrapper/search/details/63764417/application-data",
+      "primary_url": "https://data.uspto.gov/patent-file-wrapper/search/details/63764415/application-data",
       "significance_label": "monitor",
       "strategic_significance_score": 28,
-      "title": "PHASE-LOCKED LOOP ARCHITECTURE WITH DIFFERENT TYPES OF MICROELECTROMECHANICAL SYSTEMS RESONATORS"
+      "title": "CHIP WITH DIFFERENT TYPES OF MICROELECTROMECHANICAL SYSTEMS RESONATORS"
     }
   ],
   "patents": [
@@ -16486,6 +16464,94 @@
       "url": "https://data.uspto.gov/patent-file-wrapper/search/details/19420562/application-data"
     },
     {
+      "application_number": "19722547",
+      "application_type": "Utility",
+      "assessment": null,
+      "assignee": "Aravo Solutions, Inc.",
+      "backward_citation_count": 0,
+      "child_applications": [
+        "19722547",
+        "19348581"
+      ],
+      "citation_count": 0,
+      "cited_patents": [],
+      "continuation_type": null,
+      "document_type": "application",
+      "family_basis": "continuation parent application",
+      "family_id": "",
+      "family_key": "application:19348581",
+      "family_members": [
+        {
+          "application_number": "19752323",
+          "document_type": "application",
+          "publication_number": "US20260368145A1",
+          "url": "https://data.uspto.gov/patent-file-wrapper/search/details/19752323/application-data"
+        },
+        {
+          "application_number": "19752310",
+          "document_type": "application",
+          "publication_number": "US20260368144A1",
+          "url": "https://data.uspto.gov/patent-file-wrapper/search/details/19752310/application-data"
+        },
+        {
+          "application_number": "19722547",
+          "document_type": "application",
+          "publication_number": "US20260329818A1",
+          "url": "https://data.uspto.gov/patent-file-wrapper/search/details/19722547/application-data"
+        },
+        {
+          "application_number": "19722451",
+          "document_type": "application",
+          "publication_number": "US20260320008A1",
+          "url": "https://data.uspto.gov/patent-file-wrapper/search/details/19722451/application-data"
+        }
+      ],
+      "family_size": 4,
+      "filing_date": "2026-06-26",
+      "forward_citation_count": 0,
+      "grant_date": "",
+      "inventors": "Eric B. Hensley, Mark C. Wolochuk",
+      "is_continuation": true,
+      "key": "US20260329818A1",
+      "kind_code": "A1",
+      "legal_status": "Response to Non-Final Office Action Entered and Forwarded to Examiner",
+      "legal_status_normalized": "pending",
+      "matched_keywords": [
+        "large language model"
+      ],
+      "parent_applications": [
+        "19348581",
+        "18893706"
+      ],
+      "patent_number": null,
+      "priority": "critical",
+      "priority_date": "",
+      "priority_numbers": [],
+      "publication_date": "2026-10-22",
+      "publication_number": "US20260329818A1",
+      "query": "Strategic AI Systems Patents",
+      "score": 100,
+      "significance_factors": [
+        "strategic domain relevance +36",
+        "application stage +5",
+        "pending legal status +8",
+        "4-member family +8",
+        "recent publication +5",
+        "named assignee +3"
+      ],
+      "significance_label": "high",
+      "source": "Strategic AI Systems Patents",
+      "strategic_domains": [
+        "Artificial intelligence"
+      ],
+      "strategic_relevance_score": 90,
+      "strategic_significance_score": 65,
+      "summary": "Applicant: Aravo Solutions, Inc. \u00b7 USPTO publication US20260329818A1",
+      "title": "GENERATING STRUCTURED DATA FROM UNSTRUCTURED DATA USING A LARGE LANGUAGE MODEL",
+      "tracking_type": "automated",
+      "url": "https://data.uspto.gov/patent-file-wrapper/search/details/19722547/application-data"
+    },
+    {
       "application_number": "19722451",
       "application_type": "Utility",
       "assessment": null,
@@ -16516,10 +16582,10 @@
           "url": "https://data.uspto.gov/patent-file-wrapper/search/details/19752310/application-data"
         },
         {
-          "application_number": "19722507",
+          "application_number": "19722547",
           "document_type": "application",
-          "publication_number": "US20260329817A1",
-          "url": "https://data.uspto.gov/patent-file-wrapper/search/details/19722507/application-data"
+          "publication_number": "US20260329818A1",
+          "url": "https://data.uspto.gov/patent-file-wrapper/search/details/19722547/application-data"
         },
         {
           "application_number": "19722451",
@@ -22525,7 +22591,7 @@
       "is_continuation": true,
       "key": "US20260314933A1",
       "kind_code": "A1",
-      "legal_status": "Non Final Action Counted, Not Yet Mailed",
+      "legal_status": "Non Final Action Mailed",
       "legal_status_normalized": "unknown",
       "matched_keywords": [
         "quantum sensing"
@@ -24004,66 +24070,6 @@
       "title": "ZERO-TRUST MULTI-AGENT PLATFORM FOR TRUSTED AI CODE GOVERNANCE",
       "tracking_type": "automated",
       "url": "https://data.uspto.gov/patent-file-wrapper/search/details/19676989/application-data"
-    },
-    {
-      "application_number": "19633652",
-      "application_type": "Utility",
-      "assessment": null,
-      "assignee": null,
-      "backward_citation_count": 0,
-      "child_applications": [],
-      "citation_count": 0,
-      "cited_patents": [],
-      "continuation_type": null,
-      "document_type": "application",
-      "family_basis": "application number",
-      "family_id": "",
-      "family_key": "application:19633652",
-      "family_members": [
-        {
-          "application_number": "19633652",
-          "document_type": "application",
-          "publication_number": "US20260238667A1",
-          "url": "https://data.uspto.gov/patent-file-wrapper/search/details/19633652/application-data"
-        }
-      ],
-      "family_size": 1,
-      "filing_date": "2026-03-30",
-      "forward_citation_count": 0,
-      "grant_date": "",
-      "inventors": "Rajesh ADEPU, Ganesh ADEPU",
-      "is_continuation": false,
-      "key": "US20260238667A1",
-      "kind_code": "A1",
-      "legal_status": "Docketed New Case - Ready for Examination",
-      "legal_status_normalized": "pending",
-      "matched_keywords": [],
-      "parent_applications": [],
-      "patent_number": null,
-      "priority": "monitor",
-      "priority_date": "",
-      "priority_numbers": [],
-      "publication_date": "2026-08-13",
-      "publication_number": "US20260238667A1",
-      "query": "Cybersecurity and Cryptography Patents",
-      "score": 0,
-      "significance_factors": [
-        "strategic domain relevance +40",
-        "application stage +5",
-        "pending legal status +8",
-        "recent publication +5"
-      ],
-      "significance_label": "notable",
-      "source": "Cybersecurity and Cryptography Patents",
-      "strategic_domains": [
-        "Cybersecurity and cryptography"
-      ],
-      "strategic_relevance_score": 100,
-      "strategic_significance_score": 58,
-      "summary": "USPTO publication US20260238667A1",
-      "title": "SYSTEM FOR DYNAMIC DEFENSE-IN-DEPTH SEGMENTATION USING AI-DRIVEN CRYPTOGRAPHIC POLICY ORCHESTRATION IN ZERO-TRUST ARCHITECTURES",
-      "tracking_type": "automated",
-      "url": "https://data.uspto.gov/patent-file-wrapper/search/details/19633652/application-data"
     }
   ],
   "ranking": "Strategic significance first, combining domain relevance, document stage, legal status, citation evidence, family depth, recency, and assignee attribution. Evidence score and publication date break ties.",
@@ -24074,7 +24080,7 @@
     "applications": 242,
     "automated_total": 248,
     "curated_total": 2,
-    "families": 300,
+    "families": 299,
     "grants": 8,
     "last_30_days": 20,
     "latest_publication_date": "2026-12-17",
@@ -24083,6 +24089,6 @@
     "unique_assignees": 142,
     "with_citations": 0
   },
-  "updated_at": "2026-12-21T00:05:55.652674+00:00",
+  "updated_at": "2026-12-22T00:06:06.885867+00:00",
   "version": 4
 }

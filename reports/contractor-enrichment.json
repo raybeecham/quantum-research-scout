@@ -8,7 +8,7 @@
         "Business or Organization",
         "Non-Profit Organization"
       ],
-      "cache_status": "refreshed",
+      "cache_status": "fresh",
       "cage_code": "7L030",
       "checked_at": "2026-12-21T00:05:55.652674+00:00",
       "contractor_name": "THE MITRE CORPORATION",
@@ -6610,7 +6610,7 @@
         "Non-Profit Organization",
         "Private University or College"
       ],
-      "cache_status": "refreshed",
+      "cache_status": "fresh",
       "cage_code": "4B478",
       "checked_at": "2026-12-21T00:05:55.652674+00:00",
       "contractor_name": "DUKE UNIVERSITY",
@@ -7571,9 +7571,9 @@
         "Non-Profit Organization",
         "Private University or College"
       ],
-      "cache_status": "fresh",
+      "cache_status": "refreshed",
       "cage_code": "5E694",
-      "checked_at": "2026-11-16T04:12:00.159922+00:00",
+      "checked_at": "2026-12-22T00:06:06.885867+00:00",
       "contractor_name": "VANDERBILT UNIVERSITY",
       "contractor_score": 29,
       "dba_name": null,
@@ -7587,13 +7587,31 @@
       "legal_business_name": "VANDERBILT UNIVERSITY",
       "naics": [
         {
+          "code": "611310",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
           "code": "541715",
           "name": null,
           "primary": null,
           "small_business": null
         },
         {
-          "code": "611310",
+          "code": "541715",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "541715",
+          "name": null,
+          "primary": null,
+          "small_business": null
+        },
+        {
+          "code": "541715",
           "name": null,
           "primary": null,
           "small_business": null
@@ -7607,7 +7625,7 @@
         }
       ],
       "purpose_of_registration": "All Awards",
-      "registration_expiration_date": "2026-12-05",
+      "registration_expiration_date": "2027-11-24",
       "registration_status": "Active",
       "resolution_basis": "exact UEI match",
       "resolution_confidence": "high",
@@ -7683,7 +7701,7 @@
         "Non-Profit Organization",
         "State Controlled Institution of Higher Learning"
       ],
-      "cache_status": "refreshed",
+      "cache_status": "fresh",
       "cage_code": "0A198",
       "checked_at": "2026-12-21T00:05:55.652674+00:00",
       "contractor_name": "UNIVERSITY OF KANSAS CENTER FOR RESEARCH INC",
@@ -7760,9 +7778,9 @@
         "Educational Institution",
         "Other Not For Profit Organization"
       ],
-      "cache_status": "fresh",
+      "cache_status": "refreshed",
       "cage_code": "50854",
-      "checked_at": "2026-11-20T05:12:24.457646+00:00",
+      "checked_at": "2026-12-22T00:06:06.885867+00:00",
       "contractor_name": "UNIVERSITY OF CALIFORNIA, SAN DIEGO",
       "contractor_score": 29,
       "dba_name": "UC SAN DIEGO HEALTH",
@@ -8177,9 +8195,9 @@
         "Business or Organization",
         "For Profit Organization"
       ],
-      "cache_status": "fresh",
+      "cache_status": "refreshed",
       "cage_code": "85LD7",
-      "checked_at": "2026-11-21T05:05:06.630011+00:00",
+      "checked_at": "2026-12-22T00:06:06.885867+00:00",
       "contractor_name": "ANDURIL INDUSTRIES, INC.",
       "contractor_score": 29,
       "dba_name": "ANDURIL TECHNOLOGIES",
@@ -8855,7 +8873,7 @@
         "U.S. State Government",
         "Veterinary College"
       ],
-      "cache_status": "retained",
+      "cache_status": "fresh",
       "cage_code": "5J949",
       "checked_at": "2026-11-29T04:57:24.864756+00:00",
       "contractor_name": "IOWA STATE UNIVERSITY OF SCIENCE AND TECHNOLOGY",
@@ -10102,7 +10120,7 @@
         "Business or Organization",
         "Non-Profit Organization"
       ],
-      "cache_status": "fresh",
+      "cache_status": "retained",
       "cage_code": "0K5F8",
       "checked_at": "2026-11-22T04:30:12.838176+00:00",
       "contractor_name": "NEVADA SYSTEM OF HIGHER EDUCATION",
@@ -15427,7 +15445,7 @@
     "ambiguous": 7,
     "api_key_configured": true,
     "name_only": 121,
-    "newly_resolved": 1,
+    "newly_resolved": 0,
     "no_match": 1,
     "pending": 113,
     "queries_remaining": 0,
@@ -15435,6 +15453,6 @@
     "tracked_contractors": 75,
     "uei_coverage_percent": 149.3
   },
-  "updated_at": "2026-12-21T00:05:55.652674+00:00",
+  "updated_at": "2026-12-22T00:06:06.885867+00:00",
   "version": 1
 }

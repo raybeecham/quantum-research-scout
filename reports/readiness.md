@@ -4,7 +4,7 @@
 
 [Entity Watch](entity-watch.md) · [Historical Evidence](historical-evidence.md) · [Standards Timeline](standards-timeline.md)
 
-_Updated 2026-12-21 00:13 UTC_
+_Updated 2026-12-22 00:17 UTC_
 
 Public evidence indicates observed activity, not an audit of an organization's internal cryptographic posture.
 
@@ -13,9 +13,9 @@ Assessed **25 of 43** configured organizations.
 | Organization | Observed stage | Confidence | PQC evidence | Sources | Historical | Latest dated evidence |
 |---|---|---|---:|---:|---:|---|
 | NIST | Production | high | 15 | 8 | 2 | 2026-12-06 |
-| Cisco | Pilot / Testing | high | 27 | 3 | 13 | 2026-12-16 |
+| Cisco | Pilot / Testing | high | 27 | 3 | 12 | 2026-12-21 |
 | IonQ | Pilot / Testing | high | 9 | 3 | 7 | 2026-12-18 |
-| PQShield | Pilot / Testing | high | 13 | 2 | 0 | 2026-12-18 |
+| PQShield | Pilot / Testing | high | 15 | 3 | 0 | 2026-12-21 |
 | QuSecure | Pilot / Testing | high | 31 | 4 | 20 | 2026-12-17 |
 | Fortanix | Pilot / Testing | medium | 17 | 1 | 17 | 2026-12-03 |
 | Wiz | Pilot / Testing | medium | 6 | 1 | 6 | 2026-12-03 |

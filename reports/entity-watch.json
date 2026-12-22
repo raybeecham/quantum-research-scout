@@ -109,7 +109,7 @@
     {
       "active_sources": [],
       "disabled_sources": [],
-      "evidence_count": 27,
+      "evidence_count": 29,
       "first_party_evidence_count": 0,
       "name": "Pasqal",
       "priority": "medium",
@@ -241,7 +241,7 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 40,
+      "evidence_count": 41,
       "first_party_evidence_count": 32,
       "name": "Cisco",
       "priority": "high",
@@ -384,7 +384,7 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 66,
+      "evidence_count": 67,
       "first_party_evidence_count": 6,
       "name": "IBM",
       "priority": "high",
@@ -533,8 +533,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 20,
-      "first_party_evidence_count": 18,
+      "evidence_count": 22,
+      "first_party_evidence_count": 19,
       "name": "PQShield",
       "priority": "high",
       "status": "covered",
@@ -581,8 +581,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 38,
-      "first_party_evidence_count": 23,
+      "evidence_count": 39,
+      "first_party_evidence_count": 24,
       "name": "QuSecure",
       "priority": "high",
       "status": "covered",
@@ -1111,9 +1111,9 @@
       "first_seen": "2025-06-12",
       "historical_evidence_count": 3,
       "latest_seen": "2026-12-07",
-      "momentum": "declining",
+      "momentum": "stable",
       "name": "NIST",
-      "prior_count": 1,
+      "prior_count": 0,
       "priority": "critical",
       "recent_count": 0,
       "status": "quiet",
@@ -1133,8 +1133,20 @@
         "IBM Research"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 63,
+      "current_evidence_count": 64,
       "evidence": [
+        {
+          "date": "2026-12-21",
+          "key": "https://quantumcomputingreport.com/ibm-silicon-spin-qubit-team-demonstrates-multi-code-qec-and-sub-ppm-repetition-codes-on-18-qubit-processor",
+          "report": "2026-12/2026-12-21-digest.md",
+          "score": 74,
+          "source": "Quantum Computing Report",
+          "themes": [
+            "QEC / Fault Tolerance"
+          ],
+          "title": "IBM Silicon Spin Qubit Team Demonstrates Multi-Code QEC and Sub-ppm Repetition Codes on 18-Qubit Processor",
+          "url": "https://quantumcomputingreport.com/ibm-silicon-spin-qubit-team-demonstrates-multi-code-qec-and-sub-ppm-repetition-codes-on-18-qubit-processor"
+        },
         {
           "date": "2026-12-18",
           "key": "https://thequantuminsider.com/2026/12/18/quantum-machines-elevate-quantum-ibm-chip-testbed-new-mexico",
@@ -1638,27 +1650,15 @@
           ],
           "title": "IBM Expands Research Collaborations with IISc and IIT Bombay to Advance Quantum-Centric Supercomputing and Sovereign AI",
           "url": "https://quantumcomputingreport.com/ibm-expands-research-collaborations-with-iisc-and-iit-bombay-to-advance-quantum-centric-supercomputing-and-sovereign-ai"
-        },
-        {
-          "date": "2026-09-19",
-          "key": "https://quantumcomputingreport.com/ibm-research-demonstrates-hybrid-spacetime-pec-to-reduce-error-mitigation-sampling-overhead-by-63x",
-          "report": "2026-09/2026-09-19-digest.md",
-          "score": 46,
-          "source": "Quantum Computing Report",
-          "themes": [
-            "Quantum Software / Tooling"
-          ],
-          "title": "IBM Research Demonstrates Hybrid Spacetime PEC to Reduce Error-Mitigation Sampling Overhead by 63\u00d7",
-          "url": "https://quantumcomputingreport.com/ibm-research-demonstrates-hybrid-spacetime-pec-to-reduce-error-mitigation-sampling-overhead-by-63x"
         }
       ],
-      "evidence_count": 66,
+      "evidence_count": 67,
       "first_seen": "2026-06-23",
       "historical_evidence_count": 3,
-      "latest_seen": "2026-12-18",
+      "latest_seen": "2026-12-21",
       "momentum": "rising",
       "name": "IBM",
-      "prior_count": 0,
+      "prior_count": 1,
       "priority": "high",
       "recent_count": 3,
       "status": "active",
@@ -2297,7 +2297,7 @@
       "latest_seen": "2026-12-18",
       "momentum": "rising",
       "name": "IonQ",
-      "prior_count": 1,
+      "prior_count": 0,
       "priority": "high",
       "recent_count": 3,
       "status": "active",
@@ -2317,8 +2317,20 @@
         "Cisco Systems"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 26,
+      "current_evidence_count": 27,
       "evidence": [
+        {
+          "date": "2026-12-21",
+          "key": "https://blogs.cisco.com/security/ai-speed-exploits-and-the-post-quantum-shift",
+          "report": "2026-12/2026-12-21-digest.md",
+          "score": 50,
+          "source": "Cisco Quantum-Safe Updates",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Two Pressures on SASE Edge Trust \u2014 AI-Speed Exploits and the Post-Quantum Shift",
+          "url": "https://blogs.cisco.com/security/ai-speed-exploits-and-the-post-quantum-shift"
+        },
         {
           "date": "2026-12-16",
           "key": "https://blogs.cisco.com/datacenter/a-quantum-safe-foundation-for-storage-networking-cisco-mds-modular-platforms-and-64g-fabric-switches",
@@ -2942,41 +2954,17 @@
           ],
           "title": "post-quantum authentication Archives",
           "url": "https://blogs.cisco.com/tag/post-quantum-authentication"
-        },
-        {
-          "alert_eligible": false,
-          "category": "PQC",
-          "date": null,
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "date_source": "",
-          "entities": [
-            "Cisco"
-          ],
-          "historical": true,
-          "key": "https://blogs.cisco.com/tag/quantum-safecomputing",
-          "observed_at": "2026-12-20T08:56:49.784980+00:00",
-          "published_at": null,
-          "score": 32,
-          "source": "Cisco Quantum-Safe Updates",
-          "source_type": "watch",
-          "summary": "",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Quantum-SafeComputing Archives",
-          "url": "https://blogs.cisco.com/tag/quantum-safecomputing"
         }
       ],
-      "evidence_count": 40,
+      "evidence_count": 41,
       "first_seen": "2026-03-25",
       "historical_evidence_count": 14,
-      "latest_seen": "2026-12-16",
-      "momentum": "stable",
+      "latest_seen": "2026-12-21",
+      "momentum": "rising",
       "name": "Cisco",
       "prior_count": 1,
       "priority": "high",
-      "recent_count": 1,
+      "recent_count": 2,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -2990,8 +2978,20 @@
         "QuProtect"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 18,
+      "current_evidence_count": 19,
       "evidence": [
+        {
+          "date": "2026-12-21",
+          "key": "https://www.qusecure.com/merry-hackpocalypse",
+          "report": "2026-12/2026-12-21-digest.md",
+          "score": 42,
+          "source": "QuSecure Press Releases",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Merry Hackpocalypse: The Next CISO's Problem Came Early",
+          "url": "https://www.qusecure.com/merry-hackpocalypse"
+        },
         {
           "date": "2026-12-17",
           "key": "https://quantumzeitgeist.com/peter-shor-joins-qusecure-nsa-post",
@@ -3689,15 +3689,15 @@
           "url": "https://newsroom.accenture.com/news/2025/accenture-invests-in-qusecure-to-protect-against-future-quantum-threats-with-crypto-agility"
         }
       ],
-      "evidence_count": 38,
+      "evidence_count": 39,
       "first_seen": "2026-07-07",
       "historical_evidence_count": 20,
-      "latest_seen": "2026-12-17",
-      "momentum": "declining",
+      "latest_seen": "2026-12-21",
+      "momentum": "stable",
       "name": "QuSecure",
-      "prior_count": 5,
+      "prior_count": 3,
       "priority": "high",
-      "recent_count": 3,
+      "recent_count": 4,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -4054,6 +4054,292 @@
     {
       "aliases": [],
       "case_sensitive_aliases": [],
+      "current_evidence_count": 22,
+      "evidence": [
+        {
+          "date": "2026-12-21",
+          "key": "https://pqshield.com/explainer-articles/pqc-integration-checklist",
+          "report": "2026-12/2026-12-21-digest.md",
+          "score": 110,
+          "source": "PQShield",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "PQC integration checklist: 12 questions to answer before implementation",
+          "url": "https://pqshield.com/explainer-articles/pqc-integration-checklist"
+        },
+        {
+          "date": "2026-12-21",
+          "key": "https://quantumzeitgeist.com/organizations-nist-quantum-safe-standards-drive",
+          "report": "2026-12/2026-12-21-digest.md",
+          "score": 83,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "PQShield lists 12 questions to answer before switching to quantum-safe encryption",
+          "url": "https://quantumzeitgeist.com/organizations-nist-quantum-safe-standards-drive"
+        },
+        {
+          "date": "2026-12-18",
+          "key": "https://pqshield.com/why-critical-infrastructure-cant-afford-to-wait-on-cryptographic-resilience",
+          "report": "2026-12/2026-12-18-digest.md",
+          "score": 71,
+          "source": "PQShield",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Why critical infrastructure can\u2019t afford to wait on cryptographic resilience",
+          "url": "https://pqshield.com/why-critical-infrastructure-cant-afford-to-wait-on-cryptographic-resilience"
+        },
+        {
+          "date": "2026-12-18",
+          "key": "https://pqshield.com/events/pqshield-at-ces-2027-closing-the-readiness-gap-through-collaboration",
+          "report": "2026-12/2026-12-18-digest.md",
+          "score": 59,
+          "source": "PQShield",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "PQShield at CES 2027 \u2013 closing the readiness gap through collaboration",
+          "url": "https://pqshield.com/events/pqshield-at-ces-2027-closing-the-readiness-gap-through-collaboration"
+        },
+        {
+          "date": "2026-12-04",
+          "key": "https://thequantuminsider.com/2026/12/04/pqshield-pqinsight-early-access-pqc-readiness",
+          "report": "2026-12/2026-12-04-digest.md",
+          "score": 63,
+          "source": "The Quantum Insider",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "PQShield Opens Early Access to PQInsight for PQC Readiness Assessments",
+          "url": "https://thequantuminsider.com/2026/12/04/pqshield-pqinsight-early-access-pqc-readiness"
+        },
+        {
+          "date": "2026-12-02",
+          "key": "https://pqshield.com/events/we-are-attending-pkic",
+          "report": "2026-12/2026-12-02-digest.md",
+          "score": 126,
+          "source": "PQShield",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "We are attending PKIC\u2019s Post-Quantum Cryptography Conference",
+          "url": "https://pqshield.com/events/we-are-attending-pkic"
+        },
+        {
+          "date": "2026-12-01",
+          "key": "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why",
+          "report": "2026-12/2026-12-01-digest.md",
+          "score": 204,
+          "source": "PQShield",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Did Anthropic break PQC? No, far from it, and here is why",
+          "url": "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why"
+        },
+        {
+          "date": "2026-10-23",
+          "key": "https://pqshield.com/post-quantum-cryptography-provider",
+          "report": "2026-10/2026-10-23-digest.md",
+          "score": 67,
+          "source": "PQShield",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "How to evaluate a post-quantum cryptography provider: 10 questions to ask",
+          "url": "https://pqshield.com/post-quantum-cryptography-provider"
+        },
+        {
+          "date": "2026-10-19",
+          "key": "https://pqshield.com/the-bsis-new-post-quantum-roadmap-a-race-against-quantum-and-ai",
+          "report": "2026-10/2026-10-19-digest.md",
+          "score": 55,
+          "source": "PQShield",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "The BSI\u2019s new post-quantum roadmap \u2013 a race against quantum and AI",
+          "url": "https://pqshield.com/the-bsis-new-post-quantum-roadmap-a-race-against-quantum-and-ai"
+        },
+        {
+          "date": "2026-10-13",
+          "key": "https://pqshield.com/why-perfect-crypto-inventory-stalls-quantum-readiness",
+          "report": "2026-10/2026-10-13-digest.md",
+          "score": 47,
+          "source": "PQShield",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Why perfect crypto inventory stalls quantum readiness",
+          "url": "https://pqshield.com/why-perfect-crypto-inventory-stalls-quantum-readiness"
+        },
+        {
+          "date": "2026-10-06",
+          "key": "https://pqshield.com/pqshield-expands-leadership-as-pqc-adoption-accelerates",
+          "report": "2026-10/2026-10-06-digest.md",
+          "score": 100,
+          "source": "PQShield",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "PQShield expands leadership as PQC adoption accelerates",
+          "url": "https://pqshield.com/pqshield-expands-leadership-as-pqc-adoption-accelerates"
+        },
+        {
+          "date": "2026-10-06",
+          "key": "https://thequantuminsider.com/2026/10/06/pqshield-commercial-sovereign-security-leaders",
+          "report": "2026-10/2026-10-06-digest.md",
+          "score": 87,
+          "source": "The Quantum Insider",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "PQShield Appoints New Commercial and Sovereign Security Leaders",
+          "url": "https://thequantuminsider.com/2026/10/06/pqshield-commercial-sovereign-security-leaders"
+        },
+        {
+          "date": "2026-10-02",
+          "key": "https://pqshield.com/how-ai-can-help-defend-against-future-quantum-attacks-forbes-tech-council",
+          "report": "2026-10/2026-10-02-digest.md",
+          "score": 47,
+          "source": "PQShield",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "How AI can help defend against future quantum attacks",
+          "url": "https://pqshield.com/how-ai-can-help-defend-against-future-quantum-attacks-forbes-tech-council"
+        },
+        {
+          "date": "2026-09-30",
+          "key": "https://pqshield.com/meet-the-team-morgane-guearreau",
+          "report": "2026-09/2026-09-30-digest.md",
+          "score": 47,
+          "source": "PQShield",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Meet the Team \u2013 Morgane Guerreau",
+          "url": "https://pqshield.com/meet-the-team-morgane-guearreau"
+        },
+        {
+          "date": "2026-09-17",
+          "key": "https://pqshield.com/why-the-energy-sector-must-plan-for-post-quantum-cyber-security-now-wef-sep-2026",
+          "report": "2026-09/2026-09-17-digest.md",
+          "score": 67,
+          "source": "PQShield",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Why the energy sector must plan for post-quantum cyber security now, WEF, Sep 2026",
+          "url": "https://pqshield.com/why-the-energy-sector-must-plan-for-post-quantum-cyber-security-now-wef-sep-2026"
+        },
+        {
+          "date": "2026-09-15",
+          "key": "https://pqshield.com/events/we-are-attending-jaif-2026",
+          "report": "2026-09/2026-09-15-digest.md",
+          "score": 100,
+          "source": "PQShield",
+          "themes": [
+            "Standards / Government"
+          ],
+          "title": "We are attending JAIF 2026 Montpellier, France 01 Oct, 2026 JAIF 2026 focuses on fault injection prevention - an increasingly complex technique used by attackers. We'll be attending in Montpellier, France, along with experts from industry, government and academia.",
+          "url": "https://pqshield.com/events/we-are-attending-jaif-2026"
+        },
+        {
+          "date": "2026-09-10",
+          "key": "https://pqshield.com/reframing-quantum-risk-for-board-governance",
+          "report": "2026-09/2026-09-10-digest.md",
+          "score": 50,
+          "source": "PQShield",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Reframing quantum risk for board governance Top security leaders from HSBC, Microsoft, Citi, and industry experts break down the executive mandate for post-quantum security. Learn how to reframe cryptographic risk for the C-suite, bridge governance gaps, and execute enterprise migration.",
+          "url": "https://pqshield.com/reframing-quantum-risk-for-board-governance"
+        },
+        {
+          "date": "2026-09-07",
+          "key": "https://pqshield.com/events/we-are-presenting-at-gsa-pqc-summit-2026",
+          "report": "2026-09/2026-09-07-digest.md",
+          "score": 66,
+          "source": "PQShield",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "We are presenting at GSA PQC Summit 2026 Washington DC 16 - 16 Sep, 2026 We're attending and presenting this year at the 2026 GSA Post-Quantum Cryptography Summit.",
+          "url": "https://pqshield.com/events/we-are-presenting-at-gsa-pqc-summit-2026"
+        },
+        {
+          "date": "2026-08-28",
+          "key": "https://pqshield.com/events/we-are-attending-embedded-world-north-america-anaheim-ca",
+          "report": "2026-08/2026-08-28-digest.md",
+          "score": 42,
+          "source": "PQShield",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "We are attending, Embedded World North America, Anaheim, CA Anaheim, CA 22 - 24 Sep, 2026 We'll be back at eWNA, 22-24 September 2026, Anaheim, CA. It's always a great opportunity to catch up with the latest developments in hardware, software, IoT and embedded solutions.",
+          "url": "https://pqshield.com/events/we-are-attending-embedded-world-north-america-anaheim-ca"
+        },
+        {
+          "date": "2026-08-28",
+          "key": "https://pqshield.com/events/we-are-speaking-cybersweden-2026",
+          "report": "2026-08/2026-08-28-digest.md",
+          "score": 32,
+          "source": "PQShield",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "We are speaking, CyberSweden 2026, Stockholm Stockholm, Sweden 15 - 17 Sep, 2026 CTO, Graeme Hickey is speaking at CyberSweden 2026 in Stockholm. He\u2019ll present \"Beyond Quantum Safe: Building Systems that Can Survive the Next Cryptographic Transition\". CyberSweden runs Sept 15\u201317.",
+          "url": "https://pqshield.com/events/we-are-speaking-cybersweden-2026"
+        },
+        {
+          "date": "2026-07-23",
+          "key": "https://pqshield.com/eudi-wallet-security-and-quantum-readiness",
+          "report": "2026-07/2026-07-23-digest.md",
+          "score": 50,
+          "source": "PQShield",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "EUDI wallet security and quantum-readiness Wei Yuan, Lab Manager at Applus+ Laboratories, explains the certification challenges of the 2026 European Digital Identity Wallet mandate and why secure implementation is critical for post-quantum digital identity.",
+          "url": "https://pqshield.com/eudi-wallet-security-and-quantum-readiness"
+        },
+        {
+          "date": "2026-07-03",
+          "key": "https://pqshield.com/why-crypto-agility-requires-real-governance",
+          "report": "2026-07/2026-07-03-digest.md",
+          "score": 108,
+          "source": "PQShield",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Why crypto-agility requires real governance Eric Amador explains how pqctoday.com uses AI and WebAssembly to remove friction from testing quantum-safe algorithms. Learn how different organizational personas can map out global migration timelines and prepare for upcoming compliance mandates.",
+          "url": "https://pqshield.com/why-crypto-agility-requires-real-governance"
+        }
+      ],
+      "evidence_count": 22,
+      "first_seen": "2026-07-03",
+      "historical_evidence_count": 0,
+      "latest_seen": "2026-12-21",
+      "momentum": "rising",
+      "name": "PQShield",
+      "prior_count": 0,
+      "priority": "high",
+      "recent_count": 4,
+      "status": "active",
+      "themes": [
+        "PQC / Crypto Agility",
+        "Standards / Government"
+      ],
+      "type": "company"
+    },
+    {
+      "aliases": [],
+      "case_sensitive_aliases": [],
       "current_evidence_count": 20,
       "evidence": [
         {
@@ -4321,268 +4607,6 @@
       "current_evidence_count": 20,
       "evidence": [
         {
-          "date": "2026-12-18",
-          "key": "https://pqshield.com/why-critical-infrastructure-cant-afford-to-wait-on-cryptographic-resilience",
-          "report": "2026-12/2026-12-18-digest.md",
-          "score": 71,
-          "source": "PQShield",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Why critical infrastructure can\u2019t afford to wait on cryptographic resilience",
-          "url": "https://pqshield.com/why-critical-infrastructure-cant-afford-to-wait-on-cryptographic-resilience"
-        },
-        {
-          "date": "2026-12-18",
-          "key": "https://pqshield.com/events/pqshield-at-ces-2027-closing-the-readiness-gap-through-collaboration",
-          "report": "2026-12/2026-12-18-digest.md",
-          "score": 59,
-          "source": "PQShield",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "PQShield at CES 2027 \u2013 closing the readiness gap through collaboration",
-          "url": "https://pqshield.com/events/pqshield-at-ces-2027-closing-the-readiness-gap-through-collaboration"
-        },
-        {
-          "date": "2026-12-04",
-          "key": "https://thequantuminsider.com/2026/12/04/pqshield-pqinsight-early-access-pqc-readiness",
-          "report": "2026-12/2026-12-04-digest.md",
-          "score": 63,
-          "source": "The Quantum Insider",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "PQShield Opens Early Access to PQInsight for PQC Readiness Assessments",
-          "url": "https://thequantuminsider.com/2026/12/04/pqshield-pqinsight-early-access-pqc-readiness"
-        },
-        {
-          "date": "2026-12-02",
-          "key": "https://pqshield.com/events/we-are-attending-pkic",
-          "report": "2026-12/2026-12-02-digest.md",
-          "score": 126,
-          "source": "PQShield",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "We are attending PKIC\u2019s Post-Quantum Cryptography Conference",
-          "url": "https://pqshield.com/events/we-are-attending-pkic"
-        },
-        {
-          "date": "2026-12-01",
-          "key": "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why",
-          "report": "2026-12/2026-12-01-digest.md",
-          "score": 204,
-          "source": "PQShield",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Did Anthropic break PQC? No, far from it, and here is why",
-          "url": "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why"
-        },
-        {
-          "date": "2026-10-23",
-          "key": "https://pqshield.com/post-quantum-cryptography-provider",
-          "report": "2026-10/2026-10-23-digest.md",
-          "score": 67,
-          "source": "PQShield",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "How to evaluate a post-quantum cryptography provider: 10 questions to ask",
-          "url": "https://pqshield.com/post-quantum-cryptography-provider"
-        },
-        {
-          "date": "2026-10-19",
-          "key": "https://pqshield.com/the-bsis-new-post-quantum-roadmap-a-race-against-quantum-and-ai",
-          "report": "2026-10/2026-10-19-digest.md",
-          "score": 55,
-          "source": "PQShield",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "The BSI\u2019s new post-quantum roadmap \u2013 a race against quantum and AI",
-          "url": "https://pqshield.com/the-bsis-new-post-quantum-roadmap-a-race-against-quantum-and-ai"
-        },
-        {
-          "date": "2026-10-13",
-          "key": "https://pqshield.com/why-perfect-crypto-inventory-stalls-quantum-readiness",
-          "report": "2026-10/2026-10-13-digest.md",
-          "score": 47,
-          "source": "PQShield",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Why perfect crypto inventory stalls quantum readiness",
-          "url": "https://pqshield.com/why-perfect-crypto-inventory-stalls-quantum-readiness"
-        },
-        {
-          "date": "2026-10-06",
-          "key": "https://pqshield.com/pqshield-expands-leadership-as-pqc-adoption-accelerates",
-          "report": "2026-10/2026-10-06-digest.md",
-          "score": 100,
-          "source": "PQShield",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "PQShield expands leadership as PQC adoption accelerates",
-          "url": "https://pqshield.com/pqshield-expands-leadership-as-pqc-adoption-accelerates"
-        },
-        {
-          "date": "2026-10-06",
-          "key": "https://thequantuminsider.com/2026/10/06/pqshield-commercial-sovereign-security-leaders",
-          "report": "2026-10/2026-10-06-digest.md",
-          "score": 87,
-          "source": "The Quantum Insider",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "PQShield Appoints New Commercial and Sovereign Security Leaders",
-          "url": "https://thequantuminsider.com/2026/10/06/pqshield-commercial-sovereign-security-leaders"
-        },
-        {
-          "date": "2026-10-02",
-          "key": "https://pqshield.com/how-ai-can-help-defend-against-future-quantum-attacks-forbes-tech-council",
-          "report": "2026-10/2026-10-02-digest.md",
-          "score": 47,
-          "source": "PQShield",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "How AI can help defend against future quantum attacks",
-          "url": "https://pqshield.com/how-ai-can-help-defend-against-future-quantum-attacks-forbes-tech-council"
-        },
-        {
-          "date": "2026-09-30",
-          "key": "https://pqshield.com/meet-the-team-morgane-guearreau",
-          "report": "2026-09/2026-09-30-digest.md",
-          "score": 47,
-          "source": "PQShield",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Meet the Team \u2013 Morgane Guerreau",
-          "url": "https://pqshield.com/meet-the-team-morgane-guearreau"
-        },
-        {
-          "date": "2026-09-17",
-          "key": "https://pqshield.com/why-the-energy-sector-must-plan-for-post-quantum-cyber-security-now-wef-sep-2026",
-          "report": "2026-09/2026-09-17-digest.md",
-          "score": 67,
-          "source": "PQShield",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Why the energy sector must plan for post-quantum cyber security now, WEF, Sep 2026",
-          "url": "https://pqshield.com/why-the-energy-sector-must-plan-for-post-quantum-cyber-security-now-wef-sep-2026"
-        },
-        {
-          "date": "2026-09-15",
-          "key": "https://pqshield.com/events/we-are-attending-jaif-2026",
-          "report": "2026-09/2026-09-15-digest.md",
-          "score": 100,
-          "source": "PQShield",
-          "themes": [
-            "Standards / Government"
-          ],
-          "title": "We are attending JAIF 2026 Montpellier, France 01 Oct, 2026 JAIF 2026 focuses on fault injection prevention - an increasingly complex technique used by attackers. We'll be attending in Montpellier, France, along with experts from industry, government and academia.",
-          "url": "https://pqshield.com/events/we-are-attending-jaif-2026"
-        },
-        {
-          "date": "2026-09-10",
-          "key": "https://pqshield.com/reframing-quantum-risk-for-board-governance",
-          "report": "2026-09/2026-09-10-digest.md",
-          "score": 50,
-          "source": "PQShield",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Reframing quantum risk for board governance Top security leaders from HSBC, Microsoft, Citi, and industry experts break down the executive mandate for post-quantum security. Learn how to reframe cryptographic risk for the C-suite, bridge governance gaps, and execute enterprise migration.",
-          "url": "https://pqshield.com/reframing-quantum-risk-for-board-governance"
-        },
-        {
-          "date": "2026-09-07",
-          "key": "https://pqshield.com/events/we-are-presenting-at-gsa-pqc-summit-2026",
-          "report": "2026-09/2026-09-07-digest.md",
-          "score": 66,
-          "source": "PQShield",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "We are presenting at GSA PQC Summit 2026 Washington DC 16 - 16 Sep, 2026 We're attending and presenting this year at the 2026 GSA Post-Quantum Cryptography Summit.",
-          "url": "https://pqshield.com/events/we-are-presenting-at-gsa-pqc-summit-2026"
-        },
-        {
-          "date": "2026-08-28",
-          "key": "https://pqshield.com/events/we-are-attending-embedded-world-north-america-anaheim-ca",
-          "report": "2026-08/2026-08-28-digest.md",
-          "score": 42,
-          "source": "PQShield",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "We are attending, Embedded World North America, Anaheim, CA Anaheim, CA 22 - 24 Sep, 2026 We'll be back at eWNA, 22-24 September 2026, Anaheim, CA. It's always a great opportunity to catch up with the latest developments in hardware, software, IoT and embedded solutions.",
-          "url": "https://pqshield.com/events/we-are-attending-embedded-world-north-america-anaheim-ca"
-        },
-        {
-          "date": "2026-08-28",
-          "key": "https://pqshield.com/events/we-are-speaking-cybersweden-2026",
-          "report": "2026-08/2026-08-28-digest.md",
-          "score": 32,
-          "source": "PQShield",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "We are speaking, CyberSweden 2026, Stockholm Stockholm, Sweden 15 - 17 Sep, 2026 CTO, Graeme Hickey is speaking at CyberSweden 2026 in Stockholm. He\u2019ll present \"Beyond Quantum Safe: Building Systems that Can Survive the Next Cryptographic Transition\". CyberSweden runs Sept 15\u201317.",
-          "url": "https://pqshield.com/events/we-are-speaking-cybersweden-2026"
-        },
-        {
-          "date": "2026-07-23",
-          "key": "https://pqshield.com/eudi-wallet-security-and-quantum-readiness",
-          "report": "2026-07/2026-07-23-digest.md",
-          "score": 50,
-          "source": "PQShield",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "EUDI wallet security and quantum-readiness Wei Yuan, Lab Manager at Applus+ Laboratories, explains the certification challenges of the 2026 European Digital Identity Wallet mandate and why secure implementation is critical for post-quantum digital identity.",
-          "url": "https://pqshield.com/eudi-wallet-security-and-quantum-readiness"
-        },
-        {
-          "date": "2026-07-03",
-          "key": "https://pqshield.com/why-crypto-agility-requires-real-governance",
-          "report": "2026-07/2026-07-03-digest.md",
-          "score": 108,
-          "source": "PQShield",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Why crypto-agility requires real governance Eric Amador explains how pqctoday.com uses AI and WebAssembly to remove friction from testing quantum-safe algorithms. Learn how different organizational personas can map out global migration timelines and prepare for upcoming compliance mandates.",
-          "url": "https://pqshield.com/why-crypto-agility-requires-real-governance"
-        }
-      ],
-      "evidence_count": 20,
-      "first_seen": "2026-07-03",
-      "historical_evidence_count": 0,
-      "latest_seen": "2026-12-18",
-      "momentum": "rising",
-      "name": "PQShield",
-      "prior_count": 0,
-      "priority": "high",
-      "recent_count": 2,
-      "status": "active",
-      "themes": [
-        "PQC / Crypto Agility",
-        "Standards / Government"
-      ],
-      "type": "company"
-    },
-    {
-      "aliases": [],
-      "case_sensitive_aliases": [],
-      "current_evidence_count": 20,
-      "evidence": [
-        {
           "date": "2026-12-07",
           "key": "https://quantumzeitgeist.com/trapped-ion-quantum-platform-government-quantinuum",
           "report": "2026-12/2026-12-07-digest.md",
@@ -4827,9 +4851,9 @@
       "first_seen": "2026-06-22",
       "historical_evidence_count": 0,
       "latest_seen": "2026-12-07",
-      "momentum": "declining",
+      "momentum": "stable",
       "name": "Quantinuum",
-      "prior_count": 2,
+      "prior_count": 0,
       "priority": "high",
       "recent_count": 0,
       "status": "quiet",
@@ -5936,7 +5960,7 @@
       "latest_seen": "2026-12-17",
       "momentum": "rising",
       "name": "NSA",
-      "prior_count": 1,
+      "prior_count": 0,
       "priority": "high",
       "recent_count": 5,
       "status": "active",
@@ -6091,7 +6115,7 @@
       "latest_seen": "2026-12-17",
       "momentum": "rising",
       "name": "PQCA",
-      "prior_count": 1,
+      "prior_count": 0,
       "priority": "high",
       "recent_count": 4,
       "status": "active",
@@ -7747,11 +7771,11 @@
       "first_seen": "2026-09-22",
       "historical_evidence_count": 2,
       "latest_seen": "2026-12-14",
-      "momentum": "rising",
+      "momentum": "declining",
       "name": "Microsoft Quantum",
-      "prior_count": 0,
+      "prior_count": 2,
       "priority": "high",
-      "recent_count": 2,
+      "recent_count": 0,
       "status": "active",
       "themes": [
         "Quantum Software / Tooling"
@@ -8465,8 +8489,32 @@
     {
       "aliases": [],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 27,
+      "current_evidence_count": 29,
       "evidence": [
+        {
+          "date": "2026-12-21",
+          "key": "https://thequantuminsider.com/2026/12/21/pasqal-and-fpt-to-deploy-100-qubit-quantum-computer-in-vietnam",
+          "report": "2026-12/2026-12-21-digest.md",
+          "score": 48,
+          "source": "The Quantum Insider",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "Pasqal And FPT to Deploy 100+ Qubit Quantum Computer in Vietnam",
+          "url": "https://thequantuminsider.com/2026/12/21/pasqal-and-fpt-to-deploy-100-qubit-quantum-computer-in-vietnam"
+        },
+        {
+          "date": "2026-12-21",
+          "key": "https://quantumcomputingreport.com/pasqal-and-fpt-corporation-sign-seven-year-agreement-to-deploy-140-qubit-orion-gamma-system-in-vietnam",
+          "report": "2026-12/2026-12-21-digest.md",
+          "score": 26,
+          "source": "Quantum Computing Report",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "Pasqal and FPT Corporation Sign Seven-Year Agreement to Deploy 140-Qubit Orion Gamma System in Vietnam",
+          "url": "https://quantumcomputingreport.com/pasqal-and-fpt-corporation-sign-seven-year-agreement-to-deploy-140-qubit-orion-gamma-system-in-vietnam"
+        },
         {
           "date": "2026-11-24",
           "key": "https://thequantuminsider.com/2026/11/24/pasqal-leads-european-defence-fund-project-fault-tolerant-quantum-computing",
@@ -8792,16 +8840,16 @@
           "url": "https://thequantuminsider.com/2026/06/29/pasqal-appoints-stephane-rougeot-chief-financial-officer"
         }
       ],
-      "evidence_count": 27,
+      "evidence_count": 29,
       "first_seen": "2026-06-29",
       "historical_evidence_count": 0,
-      "latest_seen": "2026-11-24",
-      "momentum": "stable",
+      "latest_seen": "2026-12-21",
+      "momentum": "rising",
       "name": "Pasqal",
       "prior_count": 0,
       "priority": "medium",
-      "recent_count": 0,
-      "status": "quiet",
+      "recent_count": 2,
+      "status": "active",
       "themes": [
         "PQC / Crypto Agility",
         "Quantum Hardware",
@@ -8978,9 +9026,9 @@
       "first_seen": "2026-06-24",
       "historical_evidence_count": 0,
       "latest_seen": "2026-12-15",
-      "momentum": "stable",
+      "momentum": "rising",
       "name": "AWS",
-      "prior_count": 1,
+      "prior_count": 0,
       "priority": "medium",
       "recent_count": 1,
       "status": "active",
@@ -9252,8 +9300,20 @@
         "quantum LDPC"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 74,
+      "current_evidence_count": 75,
       "evidence": [
+        {
+          "date": "2026-12-21",
+          "key": "https://quantumcomputingreport.com/ibm-silicon-spin-qubit-team-demonstrates-multi-code-qec-and-sub-ppm-repetition-codes-on-18-qubit-processor",
+          "report": "2026-12/2026-12-21-digest.md",
+          "score": 74,
+          "source": "Quantum Computing Report",
+          "themes": [
+            "QEC / Fault Tolerance"
+          ],
+          "title": "IBM Silicon Spin Qubit Team Demonstrates Multi-Code QEC and Sub-ppm Repetition Codes on 18-Qubit Processor",
+          "url": "https://quantumcomputingreport.com/ibm-silicon-spin-qubit-team-demonstrates-multi-code-qec-and-sub-ppm-repetition-codes-on-18-qubit-processor"
+        },
         {
           "date": "2026-12-18",
           "key": "https://quantumzeitgeist.com/universite-grenoble-qec-coherence-scales-quartically",
@@ -9721,29 +9781,17 @@
           ],
           "title": "Single-shot magic state factories for quantum LDPC codes",
           "url": "https://arxiv.org/abs/2610.10731"
-        },
-        {
-          "date": "2026-10-05",
-          "key": "https://arxiv.org/abs/2610.03869",
-          "report": "2026-10/2026-10-05-digest.md",
-          "score": 127,
-          "source": "arXiv RSS quant-ph",
-          "themes": [
-            "QEC / Fault Tolerance"
-          ],
-          "title": "Modular Neural Decoder for Surface Code Memory and Logic on Superconducting Processors",
-          "url": "https://arxiv.org/abs/2610.03869"
         }
       ],
-      "evidence_count": 74,
+      "evidence_count": 75,
       "first_seen": "2026-06-23",
       "historical_evidence_count": 0,
-      "latest_seen": "2026-12-18",
-      "momentum": "rising",
+      "latest_seen": "2026-12-21",
+      "momentum": "declining",
       "name": "Quantum error correction",
-      "prior_count": 1,
+      "prior_count": 3,
       "priority": "critical",
-      "recent_count": 3,
+      "recent_count": 2,
       "status": "active",
       "themes": [
         "AI Security",
@@ -9758,8 +9806,20 @@
         "fault-tolerant quantum"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 49,
+      "current_evidence_count": 50,
       "evidence": [
+        {
+          "date": "2026-12-21",
+          "key": "https://quantumzeitgeist.com/google-quantum-low-resource-algorithms-challenges",
+          "report": "2026-12/2026-12-21-digest.md",
+          "score": 122,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "QEC / Fault Tolerance"
+          ],
+          "title": "Google backs early fault-tolerant quantum algorithms with awards up to $100k",
+          "url": "https://quantumzeitgeist.com/google-quantum-low-resource-algorithms-challenges"
+        },
         {
           "date": "2026-12-19",
           "key": "https://quantumcomputingreport.com/alice-bobs-shor-cuts-paper-trims-logical-qubits-toffoli-gates-and-shots-for-factoring-rsa-2048",
@@ -10227,27 +10287,15 @@
           ],
           "title": "Photons for Reach, Atoms for Entanglement: A Compound Photon-Atom Blueprint for Fault-Tolerant Quantum Computing",
           "url": "https://thequantuminsider.com/2026/08/06/photons-for-reach-atoms-for-entanglement-compound-photon-atom-blueprint-fault-tolerant-quantum-computing"
-        },
-        {
-          "date": "2026-07-28",
-          "key": "https://www.insidequantumtechnology.com/news-archive/c12-unveils-roadmap-to-useful-fault-tolerant-quantum-computing-by-2033",
-          "report": "2026-07/2026-07-28-digest.md",
-          "score": 124,
-          "source": "QuantumNews.ai",
-          "themes": [
-            "QEC / Fault Tolerance"
-          ],
-          "title": "C12 Unveils Roadmap to Useful Fault-Tolerant Quantum Computing by 2033",
-          "url": "https://www.insidequantumtechnology.com/news-archive/c12-unveils-roadmap-to-useful-fault-tolerant-quantum-computing-by-2033"
         }
       ],
-      "evidence_count": 50,
+      "evidence_count": 51,
       "first_seen": "2026-03-16",
       "historical_evidence_count": 1,
-      "latest_seen": "2026-12-19",
+      "latest_seen": "2026-12-21",
       "momentum": "stable",
       "name": "Logical qubits",
-      "prior_count": 4,
+      "prior_count": 5,
       "priority": "critical",
       "recent_count": 4,
       "status": "active",
@@ -10961,11 +11009,11 @@
       "first_seen": "2025-08-06",
       "historical_evidence_count": 24,
       "latest_seen": "2026-12-15",
-      "momentum": "stable",
+      "momentum": "declining",
       "name": "Crypto-agility",
       "prior_count": 3,
       "priority": "critical",
-      "recent_count": 3,
+      "recent_count": 2,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -11250,9 +11298,9 @@
       "first_seen": "2026-07-27",
       "historical_evidence_count": 8,
       "latest_seen": "2026-12-16",
-      "momentum": "stable",
+      "momentum": "rising",
       "name": "ML-KEM",
-      "prior_count": 1,
+      "prior_count": 0,
       "priority": "critical",
       "recent_count": 1,
       "status": "active",
@@ -11526,9 +11574,9 @@
       "first_seen": "2026-12-07",
       "historical_evidence_count": 1,
       "latest_seen": "2026-12-07",
-      "momentum": "declining",
+      "momentum": "stable",
       "name": "CNSA 2.0",
-      "prior_count": 1,
+      "prior_count": 0,
       "priority": "critical",
       "recent_count": 0,
       "status": "quiet",
@@ -12447,7 +12495,7 @@
       "prior_count": 1,
       "priority": "high",
       "recent_count": 0,
-      "status": "active",
+      "status": "quiet",
       "themes": [
         "PQC / Crypto Agility"
       ],
@@ -12832,6 +12880,6 @@
     }
   ],
   "unseen_technologies": [],
-  "updated_at": "2026-12-21T00:13:01.295633+00:00",
+  "updated_at": "2026-12-22T00:17:08.356175+00:00",
   "version": 2
 }

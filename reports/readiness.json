@@ -175,8 +175,8 @@
     {
       "confidence": "high",
       "evidence_count": 27,
-      "historical_evidence_count": 13,
-      "latest_evidence_at": "2026-12-16",
+      "historical_evidence_count": 12,
+      "latest_evidence_at": "2026-12-21",
       "name": "Cisco",
       "priority": "high",
       "source_count": 3,
@@ -228,6 +228,21 @@
           "source": "Cisco Quantum-Safe Updates",
           "title": "The Quantum Security Transition: A Policy Agenda for Post-Quantum Readiness in Asia Pacific",
           "url": "https://blogs.cisco.com/gov/the-quantum-security-transition-a-policy-agenda-for-post-quantum-readiness-in-asia-pacific"
+        },
+        {
+          "date": "2026-12-21",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "Cisco Quantum-Safe Updates",
+          "title": "Two Pressures on SASE Edge Trust \u2014 AI-Speed Exploits and the Post-Quantum Shift",
+          "url": "https://blogs.cisco.com/security/ai-speed-exploits-and-the-post-quantum-shift"
         },
         {
           "date": "2026-12-16",
@@ -288,21 +303,6 @@
           "source": "Cisco Quantum-Safe Updates",
           "title": "Automating Post-Quantum IPsec on Cisco Routers \u2013 IPsec Series, Part 12",
           "url": "https://blogs.cisco.com/developer/automating-post-quantum-ipsec-on-cisco-routers-ipsec-series-part-12"
-        },
-        {
-          "date": "2026-09-28",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "historical": true,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "Cisco Quantum-Safe Updates",
-          "title": "Automating Post-Quantum IPsec on Cisco Routers - IPsec Series, Part 12",
-          "url": "https://blogs.cisco.com/cisco-devnet/automating-post-quantum-ipsec-on-cisco-routers-ipsec-series-part-12"
         }
       ],
       "type": "company"
@@ -449,12 +449,12 @@
     },
     {
       "confidence": "high",
-      "evidence_count": 13,
+      "evidence_count": 15,
       "historical_evidence_count": 0,
-      "latest_evidence_at": "2026-12-18",
+      "latest_evidence_at": "2026-12-21",
       "name": "PQShield",
       "priority": "high",
-      "source_count": 2,
+      "source_count": 3,
       "stage": "pilot",
       "stage_label": "Pilot / Testing",
       "stage_rank": 4,
@@ -520,6 +520,36 @@
           "url": "https://pqshield.com/eudi-wallet-security-and-quantum-readiness"
         },
         {
+          "date": "2026-12-21",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "quantum-safe"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "Quantum Zeitgeist",
+          "title": "PQShield lists 12 questions to answer before switching to quantum-safe encryption",
+          "url": "https://quantumzeitgeist.com/organizations-nist-quantum-safe-standards-drive"
+        },
+        {
+          "date": "2026-12-21",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "pqc"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "PQShield",
+          "title": "PQC integration checklist: 12 questions to answer before implementation",
+          "url": "https://pqshield.com/explainer-articles/pqc-integration-checklist"
+        },
+        {
           "date": "2026-12-18",
           "date_confidence": "unknown",
           "date_kind": "unknown",
@@ -548,36 +578,6 @@
           "source": "PQShield",
           "title": "We are attending PKIC\u2019s Post-Quantum Cryptography Conference",
           "url": "https://pqshield.com/events/we-are-attending-pkic"
-        },
-        {
-          "date": "2026-12-01",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "pqc"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "PQShield",
-          "title": "Did Anthropic break PQC? No, far from it, and here is why",
-          "url": "https://pqshield.com/publications/did-anthropic-break-pqc-no-far-from-it-and-here-is-why"
-        },
-        {
-          "date": "2026-10-23",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "PQShield",
-          "title": "How to evaluate a post-quantum cryptography provider: 10 questions to ask",
-          "url": "https://pqshield.com/post-quantum-cryptography-provider"
         }
       ],
       "type": "company"
@@ -2547,6 +2547,6 @@
     "not_assessed": 18,
     "organizations": 43
   },
-  "updated_at": "2026-12-21T00:13:02.504605+00:00",
+  "updated_at": "2026-12-22T00:17:09.173956+00:00",
   "version": 1
 }

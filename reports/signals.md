@@ -4,19 +4,19 @@
 
 [Report Index](README.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-21 00:13 UTC_
+_Updated 2026-12-22 00:17 UTC_
 
 Signals are deduplicated across retained reports and preserved in `signals.json` as the durable evidence ledger.
 
 | Signal | Momentum | Importance | Confidence | Status | First seen | Latest seen | Evidence |
 |---|---|---|---|---|---|---|---:|
 | AI Security | ↗️ rising (3 vs 1) | 🔴 critical | high | 🎯 actionable | 2026-07-01 | 2026-12-13 | 44 |
-| PQC / Crypto Agility | ↗️ rising (38 vs 25) | 🔴 critical | high | 🎯 actionable | 2026-06-21 | 2026-12-20 | 510 |
+| PQC / Crypto Agility | ↗️ rising (38 vs 25) | 🔴 critical | high | 🎯 actionable | 2026-06-21 | 2026-12-21 | 516 |
+| Quantum Networking | ↗️ rising (14 vs 8) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-21 | 253 |
 | Quantum Sensing | ↗️ rising (3 vs 1) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-16 | 63 |
 | Patent Intelligence | ↘️ declining (2 vs 8) | 🔴 critical | high | 👁️ watching | 2026-12-02 | 2026-12-09 | 10 |
-| QEC / Fault Tolerance | ➡️ stable (9 vs 8) | 🔴 critical | high | 👁️ watching | 2026-06-23 | 2026-12-18 | 168 |
-| Quantum Hardware | ➡️ stable (21 vs 22) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-20 | 510 |
-| Quantum Networking | ➡️ stable (10 vs 10) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-20 | 249 |
+| QEC / Fault Tolerance | ↘️ declining (5 vs 8) | 🔴 critical | high | 👁️ watching | 2026-06-23 | 2026-12-21 | 170 |
+| Quantum Hardware | ➡️ stable (24 vs 19) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-21 | 513 |
 | Quantum Software / Tooling | ➡️ stable (7 vs 7) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-20 | 153 |
 | Standards / Government | ↘️ declining (2 vs 8) | 🔴 critical | high | 👁️ watching | 2026-07-21 | 2026-12-17 | 105 |
 | Vendor / Industry | ↗️ rising (1 vs 0) | 🟡 medium | low | 👁️ watching | 2026-12-10 | 2026-12-10 | 1 |
@@ -37,11 +37,22 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 - Organizations/sources: The Quantum Insider, Quantum Zeitgeist, QuantumNews.ai, Quantum Computing Report, arXiv RSS cs.CR
 - Recommended follow-up: Validate standards alignment and look for concrete migration, inventory, and deployment evidence.
 - Recent supporting evidence:
-  - 2026-12-20 — [POST-QUANTUM CRYPTOGRAPHY SUPPORT AND SUPPORT FOR REVISION OF SP 800-22 (OU77-FY27-170-NEW)](https://www.usaspending.gov/award/CONT_AWD_1333ND27F0012_1341_47QTCA25D0044_4732) (USAspending · Quantum Technologies, score 100)
-  - 2026-12-19 — [GitLab.com now supports 6 steps to quantum-resistant SSH connections](https://quantumzeitgeist.com/gitlab-com-gitlabcom-supports-steps) (Quantum Zeitgeist, score 67)
-  - 2026-12-19 — [Microsoft Accelerates Post-Quantum Cryptography Transition to End of 2027, Citing AI-Driven Cryptographic Threats](https://quantumcomputingreport.com/microsoft-accelerates-post-quantum-cryptography-transition-to-end-of-2027-citing-ai-driven-cryptographic-threats) (Quantum Computing Report, score 67)
-  - 2026-12-19 — [A new metric shows entanglement reduces crypto complexity](https://quantumzeitgeist.com/nist-entanglement-reduces-crypto-complexity-metric) (Quantum Zeitgeist, score 55)
-  - 2026-12-18 — [Carahsoft to distribute EigenQ’s quantum-safe cybersecurity solutions](https://quantumzeitgeist.com/eigenq-quantum-safe-cybersecurity-carahsoft-distribute) (Quantum Zeitgeist, score 100)
+  - 2026-12-21 — [PQC integration checklist: 12 questions to answer before implementation](https://pqshield.com/explainer-articles/pqc-integration-checklist) (PQShield, score 110)
+  - 2026-12-21 — [PQShield lists 12 questions to answer before switching to quantum-safe encryption](https://quantumzeitgeist.com/organizations-nist-quantum-safe-standards-drive) (Quantum Zeitgeist, score 83)
+  - 2026-12-21 — [Guest Post: Why Post-Quantum Cryptography Needs an AI Stress Test](https://thequantuminsider.com/2026/12/21/ai-change-testing-post-quantum-cryptography) (The Quantum Insider, score 67)
+  - 2026-12-21 — [Post-quantum encryption is ready to use, says a researcher who helped shape it](https://quantumzeitgeist.com/nist-michigan-expert-university-explains-post) (Quantum Zeitgeist, score 55)
+  - 2026-12-21 — [Two Pressures on SASE Edge Trust — AI-Speed Exploits and the Post-Quantum Shift](https://blogs.cisco.com/security/ai-speed-exploits-and-the-post-quantum-shift) (Cisco Quantum-Safe Updates, score 50)
+
+## Quantum Networking
+
+- Organizations/sources: Quantum Zeitgeist, The Quantum Insider, QuantumNews.ai, Quantum Computing Report, arXiv RSS quant-ph
+- Recommended follow-up: Watch for measured entanglement distance, fidelity, repeater progress, and deployed links.
+- Recent supporting evidence:
+  - 2026-12-21 — [Lithuania and Latvia map the route for their first shared quantum network](https://quantumzeitgeist.com/vilnius-university-aids-cross-border-network) (Quantum Zeitgeist, score 58)
+  - 2026-12-21 — [Hong Kong forms expert group to ready its banks for quantum computing](https://quantumzeitgeist.com/quantum-computing-reshaping-hong-kong-authority) (Quantum Zeitgeist, score 56)
+  - 2026-12-21 — [Germany Launches €9 Million Quantum Communication Project OrQa](https://thequantuminsider.com/2026/12/21/germany-launches-9-million-quantum-communication-project-orqa) (The Quantum Insider, score 37)
+  - 2026-12-21 — [India to Unveil Its First Domestically Designed Quantum Chip in Amaravati](https://thequantuminsider.com/2026/12/21/india-first-domestically-designed-quantum-chip-amaravati) (The Quantum Insider, score 35)
+  - 2026-12-20 — [Entanglement vectors could reveal hidden flaws in quantum networks](https://quantumzeitgeist.com/entanglement-vectors-reveal-flaws-in-quantum-networks) (Quantum Zeitgeist, score 52)
 
 ## Quantum Sensing
 
@@ -70,33 +81,22 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 - Organizations/sources: Quantum Zeitgeist, Quantum Computing Report, arXiv RSS quant-ph, The Quantum Insider, QuantumNews.ai
 - Recommended follow-up: Track logical error rates, code overhead, decoder performance, and hardware demonstrations.
 - Recent supporting evidence:
+  - 2026-12-21 — [Google backs early fault-tolerant quantum algorithms with awards up to $100k](https://quantumzeitgeist.com/google-quantum-low-resource-algorithms-challenges) (Quantum Zeitgeist, score 122)
+  - 2026-12-21 — [IBM Silicon Spin Qubit Team Demonstrates Multi-Code QEC and Sub-ppm Repetition Codes on 18-Qubit Processor](https://quantumcomputingreport.com/ibm-silicon-spin-qubit-team-demonstrates-multi-code-qec-and-sub-ppm-repetition-codes-on-18-qubit-processor) (Quantum Computing Report, score 74)
   - 2026-12-18 — [‘Diting’ decoder cuts quantum logic errors by roughly 20% at d=](https://quantumzeitgeist.com/diting-decoder-reduces-quantum-logic-errors) (Quantum Zeitgeist, score 97)
   - 2026-12-18 — [Quantum error correction shows coherence scales quartically with qubits](https://quantumzeitgeist.com/universite-grenoble-qec-coherence-scales-quartically) (Quantum Zeitgeist, score 84)
   - 2026-12-15 — [Quantum Art Unveils Clifford Compiler Compressing Arbitrary Operations to Four or Fewer Multiqubit Gates](https://quantumcomputingreport.com/quantum-art-unveils-clifford-compiler-compressing-arbitrary-operations-to-four-or-fewer-multiqubit-gates) (Quantum Computing Report, score 103)
-  - 2026-12-14 — [Qedma’s codes use planar qubit connections for error correction](https://quantumzeitgeist.com/error-correction-qedma-codes-use-qubit) (Quantum Zeitgeist, score 97)
-  - 2026-12-14 — [French firm C12’s nanotube qubits reach quantum error correction threshold](https://quantumzeitgeist.com/c12-quantum-error-correction-french-firm) (Quantum Zeitgeist, score 68)
 
 ## Quantum Hardware
 
 - Organizations/sources: The Quantum Insider, Quantum Zeitgeist, QuantumNews.ai, Quantum Computing Report, arXiv RSS quant-ph
 - Recommended follow-up: Compare scaling claims with error rates, manufacturability, integration, and delivered systems.
 - Recent supporting evidence:
+  - 2026-12-21 — [Pasqal And FPT to Deploy 100+ Qubit Quantum Computer in Vietnam](https://thequantuminsider.com/2026/12/21/pasqal-and-fpt-to-deploy-100-qubit-quantum-computer-in-vietnam) (The Quantum Insider, score 48)
+  - 2026-12-21 — [Finland’s SQLab Receives €9 Million ($9.6 Million USD) to Develop 3D-Packaged Autonomous QPU Operating at 10 Millikelvin](https://quantumcomputingreport.com/finlands-sqlab-receives-e9-million-9-6-million-usd-to-develop-3d-packaged-autonomous-qpu-operating-at-10-millikelvin) (Quantum Computing Report, score 26)
+  - 2026-12-21 — [Pasqal and FPT Corporation Sign Seven-Year Agreement to Deploy 140-Qubit Orion Gamma System in Vietnam](https://quantumcomputingreport.com/pasqal-and-fpt-corporation-sign-seven-year-agreement-to-deploy-140-qubit-orion-gamma-system-in-vietnam) (Quantum Computing Report, score 26)
   - 2026-12-20 — [Qubit quality reaches 9.1 million using rhenium films](https://quantumzeitgeist.com/yale-qubit-quality-9-1-using-rhenium) (Quantum Zeitgeist, score 35)
   - 2026-12-19 — [Alice & Bob’s “Shor Cuts” Paper Trims Logical Qubits, Toffoli Gates, and Shots for Factoring RSA-2048](https://quantumcomputingreport.com/alice-bobs-shor-cuts-paper-trims-logical-qubits-toffoli-gates-and-shots-for-factoring-rsa-2048) (Quantum Computing Report, score 71)
-  - 2026-12-19 — [Photonic interferometer simulates qubit dynamics](https://quantumzeitgeist.com/universita-degli-photonic-interferometer-qubit-dynamics) (Quantum Zeitgeist, score 39)
-  - 2026-12-19 — [Université de Sherbrooke maps qubit interactions for larger superconducting chips](https://quantumzeitgeist.com/universite-sherbrooke-mapping-qubit-interactions-helps) (Quantum Zeitgeist, score 39)
-  - 2026-12-19 — [Delft University of Technology’s T center links to silicon qubits](https://quantumzeitgeist.com/tu-delft-optical-interface-center-acts) (Quantum Zeitgeist, score 28)
-
-## Quantum Networking
-
-- Organizations/sources: Quantum Zeitgeist, The Quantum Insider, QuantumNews.ai, Quantum Computing Report, arXiv RSS quant-ph
-- Recommended follow-up: Watch for measured entanglement distance, fidelity, repeater progress, and deployed links.
-- Recent supporting evidence:
-  - 2026-12-20 — [Entanglement vectors could reveal hidden flaws in quantum networks](https://quantumzeitgeist.com/entanglement-vectors-reveal-flaws-in-quantum-networks) (Quantum Zeitgeist, score 52)
-  - 2026-12-20 — [University of Science and Technology of China images a biphoton wave packet](https://quantumzeitgeist.com/ustc-biphoton-wave-packet-university-science) (Quantum Zeitgeist, score 36)
-  - 2026-12-20 — [Federal Minister Bär commissions German quantum satellite](https://quantumzeitgeist.com/dlr-quantum-satellite-federal-minister-bar) (Quantum Zeitgeist, score 35)
-  - 2026-12-19 — [Germany Launches €9.08 Million ($9.7 Million USD) OrQa Consortium to Accelerate Quantum Communication Technology Transfer](https://quantumcomputingreport.com/germany-launches-e9-08-million-9-7-million-usd-orqa-consortium-to-accelerate-quantum-communication-technology-transfer) (Quantum Computing Report, score 107)
-  - 2026-12-19 — [German Industry Association DIVQSec Publishes Position Paper Advocating Phased Hybrid PQC and QKD Deployment](https://quantumcomputingreport.com/german-industry-association-divqsec-publishes-position-paper-advocating-phased-hybrid-pqc-and-qkd-deployment) (Quantum Computing Report, score 75)
 
 ## Quantum Software / Tooling
 

@@ -5008,12 +5008,66 @@
           "source": "USAspending \u00b7 Quantum Technologies",
           "title": "POST-QUANTUM CRYPTOGRAPHY SUPPORT AND SUPPORT FOR REVISION OF SP 800-22 (OU77-FY27-170-NEW)",
           "url": "https://www.usaspending.gov/award/CONT_AWD_1333ND27F0012_1341_47QTCA25D0044_4732"
+        },
+        {
+          "date": "2026-12-21",
+          "key": "https://www.qusecure.com/merry-hackpocalypse",
+          "report": "2026-12/2026-12-21-digest.md",
+          "score": 42,
+          "source": "QuSecure Press Releases",
+          "title": "Merry Hackpocalypse: The Next CISO's Problem Came Early",
+          "url": "https://www.qusecure.com/merry-hackpocalypse"
+        },
+        {
+          "date": "2026-12-21",
+          "key": "https://blogs.cisco.com/security/ai-speed-exploits-and-the-post-quantum-shift",
+          "report": "2026-12/2026-12-21-digest.md",
+          "score": 50,
+          "source": "Cisco Quantum-Safe Updates",
+          "title": "Two Pressures on SASE Edge Trust \u2014 AI-Speed Exploits and the Post-Quantum Shift",
+          "url": "https://blogs.cisco.com/security/ai-speed-exploits-and-the-post-quantum-shift"
+        },
+        {
+          "date": "2026-12-21",
+          "key": "https://quantumzeitgeist.com/nist-michigan-expert-university-explains-post",
+          "report": "2026-12/2026-12-21-digest.md",
+          "score": 55,
+          "source": "Quantum Zeitgeist",
+          "title": "Post-quantum encryption is ready to use, says a researcher who helped shape it",
+          "url": "https://quantumzeitgeist.com/nist-michigan-expert-university-explains-post"
+        },
+        {
+          "date": "2026-12-21",
+          "key": "https://thequantuminsider.com/2026/12/21/ai-change-testing-post-quantum-cryptography",
+          "report": "2026-12/2026-12-21-digest.md",
+          "score": 67,
+          "source": "The Quantum Insider",
+          "title": "Guest Post: Why Post-Quantum Cryptography Needs an AI Stress Test",
+          "url": "https://thequantuminsider.com/2026/12/21/ai-change-testing-post-quantum-cryptography"
+        },
+        {
+          "date": "2026-12-21",
+          "key": "https://quantumzeitgeist.com/organizations-nist-quantum-safe-standards-drive",
+          "report": "2026-12/2026-12-21-digest.md",
+          "score": 83,
+          "source": "Quantum Zeitgeist",
+          "title": "PQShield lists 12 questions to answer before switching to quantum-safe encryption",
+          "url": "https://quantumzeitgeist.com/organizations-nist-quantum-safe-standards-drive"
+        },
+        {
+          "date": "2026-12-21",
+          "key": "https://pqshield.com/explainer-articles/pqc-integration-checklist",
+          "report": "2026-12/2026-12-21-digest.md",
+          "score": 110,
+          "source": "PQShield",
+          "title": "PQC integration checklist: 12 questions to answer before implementation",
+          "url": "https://pqshield.com/explainer-articles/pqc-integration-checklist"
         }
       ],
       "first_seen": "2026-06-21",
       "follow_up": "Validate standards alignment and look for concrete migration, inventory, and deployment evidence.",
       "importance": "critical",
-      "latest_seen": "2026-12-20",
+      "latest_seen": "2026-12-21",
       "momentum": "rising",
       "organizations": [
         "The Quantum Insider",
@@ -6649,13 +6703,31 @@
           "source": "Quantum Zeitgeist",
           "title": "\u2018Diting\u2019 decoder cuts quantum logic errors by roughly 20% at d=",
           "url": "https://quantumzeitgeist.com/diting-decoder-reduces-quantum-logic-errors"
+        },
+        {
+          "date": "2026-12-21",
+          "key": "https://quantumcomputingreport.com/ibm-silicon-spin-qubit-team-demonstrates-multi-code-qec-and-sub-ppm-repetition-codes-on-18-qubit-processor",
+          "report": "2026-12/2026-12-21-digest.md",
+          "score": 74,
+          "source": "Quantum Computing Report",
+          "title": "IBM Silicon Spin Qubit Team Demonstrates Multi-Code QEC and Sub-ppm Repetition Codes on 18-Qubit Processor",
+          "url": "https://quantumcomputingreport.com/ibm-silicon-spin-qubit-team-demonstrates-multi-code-qec-and-sub-ppm-repetition-codes-on-18-qubit-processor"
+        },
+        {
+          "date": "2026-12-21",
+          "key": "https://quantumzeitgeist.com/google-quantum-low-resource-algorithms-challenges",
+          "report": "2026-12/2026-12-21-digest.md",
+          "score": 122,
+          "source": "Quantum Zeitgeist",
+          "title": "Google backs early fault-tolerant quantum algorithms with awards up to $100k",
+          "url": "https://quantumzeitgeist.com/google-quantum-low-resource-algorithms-challenges"
         }
       ],
       "first_seen": "2026-06-23",
       "follow_up": "Track logical error rates, code overhead, decoder performance, and hardware demonstrations.",
       "importance": "critical",
-      "latest_seen": "2026-12-18",
-      "momentum": "stable",
+      "latest_seen": "2026-12-21",
+      "momentum": "declining",
       "organizations": [
         "Quantum Zeitgeist",
         "Quantum Computing Report",
@@ -6664,7 +6736,7 @@
         "QuantumNews.ai"
       ],
       "prior_count": 8,
-      "recent_count": 9,
+      "recent_count": 5,
       "status": "watching"
     },
     "Quantum Hardware": {
@@ -11259,12 +11331,39 @@
           "source": "Quantum Zeitgeist",
           "title": "Qubit quality reaches 9.1 million using rhenium films",
           "url": "https://quantumzeitgeist.com/yale-qubit-quality-9-1-using-rhenium"
+        },
+        {
+          "date": "2026-12-21",
+          "key": "https://quantumcomputingreport.com/finlands-sqlab-receives-e9-million-9-6-million-usd-to-develop-3d-packaged-autonomous-qpu-operating-at-10-millikelvin",
+          "report": "2026-12/2026-12-21-digest.md",
+          "score": 26,
+          "source": "Quantum Computing Report",
+          "title": "Finland\u2019s SQLab Receives \u20ac9 Million ($9.6 Million USD) to Develop 3D-Packaged Autonomous QPU Operating at 10 Millikelvin",
+          "url": "https://quantumcomputingreport.com/finlands-sqlab-receives-e9-million-9-6-million-usd-to-develop-3d-packaged-autonomous-qpu-operating-at-10-millikelvin"
+        },
+        {
+          "date": "2026-12-21",
+          "key": "https://quantumcomputingreport.com/pasqal-and-fpt-corporation-sign-seven-year-agreement-to-deploy-140-qubit-orion-gamma-system-in-vietnam",
+          "report": "2026-12/2026-12-21-digest.md",
+          "score": 26,
+          "source": "Quantum Computing Report",
+          "title": "Pasqal and FPT Corporation Sign Seven-Year Agreement to Deploy 140-Qubit Orion Gamma System in Vietnam",
+          "url": "https://quantumcomputingreport.com/pasqal-and-fpt-corporation-sign-seven-year-agreement-to-deploy-140-qubit-orion-gamma-system-in-vietnam"
+        },
+        {
+          "date": "2026-12-21",
+          "key": "https://thequantuminsider.com/2026/12/21/pasqal-and-fpt-to-deploy-100-qubit-quantum-computer-in-vietnam",
+          "report": "2026-12/2026-12-21-digest.md",
+          "score": 48,
+          "source": "The Quantum Insider",
+          "title": "Pasqal And FPT to Deploy 100+ Qubit Quantum Computer in Vietnam",
+          "url": "https://thequantuminsider.com/2026/12/21/pasqal-and-fpt-to-deploy-100-qubit-quantum-computer-in-vietnam"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Compare scaling claims with error rates, manufacturability, integration, and delivered systems.",
       "importance": "critical",
-      "latest_seen": "2026-12-20",
+      "latest_seen": "2026-12-21",
       "momentum": "stable",
       "organizations": [
         "The Quantum Insider",
@@ -11273,8 +11372,8 @@
         "Quantum Computing Report",
         "arXiv RSS quant-ph"
       ],
-      "prior_count": 22,
-      "recent_count": 21,
+      "prior_count": 19,
+      "recent_count": 24,
       "status": "watching"
     },
     "Quantum Networking": {
@@ -13520,13 +13619,49 @@
           "source": "Quantum Zeitgeist",
           "title": "Entanglement vectors could reveal hidden flaws in quantum networks",
           "url": "https://quantumzeitgeist.com/entanglement-vectors-reveal-flaws-in-quantum-networks"
+        },
+        {
+          "date": "2026-12-21",
+          "key": "https://thequantuminsider.com/2026/12/21/india-first-domestically-designed-quantum-chip-amaravati",
+          "report": "2026-12/2026-12-21-digest.md",
+          "score": 35,
+          "source": "The Quantum Insider",
+          "title": "India to Unveil Its First Domestically Designed Quantum Chip in Amaravati",
+          "url": "https://thequantuminsider.com/2026/12/21/india-first-domestically-designed-quantum-chip-amaravati"
+        },
+        {
+          "date": "2026-12-21",
+          "key": "https://thequantuminsider.com/2026/12/21/germany-launches-9-million-quantum-communication-project-orqa",
+          "report": "2026-12/2026-12-21-digest.md",
+          "score": 37,
+          "source": "The Quantum Insider",
+          "title": "Germany Launches \u20ac9 Million Quantum Communication Project OrQa",
+          "url": "https://thequantuminsider.com/2026/12/21/germany-launches-9-million-quantum-communication-project-orqa"
+        },
+        {
+          "date": "2026-12-21",
+          "key": "https://quantumzeitgeist.com/quantum-computing-reshaping-hong-kong-authority",
+          "report": "2026-12/2026-12-21-digest.md",
+          "score": 56,
+          "source": "Quantum Zeitgeist",
+          "title": "Hong Kong forms expert group to ready its banks for quantum computing",
+          "url": "https://quantumzeitgeist.com/quantum-computing-reshaping-hong-kong-authority"
+        },
+        {
+          "date": "2026-12-21",
+          "key": "https://quantumzeitgeist.com/vilnius-university-aids-cross-border-network",
+          "report": "2026-12/2026-12-21-digest.md",
+          "score": 58,
+          "source": "Quantum Zeitgeist",
+          "title": "Lithuania and Latvia map the route for their first shared quantum network",
+          "url": "https://quantumzeitgeist.com/vilnius-university-aids-cross-border-network"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Watch for measured entanglement distance, fidelity, repeater progress, and deployed links.",
       "importance": "critical",
-      "latest_seen": "2026-12-20",
-      "momentum": "stable",
+      "latest_seen": "2026-12-21",
+      "momentum": "rising",
       "organizations": [
         "Quantum Zeitgeist",
         "The Quantum Insider",
@@ -13534,9 +13669,9 @@
         "Quantum Computing Report",
         "arXiv RSS quant-ph"
       ],
-      "prior_count": 10,
-      "recent_count": 10,
-      "status": "watching"
+      "prior_count": 8,
+      "recent_count": 14,
+      "status": "actionable"
     },
     "Quantum Sensing": {
       "confidence": "high",
@@ -16513,6 +16648,6 @@
       "status": "watching"
     }
   },
-  "updated_at": "2026-12-21T00:13:01.274533+00:00",
+  "updated_at": "2026-12-22T00:17:08.341826+00:00",
   "version": 1
 }

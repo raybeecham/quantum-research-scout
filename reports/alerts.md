@@ -4,11 +4,11 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-21 00:13 UTC_
+_Updated 2026-12-22 00:17 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 48 | 3 | 11 | 13 | 24 |
+| 49 | 3 | 12 | 13 | 24 |
 
 ## 🔴 Critical theme: AI Security
 
@@ -35,7 +35,7 @@ _Updated 2026-12-21 00:13 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 QEC / Fault Tolerance has critical strategic importance and stable momentum.
+- 🔴 QEC / Fault Tolerance has critical strategic importance and declining momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Quantum Hardware
@@ -49,7 +49,7 @@ _Updated 2026-12-21 00:13 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Quantum Networking has critical strategic importance and stable momentum.
+- 🔴 Quantum Networking has critical strategic importance and rising momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Quantum Sensing
@@ -77,15 +77,23 @@ _Updated 2026-12-21 00:13 UTC_
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 81.8% reliability with 13 warning day(s).
+- 🔴 80.1% reliability with 14 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🔴 Source failing: ETSI Quantum Standards News
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 62.8% reliability with 24 warning day(s).
+- 🔴 61.7% reliability with 25 warning day(s).
 - [Open supporting view](source-health.md)
+
+## 🔴 Vulnerability: Cisco 🆕
+
+- Severity: **critical**
+- Status: **vulnerability**
+- Cisco matched a vulnerability event: Two Pressures on SASE Edge Trust — AI-Speed Exploits and the Post-Quantum Shift
+- [Open direct evidence](https://blogs.cisco.com/security/ai-speed-exploits-and-the-post-quantum-shift)
+- [Open supporting view](entity-watch.md)
 
 ## 🟠 Actionable signal: AI Security
 
@@ -94,11 +102,18 @@ _Updated 2026-12-21 00:13 UTC_
 - 🎯 AI Security is actionable with high confidence.
 - [Open supporting view](signals.md)
 
-## 🟠 Actionable signal: PQC / Crypto Agility 🆕
+## 🟠 Actionable signal: PQC / Crypto Agility
 
 - Severity: **high**
 - Status: **actionable**
 - 🎯 PQC / Crypto Agility is actionable with high confidence.
+- [Open supporting view](signals.md)
+
+## 🟠 Actionable signal: Quantum Networking 🆕
+
+- Severity: **high**
+- Status: **actionable**
+- 🎯 Quantum Networking is actionable with high confidence.
 - [Open supporting view](signals.md)
 
 ## 🟠 Actionable signal: Quantum Sensing
@@ -148,22 +163,6 @@ _Updated 2026-12-21 00:13 UTC_
 - [Open direct evidence](https://www.grants.gov/search-results-detail/361526)
 - [Open supporting view](intelligence-changes.md)
 
-## 🟠 Partnership: IonQ
-
-- Severity: **high**
-- Status: **partnership**
-- IonQ matched a partnership event: Help AG Partners with IonQ to Integrate PQC and QKD into Quantum 360 Managed Security Offering
-- [Open direct evidence](https://quantumcomputingreport.com/help-ag-partners-with-ionq-to-integrate-pqc-and-qkd-into-quantum-360-managed-security-offering)
-- [Open supporting view](entity-watch.md)
-
-## 🟠 Partnership: PQShield
-
-- Severity: **high**
-- Status: **partnership**
-- PQShield matched a partnership event: PQShield at CES 2027 – closing the readiness gap through collaboration
-- [Open direct evidence](https://pqshield.com/events/pqshield-at-ces-2027-closing-the-readiness-gap-through-collaboration)
-- [Open supporting view](entity-watch.md)
-
 ## 🟠 Rising momentum: AI Security
 
 - Severity: **high**
@@ -171,11 +170,18 @@ _Updated 2026-12-21 00:13 UTC_
 - ↗️ Recent evidence is 3 versus 1 in the prior period.
 - [Open supporting view](signals.md)
 
-## 🟠 Rising momentum: PQC / Crypto Agility 🆕
+## 🟠 Rising momentum: PQC / Crypto Agility
 
 - Severity: **high**
 - Status: **rising**
 - ↗️ Recent evidence is 38 versus 25 in the prior period.
+- [Open supporting view](signals.md)
+
+## 🟠 Rising momentum: Quantum Networking 🆕
+
+- Severity: **high**
+- Status: **rising**
+- ↗️ Recent evidence is 14 versus 8 in the prior period.
 - [Open supporting view](signals.md)
 
 ## 🟠 Rising momentum: Quantum Sensing
@@ -346,7 +352,7 @@ _Updated 2026-12-21 00:13 UTC_
 - The latest dated item is from 2026-09-29; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: Wiz Post-Quantum Security 🆕
+## 🟡 Source stale: Wiz Post-Quantum Security
 
 - Severity: **medium**
 - Status: **stale**
