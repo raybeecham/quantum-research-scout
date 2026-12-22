@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-22 07:46 UTC_
+_Updated 2026-12-22 08:46 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -20,7 +20,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | SAM.gov Opportunities | procurement | 97% | 2 | 3 | 2026-12-22 | 2026-12-21 | fresh | 🟢 healthy |
 | IACR ePrint | iacr_eprint | 95% | 1 | 0 | 2026-12-22 | 2026-12-20 | fresh | 🟢 healthy |
 | Quantum Computing Patents | patent | 92% | 1 | 0 | 2026-12-22 | 2026-12-10 | fresh | 🟢 healthy |
-| Quantum Journal | rss | 96% | 1 | 0 | 2026-12-22 | 2026-12-18 | fresh | 🔴 failing |
+| Quantum Journal | rss | 95% | 1 | 0 | 2026-12-22 | 2026-12-18 | fresh | 🔴 failing |
 | Quantum Networking and Sensing Patents | patent | 98% | 1 | 0 | 2026-12-22 | 2026-12-17 | fresh | 🟢 healthy |
 | arXiv RSS cs.CR | arxiv_rss | 97% | 0 | 15 | 2026-12-22 | 2026-12-21 | fresh | 🟢 healthy |
 | arXiv RSS quant-ph | arxiv_rss | 97% | 0 | 15 | 2026-12-22 | 2026-12-21 | fresh | 🟢 healthy |
