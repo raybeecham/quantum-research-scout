@@ -9140,6 +9140,47 @@
         }
       ]
     },
+    "https://eprint.iacr.org/2026/3543": {
+      "captures": [
+        {
+          "excerpts": [
+            "Post-quantum signatures are large: under ML-DSA, NIST's primary post-quantum signature standard, a signature takes at least 2,420 bytes, compared with 64 bytes for the elliptic-curve signatures it replaces",
+            "Systems that check many signatures therefore need to compress them into one short proof that every signature in a batch is valid"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-22",
+              "report_date": "2026-12-22",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3543"
+            }
+          ],
+          "title": "Dovetail: Efficient Aggregation of ML-DSA Signatures"
+        }
+      ]
+    },
+    "https://eprint.iacr.org/2026/3547": {
+      "captures": [
+        {
+          "excerpts": [
+            "Witness encryption enables encryption of a message with respect to an NP statement, such that decryption is possible given a valid witness for that statement",
+            "In this work, we revisit witness encryption based on affine determinant programs (ADPs) following recent attacks against the original ADP and arithmetic ADP (AADP) constructions",
+            "These attacks exploit tensor flattenings, which transform tensors into matrices whose ranks may reveal structural properties of the underlying ciphertext"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-22",
+              "report_date": "2026-12-22",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3547"
+            }
+          ],
+          "title": "EPOQUE: Efficient Witness Encryption for NP from Generalized Affine Determinant Programs Towards a Post-Quantum Era"
+        }
+      ]
+    },
     "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0": {
       "captures": [
         {
@@ -12169,6 +12210,13 @@
               "published_date": "2026-12-20",
               "report_date": "2026-12-22",
               "sequence": 1,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/google-org-and-google-quantum-ai-award-16-academic-projects-targeting-early-fault-tolerant-algorithms-and-qpu-security"
+            },
+            {
+              "published_date": "2026-12-20",
+              "report_date": "2026-12-22",
+              "sequence": 3,
               "source": "Quantum Computing Report",
               "url": "https://quantumcomputingreport.com/google-org-and-google-quantum-ai-award-16-academic-projects-targeting-early-fault-tolerant-algorithms-and-qpu-security"
             }
