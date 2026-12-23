@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T13:45:15.857075+00:00",
+  "updated_at": "2026-12-23T14:45:53.976946+00:00",
   "records": {
     "https://quantumzeitgeist.com/logical-qubit-dissection-for-error-correction-overhead": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/logical-qubit-checks-could-avoid-overhead-via-dissection-method-ibm-1200x630.webp",
@@ -73,6 +73,14 @@
       "fetched_at": "2026-12-22T19:45:22.208512+00:00",
       "status": "ok"
     },
+    "https://www.qusecure.com/qusecure-govsmart-post-quantum-cryptography": {
+      "image_url": "https://www.qusecure.com/og/qusecure-govsmart-post-quantum-cryptography.jpg",
+      "page_url": "https://www.qusecure.com/qusecure-govsmart-post-quantum-cryptography",
+      "publisher": "QuSecure Press Releases",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-23T13:45:15.857075+00:00",
+      "status": "ok"
+    },
     "https://thequantuminsider.com/2026/12/22/merlin-cyber-keyfactor-federal-pqc-readiness": {
       "image_url": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-15_13-35.png",
       "page_url": "https://thequantuminsider.com/2026/12/22/merlin-cyber-keyfactor-federal-pqc-readiness",
@@ -135,11 +143,6 @@
       "provenance": "og:image",
       "fetched_at": "2026-12-21T06:45:31.689522+00:00",
       "status": "ok"
-    },
-    "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide": {
-      "page_url": "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide",
-      "status": "unavailable",
-      "fetched_at": "2026-12-22T14:45:51.111672+00:00"
     },
     "https://blogs.cisco.com/security/ai-speed-exploits-and-the-post-quantum-shift": {
       "image_url": "https://blogs.cisco.com/gcs/ciscoblogs/1/2026/12/FY27_Q2_ai-speed-exploits-and-the-post-quantum-shift_blog_social_card-15-12-19-4-19.jpeg",
@@ -1142,13 +1145,10 @@
       "fetched_at": "2026-12-18T00:17:22.610024+00:00",
       "status": "ok"
     },
-    "https://www.qusecure.com/qusecure-govsmart-post-quantum-cryptography": {
-      "image_url": "https://www.qusecure.com/og/qusecure-govsmart-post-quantum-cryptography.jpg",
-      "page_url": "https://www.qusecure.com/qusecure-govsmart-post-quantum-cryptography",
-      "publisher": "QuSecure Press Releases",
-      "provenance": "og:image",
-      "fetched_at": "2026-12-23T13:45:15.857075+00:00",
-      "status": "ok"
+    "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide": {
+      "page_url": "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide",
+      "fetched_at": "2026-12-23T14:45:53.976946+00:00",
+      "status": "unavailable"
     }
   }
 }
