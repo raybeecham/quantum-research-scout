@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T00:45:22.535291+00:00",
+  "updated_at": "2026-12-23T01:45:29.612534+00:00",
   "records": {
     "https://quantumzeitgeist.com/etsi-post-quantum-security-telecoms-standards": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/telecoms-standards-body-guide-eu-firms-1200x630.png",
@@ -737,6 +737,11 @@
       "fetched_at": "2026-12-21T00:13:46.083341+00:00",
       "status": "ok"
     },
+    "https://www.usaspending.gov/award/CONT_AWD_1333ND27F0012_1341_47QTCA25D0044_4732": {
+      "page_url": "https://www.usaspending.gov/award/CONT_AWD_1333ND27F0012_1341_47QTCA25D0044_4732",
+      "status": "unavailable",
+      "fetched_at": "2026-12-23T00:45:22.535291+00:00"
+    },
     "https://thequantuminsider.com/2026/12/18/scientists-demonstrate-quantum-spin-control-inside-living-human-cells-at-room-temperature": {
       "image_url": "https://thequantuminsider.com/wp-content/uploads/2026/12/Flavin-Driven-Protein-Signal-in-a-Living-Cell-1.png",
       "page_url": "https://thequantuminsider.com/2026/12/18/scientists-demonstrate-quantum-spin-control-inside-living-human-cells-at-room-temperature",
@@ -977,6 +982,11 @@
       "provenance": "og:image",
       "fetched_at": "2026-12-18T13:45:18.355219+00:00",
       "status": "ok"
+    },
+    "https://www.war.gov/News/News-Stories/Article/Article/4679676/army-launches-first-theater-resupply-autonomous-surface-vessel": {
+      "page_url": "https://www.war.gov/News/News-Stories/Article/Article/4679676/army-launches-first-theater-resupply-autonomous-surface-vessel",
+      "status": "failed",
+      "fetched_at": "2026-12-23T00:45:22.535291+00:00"
     },
     "https://quantumzeitgeist.com/ml-dsa-65-keys-near-accounts": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/near-adds-ml-dsa-65-keys-to-accounts-1200x630.png",
@@ -1329,17 +1339,6 @@
       "page_url": "https://arxiv.org/abs/2612.23339",
       "status": "unavailable",
       "fetched_at": "2026-12-22T20:45:25.844366+00:00"
-    },
-    "https://www.usaspending.gov/award/CONT_AWD_1333ND27F0012_1341_47QTCA25D0044_4732": {
-      "page_url": "https://www.usaspending.gov/award/CONT_AWD_1333ND27F0012_1341_47QTCA25D0044_4732",
-      "fetched_at": "2026-12-23T00:45:22.535291+00:00",
-      "status": "unavailable"
-    },
-    "https://www.war.gov/News/News-Stories/Article/Article/4679676/army-launches-first-theater-resupply-autonomous-surface-vessel": {
-      "page_url": "https://www.war.gov/News/News-Stories/Article/Article/4679676/army-launches-first-theater-resupply-autonomous-surface-vessel",
-      "fetched_at": "2026-12-23T00:45:22.535291+00:00",
-      "status": "failed",
-      "reason": "http_403"
     }
   }
 }
