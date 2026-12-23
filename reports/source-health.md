@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-23 00:16 UTC_
+_Updated 2026-12-23 00:45 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -14,8 +14,8 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 
 | Source | Type | Success rate | Failure days | Advisory days | Last checked | Latest item | Freshness | Status |
 |---|---|---:|---:|---:|---|---|---|---|
-| ETSI Quantum Standards News | watch | 61% | 26 | 0 | 2026-12-23 | 2026-09-24 | stale | 🔴 failing |
-| DOE Office of Science Updates | watch | 79% | 15 | 1 | 2026-12-23 | 2026-12-15 | fresh | 🔴 failing |
+| ETSI Quantum Standards News | watch | 60% | 26 | 0 | 2026-12-23 | 2026-09-24 | stale | 🔴 failing |
+| DOE Office of Science Updates | watch | 78% | 15 | 1 | 2026-12-23 | 2026-12-15 | fresh | 🔴 failing |
 | SAM.gov Opportunities | procurement | 97% | 2 | 4 | 2026-12-23 | 2026-12-22 | fresh | 🟠 partial |
 | NIST CSRC News | url | 97% | 2 | 3 | 2026-12-23 | 2026-12-10 | fresh | 🟢 healthy |
 | IACR ePrint | iacr_eprint | 96% | 1 | 0 | 2026-12-23 | 2026-12-22 | fresh | 🟢 healthy |
@@ -73,7 +73,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | IonQ News | rss | 100% | 0 | 0 | 2026-12-23 | 2026-12-16 | fresh | 🟢 healthy |
 | IonQ Technical Blog | watch | 100% | 0 | 0 | 2026-12-23 | 2026-12-18 | fresh | 🟢 healthy |
 | Keyfactor Quantum and Crypto-Agility | watch | 100% | 0 | 0 | 2026-12-23 | 2026-12-22 | fresh | 🟢 healthy |
-| Kubernetes Blog | rss | 100% | 0 | 0 | 2026-12-23 | 2026-12-21 | fresh | 🟢 healthy |
+| Kubernetes Blog | rss | 100% | 0 | 0 | 2026-12-23 | 2026-12-22 | fresh | 🟢 healthy |
 | Lockheed Martin Quantum Technology | watch | 100% | 0 | 0 | 2026-12-23 | 2026-07-14 | stale | 🟢 healthy |
 | Microsoft Quantum Blog | watch | 100% | 0 | 0 | 2026-12-23 | 2026-12-14 | fresh | 🟢 healthy |
 | NCSC UK Guidance | rss | 100% | 0 | 0 | 2026-12-23 | 2026-10-15 | stale | 🟢 healthy |
