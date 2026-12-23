@@ -249,10 +249,21 @@ def test_hourly_workflow_and_deployment_wiring():
     assert names.index("Validate dashboard and preserve permanent story URLs") < names.index(
         "Commit hourly news refresh"
     )
+    citations = next(
+        step
+        for step in flow["jobs"]["news"]["steps"]
+        if "enrich_citations.py" in step.get("run", "")
+    )
+    assert "--crossposts-only" in citations["run"]
+    assert citations["continue-on-error"] is True
+    assert names.index(citations["name"]) < names.index(
+        "Validate dashboard and preserve permanent story URLs"
+    )
     raw = path.read_text()
     assert (
         "if [ -f reports/arxiv-cooldown.json ]; then git add reports/arxiv-cooldown.json; fi" in raw
     )
+    assert "if [ -f reports/citations.json ]; then git add reports/citations.json; fi" in raw
     assert (
         "API_KEY" not in raw
         and "prepare_notifications" not in raw

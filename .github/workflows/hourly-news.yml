@@ -85,6 +85,12 @@ jobs:
         timeout-minutes: 2
         continue-on-error: true
         run: python scripts/enrich_story_images.py --reports reports --max-items 12 --budget-seconds 60
+      - name: Fetch repository metadata for papers posted on arXiv and IACR ePrint
+        # Author lists from each repository let a cross-post share one headline
+        # before the dashboard is built, instead of waiting for the daily run.
+        timeout-minutes: 2
+        continue-on-error: true
+        run: python scripts/enrich_citations.py --reports reports --crossposts-only --max-items 4
       - name: Sanitize public reports
         run: |
           python scripts/sanitize_report_secrets.py reports --write
@@ -102,6 +108,7 @@ jobs:
           git add reports/source-observations.json reports/source-health.json reports/source-health.md
           if [ -f reports/arxiv-cooldown.json ]; then git add reports/arxiv-cooldown.json; fi
           git add reports/story-evidence.json reports/story-urls.json
+          if [ -f reports/citations.json ]; then git add reports/citations.json; fi
           if [ -f reports/story-images.json ]; then git add reports/story-images.json; fi
           if git diff --cached --quiet; then
             echo "No news changes to publish"

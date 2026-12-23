@@ -9,11 +9,13 @@ from __future__ import annotations
 import copy
 import hashlib
 import re
+import unicodedata
 from collections import Counter
 from datetime import date
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 from .briefing import _source_url
+from .citations import citation_url
 from .emerging_tech import emerging_tech_signal
 from .redaction import redact_text
 from .story_analysis import analyze_story
@@ -1436,8 +1438,66 @@ _REVIEWED_PREPRINT_CROSSPOSTS = {
 }
 
 
+# Repository postings of one manuscript can arrive days apart (arXiv often lists
+# an IACR ePrint submission a day or more later), so the metadata rule allows a
+# short window. It is not a similarity score: every condition must hold exactly.
+_CROSSPOST_METADATA_WINDOW_DAYS = 7
+_CROSSPOST_MIN_TITLE_WORDS = 4
+
+
+def _author_key(name):
+    """One author's name tokens, independent of "Last, First" order and case."""
+    folded = unicodedata.normalize("NFKD", str(name or "")).casefold()
+    folded = "".join(char for char in folded if not unicodedata.combining(char))
+    return tuple(sorted(re.findall(r"[^\W\d_]+", folded)))
+
+
+def _repository_metadata(row, title):
+    """Repository-sourced citation fields for this exact record, or None."""
+    citation = row.get("citation")
+    if not isinstance(citation, dict) or citation.get("status") != "source_metadata":
+        return None
+    if citation.get("metadata_url") != citation_url(row["url"]):
+        return None
+    if " ".join(str(citation.get("title") or "").split()).casefold() != title:
+        return None
+    authors = citation.get("authors")
+    if not isinstance(authors, list) or not authors:
+        return None
+    keys = [_author_key(name) for name in authors]
+    if not all(keys) or len(set(keys)) != len(keys):
+        return None
+    return sorted(keys)
+
+
+def _repository_metadata_crosspost(left, right, title):
+    """Same title and complete author list in each repository's own metadata."""
+    if len(title.split()) < _CROSSPOST_MIN_TITLE_WORDS:
+        return ""
+    a, b = _published(left), _published(right)
+    if not a or not b or abs((a - b).days) > _CROSSPOST_METADATA_WINDOW_DAYS:
+        return ""
+    authors = [_repository_metadata(row, title) for row in (left, right)]
+    if not authors[0] or authors[0] != authors[1]:
+        return ""
+    distance = abs((a - b).days)
+    when = (
+        "on the same day"
+        if not distance
+        else f"{distance} {'day' if distance == 1 else 'days'} apart"
+    )
+    count = len(authors[0])
+    return (
+        "arXiv and IACR ePrint repository metadata give the same manuscript title and the "
+        f"same {count} {'author' if count == 1 else 'authors'}, posted {when}. These are two "
+        "postings of one work, not independent corroboration; excerpts and dates remain "
+        "source-specific."
+    )
+
+
 def _preprint_crosspost_basis(left, right):
-    """Require reviewed repository IDs or substantial identical captured evidence."""
+    """Require reviewed repository IDs, matching repository metadata, or substantial
+    identical captured evidence."""
     if any(row.get("source_kind") != "preprint" for row in (left, right)):
         return ""
     urls = [urlsplit(row["url"]) for row in (left, right)]
@@ -1459,6 +1519,8 @@ def _preprint_crosspost_basis(left, right):
     )
     if reviewed_title and title == normalize(reviewed_title):
         return reviewed_basis
+    if basis := _repository_metadata_crosspost(left, right, title):
+        return basis
 
     if not _published(left) or _published(left) != _published(right):
         return ""
