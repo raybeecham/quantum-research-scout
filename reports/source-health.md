@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-23 05:45 UTC_
+_Updated 2026-12-23 06:45 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -22,8 +22,8 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Quantum Computing Patents | patent | 92% | 1 | 0 | 2026-12-23 | 2026-12-10 | fresh | 🟢 healthy |
 | Quantum Journal | rss | 95% | 1 | 0 | 2026-12-23 | 2026-12-22 | fresh | 🟢 healthy |
 | Quantum Networking and Sensing Patents | patent | 98% | 1 | 0 | 2026-12-23 | 2026-12-17 | fresh | 🟢 healthy |
-| arXiv RSS cs.CR | arxiv_rss | 97% | 0 | 16 | 2026-12-23 | 2026-12-22 | fresh | 🟢 healthy |
-| arXiv RSS quant-ph | arxiv_rss | 97% | 0 | 16 | 2026-12-23 | 2026-12-22 | fresh | 🟢 healthy |
+| arXiv RSS cs.CR | arxiv_rss | 97% | 0 | 16 | 2026-12-23 | 2026-12-23 | fresh | 🟠 partial |
+| arXiv RSS quant-ph | arxiv_rss | 97% | 0 | 16 | 2026-12-23 | 2026-12-23 | fresh | 🟠 partial |
 | ENISA Cryptography and PQC | watch | 100% | 0 | 12 | 2026-12-23 | 2024-03-12 | reference | 🟠 partial |
 | DOE Federal Science Missions | watch | 100% | 0 | 1 | 2026-12-23 | 2026-11-19 | stale | 🟢 healthy |
 | AWS Quantum Technologies Blog | rss | 100% | 0 | 0 | 2026-12-23 | 2026-12-15 | fresh | 🟢 healthy |
@@ -134,10 +134,10 @@ RSS and API are measured separately. Standby means no API request was made; work
 ## Operational Coverage
 
 - Coverage status: **WATCH**
-- Healthy sources: **101** of **108**
-- Partial-coverage sources: **2**
+- Healthy sources: **99** of **108**
+- Partial-coverage sources: **4**
 - Critical sources failing: **0**
-- Partial coverage: ENISA Cryptography and PQC, SAM.gov Opportunities
+- Partial coverage: ENISA Cryptography and PQC, SAM.gov Opportunities, arXiv RSS cs.CR, arXiv RSS quant-ph
 
 ## Disabled Sources
 
