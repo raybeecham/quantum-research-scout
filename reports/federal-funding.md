@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Federal Missions](federal-missions.md) · [Patent Intelligence](patents.md)
 
-_Updated 2026-12-22 00:06 UTC_
+_Updated 2026-12-23 00:06 UTC_
 
 Official federal awards and opportunities admitted through explicit mission-name or in-scope technology evidence. Weak query and agency/domain inferences are quarantined.
 
@@ -97,6 +97,7 @@ Momentum compares collected awards in the latest 365 days with the preceding 365
 | BOOZ ALLEN HAMILTON INC | UEI JCBMLGPE6Z71 | **54 · SIGNIFICANT** | Emerging Entrant | New Entrant | 5 | $49.5M | Department of Homeland Security, Department of the Interior, General Services Administration | Not linked | 1 |
 | UNIVERSITY OF SOUTH FLORIDA | UEI NKAZLXLL7Z91 | **50 · SIGNIFICANT** | Emerging Entrant | New Entrant | 4 | $3.2M | Department of Commerce, National Science Foundation | Not linked | 1 |
 | AUBURN UNIVERSITY | UEI DMQNDJDHTDG4 | **49 · DEVELOPING** | Emerging Entrant | New Entrant | 5 | $16.7M | Department of Commerce, Department of Energy, National Science Foundation | Not linked | 0 |
+| UNIVERSITY OF MARYLAND, COLLEGE PARK | UEI NPU8ULVAAS23 | **49 · DEVELOPING** | Established Incumbent | Declining | 3 | $790.5K | Department of Defense, National Aeronautics and Space Administration, National Science Foundation | darpa-qbi | 1 |
 | MISSISSIPPI STATE UNIVERSITY | UEI NTXJM52SHKS7 | **48 · DEVELOPING** | Emerging Entrant | New Entrant | 4 | $16.7M | Department of Commerce, National Science Foundation | Not linked | 0 |
 | CARNEGIE-MELLON UNIVERSITY | UEI U3NKNFLNQ613 | **48 · DEVELOPING** | Emerging Entrant | New Entrant | 4 | $6.6M | National Science Foundation | Not linked | 0 |
 | PURDUE UNIVERSITY | UEI YRXVL4JYCEF5 | **48 · DEVELOPING** | Emerging Entrant | New Entrant | 7 | $3.7M | Department of Agriculture, National Science Foundation | Not linked | 0 |
@@ -106,13 +107,12 @@ Momentum compares collected awards in the latest 365 days with the preceding 365
 | LOUISIANA STATE UNIVERSITY | UEI ECQEYCHRNKJ4 | **45 · DEVELOPING** | Emerging Entrant | New Entrant | 4 | $2.9M | National Science Foundation | Not linked | 0 |
 | BROWN UNIVERSITY | UEI E3FDXZ6TBHW3 | **45 · DEVELOPING** | Emerging Entrant | New Entrant | 4 | $2.9M | National Science Foundation | Not linked | 0 |
 | INUTEQ, LLC | UEI NBEWZB8LQ8Z5 | **44 · DEVELOPING** | Emerging Entrant | New Entrant | 5 | $29.4M | National Aeronautics and Space Administration | Not linked | 0 |
-| THE UNIVERSITY OF IOWA | UEI Z1H9VJS8NG16 | **44 · DEVELOPING** | Emerging Entrant | New Entrant | 5 | $3.7M | Environmental Protection Agency, National Science Foundation | Not linked | 0 |
 | UNIVERSITY OF WASHINGTON | UEI HD1WMN6945W6 | **43 · DEVELOPING** | Emerging Entrant | New Entrant | 4 | $13.0M | Department of Commerce, National Science Foundation | Not linked | 0 |
 | POST QUANTUM LABS LLC | UEI H53MXWJZPYU3 | **43 · DEVELOPING** | Established Incumbent | Declining | 5 | $140.0K | Department of Defense | Not linked | 0 |
+| THE UNIVERSITY OF IOWA | UEI Z1H9VJS8NG16 | **43 · DEVELOPING** | Emerging Entrant | New Entrant | 4 | $3.5M | National Science Foundation | Not linked | 0 |
 | CARAHSOFT TECHNOLOGY CORP | UEI DT8KJHZXVJH5 | **42 · DEVELOPING** | Emerging Entrant | New Entrant | 4 | $19.0M | Department of Homeland Security, Department of the Treasury, General Services Administration | Not linked | 0 |
 | ALVAREZ LLC | UEI Y928UVG75CT6 | **42 · DEVELOPING** | Established Incumbent | Rising | 3 | $5.9M | Department of Health and Human Services, Department of Homeland Security, Department of the Treasury | Not linked | 0 |
 | VIRGINIA POLYTECHNIC INSTITUTE & STATE UNIVERSITY | UEI QDE5UHE5XD16 | **42 · DEVELOPING** | Emerging Entrant | New Entrant | 4 | $2.4M | Department of Transportation, National Science Foundation | Not linked | 0 |
-| UNIVERSITY OF MARYLAND, COLLEGE PARK | UEI NPU8ULVAAS23 | **41 · DEVELOPING** | Active Incumbent | Declining | 2 | $666.7K | Department of Defense, National Science Foundation | darpa-qbi | 1 |
 | UNIVERSITY OF TEXAS AT AUSTIN | UEI MG1PPMPNS9G3 | **40 · DEVELOPING** | Emerging Entrant | New Entrant | 2 | $16.7M | Department of Defense | golden-dome | 0 |
 | FOUR POINTS TECHNOLOGY, L.L.C. | UEI H1KHJPJH9R51 | **40 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $15.4M | Department of Commerce, Department of Health and Human Services | Not linked | 0 |
 | REGENCY CONSULTING INC | UEI SC8LMLWA6H51 | **40 · DEVELOPING** | Emerging Entrant | New Entrant | 2 | $15.2M | Department of Health and Human Services | ai-forge | 0 |
@@ -143,7 +143,7 @@ These are assignee-name matches, not proof that an award funded a patent.
 | THE MITRE CORPORATION | 10 | $24.8M | 1 | Not linked |
 | BOOZ ALLEN HAMILTON INC | 5 | $49.5M | 1 | Not linked |
 | UNIVERSITY OF SOUTH FLORIDA | 4 | $3.2M | 1 | Not linked |
-| UNIVERSITY OF MARYLAND, COLLEGE PARK | 2 | $9.4M | 1 | darpa-qbi |
+| UNIVERSITY OF MARYLAND, COLLEGE PARK | 3 | $9.5M | 1 | darpa-qbi |
 | REGENTS OF THE UNIVERSITY OF CALIFORNIA, THE | 3 | $2.5M | 1 | Not linked |
 | MASSACHUSETTS INSTITUTE OF TECHNOLOGY | 2 | $1.2M | 1 | Not linked |
 | NEW YORK UNIVERSITY | 1 | $640.0K | 2 | Not linked |

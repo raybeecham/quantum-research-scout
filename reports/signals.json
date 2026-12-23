@@ -5062,23 +5062,113 @@
           "source": "PQShield",
           "title": "PQC integration checklist: 12 questions to answer before implementation",
           "url": "https://pqshield.com/explainer-articles/pqc-integration-checklist"
+        },
+        {
+          "date": "2026-12-22",
+          "key": "https://quantumzeitgeist.com/quantumb-crypto-quantum-agility-post-qkd",
+          "report": "2026-12/2026-12-22-digest.md",
+          "score": 47,
+          "source": "Quantum Zeitgeist",
+          "title": "Quantum B wants encryption that can switch between maths and physics",
+          "url": "https://quantumzeitgeist.com/quantumb-crypto-quantum-agility-post-qkd"
+        },
+        {
+          "date": "2026-12-22",
+          "key": "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide",
+          "report": "2026-12/2026-12-22-digest.md",
+          "score": 55,
+          "source": "PQShield",
+          "title": "ETSI quantum-safe cryptography standards guide for EU compliance",
+          "url": "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide"
+        },
+        {
+          "date": "2026-12-22",
+          "key": "https://quantumzeitgeist.com/certik-vperp-15m-post-quantum-perpetuals",
+          "report": "2026-12/2026-12-22-digest.md",
+          "score": 55,
+          "source": "Quantum Zeitgeist",
+          "title": "VPERP raises $15m and opens a post-quantum futures exchange for testing",
+          "url": "https://quantumzeitgeist.com/certik-vperp-15m-post-quantum-perpetuals"
+        },
+        {
+          "date": "2026-12-22",
+          "key": "https://blogs.cisco.com/security/cisco-secure-access-post-quantum-cryptography-readiness",
+          "report": "2026-12/2026-12-22-digest.md",
+          "score": 66,
+          "source": "Cisco Quantum-Safe Updates",
+          "title": "Cisco Secure Access Post-Quantum Cryptography (PQC) Readiness",
+          "url": "https://blogs.cisco.com/security/cisco-secure-access-post-quantum-cryptography-readiness"
+        },
+        {
+          "date": "2026-12-22",
+          "key": "https://eprint.iacr.org/2026/3534",
+          "report": "2026-12/2026-12-22-digest.md",
+          "score": 66,
+          "source": "IACR ePrint",
+          "title": "Whiteout: Low-Overhead Statistical Zero Knowledge for Lattice-Based Succinct Arguments",
+          "url": "https://eprint.iacr.org/2026/3534"
+        },
+        {
+          "date": "2026-12-22",
+          "key": "https://eprint.iacr.org/2026/3532",
+          "report": "2026-12/2026-12-22-digest.md",
+          "score": 74,
+          "source": "IACR ePrint",
+          "title": "Commit Once, Prove Every Edit: Post-Quantum Image Provenance from Signed Lattice Commitments",
+          "url": "https://eprint.iacr.org/2026/3532"
+        },
+        {
+          "date": "2026-12-22",
+          "key": "https://eprint.iacr.org/2026/3547",
+          "report": "2026-12/2026-12-22-digest.md",
+          "score": 74,
+          "source": "IACR ePrint",
+          "title": "EPOQUE: Efficient Witness Encryption for NP from Generalized Affine Determinant Programs Towards a Post-Quantum Era",
+          "url": "https://eprint.iacr.org/2026/3547"
+        },
+        {
+          "date": "2026-12-22",
+          "key": "https://eprint.iacr.org/2026/3527",
+          "report": "2026-12/2026-12-22-digest.md",
+          "score": 106,
+          "source": "IACR ePrint",
+          "title": "Clock Glitching based Fault Injection Attack on ML-KEM Key Generation",
+          "url": "https://eprint.iacr.org/2026/3527"
+        },
+        {
+          "date": "2026-12-22",
+          "key": "https://thequantuminsider.com/2026/12/22/merlin-cyber-keyfactor-federal-pqc-readiness",
+          "report": "2026-12/2026-12-22-digest.md",
+          "score": 113,
+          "source": "The Quantum Insider",
+          "title": "Merlin Cyber and Keyfactor Partner on Federal PQC Readiness",
+          "url": "https://thequantuminsider.com/2026/12/22/merlin-cyber-keyfactor-federal-pqc-readiness"
+        },
+        {
+          "date": "2026-12-22",
+          "key": "https://eprint.iacr.org/2026/3543",
+          "report": "2026-12/2026-12-22-digest.md",
+          "score": 163,
+          "source": "IACR ePrint",
+          "title": "Dovetail: Efficient Aggregation of ML-DSA Signatures",
+          "url": "https://eprint.iacr.org/2026/3543"
         }
       ],
       "first_seen": "2026-06-21",
       "follow_up": "Validate standards alignment and look for concrete migration, inventory, and deployment evidence.",
       "importance": "critical",
-      "latest_seen": "2026-12-21",
-      "momentum": "rising",
+      "latest_seen": "2026-12-22",
+      "momentum": "stable",
       "organizations": [
         "The Quantum Insider",
         "Quantum Zeitgeist",
         "QuantumNews.ai",
         "Quantum Computing Report",
-        "arXiv RSS cs.CR"
+        "IACR ePrint"
       ],
-      "prior_count": 25,
-      "recent_count": 38,
-      "status": "actionable"
+      "prior_count": 33,
+      "recent_count": 39,
+      "status": "watching"
     },
     "Patent Intelligence": {
       "confidence": "high",
@@ -11358,12 +11448,21 @@
           "source": "The Quantum Insider",
           "title": "Pasqal And FPT to Deploy 100+ Qubit Quantum Computer in Vietnam",
           "url": "https://thequantuminsider.com/2026/12/21/pasqal-and-fpt-to-deploy-100-qubit-quantum-computer-in-vietnam"
+        },
+        {
+          "date": "2026-12-22",
+          "key": "https://quantumzeitgeist.com/nist-phison-pqc-ssd-controllers-quantum",
+          "report": "2026-12/2026-12-22-digest.md",
+          "score": 51,
+          "source": "Quantum Zeitgeist",
+          "title": "Phison puts quantum-safe security into SSD controllers in mass production",
+          "url": "https://quantumzeitgeist.com/nist-phison-pqc-ssd-controllers-quantum"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Compare scaling claims with error rates, manufacturability, integration, and delivered systems.",
       "importance": "critical",
-      "latest_seen": "2026-12-21",
+      "latest_seen": "2026-12-22",
       "momentum": "stable",
       "organizations": [
         "The Quantum Insider",
@@ -11372,8 +11471,8 @@
         "Quantum Computing Report",
         "arXiv RSS quant-ph"
       ],
-      "prior_count": 19,
-      "recent_count": 24,
+      "prior_count": 21,
+      "recent_count": 22,
       "status": "watching"
     },
     "Quantum Networking": {
@@ -13655,12 +13754,48 @@
           "source": "Quantum Zeitgeist",
           "title": "Lithuania and Latvia map the route for their first shared quantum network",
           "url": "https://quantumzeitgeist.com/vilnius-university-aids-cross-border-network"
+        },
+        {
+          "date": "2026-12-22",
+          "key": "https://quantumzeitgeist.com/dynamical-decoupling-shields-qubits-photon-transmission",
+          "report": "2026-12/2026-12-22-digest.md",
+          "score": 45,
+          "source": "Quantum Zeitgeist",
+          "title": "Two noise shields could help distant qubits exchange states through light",
+          "url": "https://quantumzeitgeist.com/dynamical-decoupling-shields-qubits-photon-transmission"
+        },
+        {
+          "date": "2026-12-22",
+          "key": "https://quantumcomputingreport.com/qtrex-advances-compact-microwave-optical-transducers-following-1-1-ghz-coupling-result-with-northeastern-university",
+          "report": "2026-12/2026-12-22-digest.md",
+          "score": 57,
+          "source": "Quantum Computing Report",
+          "title": "QTREX Advances Compact Microwave-Optical Transducers Following 1.1 GHz Coupling Result with Northeastern University",
+          "url": "https://quantumcomputingreport.com/qtrex-advances-compact-microwave-optical-transducers-following-1-1-ghz-coupling-result-with-northeastern-university"
+        },
+        {
+          "date": "2026-12-22",
+          "key": "https://quantumzeitgeist.com/experimentalphysik-three-photon-entanglement-created-using",
+          "report": "2026-12/2026-12-22-digest.md",
+          "score": 64,
+          "source": "Quantum Zeitgeist",
+          "title": "Trapped-ion processor entangles three photons for future quantum networks",
+          "url": "https://quantumzeitgeist.com/experimentalphysik-three-photon-entanglement-created-using"
+        },
+        {
+          "date": "2026-12-22",
+          "key": "https://thequantuminsider.com/2026/12/22/from-submarine-detection-to-stolen-data-congressional-report-outlines-chinas-growing-quantum-ambitions",
+          "report": "2026-12/2026-12-22-digest.md",
+          "score": 87,
+          "source": "The Quantum Insider",
+          "title": "From Submarine Detection to Stolen Data, Congressional Report Outlines China\u2019s Growing Quantum Ambitions",
+          "url": "https://thequantuminsider.com/2026/12/22/from-submarine-detection-to-stolen-data-congressional-report-outlines-chinas-growing-quantum-ambitions"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Watch for measured entanglement distance, fidelity, repeater progress, and deployed links.",
       "importance": "critical",
-      "latest_seen": "2026-12-21",
+      "latest_seen": "2026-12-22",
       "momentum": "rising",
       "organizations": [
         "Quantum Zeitgeist",
@@ -13670,7 +13805,7 @@
         "arXiv RSS quant-ph"
       ],
       "prior_count": 8,
-      "recent_count": 14,
+      "recent_count": 18,
       "status": "actionable"
     },
     "Quantum Sensing": {
@@ -16648,6 +16783,6 @@
       "status": "watching"
     }
   },
-  "updated_at": "2026-12-22T00:17:08.341826+00:00",
+  "updated_at": "2026-12-23T00:16:24.574369+00:00",
   "version": 1
 }

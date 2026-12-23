@@ -4,11 +4,11 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-22 00:17 UTC_
+_Updated 2026-12-23 00:16 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 49 | 3 | 12 | 13 | 24 |
+| 49 | 2 | 12 | 13 | 24 |
 
 ## 🔴 Critical theme: AI Security
 
@@ -21,7 +21,7 @@ _Updated 2026-12-22 00:17 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 PQC / Crypto Agility has critical strategic importance and rising momentum.
+- 🔴 PQC / Crypto Agility has critical strategic importance and stable momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Patent Intelligence
@@ -77,17 +77,17 @@ _Updated 2026-12-22 00:17 UTC_
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 80.1% reliability with 14 warning day(s).
+- 🔴 78.5% reliability with 15 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🔴 Source failing: ETSI Quantum Standards News
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 61.7% reliability with 25 warning day(s).
+- 🔴 60.5% reliability with 26 warning day(s).
 - [Open supporting view](source-health.md)
 
-## 🔴 Vulnerability: Cisco 🆕
+## 🔴 Vulnerability: Cisco
 
 - Severity: **critical**
 - Status: **vulnerability**
@@ -102,14 +102,7 @@ _Updated 2026-12-22 00:17 UTC_
 - 🎯 AI Security is actionable with high confidence.
 - [Open supporting view](signals.md)
 
-## 🟠 Actionable signal: PQC / Crypto Agility
-
-- Severity: **high**
-- Status: **actionable**
-- 🎯 PQC / Crypto Agility is actionable with high confidence.
-- [Open supporting view](signals.md)
-
-## 🟠 Actionable signal: Quantum Networking 🆕
+## 🟠 Actionable signal: Quantum Networking
 
 - Severity: **high**
 - Status: **actionable**
@@ -170,18 +163,11 @@ _Updated 2026-12-22 00:17 UTC_
 - ↗️ Recent evidence is 3 versus 1 in the prior period.
 - [Open supporting view](signals.md)
 
-## 🟠 Rising momentum: PQC / Crypto Agility
+## 🟠 Rising momentum: Quantum Networking
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 38 versus 25 in the prior period.
-- [Open supporting view](signals.md)
-
-## 🟠 Rising momentum: Quantum Networking 🆕
-
-- Severity: **high**
-- Status: **rising**
-- ↗️ Recent evidence is 14 versus 8 in the prior period.
+- ↗️ Recent evidence is 18 versus 8 in the prior period.
 - [Open supporting view](signals.md)
 
 ## 🟠 Rising momentum: Quantum Sensing
@@ -190,6 +176,22 @@ _Updated 2026-12-22 00:17 UTC_
 - Status: **rising**
 - ↗️ Recent evidence is 3 versus 1 in the prior period.
 - [Open supporting view](signals.md)
+
+## 🟠 Standard: ETSI 🆕
+
+- Severity: **high**
+- Status: **standard**
+- ETSI matched a standard event: ETSI quantum-safe cryptography standards guide for EU compliance
+- [Open direct evidence](https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide)
+- [Open supporting view](entity-watch.md)
+
+## 🟠 Standard: PQShield 🆕
+
+- Severity: **high**
+- Status: **standard**
+- PQShield matched a standard event: ETSI quantum-safe cryptography standards guide for EU compliance
+- [Open direct evidence](https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide)
+- [Open supporting view](entity-watch.md)
 
 ## 🟡 Source stale: Accenture Quantum and PQC News
 

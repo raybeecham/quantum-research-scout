@@ -175,8 +175,8 @@
     {
       "confidence": "high",
       "evidence_count": 27,
-      "historical_evidence_count": 12,
-      "latest_evidence_at": "2026-12-21",
+      "historical_evidence_count": 11,
+      "latest_evidence_at": "2026-12-22",
       "name": "Cisco",
       "priority": "high",
       "source_count": 3,
@@ -198,6 +198,21 @@
           "source": "Cisco Quantum-Safe Updates",
           "title": "AI Just Stress-Tested Post-Quantum Cryptography. Don\u2019t Pause. Accelerate.",
           "url": "https://blogs.cisco.com/security/ai-just-stress-tested-post-quantum-cryptography-dont-pause-accelerate"
+        },
+        {
+          "date": "2026-12-22",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "readiness"
+          ],
+          "observed_stage": "planning",
+          "observed_stage_label": "Planning",
+          "rank": 3,
+          "source": "Cisco Quantum-Safe Updates",
+          "title": "Cisco Secure Access Post-Quantum Cryptography (PQC) Readiness",
+          "url": "https://blogs.cisco.com/security/cisco-secure-access-post-quantum-cryptography-readiness"
         },
         {
           "date": "2026-10-22",
@@ -288,21 +303,6 @@
           "source": "Quantum Zeitgeist",
           "title": "Cisco says don\u2019t pause your quantum-safe upgrade yet",
           "url": "https://quantumzeitgeist.com/quantum-safe-upgrade-cisco-dont-your"
-        },
-        {
-          "date": "2026-09-28",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "Cisco Quantum-Safe Updates",
-          "title": "Automating Post-Quantum IPsec on Cisco Routers \u2013 IPsec Series, Part 12",
-          "url": "https://blogs.cisco.com/developer/automating-post-quantum-ipsec-on-cisco-routers-ipsec-series-part-12"
         }
       ],
       "type": "company"
@@ -449,9 +449,9 @@
     },
     {
       "confidence": "high",
-      "evidence_count": 15,
+      "evidence_count": 16,
       "historical_evidence_count": 0,
-      "latest_evidence_at": "2026-12-21",
+      "latest_evidence_at": "2026-12-22",
       "name": "PQShield",
       "priority": "high",
       "source_count": 3,
@@ -520,6 +520,21 @@
           "url": "https://pqshield.com/eudi-wallet-security-and-quantum-readiness"
         },
         {
+          "date": "2026-12-22",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "quantum-safe"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "PQShield",
+          "title": "ETSI quantum-safe cryptography standards guide for EU compliance",
+          "url": "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide"
+        },
+        {
           "date": "2026-12-21",
           "date_confidence": "unknown",
           "date_kind": "unknown",
@@ -563,21 +578,6 @@
           "source": "PQShield",
           "title": "Why critical infrastructure can\u2019t afford to wait on cryptographic resilience",
           "url": "https://pqshield.com/why-critical-infrastructure-cant-afford-to-wait-on-cryptographic-resilience"
-        },
-        {
-          "date": "2026-12-02",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "PQShield",
-          "title": "We are attending PKIC\u2019s Post-Quantum Cryptography Conference",
-          "url": "https://pqshield.com/events/we-are-attending-pkic"
         }
       ],
       "type": "company"
@@ -1228,9 +1228,9 @@
     },
     {
       "confidence": "high",
-      "evidence_count": 14,
+      "evidence_count": 15,
       "historical_evidence_count": 4,
-      "latest_evidence_at": "2026-12-15",
+      "latest_evidence_at": "2026-12-22",
       "name": "Keyfactor",
       "priority": "high",
       "source_count": 3,
@@ -1238,6 +1238,21 @@
       "stage_label": "Planning",
       "stage_rank": 3,
       "supporting_evidence": [
+        {
+          "date": "2026-12-22",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "readiness"
+          ],
+          "observed_stage": "planning",
+          "observed_stage_label": "Planning",
+          "rank": 3,
+          "source": "The Quantum Insider",
+          "title": "Merlin Cyber and Keyfactor Partner on Federal PQC Readiness",
+          "url": "https://thequantuminsider.com/2026/12/22/merlin-cyber-keyfactor-federal-pqc-readiness"
+        },
         {
           "date": "2026-12-05",
           "date_confidence": "high",
@@ -1342,21 +1357,6 @@
           "source": "Keyfactor Quantum and Crypto-Agility",
           "title": "The NSA's Six Immediate Actions to PQC: Action 1",
           "url": "https://www.keyfactor.com/blog/the-nsas-six-immediate-actions-to-pqc-action-1"
-        },
-        {
-          "date": "2026-12-15",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "historical": true,
-          "matched_patterns": [
-            "pqc"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "Keyfactor Quantum and Crypto-Agility",
-          "title": "The NSA's Six Immediate Actions to PQC: Action 1",
-          "url": "https://www.keyfactor.com/blog/the-nsas-six-immediate-actions-to-pqc-action-1/"
         }
       ],
       "type": "company"
@@ -2120,6 +2120,51 @@
       "confidence": "medium",
       "evidence_count": 2,
       "historical_evidence_count": 0,
+      "latest_evidence_at": "2026-12-22",
+      "name": "ETSI",
+      "priority": "high",
+      "source_count": 2,
+      "stage": "awareness",
+      "stage_label": "Awareness",
+      "stage_rank": 1,
+      "supporting_evidence": [
+        {
+          "date": "2026-12-22",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "quantum-safe"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "PQShield",
+          "title": "ETSI quantum-safe cryptography standards guide for EU compliance",
+          "url": "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide"
+        },
+        {
+          "date": "2026-11-30",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "arXiv RSS cs.CR",
+          "title": "Implementation of a Hybrid Scheme Combining Post-Quantum Cryptography and Quantum Key Distribution: A Case Study of ETSI Specifications",
+          "url": "https://arxiv.org/abs/2611.38056"
+        }
+      ],
+      "type": "standards"
+    },
+    {
+      "confidence": "medium",
+      "evidence_count": 2,
+      "historical_evidence_count": 0,
       "latest_evidence_at": "2026-07-15",
       "name": "ISO/IEC",
       "priority": "high",
@@ -2190,36 +2235,6 @@
         }
       ],
       "type": "consulting"
-    },
-    {
-      "confidence": "low",
-      "evidence_count": 1,
-      "historical_evidence_count": 0,
-      "latest_evidence_at": "2026-11-30",
-      "name": "ETSI",
-      "priority": "high",
-      "source_count": 1,
-      "stage": "awareness",
-      "stage_label": "Awareness",
-      "stage_rank": 1,
-      "supporting_evidence": [
-        {
-          "date": "2026-11-30",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "arXiv RSS cs.CR",
-          "title": "Implementation of a Hybrid Scheme Combining Post-Quantum Cryptography and Quantum Key Distribution: A Case Study of ETSI Specifications",
-          "url": "https://arxiv.org/abs/2611.38056"
-        }
-      ],
-      "type": "standards"
     },
     {
       "confidence": "low",
@@ -2547,6 +2562,6 @@
     "not_assessed": 18,
     "organizations": 43
   },
-  "updated_at": "2026-12-22T00:17:09.173956+00:00",
+  "updated_at": "2026-12-23T00:16:25.427805+00:00",
   "version": 1
 }

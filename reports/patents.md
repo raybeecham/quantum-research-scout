@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Federal Funding](federal-funding.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-22T00:06:06.885867+00:00_
+_Updated 2026-12-23T00:06:32.760349+00:00_
 
 Patent publications are early intelligence indicators, not proof of implementation, validity, deployment, commercial readiness, infringement, or freedom to operate.
 
@@ -14,9 +14,9 @@ Patent publications are early intelligence indicators, not proof of implementati
 - Curated notable patents: **2**
 - Automated recent discoveries: **248**
 - Published in the last 30 days: **20**
-- Unique named assignees: **142**
+- Unique named assignees: **143**
 - Patent families: **299**
-- Applications / grants: **242 / 8**
+- Applications / grants: **241 / 9**
 - Known legal status: **229 of 250**
 - Publications with citation evidence: **0**
 
@@ -100,6 +100,7 @@ The rolling two-year discovery ledger is populated by the USPTO Open Data Portal
 | [SYMBOLIC PHOTONIC LOGIC GATE ARCHITECTURE FOR LIGHT-SPEED DATA PROCESSING AND QUANTUM-RESISTANT OPTICAL ENCRYPTION](https://data.uspto.gov/patent-file-wrapper/search/details/19458148/application-data)<br><small>US20260153781A1</small> | Application · Pending | Not listed | 1 member(s) · 0 citation(s) | **70 · HIGH** |
 | [QUANTUM-SAFE ATTRIBUTION FOR BCI-ROBOTIC ENERGY GRIDS](https://data.uspto.gov/patent-file-wrapper/search/details/19453540/application-data)<br><small>US20260149589A1</small> | Application · Pending | Not listed | 1 member(s) · 0 citation(s) | **70 · HIGH** |
 | [HYBRID POST-QUANTUM TLS MIGRATION WITH BINDER-ENFORCED RESUMPTION](https://data.uspto.gov/patent-file-wrapper/search/details/19309197/application-data)<br><small>US20260052009A1</small> | Application · Pending | Not listed | 1 member(s) · 0 citation(s) | **70 · HIGH** |
+| [HIGHLY RESILIENT, ERROR-PROTECTED QUANTUM GATES IN A SOLID-STATE QUANTUM NETWORK NODE](https://data.uspto.gov/patent-file-wrapper/search/details/19547907/application-data)<br><small>12839417</small> | Grant · Granted | Quantum Transistors Technology LTD | 2 member(s) · 0 citation(s) | **70 · HIGH** |
 | [QUANTUM COMPUTING ENHANCED LARGE LANGUAGE MODEL (LLM) SECURITY PROTECTIONS](https://data.uspto.gov/patent-file-wrapper/search/details/19765408/application-data)<br><small>US20260387310A1</small> | Application · Pending | American Express Travel Related Services Company, Inc. | 1 member(s) · 0 citation(s) | **69 · HIGH** |
 | [QUANTUM COMMUNICATION USING BALANCED PRIVACY AMPLIFICATION](https://data.uspto.gov/patent-file-wrapper/search/details/19653390/application-data)<br><small>US20260370461A1</small> | Application · Pending | Quantum Optics Jena GmbH | 1 member(s) · 0 citation(s) | **69 · HIGH** |
 | [DEVICE AND METHOD FOR PERFORMING QUANTUM STATE MODULATION ON BASIS OF QUANTUM AUTHENTICATION IN QUANTUM COMMUNICATION SYSTEM](https://data.uspto.gov/patent-file-wrapper/search/details/19128137/application-data)<br><small>US20260189388A1</small> | Application · Pending | LG ELECTRONICS INC. | 1 member(s) · 0 citation(s) | **69 · HIGH** |
@@ -309,4 +310,3 @@ The rolling two-year discovery ledger is populated by the USPTO Open Data Portal
 | [METHOD AND SYSTEM FOR UNLEARNING OF LARGE LANGUAGE MODEL, AND METHOD FOR CONTROLLING UNLEARNING SYSTEM OF LARGE LANGUAGE MODEL](https://data.uspto.gov/patent-file-wrapper/search/details/19543874/application-data)<br><small>US20260186688A1</small> | Application · Pending | LG MANAGEMENT DEVELOPMENT INSTITUTE CO., LTD. | 2 member(s) · 0 citation(s) | **60 · HIGH** |
 | [AUTONOMOUS AI AGENT TRAINING USING TIME-BASED SIMULATION MODELS](https://data.uspto.gov/patent-file-wrapper/search/details/19557333/application-data)<br><small>12725090</small> | Grant · Granted | AMESA, Inc. | 1 member(s) · 0 citation(s) | **59 · NOTABLE** |
 | [Platform for Decentralized Management of Generative AI Services in Edge Computing Systems](https://data.uspto.gov/patent-file-wrapper/search/details/19685165/application-data)<br><small>US20260288539A1</small> | Application · Pending | Not listed | 1 member(s) · 0 citation(s) | **58 · NOTABLE** |
-| [ZERO-TRUST MULTI-AGENT PLATFORM FOR TRUSTED AI CODE GOVERNANCE](https://data.uspto.gov/patent-file-wrapper/search/details/19676989/application-data)<br><small>US20260280888A1</small> | Application · Pending | Not listed | 1 member(s) · 0 citation(s) | **58 · NOTABLE** |
