@@ -9303,6 +9303,26 @@
         }
       ]
     },
+    "https://eprint.iacr.org/2026/3556": {
+      "captures": [
+        {
+          "excerpts": [
+            "The rank metric represents a promising foundation for post-quantum cryptography, presenting smaller public keys than the Hamming metric at comparable signature sizes",
+            "We revisit the rank-metric analogue of the CVE (Cayrel-V\\'eron-El Yousfi Alaoui) identification scheme and adapt it into a competitive signature scheme, RaCSS"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-22",
+              "report_date": "2026-12-23",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3556"
+            }
+          ],
+          "title": "RaCSS: A Rank-CVE Signature Scheme"
+        }
+      ]
+    },
     "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0": {
       "captures": [
         {
