@@ -6,7 +6,9 @@ from pathlib import Path
 
 import pytest
 
+from pqc_quantum_research_agent import news_intelligence
 from pqc_quantum_research_agent.news_intelligence import (
+    _author_key,
     _preprint_crosspost_basis,
     build_news_intelligence,
     enrich_news_story,
@@ -1051,6 +1053,164 @@ def test_reviewed_cryptoctbench_crosspost_merges_postings_a_day_apart():
     assert len(build({**arxiv, "url": "https://arxiv.org/abs/2612.33042v2"}, iacr)["stories"]) == 2
     assert len(build({**arxiv, "title": title + " (extended)"}, iacr)["stories"]) == 2
     assert len(build(arxiv, {**iacr, "url": "https://eprint.iacr.org/2026/3487"})["stories"]) == 2
+
+
+def repository_citation(url, title, authors):
+    return {
+        "status": "source_metadata",
+        "metadata_url": url,
+        "title": title,
+        "authors": list(authors),
+        "publication_date": "2026",
+        "doi": "",
+    }
+
+
+# Author strings as each repository's own citation metadata gives them (arXiv
+# "Last, First", ePrint "First Last" or "SURNAME Given").
+METADATA_CROSSPOSTS = {
+    "CryptoCTBench": (
+        "CryptoCTBench: Can LLMs Write Correct, Constant-Time Cryptography? "
+        "Evidence from ML-KEM and Ascon",
+        ("https://arxiv.org/abs/2612.33042", ["Dahiphale, Vijay"]),
+        ("https://eprint.iacr.org/2026/3486", ["Vijay Dahiphale"]),
+    ),
+    "PCC": (
+        "PCC: Proof-Carrying Credentials for Enhanced Anonymity and Post-Quantum Delegation",
+        (
+            "https://arxiv.org/abs/2611.27250",
+            ["Wang, Zixuan", "Tianyu, Zheng", "Lu, Yuan", "Xiao, Bin"],
+        ),
+        (
+            "https://eprint.iacr.org/2026/2992",
+            ["Zixuan Wang", "ZHENG Tianyu", "Yuan Lu", "Bin Xiao"],
+        ),
+    ),
+}
+
+
+def metadata_crosspost(name, arxiv_date="2026-09-28", iacr_date="2026-09-27"):
+    title, (arxiv_url, arxiv_authors), (iacr_url, iacr_authors) = METADATA_CROSSPOSTS[name]
+    # Separately worded excerpts: the metadata rule must not need matching abstracts.
+    return (
+        story(
+            title,
+            arxiv_url,
+            source="arXiv RSS cs.CR",
+            source_kind="preprint",
+            date=arxiv_date,
+            key_points=["This synthetic arXiv excerpt is worded one way."],
+            citation=repository_citation(arxiv_url, title, arxiv_authors),
+        ),
+        story(
+            title,
+            iacr_url,
+            source="IACR ePrint",
+            source_kind="preprint",
+            date=iacr_date,
+            key_points=["This synthetic IACR ePrint excerpt is worded another way."],
+            citation=repository_citation(iacr_url, title, iacr_authors),
+        ),
+    )
+
+
+@pytest.fixture
+def no_reviewed_crossposts(monkeypatch):
+    # Prove the general rule alone groups the incidents the reviewed list covers.
+    monkeypatch.setattr(news_intelligence, "_REVIEWED_PREPRINT_CROSSPOSTS", {})
+
+
+@pytest.mark.parametrize("name", sorted(METADATA_CROSSPOSTS))
+def test_repository_metadata_groups_past_crossposts_without_a_reviewed_entry(
+    name, no_reviewed_crossposts
+):
+    arxiv, iacr = metadata_crosspost(name)
+    for items in [(arxiv, iacr), (iacr, arxiv)]:
+        result = build(*items)
+        assert len(result["stories"]) == 1
+        assert len(result["accounts"]) == 2
+        event = result["stories"][0]["news_event"]
+        assert {
+            row["url"]: (row["source"], row["date"], row["excerpts"]) for row in event["accounts"]
+        } == {row["url"]: (row["source"], row["date"], row["key_points"]) for row in items}
+        basis = event["basis"][0]
+        assert "repository metadata" in basis
+        assert "posted 1 day apart" in basis
+        assert "not independent corroboration" in basis
+
+
+def test_repository_metadata_allows_a_week_between_postings(no_reviewed_crossposts):
+    arxiv, iacr = metadata_crosspost("CryptoCTBench", "2026-09-28", "2026-09-21")
+    result = build(arxiv, iacr)
+    assert len(result["stories"]) == 1
+    assert "7 days apart" in result["stories"][0]["news_event"]["basis"][0]
+
+
+def _swap_author(row, authors):
+    return {**row, "citation": {**row["citation"], "authors": authors}}
+
+
+@pytest.mark.parametrize(
+    "change",
+    [
+        # Near miss: same author, a similar but different title on each site.
+        lambda a, i: (
+            {
+                **a,
+                "title": a["title"].replace("ML-KEM and Ascon", "ML-DSA and Ascon"),
+                "citation": {
+                    **a["citation"],
+                    "title": a["title"].replace("ML-KEM and Ascon", "ML-DSA and Ascon"),
+                },
+            },
+            i,
+        ),
+        # Same title from a different author is a different work.
+        lambda a, i: (a, _swap_author(i, ["Vijay Dahiphalo"])),
+        lambda a, i: (a, _swap_author(i, ["Vijay Dahiphale", "Second Author"])),
+        # Initials cannot be checked against a full name.
+        lambda a, i: (a, _swap_author(i, ["V. Dahiphale"])),
+        lambda a, i: (a, _swap_author(i, [])),
+        # Postings more than a week apart, or without a confirmed date.
+        lambda a, i: ({**a, "date": "2026-09-29"}, {**i, "date": "2026-09-21"}),
+        lambda a, i: ({**a, "date_label": "First observed"}, i),
+        # Metadata must come from each record's own repository page.
+        lambda a, i: (
+            a,
+            {
+                **i,
+                "citation": {**i["citation"], "metadata_url": "https://eprint.iacr.org/2026/3487"},
+            },
+        ),
+        lambda a, i: (a, {**i, "citation": {**i["citation"], "status": "lookup_failed"}}),
+        lambda a, i: (a, {k: v for k, v in i.items() if k != "citation"}),
+        lambda a, i: (a, {**i, "citation": {**i["citation"], "title": "A different paper title"}}),
+        # Versioned or unrelated repository identifiers.
+        lambda a, i: ({**a, "url": a["url"] + "v2"}, i),
+        lambda a, i: (a, {**i, "url": "https://eprint.iacr.org/2026/3487"}),
+        lambda a, i: ({**a, "source_kind": "other"}, i),
+    ],
+)
+def test_repository_metadata_refuses_near_misses(change, no_reviewed_crossposts):
+    arxiv, iacr = change(*metadata_crosspost("CryptoCTBench"))
+    assert len(build(arxiv, iacr)["stories"]) == 2
+
+
+def test_repository_metadata_refuses_short_generic_titles(no_reviewed_crossposts):
+    arxiv, iacr = metadata_crosspost("CryptoCTBench")
+    assert _preprint_crosspost_basis(arxiv, iacr)
+    title = "Post-Quantum Signatures"
+    rows = [
+        {**row, "title": title, "citation": {**row["citation"], "title": title}}
+        for row in (arxiv, iacr)
+    ]
+    assert not _preprint_crosspost_basis(*rows)
+
+
+def test_author_key_ignores_name_order_case_and_accents():
+    assert _author_key("Tianyu, Zheng") == _author_key("ZHENG Tianyu")
+    assert _author_key("Núñez, José") == _author_key("Jose Nunez")
+    assert _author_key("V. Dahiphale") != _author_key("Vijay Dahiphale")
 
 
 def test_headline_only_has_no_invented_excerpt():

@@ -163,3 +163,126 @@ def test_cache_refresh_failure_preserves_last_good_metadata(tmp_path, monkeypatc
     assert result["refresh_status"] == "failed"
     assert "attempted_at" in result
     assert not cache.with_suffix(".json.tmp").exists()
+
+
+def _crosspost_reports(tmp_path):
+    folder = tmp_path / "2026-12"
+    folder.mkdir()
+    entry = "### {title}\n_Quantum • {source} • Published 2026-12-2{day} • HIGH 70_\n- {point}\n[Open item]({url})\n\n"
+    shared = "CryptoCTBench: Can LLMs Write Correct, Constant-Time Cryptography?"
+    (folder / "2026-12-21-digest.md").write_text(
+        entry.format(
+            title=shared,
+            source="arXiv",
+            day=1,
+            point="quantum arXiv text",
+            url="https://arxiv.org/abs/2612.33042",
+        )
+        + entry.format(
+            title=shared,
+            source="IACR",
+            day=0,
+            point="quantum ePrint text",
+            url="https://eprint.iacr.org/2026/3486",
+        )
+        + entry.format(
+            title="An unrelated quantum paper",
+            source="arXiv",
+            day=1,
+            point="quantum result",
+            url="https://arxiv.org/abs/2612.40000",
+        ),
+        encoding="utf-8",
+    )
+
+
+def test_crosspost_urls_only_lists_titles_on_both_repositories():
+    from scripts.enrich_citations import crosspost_urls
+
+    title = "Same manuscript title"
+    stories = [
+        {"title": title, "url": "https://arxiv.org/abs/2612.33042", "related": []},
+        {
+            "title": "  same MANUSCRIPT title ",
+            "url": "https://eprint.iacr.org/2026/3486",
+            "related": [{"title": "Other", "url": "https://arxiv.org/abs/2612.40000"}],
+        },
+        # The same title twice on one repository is not a cross-post.
+        {"title": "Twice on arXiv", "url": "https://arxiv.org/abs/2612.1", "related": []},
+        {"title": "Twice on arXiv", "url": "https://arxiv.org/abs/2612.2", "related": []},
+        {"title": title, "url": "https://news.test/same-title", "related": []},
+    ]
+    assert sorted(crosspost_urls(stories)) == [
+        "https://arxiv.org/abs/2612.33042",
+        "https://eprint.iacr.org/2026/3486",
+    ]
+
+
+def test_crossposts_only_fetches_missing_pairs_and_skips_cached_records(tmp_path, monkeypatch):
+    import json
+    import sys
+
+    from scripts import enrich_citations
+
+    _crosspost_reports(tmp_path)
+    cache = tmp_path / "citations.json"
+    cached = {"status": "source_metadata", "title": "Cached", "authors": ["Vijay Dahiphale"]}
+    cache.write_text(
+        json.dumps({"records": {"https://eprint.iacr.org/2026/3486": cached}}), encoding="utf-8"
+    )
+    fetched = []
+
+    def fetch(url, retrieved_at):
+        fetched.append(url)
+        return {"status": "source_metadata", "metadata_url": url, "authors": ["A"]}
+
+    monkeypatch.setattr(enrich_citations, "fetch_citation", fetch)
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        ["enrich", "--reports", str(tmp_path), "--crossposts-only", "--max-items", "4"],
+    )
+    enrich_citations.main()
+    assert fetched == ["https://arxiv.org/abs/2612.33042"]
+    records = json.loads(cache.read_text(encoding="utf-8"))["records"]
+    assert records["https://eprint.iacr.org/2026/3486"] == cached
+
+    # Nothing left to fetch: the cache file is not rewritten, so nothing is committed.
+    before = cache.read_bytes()
+    enrich_citations.main()
+    assert fetched == ["https://arxiv.org/abs/2612.33042"]
+    assert cache.read_bytes() == before
+
+
+def test_crossposts_only_retries_a_failed_lookup_after_an_hour(tmp_path, monkeypatch):
+    import json
+    import sys
+    from datetime import datetime, timedelta, timezone
+
+    from scripts import enrich_citations
+
+    _crosspost_reports(tmp_path)
+    cache = tmp_path / "citations.json"
+    now = datetime.now(timezone.utc)
+    records = {
+        "https://arxiv.org/abs/2612.33042": {
+            "status": "lookup_failed",
+            "refresh_status": "failed",
+            "attempted_at": (now - timedelta(minutes=20)).isoformat(),
+        },
+        "https://eprint.iacr.org/2026/3486": {
+            "status": "lookup_failed",
+            "refresh_status": "failed",
+            "attempted_at": (now - timedelta(minutes=70)).isoformat(),
+        },
+    }
+    cache.write_text(json.dumps({"records": records}), encoding="utf-8")
+    fetched = []
+    monkeypatch.setattr(
+        enrich_citations,
+        "fetch_citation",
+        lambda url, retrieved_at: fetched.append(url) or {"status": "source_metadata"},
+    )
+    monkeypatch.setattr(sys, "argv", ["enrich", "--reports", str(tmp_path), "--crossposts-only"])
+    enrich_citations.main()
+    assert fetched == ["https://eprint.iacr.org/2026/3486"]
