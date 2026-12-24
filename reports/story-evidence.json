@@ -24666,6 +24666,23 @@
             }
           ],
           "title": "AWS security tests now flag web apps that lack post-quantum encryption"
+        },
+        {
+          "excerpts": [
+            "Penetration tests in AWS Continuum now check whether a web application accepts post-quantum key exchange",
+            "Any shortfall is reported as an informational finding that names the setting to change",
+            "ETSI quantum-safe cryptography standards guide for EU compliance — already featured in Strategic Signals. [Open item](https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-24",
+              "report_date": "2026-12-24",
+              "sequence": 1,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/post-quantum-tls-encryption-aws-checks"
+            }
+          ],
+          "title": "AWS security tests now flag web apps that lack post-quantum encryption"
         }
       ]
     },
