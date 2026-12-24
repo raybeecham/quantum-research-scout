@@ -225,8 +225,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 4,
-      "first_party_evidence_count": 3,
+      "evidence_count": 5,
+      "first_party_evidence_count": 4,
       "name": "CISA",
       "priority": "high",
       "status": "covered",
@@ -262,8 +262,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 20,
-      "first_party_evidence_count": 16,
+      "evidence_count": 21,
+      "first_party_evidence_count": 17,
       "name": "Cloudflare",
       "priority": "high",
       "status": "covered",
@@ -384,7 +384,7 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 67,
+      "evidence_count": 68,
       "first_party_evidence_count": 6,
       "name": "IBM",
       "priority": "high",
@@ -1133,8 +1133,20 @@
         "IBM Research"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 64,
+      "current_evidence_count": 65,
       "evidence": [
+        {
+          "date": "2026-12-23",
+          "key": "https://quantumzeitgeist.com/s-n-algorithm-adapts-basis-quantum",
+          "report": "2026-12/2026-12-23-digest.md",
+          "score": 28,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "IBM chip estimates magnet energies with help from an ordinary computer",
+          "url": "https://quantumzeitgeist.com/s-n-algorithm-adapts-basis-quantum"
+        },
         {
           "date": "2026-12-21",
           "key": "https://quantumcomputingreport.com/ibm-silicon-spin-qubit-team-demonstrates-multi-code-qec-and-sub-ppm-repetition-codes-on-18-qubit-processor",
@@ -1638,29 +1650,17 @@
           ],
           "title": "Zapata Quantum Joins IBM Quantum Network to Accelerate Enterprise Application Development",
           "url": "https://quantumcomputingreport.com/zapata-quantum-joins-ibm-quantum-network-to-accelerate-enterprise-application-development"
-        },
-        {
-          "date": "2026-10-03",
-          "key": "https://quantumcomputingreport.com/ibm-expands-research-collaborations-with-iisc-and-iit-bombay-to-advance-quantum-centric-supercomputing-and-sovereign-ai",
-          "report": "2026-10/2026-10-03-digest.md",
-          "score": 29,
-          "source": "Quantum Computing Report",
-          "themes": [
-            "AI Security"
-          ],
-          "title": "IBM Expands Research Collaborations with IISc and IIT Bombay to Advance Quantum-Centric Supercomputing and Sovereign AI",
-          "url": "https://quantumcomputingreport.com/ibm-expands-research-collaborations-with-iisc-and-iit-bombay-to-advance-quantum-centric-supercomputing-and-sovereign-ai"
         }
       ],
-      "evidence_count": 67,
+      "evidence_count": 68,
       "first_seen": "2026-06-23",
       "historical_evidence_count": 3,
-      "latest_seen": "2026-12-21",
+      "latest_seen": "2026-12-23",
       "momentum": "rising",
       "name": "IBM",
       "prior_count": 1,
       "priority": "high",
-      "recent_count": 3,
+      "recent_count": 4,
       "status": "active",
       "themes": [
         "AI Security",
@@ -2948,11 +2948,11 @@
       "first_seen": "2026-03-25",
       "historical_evidence_count": 14,
       "latest_seen": "2026-12-22",
-      "momentum": "rising",
+      "momentum": "stable",
       "name": "Cisco",
-      "prior_count": 1,
+      "prior_count": 2,
       "priority": "high",
-      "recent_count": 3,
+      "recent_count": 2,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -3683,7 +3683,7 @@
       "latest_seen": "2026-12-21",
       "momentum": "rising",
       "name": "QuSecure",
-      "prior_count": 2,
+      "prior_count": 1,
       "priority": "high",
       "recent_count": 4,
       "status": "active",
@@ -4352,8 +4352,20 @@
     {
       "aliases": [],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 20,
+      "current_evidence_count": 21,
       "evidence": [
+        {
+          "date": "2026-12-23",
+          "key": "https://blog.cloudflare.com/tepd-disaggregation",
+          "report": "2026-12/2026-12-23-digest.md",
+          "score": 23,
+          "source": "Cloudflare Blog",
+          "themes": [
+            "Quantum Software / Tooling"
+          ],
+          "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+          "url": "https://blog.cloudflare.com/tepd-disaggregation"
+        },
         {
           "date": "2026-12-11",
           "key": "https://blog.cloudflare.com/pq-your-domain",
@@ -4595,19 +4607,20 @@
           "url": "https://blog.cloudflare.com/post-quantum-eo-2026"
         }
       ],
-      "evidence_count": 20,
+      "evidence_count": 21,
       "first_seen": "2026-06-23",
       "historical_evidence_count": 0,
-      "latest_seen": "2026-12-11",
+      "latest_seen": "2026-12-23",
       "momentum": "declining",
       "name": "Cloudflare",
       "prior_count": 2,
       "priority": "high",
-      "recent_count": 0,
-      "status": "quiet",
+      "recent_count": 1,
+      "status": "active",
       "themes": [
         "AI Security",
         "PQC / Crypto Agility",
+        "Quantum Software / Tooling",
         "Standards / Government",
         "Vendor / Industry"
       ],
@@ -6125,11 +6138,11 @@
       "first_seen": "2026-07-27",
       "historical_evidence_count": 0,
       "latest_seen": "2026-12-17",
-      "momentum": "rising",
+      "momentum": "declining",
       "name": "PQCA",
-      "prior_count": 1,
+      "prior_count": 3,
       "priority": "high",
-      "recent_count": 3,
+      "recent_count": 1,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility"
@@ -6307,7 +6320,7 @@
       "prior_count": 1,
       "priority": "high",
       "recent_count": 0,
-      "status": "active",
+      "status": "quiet",
       "themes": [
         "QEC / Fault Tolerance",
         "Quantum Hardware",
@@ -6799,9 +6812,9 @@
       "first_seen": "2026-03-16",
       "historical_evidence_count": 4,
       "latest_seen": "2026-12-09",
-      "momentum": "declining",
+      "momentum": "stable",
       "name": "PsiQuantum",
-      "prior_count": 1,
+      "prior_count": 0,
       "priority": "high",
       "recent_count": 0,
       "status": "quiet",
@@ -7133,8 +7146,20 @@
         "Cybersecurity and Infrastructure Security Agency"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 4,
+      "current_evidence_count": 5,
       "evidence": [
+        {
+          "date": "2026-12-23",
+          "key": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "report": "2026-12/2026-12-23-digest.md",
+          "score": 100,
+          "source": "CISA Cybersecurity Advisories",
+          "themes": [
+            "Standards / Government"
+          ],
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+        },
         {
           "date": "2026-11-30",
           "key": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
@@ -7184,19 +7209,20 @@
           "url": "https://www.cisa.gov/resources-tools/resources/preparing-post-quantum-era-call-action"
         }
       ],
-      "evidence_count": 4,
+      "evidence_count": 5,
       "first_seen": "2026-09-03",
       "historical_evidence_count": 0,
-      "latest_seen": "2026-11-30",
-      "momentum": "stable",
+      "latest_seen": "2026-12-23",
+      "momentum": "rising",
       "name": "CISA",
       "prior_count": 0,
       "priority": "high",
-      "recent_count": 0,
-      "status": "quiet",
+      "recent_count": 1,
+      "status": "active",
       "themes": [
         "AI Security",
-        "PQC / Crypto Agility"
+        "PQC / Crypto Agility",
+        "Standards / Government"
       ],
       "type": "government"
     },
@@ -7626,9 +7652,9 @@
       "first_seen": "2026-07-27",
       "historical_evidence_count": 0,
       "latest_seen": "2026-12-17",
-      "momentum": "stable",
+      "momentum": "rising",
       "name": "Open Quantum Safe",
-      "prior_count": 1,
+      "prior_count": 0,
       "priority": "high",
       "recent_count": 1,
       "status": "active",
@@ -8497,7 +8523,7 @@
       "latest_seen": "2026-12-12",
       "momentum": "declining",
       "name": "Infleqtion",
-      "prior_count": 4,
+      "prior_count": 2,
       "priority": "medium",
       "recent_count": 0,
       "status": "quiet",
@@ -9056,7 +9082,7 @@
       "prior_count": 1,
       "priority": "medium",
       "recent_count": 0,
-      "status": "active",
+      "status": "quiet",
       "themes": [
         "AI Security",
         "PQC / Crypto Agility",
@@ -9812,9 +9838,9 @@
       "first_seen": "2026-06-23",
       "historical_evidence_count": 0,
       "latest_seen": "2026-12-21",
-      "momentum": "declining",
+      "momentum": "stable",
       "name": "Quantum error correction",
-      "prior_count": 3,
+      "prior_count": 2,
       "priority": "critical",
       "recent_count": 2,
       "status": "active",
@@ -10318,11 +10344,11 @@
       "first_seen": "2026-03-16",
       "historical_evidence_count": 1,
       "latest_seen": "2026-12-21",
-      "momentum": "stable",
+      "momentum": "declining",
       "name": "Logical qubits",
       "prior_count": 5,
       "priority": "critical",
-      "recent_count": 4,
+      "recent_count": 3,
       "status": "active",
       "themes": [
         "Patent Intelligence",
@@ -11039,7 +11065,7 @@
       "prior_count": 5,
       "priority": "critical",
       "recent_count": 0,
-      "status": "active",
+      "status": "quiet",
       "themes": [
         "PQC / Crypto Agility",
         "Standards / Government"
@@ -11335,11 +11361,11 @@
       "first_seen": "2026-07-27",
       "historical_evidence_count": 8,
       "latest_seen": "2026-12-22",
-      "momentum": "rising",
+      "momentum": "stable",
       "name": "ML-KEM",
-      "prior_count": 0,
+      "prior_count": 1,
       "priority": "critical",
-      "recent_count": 2,
+      "recent_count": 1,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility"
@@ -12492,7 +12518,7 @@
       "latest_seen": "2026-12-11",
       "momentum": "declining",
       "name": "Quantum networking",
-      "prior_count": 2,
+      "prior_count": 1,
       "priority": "high",
       "recent_count": 0,
       "status": "quiet",
@@ -12868,7 +12894,7 @@
       "prior_count": 1,
       "priority": "medium",
       "recent_count": 0,
-      "status": "active",
+      "status": "quiet",
       "themes": [
         "Quantum Hardware",
         "Quantum Networking",
@@ -12929,6 +12955,6 @@
     }
   ],
   "unseen_technologies": [],
-  "updated_at": "2026-12-23T00:16:24.588511+00:00",
+  "updated_at": "2026-12-24T00:16:38.761011+00:00",
   "version": 2
 }

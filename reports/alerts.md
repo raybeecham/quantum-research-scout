@@ -4,17 +4,17 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-23 00:16 UTC_
+_Updated 2026-12-24 00:16 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 49 | 2 | 12 | 13 | 24 |
+| 49 | 5 | 13 | 13 | 23 |
 
 ## 🔴 Critical theme: AI Security
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 AI Security has critical strategic importance and rising momentum.
+- 🔴 AI Security has critical strategic importance and declining momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: PQC / Crypto Agility
@@ -63,29 +63,37 @@ _Updated 2026-12-23 00:16 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Quantum Software / Tooling has critical strategic importance and stable momentum.
+- 🔴 Quantum Software / Tooling has critical strategic importance and declining momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Standards / Government
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Standards / Government has critical strategic importance and declining momentum.
+- 🔴 Standards / Government has critical strategic importance and rising momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Source failing: DOE Office of Science Updates
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 78.5% reliability with 15 warning day(s).
+- 🔴 77.0% reliability with 16 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🔴 Source failing: ETSI Quantum Standards News
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 60.5% reliability with 26 warning day(s).
+- 🔴 59.5% reliability with 27 warning day(s).
 - [Open supporting view](source-health.md)
+
+## 🔴 Vulnerability: CISA 🆕
+
+- Severity: **critical**
+- Status: **vulnerability**
+- CISA matched a vulnerability event: CISA Adds Four Known Exploited Vulnerabilities to Catalog
+- [Open direct evidence](https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog)
+- [Open supporting view](entity-watch.md)
 
 ## 🔴 Vulnerability: Cisco
 
@@ -94,13 +102,6 @@ _Updated 2026-12-23 00:16 UTC_
 - Cisco matched a vulnerability event: Two Pressures on SASE Edge Trust — AI-Speed Exploits and the Post-Quantum Shift
 - [Open direct evidence](https://blogs.cisco.com/security/ai-speed-exploits-and-the-post-quantum-shift)
 - [Open supporting view](entity-watch.md)
-
-## 🟠 Actionable signal: AI Security
-
-- Severity: **high**
-- Status: **actionable**
-- 🎯 AI Security is actionable with high confidence.
-- [Open supporting view](signals.md)
 
 ## 🟠 Actionable signal: Quantum Networking
 
@@ -116,12 +117,19 @@ _Updated 2026-12-23 00:16 UTC_
 - 🎯 Quantum Sensing is actionable with high confidence.
 - [Open supporting view](signals.md)
 
-## 🟠 Changed: (C5ISRT), INTEGRATED TECHNOLOGY, AUTOMATION, UNCREWED AUTONOMOUS SYSTEM (UXS), COUNTER UNCREWED AUTONOMOUS SYSTEM (CUXS), SECURITY, AND NETWORK TECHNOLOGY SUPPORT
+## 🟠 Actionable signal: Standards / Government 🆕
+
+- Severity: **high**
+- Status: **actionable**
+- 🎯 Standards / Government is actionable with high confidence.
+- [Open supporting view](signals.md)
+
+## 🟠 Changed: CONFERENCE: QUANTUM ARTIFICIAL INTELLIGENCE FOR ENGINEERING EDUCATION -THIS PROJECT SERVES THE NATIONAL INTEREST BY BUILDING A COMMUNITY OF EDUCATORS AND RESEARCHERS IN… 🆕
 
 - Severity: **high**
 - Status: **changed**
-- reported amount · authority authoritative · 600838.0
-- [Open direct evidence](https://www.usaspending.gov/award/CONT_AWD_N6133126F0075_9700_N6133126D0008_9700)
+- reported amount · authority authoritative · 120000.0
+- [Open direct evidence](https://www.usaspending.gov/award/ASST_NON_2629633_049)
 - [Open supporting view](intelligence-changes.md)
 
 ## 🟠 Changed: Genesis Mission Graduate Fellowship Pilot
@@ -156,18 +164,11 @@ _Updated 2026-12-23 00:16 UTC_
 - [Open direct evidence](https://www.grants.gov/search-results-detail/361526)
 - [Open supporting view](intelligence-changes.md)
 
-## 🟠 Rising momentum: AI Security
-
-- Severity: **high**
-- Status: **rising**
-- ↗️ Recent evidence is 3 versus 1 in the prior period.
-- [Open supporting view](signals.md)
-
 ## 🟠 Rising momentum: Quantum Networking
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 18 versus 8 in the prior period.
+- ↗️ Recent evidence is 20 versus 7 in the prior period.
 - [Open supporting view](signals.md)
 
 ## 🟠 Rising momentum: Quantum Sensing
@@ -177,7 +178,14 @@ _Updated 2026-12-23 00:16 UTC_
 - ↗️ Recent evidence is 3 versus 1 in the prior period.
 - [Open supporting view](signals.md)
 
-## 🟠 Standard: ETSI 🆕
+## 🟠 Rising momentum: Standards / Government 🆕
+
+- Severity: **high**
+- Status: **rising**
+- ↗️ Recent evidence is 4 versus 2 in the prior period.
+- [Open supporting view](signals.md)
+
+## 🟠 Standard: ETSI
 
 - Severity: **high**
 - Status: **standard**
@@ -185,7 +193,7 @@ _Updated 2026-12-23 00:16 UTC_
 - [Open direct evidence](https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide)
 - [Open supporting view](entity-watch.md)
 
-## 🟠 Standard: PQShield 🆕
+## 🟠 Standard: PQShield
 
 - Severity: **high**
 - Status: **standard**
@@ -298,6 +306,13 @@ _Updated 2026-12-23 00:16 UTC_
 - The latest dated item is from 2026-10-15; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
+## 🟡 Source stale: NIST Research News 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-12-08; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
 ## 🟡 Source stale: QuEra Press Releases
 
 - Severity: **medium**
@@ -312,13 +327,6 @@ _Updated 2026-12-23 00:16 UTC_
 - The latest dated item is from 2026-09-28; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: USAspending · Autonomy and Sensing
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-11-26; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
 ## 🟡 Source stale: USAspending · Genesis Mission
 
 - Severity: **medium**
@@ -331,13 +339,6 @@ _Updated 2026-12-23 00:16 UTC_
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-08-10; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: USAspending · Post-Quantum Cybersecurity
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-11-01; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
 ## 🟡 Source stale: USAspending · Quantum Benchmarking Initiative

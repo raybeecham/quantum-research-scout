@@ -398,13 +398,22 @@
           "source": "arXiv RSS cs.CR",
           "title": "Argox: A Framework for Securing Large Language Models from Model Inversion Attacks",
           "url": "https://arxiv.org/abs/2612.18849"
+        },
+        {
+          "date": "2026-12-23",
+          "key": "https://live.paloaltonetworks.com/t5/community-blogs/ga-announcement-prisma-sase-and-prisma-airs-ai-gateway/ba-p/1435010",
+          "report": "2026-12/2026-12-23-digest.md",
+          "score": 16,
+          "source": "Palo Alto Networks LIVEcommunity Blogs",
+          "title": "GA Announcement: Prisma SASE and Prisma AIRS AI Gateway Integration is now Live",
+          "url": "https://live.paloaltonetworks.com/t5/community-blogs/ga-announcement-prisma-sase-and-prisma-airs-ai-gateway/ba-p/1435010"
         }
       ],
       "first_seen": "2026-07-01",
       "follow_up": "Track demonstrated attack paths, mitigations, evaluations, and operational deployment guidance.",
       "importance": "critical",
-      "latest_seen": "2026-12-13",
-      "momentum": "rising",
+      "latest_seen": "2026-12-23",
+      "momentum": "declining",
       "organizations": [
         "arXiv RSS cs.CR",
         "Quantum Zeitgeist",
@@ -412,9 +421,9 @@
         "Quantum Computing Report",
         "Hugging Face Technical Blog"
       ],
-      "prior_count": 1,
-      "recent_count": 3,
-      "status": "actionable"
+      "prior_count": 2,
+      "recent_count": 1,
+      "status": "watching"
     },
     "PQC / Crypto Agility": {
       "confidence": "high",
@@ -5152,12 +5161,21 @@
           "source": "IACR ePrint",
           "title": "Dovetail: Efficient Aggregation of ML-DSA Signatures",
           "url": "https://eprint.iacr.org/2026/3543"
+        },
+        {
+          "date": "2026-12-23",
+          "key": "https://thequantuminsider.com/2026/12/23/audc-quantum-chain-post-quantum-stablecoin-infrastructure",
+          "report": "2026-12/2026-12-23-digest.md",
+          "score": 47,
+          "source": "The Quantum Insider",
+          "title": "AUDC and Quantum Chain Sign MoU to Explore Quantum-Secure Stablecoins",
+          "url": "https://thequantuminsider.com/2026/12/23/audc-quantum-chain-post-quantum-stablecoin-infrastructure"
         }
       ],
       "first_seen": "2026-06-21",
       "follow_up": "Validate standards alignment and look for concrete migration, inventory, and deployment evidence.",
       "importance": "critical",
-      "latest_seen": "2026-12-22",
+      "latest_seen": "2026-12-23",
       "momentum": "stable",
       "organizations": [
         "The Quantum Insider",
@@ -5166,8 +5184,8 @@
         "Quantum Computing Report",
         "IACR ePrint"
       ],
-      "prior_count": 33,
-      "recent_count": 39,
+      "prior_count": 38,
+      "recent_count": 32,
       "status": "watching"
     },
     "Patent Intelligence": {
@@ -5277,7 +5295,7 @@
       ],
       "prior_count": 8,
       "recent_count": 2,
-      "status": "watching"
+      "status": "stale"
     },
     "QEC / Fault Tolerance": {
       "confidence": "high",
@@ -11457,12 +11475,39 @@
           "source": "Quantum Zeitgeist",
           "title": "Phison puts quantum-safe security into SSD controllers in mass production",
           "url": "https://quantumzeitgeist.com/nist-phison-pqc-ssd-controllers-quantum"
+        },
+        {
+          "date": "2026-12-23",
+          "key": "https://quantumzeitgeist.com/texas-m-majorana-modes-resonator-control",
+          "report": "2026-12/2026-12-23-digest.md",
+          "score": 28,
+          "source": "Quantum Zeitgeist",
+          "title": "A superconducting circuit could offer a new way to build Majorana states",
+          "url": "https://quantumzeitgeist.com/texas-m-majorana-modes-resonator-control"
+        },
+        {
+          "date": "2026-12-23",
+          "key": "https://quantumzeitgeist.com/s-n-algorithm-adapts-basis-quantum",
+          "report": "2026-12/2026-12-23-digest.md",
+          "score": 28,
+          "source": "Quantum Zeitgeist",
+          "title": "IBM chip estimates magnet energies with help from an ordinary computer",
+          "url": "https://quantumzeitgeist.com/s-n-algorithm-adapts-basis-quantum"
+        },
+        {
+          "date": "2026-12-23",
+          "key": "https://quantumzeitgeist.com/gap-engineered-transmons-decay-path-spectroscopy",
+          "report": "2026-12/2026-12-23-digest.md",
+          "score": 37,
+          "source": "Quantum Zeitgeist",
+          "title": "Strong channels could let stray particles past a key qubit defence",
+          "url": "https://quantumzeitgeist.com/gap-engineered-transmons-decay-path-spectroscopy"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Compare scaling claims with error rates, manufacturability, integration, and delivered systems.",
       "importance": "critical",
-      "latest_seen": "2026-12-22",
+      "latest_seen": "2026-12-23",
       "momentum": "stable",
       "organizations": [
         "The Quantum Insider",
@@ -11472,7 +11517,7 @@
         "arXiv RSS quant-ph"
       ],
       "prior_count": 21,
-      "recent_count": 22,
+      "recent_count": 21,
       "status": "watching"
     },
     "Quantum Networking": {
@@ -13790,12 +13835,39 @@
           "source": "The Quantum Insider",
           "title": "From Submarine Detection to Stolen Data, Congressional Report Outlines China\u2019s Growing Quantum Ambitions",
           "url": "https://thequantuminsider.com/2026/12/22/from-submarine-detection-to-stolen-data-congressional-report-outlines-chinas-growing-quantum-ambitions"
+        },
+        {
+          "date": "2026-12-23",
+          "key": "https://quantumzeitgeist.com/stabilizer-circuits-noise-modelling-continuous-variable-hybrids",
+          "report": "2026-12/2026-12-23-digest.md",
+          "score": 40,
+          "source": "Quantum Zeitgeist",
+          "title": "Faster simulations reach quantum networks made of mixed parts",
+          "url": "https://quantumzeitgeist.com/stabilizer-circuits-noise-modelling-continuous-variable-hybrids"
+        },
+        {
+          "date": "2026-12-23",
+          "key": "https://thequantuminsider.com/2026/12/23/researchers-connect-more-than-100-atoms-to-a-single-optical-fiber-in-step-toward-quantum-networks",
+          "report": "2026-12/2026-12-23-digest.md",
+          "score": 40,
+          "source": "The Quantum Insider",
+          "title": "Researchers Connect More Than 100 Atoms to a Single Optical Fiber in Step Toward Quantum Networks",
+          "url": "https://thequantuminsider.com/2026/12/23/researchers-connect-more-than-100-atoms-to-a-single-optical-fiber-in-step-toward-quantum-networks"
+        },
+        {
+          "date": "2026-12-23",
+          "key": "https://quantumzeitgeist.com/quantum-network-argonne-chicago-innsbruck-optimal",
+          "report": "2026-12/2026-12-23-digest.md",
+          "score": 45,
+          "source": "Quantum Zeitgeist",
+          "title": "Splitting quantum networks into segments keeps control manageable",
+          "url": "https://quantumzeitgeist.com/quantum-network-argonne-chicago-innsbruck-optimal"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Watch for measured entanglement distance, fidelity, repeater progress, and deployed links.",
       "importance": "critical",
-      "latest_seen": "2026-12-22",
+      "latest_seen": "2026-12-23",
       "momentum": "rising",
       "organizations": [
         "Quantum Zeitgeist",
@@ -13804,8 +13876,8 @@
         "Quantum Computing Report",
         "arXiv RSS quant-ph"
       ],
-      "prior_count": 8,
-      "recent_count": 18,
+      "prior_count": 7,
+      "recent_count": 20,
       "status": "actionable"
     },
     "Quantum Sensing": {
@@ -15774,13 +15846,22 @@
           "source": "Quantum Zeitgeist",
           "title": "A benchmark tests how well LLMs update quantum code",
           "url": "https://quantumzeitgeist.com/tensorflow-framework-llms-update-quantum-benchmark"
+        },
+        {
+          "date": "2026-12-23",
+          "key": "https://blog.cloudflare.com/tepd-disaggregation",
+          "report": "2026-12/2026-12-23-digest.md",
+          "score": 23,
+          "source": "Cloudflare Blog",
+          "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+          "url": "https://blog.cloudflare.com/tepd-disaggregation"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Look for reproducible benchmarks, hardware targets, adoption, and production use.",
       "importance": "critical",
-      "latest_seen": "2026-12-20",
-      "momentum": "stable",
+      "latest_seen": "2026-12-23",
+      "momentum": "declining",
       "organizations": [
         "Quantum Zeitgeist",
         "The Quantum Insider",
@@ -15788,8 +15869,8 @@
         "Quantum Computing Report",
         "Quantum Journal"
       ],
-      "prior_count": 7,
-      "recent_count": 7,
+      "prior_count": 9,
+      "recent_count": 4,
       "status": "watching"
     },
     "Standards / Government": {
@@ -16739,13 +16820,31 @@
           "source": "The Quantum Insider",
           "title": "Northwest Quantum Nexus and PNWER Sign Two-Year Quantum Partnership",
           "url": "https://thequantuminsider.com/2026/12/17/northwest-quantum-nexus-pnwer-two-year-partnership"
+        },
+        {
+          "date": "2026-12-23",
+          "key": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "report": "2026-12/2026-12-23-digest.md",
+          "score": 100,
+          "source": "CISA Cybersecurity Advisories",
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "date": "2026-12-23",
+          "key": "https://thequantuminsider.com/2026/12/23/tqis-top-quantum-industry-policy-and-funding-stories-of-2026",
+          "report": "2026-12/2026-12-23-digest.md",
+          "score": 100,
+          "source": "The Quantum Insider",
+          "title": "TQI\u2019s Top Quantum Industry, Policy and Funding Stories of 2026",
+          "url": "https://thequantuminsider.com/2026/12/23/tqis-top-quantum-industry-policy-and-funding-stories-of-2026"
         }
       ],
       "first_seen": "2026-07-21",
       "follow_up": "Monitor deadlines, procurement language, final standards, and implementation guidance.",
       "importance": "critical",
-      "latest_seen": "2026-12-17",
-      "momentum": "declining",
+      "latest_seen": "2026-12-23",
+      "momentum": "rising",
       "organizations": [
         "The Quantum Insider",
         "USAspending \u00b7 Quantum Technologies",
@@ -16753,9 +16852,9 @@
         "Quantum Zeitgeist",
         "Quantum Computing Report"
       ],
-      "prior_count": 8,
-      "recent_count": 2,
-      "status": "watching"
+      "prior_count": 2,
+      "recent_count": 4,
+      "status": "actionable"
     },
     "Vendor / Industry": {
       "confidence": "low",
@@ -16783,6 +16882,6 @@
       "status": "watching"
     }
   },
-  "updated_at": "2026-12-23T00:16:24.574369+00:00",
+  "updated_at": "2026-12-24T00:16:38.742945+00:00",
   "version": 1
 }

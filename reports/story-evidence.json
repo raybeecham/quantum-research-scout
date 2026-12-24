@@ -6882,6 +6882,26 @@
         }
       ]
     },
+    "https://blog.cloudflare.com/tepd-disaggregation": {
+      "captures": [
+        {
+          "excerpts": [
+            "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale",
+            "Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-23",
+              "report_date": "2026-12-23",
+              "sequence": 0,
+              "source": "Cloudflare Blog",
+              "url": "https://blog.cloudflare.com/tepd-disaggregation"
+            }
+          ],
+          "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation"
+        }
+      ]
+    },
     "https://blog.cloudflare.com/vole-mole": {
       "captures": [
         {
@@ -20623,6 +20643,26 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/gap-engineered-transmons-decay-path-spectroscopy": {
+      "captures": [
+        {
+          "excerpts": [
+            "Gap engineering protects superconducting qubits from stray particles, but calculations suggest a leak it cannot block",
+            "The size of the leftover error could reveal the microscopic structure of the junctions inside a qubit"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-23",
+              "report_date": "2026-12-23",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/gap-engineered-transmons-decay-path-spectroscopy"
+            }
+          ],
+          "title": "Strong channels could let stray particles past a key qubit defence"
+        }
+      ]
+    },
     "https://quantumzeitgeist.com/gitlab-com-gitlabcom-supports-steps": {
       "captures": [
         {
@@ -25651,6 +25691,26 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/quantum-network-argonne-chicago-innsbruck-optimal": {
+      "captures": [
+        {
+          "excerpts": [
+            "Simulations of a framework called ReCeTa suggest that dividing the network into about 500 segments keeps the memory needed to a minimum",
+            "Controlling a quantum network gets harder as it grows"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-23",
+              "report_date": "2026-12-23",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/quantum-network-argonne-chicago-innsbruck-optimal"
+            }
+          ],
+          "title": "Splitting quantum networks into segments keeps control manageable"
+        }
+      ]
+    },
     "https://quantumzeitgeist.com/quantum-network-flow-linear-equation-solver": {
       "captures": [
         {
@@ -27262,6 +27322,26 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/s-n-algorithm-adapts-basis-quantum": {
+      "captures": [
+        {
+          "excerpts": [
+            "A new method lets a quantum processor pick out the most useful configurations of a magnet and leaves the rest to an ordinary computer",
+            "It worked well for some kinds of magnetic order and poorly for another"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-23",
+              "report_date": "2026-12-23",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/s-n-algorithm-adapts-basis-quantum"
+            }
+          ],
+          "title": "IBM chip estimates magnet energies with help from an ordinary computer"
+        }
+      ]
+    },
     "https://quantumzeitgeist.com/satellite-quantum-networks-hybrid-simulation-tool-qnetisim": {
       "captures": [
         {
@@ -27793,6 +27873,26 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/stabilizer-circuits-noise-modelling-continuous-variable-hybrids": {
+      "captures": [
+        {
+          "excerpts": [
+            "Simulating noisy quantum networks on ordinary computers is hard, except for a special class called stabilizer states",
+            "Innsbruck researchers have extended the shortcut to light-based systems and to networks that mix different hardware"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-23",
+              "report_date": "2026-12-23",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/stabilizer-circuits-noise-modelling-continuous-variable-hybrids"
+            }
+          ],
+          "title": "Faster simulations reach quantum networks made of mixed parts"
+        }
+      ]
+    },
     "https://quantumzeitgeist.com/stabilizer-codes-physical-qubit-error-detection-requirements": {
       "captures": [
         {
@@ -28115,6 +28215,26 @@
             }
           ],
           "title": "A benchmark tests how well LLMs update quantum code"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/texas-m-majorana-modes-resonator-control": {
+      "captures": [
+        {
+          "excerpts": [
+            "A simple superconducting circuit would both create and read them",
+            "Theorists propose creating Majorana states, which are prized for robust quantum computing, in a chain made of electron orbits instead of a physical wire"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-23",
+              "report_date": "2026-12-23",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/texas-m-majorana-modes-resonator-control"
+            }
+          ],
+          "title": "A superconducting circuit could offer a new way to build Majorana states"
         }
       ]
     },
@@ -36429,6 +36549,45 @@
             }
           ],
           "title": "Merlin Cyber and Keyfactor Partner on Federal PQC Readiness"
+        }
+      ]
+    },
+    "https://thequantuminsider.com/2026/12/23/audc-quantum-chain-post-quantum-stablecoin-infrastructure": {
+      "captures": [
+        {
+          "excerpts": [
+            "AUDC and Quantum Chain have signed an MoU to explore post-quantum cryptography-based stablecoin infrastructure across Australia and New Zealand",
+            "The proposed initiative will assess native issuance of AUDD and NZDSC on Quantum Chain‘s blockchain, including security, transaction performance and institutional applications such as wholesale repo settlement"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-23",
+              "report_date": "2026-12-23",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/23/audc-quantum-chain-post-quantum-stablecoin-infrastructure"
+            }
+          ],
+          "title": "AUDC and Quantum Chain Sign MoU to Explore Quantum-Secure Stablecoins"
+        }
+      ]
+    },
+    "https://thequantuminsider.com/2026/12/23/researchers-connect-more-than-100-atoms-to-a-single-optical-fiber-in-step-toward-quantum-networks": {
+      "captures": [
+        {
+          "excerpts": [
+            "Researchers at Waseda University and RIKEN developed a fiber-optic quantum interface connecting more than 100 individually addressable atoms to a single optical nanofiber"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-23",
+              "report_date": "2026-12-23",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/23/researchers-connect-more-than-100-atoms-to-a-single-optical-fiber-in-step-toward-quantum-networks"
+            }
+          ],
+          "title": "Researchers Connect More Than 100 Atoms to a Single Optical Fiber in Step Toward Quantum Networks"
         }
       ]
     },
