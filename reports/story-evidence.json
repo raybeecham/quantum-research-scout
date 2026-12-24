@@ -7521,6 +7521,13 @@
               "sequence": 0,
               "source": "Cisco Quantum-Safe Updates",
               "url": "https://blogs.cisco.com/security/cisco-secure-access-post-quantum-cryptography-readiness"
+            },
+            {
+              "published_date": "2026-12-22",
+              "report_date": "2026-12-24",
+              "sequence": 2,
+              "source": "Cisco Quantum-Safe Updates",
+              "url": "https://blogs.cisco.com/security/cisco-secure-access-post-quantum-cryptography-readiness"
             }
           ],
           "title": "Cisco Secure Access Post-Quantum Cryptography (PQC) Readiness"
@@ -19746,6 +19753,26 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/digital-simulation-fermi-hubbard-lattice-correlations-analysis": {
+      "captures": [
+        {
+          "excerpts": [
+            "For a 24 by 24 lattice it would need 1,693 logical qubits and 7.4 million T gates",
+            "A step-by-step protocol could let a fault-tolerant quantum computer study a model linked to high-temperature superconductors"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-24",
+              "report_date": "2026-12-24",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/digital-simulation-fermi-hubbard-lattice-correlations-analysis"
+            }
+          ],
+          "title": "A quantum recipe for doped materials needs 1,693 logical qubits"
+        }
+      ]
+    },
     "https://quantumzeitgeist.com/diraq-lands-18-2mn-contract-quantum": {
       "captures": [
         {
@@ -24619,6 +24646,26 @@
             }
           ],
           "title": "Unity tool tags lines with 8-byte post-quantum signatures"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/post-quantum-tls-encryption-aws-checks": {
+      "captures": [
+        {
+          "excerpts": [
+            "Penetration tests in AWS Continuum now check whether a web application accepts post-quantum key exchange",
+            "Any shortfall is reported as an informational finding that names the setting to change"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-24",
+              "report_date": "2026-12-24",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/post-quantum-tls-encryption-aws-checks"
+            }
+          ],
+          "title": "AWS security tests now flag web apps that lack post-quantum encryption"
         }
       ]
     },
