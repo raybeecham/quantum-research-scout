@@ -1,12 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T14:45:30.197037+00:00",
+  "updated_at": "2026-12-24T15:45:26.869016+00:00",
   "records": {
-    "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide": {
-      "page_url": "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide",
-      "status": "unavailable",
-      "fetched_at": "2026-12-23T14:45:53.976946+00:00"
-    },
     "https://eprint.iacr.org/2026/3543": {
       "image_url": "https://eprint.iacr.org/img/iacrlogo.png",
       "page_url": "https://eprint.iacr.org/2026/3543",
@@ -118,6 +113,14 @@
       "publisher": "Cisco Quantum-Safe Updates",
       "provenance": "og:image",
       "fetched_at": "2026-12-22T16:45:27.012566+00:00",
+      "status": "ok"
+    },
+    "https://quantumzeitgeist.com/quantum-simulations-scattering-phases-noise-extraction": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/quantum-simulations-extract-scattering-phases-with-up-to-two-per-cent-noise-1200x630.jpg",
+      "page_url": "https://quantumzeitgeist.com/quantum-simulations-scattering-phases-noise-extraction",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-24T14:45:30.197037+00:00",
       "status": "ok"
     },
     "https://quantumcomputingreport.com/zurich-instruments-to-supply-zqcs-control-system-with-real-time-branching-for-150-qubit-uk-proqure-testbed": {
@@ -1220,13 +1223,10 @@
       "status": "failed",
       "fetched_at": "2026-12-24T00:45:36.562845+00:00"
     },
-    "https://quantumzeitgeist.com/quantum-simulations-scattering-phases-noise-extraction": {
-      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/quantum-simulations-extract-scattering-phases-with-up-to-two-per-cent-noise-1200x630.jpg",
-      "page_url": "https://quantumzeitgeist.com/quantum-simulations-scattering-phases-noise-extraction",
-      "publisher": "Quantum Zeitgeist",
-      "provenance": "og:image",
-      "fetched_at": "2026-12-24T14:45:30.197037+00:00",
-      "status": "ok"
+    "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide": {
+      "page_url": "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide",
+      "fetched_at": "2026-12-24T15:45:26.869016+00:00",
+      "status": "unavailable"
     }
   }
 }
