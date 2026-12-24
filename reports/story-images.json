@@ -1,7 +1,12 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T15:45:26.869016+00:00",
+  "updated_at": "2026-12-24T16:45:11.543648+00:00",
   "records": {
+    "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide": {
+      "page_url": "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide",
+      "status": "unavailable",
+      "fetched_at": "2026-12-24T15:45:26.869016+00:00"
+    },
     "https://eprint.iacr.org/2026/3543": {
       "image_url": "https://eprint.iacr.org/img/iacrlogo.png",
       "page_url": "https://eprint.iacr.org/2026/3543",
@@ -1223,10 +1228,13 @@
       "status": "failed",
       "fetched_at": "2026-12-24T00:45:36.562845+00:00"
     },
-    "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide": {
-      "page_url": "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide",
-      "fetched_at": "2026-12-24T15:45:26.869016+00:00",
-      "status": "unavailable"
+    "https://quantumzeitgeist.com/umd-quantum-state-transfer-robustness-bounds": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/qubit-bridge-quantum-services-businesses-policy-1200x630.png",
+      "page_url": "https://quantumzeitgeist.com/umd-quantum-state-transfer-robustness-bounds",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-24T16:45:11.543648+00:00",
+      "status": "ok"
     }
   }
 }

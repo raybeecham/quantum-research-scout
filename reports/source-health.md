@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-24 15:45 UTC_
+_Updated 2026-12-24 16:45 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -83,7 +83,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | NIST Post-Quantum Cryptography Project | watch | 100% | 0 | 0 | 2026-12-24 | 2025-03-07 | reference | 🟢 healthy |
 | NIST Research News | watch | 100% | 0 | 0 | 2026-12-24 | 2026-12-08 | stale | 🟢 healthy |
 | NSF Strategic Science and Technology Missions | watch | 100% | 0 | 0 | 2026-12-24 | 2026-12-14 | fresh | 🟢 healthy |
-| Open Quantum Safe | rss | 100% | 0 | 0 | 2026-12-24 | 2026-12-09 | fresh | 🟢 healthy |
+| Open Quantum Safe | rss | 100% | 0 | 0 | 2026-12-24 | 2026-12-09 | stale | 🟢 healthy |
 | OpenSSL Library Releases | rss | 100% | 0 | 0 | 2026-12-24 | 2026-12-01 | fresh | 🟢 healthy |
 | PQCA Blog and News | rss | 100% | 0 | 0 | 2026-12-24 | 2026-12-17 | fresh | 🟢 healthy |
 | PQCA Readiness Tracking | rss | 100% | 0 | 0 | 2026-12-24 | 2026-12-16 | fresh | 🟢 healthy |

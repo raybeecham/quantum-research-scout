@@ -9576,6 +9576,23 @@
             }
           ],
           "title": "RaCSS: A Rank-CVE Signature Scheme"
+        },
+        {
+          "excerpts": [
+            "The rank metric represents a promising foundation for post-quantum cryptography, presenting smaller public keys than the Hamming metric at comparable signature sizes",
+            "We revisit the rank-metric analogue of the CVE (Cayrel-V\\'eron-El Yousfi Alaoui) identification scheme and adapt it into a competitive signature scheme, RaCSS",
+            "Testing Security Conditions for Bitcoin's Post-Quantum Migration: Spending Paths, Adoption and Residual Access — already featured in Strategic Signals. [Open item](https://arxiv.org/abs/2612.38273)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-22",
+              "report_date": "2026-12-24",
+              "sequence": 1,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3556"
+            }
+          ],
+          "title": "RaCSS: A Rank-CVE Signature Scheme"
         }
       ]
     },
@@ -29161,6 +29178,26 @@
             }
           ],
           "title": "Ubuntu launches preview of post-quantum cryptography for Noble Numbat"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/umd-quantum-state-transfer-robustness-bounds": {
+      "captures": [
+        {
+          "excerpts": [
+            "Researchers at the University of Maryland and NIST have put a number on how well a quantum state transfer copes with badly prepared helper qubits, and have shown that greater tolerance means a longer minimum time",
+            "The Resource Cost of Qubit-to-Oscillator State Transfer in Hybrid Quantum Processors — already featured in Strategic Signals. [Open item](https://arxiv.org/abs/2612.37973)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-24",
+              "report_date": "2026-12-24",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/umd-quantum-state-transfer-robustness-bounds"
+            }
+          ],
+          "title": "Sturdier quantum state transfer comes at the cost of speed"
         }
       ]
     },
