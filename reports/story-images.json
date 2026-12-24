@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T13:45:14.713648+00:00",
+  "updated_at": "2026-12-24T14:45:30.197037+00:00",
   "records": {
     "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide": {
       "page_url": "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide",
@@ -160,6 +160,14 @@
       "page_url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
       "status": "unavailable",
       "fetched_at": "2026-12-23T18:45:53.230509+00:00"
+    },
+    "https://eprint.iacr.org/2026/3540": {
+      "image_url": "https://eprint.iacr.org/img/iacrlogo.png",
+      "page_url": "https://eprint.iacr.org/2026/3540",
+      "publisher": "IACR ePrint",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-24T13:45:14.713648+00:00",
+      "status": "ok"
     },
     "https://quantumzeitgeist.com/logical-qubit-dissection-for-error-correction-overhead": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/logical-qubit-checks-could-avoid-overhead-via-dissection-method-ibm-1200x630.webp",
@@ -1212,12 +1220,12 @@
       "status": "failed",
       "fetched_at": "2026-12-24T00:45:36.562845+00:00"
     },
-    "https://eprint.iacr.org/2026/3540": {
-      "image_url": "https://eprint.iacr.org/img/iacrlogo.png",
-      "page_url": "https://eprint.iacr.org/2026/3540",
-      "publisher": "IACR ePrint",
+    "https://quantumzeitgeist.com/quantum-simulations-scattering-phases-noise-extraction": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/quantum-simulations-extract-scattering-phases-with-up-to-two-per-cent-noise-1200x630.jpg",
+      "page_url": "https://quantumzeitgeist.com/quantum-simulations-scattering-phases-noise-extraction",
+      "publisher": "Quantum Zeitgeist",
       "provenance": "og:image",
-      "fetched_at": "2026-12-24T13:45:14.713648+00:00",
+      "fetched_at": "2026-12-24T14:45:30.197037+00:00",
       "status": "ok"
     }
   }

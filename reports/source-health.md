@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-24 13:45 UTC_
+_Updated 2026-12-24 14:45 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -41,7 +41,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Cybersecurity and Cryptography Patents | patent | 100% | 0 | 0 | 2026-12-24 | 2026-12-10 | fresh | 🟢 healthy |
 | DARPA Strategic Technology Missions | watch | 100% | 0 | 0 | 2026-12-24 | 2026-12-16 | fresh | 🟢 healthy |
 | Deloitte Quantum Cyber Readiness | watch | 100% | 0 | 0 | 2026-12-24 | — | reference | 🟢 healthy |
-| Department of War Strategic Technology News | watch | 92% | 0 | 0 | 2026-12-24 | 2026-12-16 | fresh | 🟢 healthy |
+| Department of War Strategic Technology News | watch | 92% | 0 | 0 | 2026-12-24 | 2026-12-24 | fresh | 🟢 healthy |
 | Department of War Strategic Technology Releases | watch | 100% | 0 | 0 | 2026-12-24 | 2026-12-11 | fresh | 🟢 healthy |
 | DigiCert Blog | rss | 100% | 0 | 0 | 2026-12-24 | 2026-12-21 | fresh | 🟢 healthy |
 | Distributed Sensing and Smart Dust Patents | patent | 99% | 0 | 0 | 2026-12-24 | 2026-11-19 | stale | 🟢 healthy |
