@@ -6561,6 +6561,23 @@
             }
           ],
           "title": "LaWMTS: Non-Interactive Lattice Stake Certificates with Verifier-Chosen Thresholds"
+        },
+        {
+          "excerpts": [
+            "A post-quantum replacement for aggregate BLS should let validators sign without interaction, count stake as weight, let the verifier choose the threshold, and be checkable against a short commitment to the validator...",
+            "Proof-of-stake consensus needs a certificate that validators holding a given fraction of the stake signed a block",
+            "Build a cryptographic inventory with Cryptogrep — already featured in Strategic Signals. [Open item](https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-23",
+              "report_date": "2026-12-24",
+              "sequence": 1,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.38191"
+            }
+          ],
+          "title": "LaWMTS: Non-Interactive Lattice Stake Certificates with Verifier-Chosen Thresholds"
         }
       ]
     },
@@ -7163,6 +7180,25 @@
             }
           ],
           "title": "Post-quantum security on Android: From hardware to applications"
+        }
+      ]
+    },
+    "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing": {
+      "captures": [
+        {
+          "excerpts": [
+            "Today we’re releasing Cryptogrep, a static analysis tool that finds and inventories cryptographic use across an entire codebase"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-23",
+              "report_date": "2026-12-24",
+              "sequence": 0,
+              "source": "Trail of Bits Cryptography",
+              "url": "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing"
+            }
+          ],
+          "title": "Build a cryptographic inventory with Cryptogrep"
         }
       ]
     },
