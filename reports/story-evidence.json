@@ -6436,6 +6436,48 @@
         }
       ]
     },
+    "https://arxiv.org/abs/2612.38109": {
+      "captures": [
+        {
+          "excerpts": [
+            "Cache-based side channels continue to pose a major security risk in contemporary computer systems",
+            "Identifying these information leaks involves examining how software interacts with the underlying cache hierarchy",
+            "To this end, various static and dynamic analysis tools have been created"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-23",
+              "report_date": "2026-12-23",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.38109"
+            }
+          ],
+          "title": "CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.38273": {
+      "captures": [
+        {
+          "excerpts": [
+            "Bitcoin's transition to post-quantum (PQ) signatures can expose coins during coexistence and strand owners when older spending paths retire",
+            "In Tamarin models, a hybrid spend can disclose a curve key that still unlocks a live curve-only leaf, including in outputs built on the Waystone proposal if a wallet shares one P-521 key across both paths",
+            "We define six consensus states with separate authorisation and continued-access conditions"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-23",
+              "report_date": "2026-12-23",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.38273"
+            }
+          ],
+          "title": "Testing Security Conditions for Bitcoin's Post-Quantum Migration: Spending Paths, Adoption and Residual Access"
+        }
+      ]
+    },
     "https://aws.amazon.com/blogs/quantum-computing/combating-quantum-noise-with-aws-university-of-washington-capstone-project": {
       "captures": [
         {
@@ -15370,6 +15412,13 @@
               "sequence": 0,
               "source": "Quantum Computing Report",
               "url": "https://quantumcomputingreport.com/qtrex-advances-compact-microwave-optical-transducers-following-1-1-ghz-coupling-result-with-northeastern-university"
+            },
+            {
+              "published_date": "2026-12-22",
+              "report_date": "2026-12-23",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/qtrex-advances-compact-microwave-optical-transducers-following-1-1-ghz-coupling-result-with-northeastern-university"
             }
           ],
           "title": "QTREX Advances Compact Microwave-Optical Transducers Following 1.1 GHz Coupling Result with Northeastern University"
@@ -17974,6 +18023,13 @@
             {
               "published_date": "2026-12-22",
               "report_date": "2026-12-22",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/zurich-instruments-to-supply-zqcs-control-system-with-real-time-branching-for-150-qubit-uk-proqure-testbed"
+            },
+            {
+              "published_date": "2026-12-22",
+              "report_date": "2026-12-23",
               "sequence": 0,
               "source": "Quantum Computing Report",
               "url": "https://quantumcomputingreport.com/zurich-instruments-to-supply-zqcs-control-system-with-real-time-branching-for-150-qubit-uk-proqure-testbed"
