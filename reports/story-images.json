@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T16:45:11.543648+00:00",
+  "updated_at": "2026-12-24T17:45:23.378540+00:00",
   "records": {
     "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide": {
       "page_url": "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide",
@@ -146,6 +146,14 @@
       "fetched_at": "2026-12-24T10:45:44.668737+00:00",
       "status": "ok"
     },
+    "https://quantumzeitgeist.com/umd-quantum-state-transfer-robustness-bounds": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/qubit-bridge-quantum-services-businesses-policy-1200x630.png",
+      "page_url": "https://quantumzeitgeist.com/umd-quantum-state-transfer-robustness-bounds",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-24T16:45:11.543648+00:00",
+      "status": "ok"
+    },
     "https://arxiv.org/abs/2612.38175": {
       "page_url": "https://arxiv.org/abs/2612.38175",
       "status": "unavailable",
@@ -231,11 +239,6 @@
       "provenance": "og:image",
       "fetched_at": "2026-12-23T16:45:38.822625+00:00",
       "status": "ok"
-    },
-    "https://pqshield.com/explainer-articles/pqc-integration-checklist": {
-      "page_url": "https://pqshield.com/explainer-articles/pqc-integration-checklist",
-      "status": "unavailable",
-      "fetched_at": "2026-12-23T16:45:38.822625+00:00"
     },
     "https://quantumzeitgeist.com/wellington-dupont-integrated-quantum-engages-government": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/integrated-quantum-engages-wellington-dupont-advance-1200x630.jpg",
@@ -1228,13 +1231,10 @@
       "status": "failed",
       "fetched_at": "2026-12-24T00:45:36.562845+00:00"
     },
-    "https://quantumzeitgeist.com/umd-quantum-state-transfer-robustness-bounds": {
-      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/qubit-bridge-quantum-services-businesses-policy-1200x630.png",
-      "page_url": "https://quantumzeitgeist.com/umd-quantum-state-transfer-robustness-bounds",
-      "publisher": "Quantum Zeitgeist",
-      "provenance": "og:image",
-      "fetched_at": "2026-12-24T16:45:11.543648+00:00",
-      "status": "ok"
+    "https://pqshield.com/explainer-articles/pqc-integration-checklist": {
+      "page_url": "https://pqshield.com/explainer-articles/pqc-integration-checklist",
+      "fetched_at": "2026-12-24T17:45:23.378540+00:00",
+      "status": "unavailable"
     }
   }
 }
