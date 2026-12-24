@@ -24683,6 +24683,23 @@
             }
           ],
           "title": "AWS security tests now flag web apps that lack post-quantum encryption"
+        },
+        {
+          "excerpts": [
+            "Penetration tests in AWS Continuum now check whether a web application accepts post-quantum key exchange",
+            "Any shortfall is reported as an informational finding that names the setting to change",
+            "Comply or Disconnect: Early-Stopping Broadcast for Any Dishonest Majority — already featured in Strategic Signals. [Open item](https://eprint.iacr.org/2026/3540)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-24",
+              "report_date": "2026-12-24",
+              "sequence": 2,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/post-quantum-tls-encryption-aws-checks"
+            }
+          ],
+          "title": "AWS security tests now flag web apps that lack post-quantum encryption"
         }
       ]
     },
