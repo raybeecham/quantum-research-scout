@@ -6436,6 +6436,65 @@
         }
       ]
     },
+    "https://arxiv.org/abs/2612.37840": {
+      "captures": [
+        {
+          "excerpts": [
+            "Announce Type: cross Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify..."
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-23",
+              "report_date": "2026-12-24",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.37840"
+            }
+          ],
+          "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.37973": {
+      "captures": [
+        {
+          "excerpts": [
+            "Hybrid quantum processors pair discrete qubits with oscillator modes for protocols such as the bosonic quantum Fourier transform, bosonic error correction, and quantum transduction",
+            "Transfer-based implementations require encoding an unknown multi-qubit state into these modes"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-23",
+              "report_date": "2026-12-24",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.37973"
+            }
+          ],
+          "title": "The Resource Cost of Qubit-to-Oscillator State Transfer in Hybrid Quantum Processors"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.38054": {
+      "captures": [
+        {
+          "excerpts": [
+            "In neutral-atom systems, measurements are conventionally performed by imaging a set of atoms, and the efficiency of photon collection determines the duration",
+            "The operation of a quantum machine requires measurements faster than its quantum resources are depleted, whether through loss of coherence or loss of the qubits"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-23",
+              "report_date": "2026-12-24",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.38054"
+            }
+          ],
+          "title": "A scanning Purcell camera monitoring neutral atoms in an optical-tweezer array"
+        }
+      ]
+    },
     "https://arxiv.org/abs/2612.38109": {
       "captures": [
         {
@@ -6461,6 +6520,47 @@
             }
           ],
           "title": "CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.38175": {
+      "captures": [
+        {
+          "excerpts": [
+            "Remote large language models (LLMs) help users answer questions and make decisions given the local context, such as medical histories and internal business records",
+            "However, sending the context directly to a remote model exposes it to the remote provider",
+            "Recent data minimization works leverage a small on-device model to either abstract the record before sending it or request task-relevant knowledge from the remote model"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-23",
+              "report_date": "2026-12-24",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.38175"
+            }
+          ],
+          "title": "TopicGate: Data Minimization through Knowledge Delegation for Remote LLM Inference"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.38191": {
+      "captures": [
+        {
+          "excerpts": [
+            "A post-quantum replacement for aggregate BLS should let validators sign without interaction, count stake as weight, let the verifier choose the threshold, and be checkable against a short commitment to the validator...",
+            "Proof-of-stake consensus needs a certificate that validators holding a given fraction of the stake signed a block"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-23",
+              "report_date": "2026-12-24",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.38191"
+            }
+          ],
+          "title": "LaWMTS: Non-Interactive Lattice Stake Certificates with Verifier-Chosen Thresholds"
         }
       ]
     },
@@ -7419,6 +7519,23 @@
               "published_date": "2026-12-22",
               "report_date": "2026-12-24",
               "sequence": 0,
+              "source": "Cisco Quantum-Safe Updates",
+              "url": "https://blogs.cisco.com/security/cisco-secure-access-post-quantum-cryptography-readiness"
+            }
+          ],
+          "title": "Cisco Secure Access Post-Quantum Cryptography (PQC) Readiness"
+        },
+        {
+          "excerpts": [
+            "Explanation of the Cisco Secure Access capabilities to protect against PQC risks",
+            "Overview of the current PQC challenges and attack types",
+            "Testing Security Conditions for Bitcoin's Post-Quantum Migration: Spending Paths, Adoption and Residual Access — already featured in Strategic Signals. [Open item](https://arxiv.org/abs/2612.38273)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-22",
+              "report_date": "2026-12-24",
+              "sequence": 1,
               "source": "Cisco Quantum-Safe Updates",
               "url": "https://blogs.cisco.com/security/cisco-secure-access-post-quantum-cryptography-readiness"
             }
