@@ -9910,6 +9910,47 @@
         }
       ]
     },
+    "https://eprint.iacr.org/2026/3585": {
+      "captures": [
+        {
+          "excerpts": [
+            "Post-quantum polynomial commitments currently trade gigabytes of Reed-Solomon codeword memory in hash-based schemes against slow recursive verification, structured non-standard assumptions, offline folding...",
+            "We introduce Kestrel, a transparent multilinear polynomial commitment scheme from standard unstructured Module-SIS with linear-time proving, no global NTTs, $O(1)$-memory committing, and millisecond verification"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-23",
+              "report_date": "2026-12-25",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3585"
+            }
+          ],
+          "title": "Birds of a Feather Fold Together"
+        }
+      ]
+    },
+    "https://eprint.iacr.org/2026/3589": {
+      "captures": [
+        {
+          "excerpts": [
+            "The Module-Lattice-based Digital Signature Algorithm (ML-DSA) has been standardized by NIST in the FIPS 204 standard",
+            "Threshold ML-DSA protocols allow a set of parties to jointly sign a message without revealing the information of the signing key",
+            "Existing protocols focus on the symmetric multi-party setting where each party has similar resources"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-23",
+              "report_date": "2026-12-25",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3589"
+            }
+          ],
+          "title": "Iris: Asymmetric Two-Party ML-DSA Protocol"
+        }
+      ]
+    },
     "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0": {
       "captures": [
         {
