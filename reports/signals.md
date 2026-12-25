@@ -4,33 +4,33 @@
 
 [Report Index](README.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-24 00:16 UTC_
+_Updated 2026-12-25 00:13 UTC_
 
 Signals are deduplicated across retained reports and preserved in `signals.json` as the durable evidence ledger.
 
 | Signal | Momentum | Importance | Confidence | Status | First seen | Latest seen | Evidence |
 |---|---|---|---|---|---|---|---:|
-| Quantum Networking | ↗️ rising (20 vs 7) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-23 | 260 |
+| Quantum Networking | ↗️ rising (22 vs 8) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-24 | 263 |
 | Quantum Sensing | ↗️ rising (3 vs 1) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-16 | 63 |
 | Standards / Government | ↗️ rising (4 vs 2) | 🔴 critical | high | 🎯 actionable | 2026-07-21 | 2026-12-23 | 107 |
 | AI Security | ↘️ declining (1 vs 2) | 🔴 critical | high | 👁️ watching | 2026-07-01 | 2026-12-23 | 45 |
-| PQC / Crypto Agility | ➡️ stable (32 vs 38) | 🔴 critical | high | 👁️ watching | 2026-06-21 | 2026-12-23 | 527 |
+| PQC / Crypto Agility | ➡️ stable (27 vs 38) | 🔴 critical | high | 👁️ watching | 2026-06-21 | 2026-12-24 | 528 |
 | QEC / Fault Tolerance | ↘️ declining (5 vs 8) | 🔴 critical | high | 👁️ watching | 2026-06-23 | 2026-12-21 | 170 |
-| Quantum Hardware | ➡️ stable (21 vs 21) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-23 | 517 |
+| Quantum Hardware | ➡️ stable (19 vs 23) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-24 | 519 |
 | Quantum Software / Tooling | ↘️ declining (4 vs 9) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-23 | 154 |
-| Vendor / Industry | ↗️ rising (1 vs 0) | 🟡 medium | low | 👁️ watching | 2026-12-10 | 2026-12-10 | 1 |
 | Patent Intelligence | ↘️ declining (2 vs 8) | 🔴 critical | high | 💤 stale | 2026-12-02 | 2026-12-09 | 10 |
+| Vendor / Industry | ↗️ rising (1 vs 0) | 🟡 medium | low | 💤 stale | 2026-12-10 | 2026-12-10 | 1 |
 
 ## Quantum Networking
 
 - Organizations/sources: Quantum Zeitgeist, The Quantum Insider, QuantumNews.ai, Quantum Computing Report, arXiv RSS quant-ph
 - Recommended follow-up: Watch for measured entanglement distance, fidelity, repeater progress, and deployed links.
 - Recent supporting evidence:
+  - 2026-12-24 — [Delft links two diamond chip qubits in a step towards faster quantum networks](https://quantumzeitgeist.com/qutech-quantum-network-scalable-link-diamond) (Quantum Zeitgeist, score 44)
+  - 2026-12-24 — [The Conversation: The Quantum Internet is Coming – Here’s What it Will Do and Why We Need It](https://thequantuminsider.com/2026/12/24/the-conversation-the-quantum-internet-is-coming-heres-what-it-will-do-and-why-we-need-it) (The Quantum Insider, score 40)
+  - 2026-12-24 — [Hidden three-way entanglement gives away a quantum phase of matter](https://quantumzeitgeist.com/quantum-systems-symmetry-protected-multipartite-entanglement-signal) (Quantum Zeitgeist, score 27)
   - 2026-12-23 — [Splitting quantum networks into segments keeps control manageable](https://quantumzeitgeist.com/quantum-network-argonne-chicago-innsbruck-optimal) (Quantum Zeitgeist, score 45)
   - 2026-12-23 — [Faster simulations reach quantum networks made of mixed parts](https://quantumzeitgeist.com/stabilizer-circuits-noise-modelling-continuous-variable-hybrids) (Quantum Zeitgeist, score 40)
-  - 2026-12-23 — [Researchers Connect More Than 100 Atoms to a Single Optical Fiber in Step Toward Quantum Networks](https://thequantuminsider.com/2026/12/23/researchers-connect-more-than-100-atoms-to-a-single-optical-fiber-in-step-toward-quantum-networks) (The Quantum Insider, score 40)
-  - 2026-12-22 — [From Submarine Detection to Stolen Data, Congressional Report Outlines China’s Growing Quantum Ambitions](https://thequantuminsider.com/2026/12/22/from-submarine-detection-to-stolen-data-congressional-report-outlines-chinas-growing-quantum-ambitions) (The Quantum Insider, score 87)
-  - 2026-12-22 — [Trapped-ion processor entangles three photons for future quantum networks](https://quantumzeitgeist.com/experimentalphysik-three-photon-entanglement-created-using) (Quantum Zeitgeist, score 64)
 
 ## Quantum Sensing
 
@@ -70,11 +70,11 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 - Organizations/sources: The Quantum Insider, Quantum Zeitgeist, QuantumNews.ai, Quantum Computing Report, IACR ePrint
 - Recommended follow-up: Validate standards alignment and look for concrete migration, inventory, and deployment evidence.
 - Recent supporting evidence:
+  - 2026-12-24 — [Cryptosec, a Post-Quantum Institute brand, names Ivezic as CEO](https://quantumzeitgeist.com/post-quantum-institute-cryptosec-brand-ivezic) (Quantum Zeitgeist, score 55)
   - 2026-12-23 — [AUDC and Quantum Chain Sign MoU to Explore Quantum-Secure Stablecoins](https://thequantuminsider.com/2026/12/23/audc-quantum-chain-post-quantum-stablecoin-infrastructure) (The Quantum Insider, score 47)
   - 2026-12-22 — [Dovetail: Efficient Aggregation of ML-DSA Signatures](https://eprint.iacr.org/2026/3543) (IACR ePrint, score 163)
   - 2026-12-22 — [Merlin Cyber and Keyfactor Partner on Federal PQC Readiness](https://thequantuminsider.com/2026/12/22/merlin-cyber-keyfactor-federal-pqc-readiness) (The Quantum Insider, score 113)
   - 2026-12-22 — [Clock Glitching based Fault Injection Attack on ML-KEM Key Generation](https://eprint.iacr.org/2026/3527) (IACR ePrint, score 106)
-  - 2026-12-22 — [Commit Once, Prove Every Edit: Post-Quantum Image Provenance from Signed Lattice Commitments](https://eprint.iacr.org/2026/3532) (IACR ePrint, score 74)
 
 ## QEC / Fault Tolerance
 
@@ -89,14 +89,14 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 
 ## Quantum Hardware
 
-- Organizations/sources: The Quantum Insider, Quantum Zeitgeist, QuantumNews.ai, Quantum Computing Report, arXiv RSS quant-ph
+- Organizations/sources: Quantum Zeitgeist, The Quantum Insider, QuantumNews.ai, Quantum Computing Report, arXiv RSS quant-ph
 - Recommended follow-up: Compare scaling claims with error rates, manufacturability, integration, and delivered systems.
 - Recent supporting evidence:
+  - 2026-12-24 — [Particle collisions can be read from noisy quantum simulations, at a steep price](https://quantumzeitgeist.com/quantum-simulations-scattering-phases-noise-extraction) (Quantum Zeitgeist, score 63)
+  - 2026-12-24 — [Sturdier quantum state transfer comes at the cost of speed](https://quantumzeitgeist.com/umd-quantum-state-transfer-robustness-bounds) (Quantum Zeitgeist, score 50)
   - 2026-12-23 — [Strong channels could let stray particles past a key qubit defence](https://quantumzeitgeist.com/gap-engineered-transmons-decay-path-spectroscopy) (Quantum Zeitgeist, score 37)
   - 2026-12-23 — [A superconducting circuit could offer a new way to build Majorana states](https://quantumzeitgeist.com/texas-m-majorana-modes-resonator-control) (Quantum Zeitgeist, score 28)
   - 2026-12-23 — [IBM chip estimates magnet energies with help from an ordinary computer](https://quantumzeitgeist.com/s-n-algorithm-adapts-basis-quantum) (Quantum Zeitgeist, score 28)
-  - 2026-12-22 — [Phison puts quantum-safe security into SSD controllers in mass production](https://quantumzeitgeist.com/nist-phison-pqc-ssd-controllers-quantum) (Quantum Zeitgeist, score 51)
-  - 2026-12-21 — [Pasqal And FPT to Deploy 100+ Qubit Quantum Computer in Vietnam](https://thequantuminsider.com/2026/12/21/pasqal-and-fpt-to-deploy-100-qubit-quantum-computer-in-vietnam) (The Quantum Insider, score 48)
 
 ## Quantum Software / Tooling
 
@@ -109,13 +109,6 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
   - 2026-12-17 — [Quote.Trade adds post-quantum API keys for trading](https://quantumzeitgeist.com/post-quantum-api-keys-quotetrade-trading) (Quantum Zeitgeist, score 88)
   - 2026-12-16 — [Xanadu Releases PennyLane 2.0 for Fault-Tolerant Quantum Computing](https://thequantuminsider.com/2026/12/16/xanadu-releases-pennylane-2-fault-tolerant-quantum-computing) (The Quantum Insider, score 76)
 
-## Vendor / Industry
-
-- Organizations/sources: Cloudflare Blog
-- Recommended follow-up: Confirm funding, partnerships, customers, product availability, and technical differentiation.
-- Recent supporting evidence:
-  - 2026-12-10 — [Introducing Cloud Workload Security: A policy check before cloud changes](https://blog.cloudflare.com/introducing-cloud-workload-security) (Cloudflare Blog, score 19)
-
 ## Patent Intelligence
 
 - Organizations/sources: Strategic AI Systems Patents, Quantum Computing Patents, Cybersecurity and Cryptography Patents, Quantum Networking and Sensing Patents
@@ -126,3 +119,10 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
   - 2026-12-02 — [COMPUTING N-DIMENSIONAL SENTIMENT USING A LARGE LANGUAGE MODEL](https://data.uspto.gov/patent-file-wrapper/search/details/19771598/application-data) (Strategic AI Systems Patents, score 100)
   - 2026-12-02 — [CONTROLLING A STYLE OF LARGE LANGUAGE MODEL(S) DURING ONGOING DIALOG(S) THROUGH UTILIZATION OF NATURAL LANGUAGE BASED RESPONSE STYLE TAG(S)](https://data.uspto.gov/patent-file-wrapper/search/details/19773835/application-data) (Strategic AI Systems Patents, score 100)
   - 2026-12-02 — [CYBERSECURITY COMPONENTS COMMUNICATING AND COOPERATING WITH ONE OR MORE LARGE LANGUAGE MODELS](https://data.uspto.gov/patent-file-wrapper/search/details/19775465/application-data) (Cybersecurity and Cryptography Patents, score 100)
+
+## Vendor / Industry
+
+- Organizations/sources: Cloudflare Blog
+- Recommended follow-up: Confirm funding, partnerships, customers, product availability, and technical differentiation.
+- Recent supporting evidence:
+  - 2026-12-10 — [Introducing Cloud Workload Security: A policy check before cloud changes](https://blog.cloudflare.com/introducing-cloud-workload-security) (Cloudflare Blog, score 19)

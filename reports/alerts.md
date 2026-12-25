@@ -4,11 +4,11 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-24 00:16 UTC_
+_Updated 2026-12-25 00:13 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 49 | 5 | 13 | 13 | 23 |
+| 50 | 7 | 12 | 13 | 25 |
 
 ## 🔴 Critical theme: AI Security
 
@@ -77,30 +77,22 @@ _Updated 2026-12-24 00:16 UTC_
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 77.0% reliability with 16 warning day(s).
+- 🔴 75.6% reliability with 16 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🔴 Source failing: ETSI Quantum Standards News
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 59.5% reliability with 27 warning day(s).
+- 🔴 58.4% reliability with 28 warning day(s).
 - [Open supporting view](source-health.md)
 
-## 🔴 Vulnerability: CISA 🆕
+## 🔴 Vulnerability: CISA
 
 - Severity: **critical**
 - Status: **vulnerability**
 - CISA matched a vulnerability event: CISA Adds Four Known Exploited Vulnerabilities to Catalog
 - [Open direct evidence](https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog)
-- [Open supporting view](entity-watch.md)
-
-## 🔴 Vulnerability: Cisco
-
-- Severity: **critical**
-- Status: **vulnerability**
-- Cisco matched a vulnerability event: Two Pressures on SASE Edge Trust — AI-Speed Exploits and the Post-Quantum Shift
-- [Open direct evidence](https://blogs.cisco.com/security/ai-speed-exploits-and-the-post-quantum-shift)
 - [Open supporting view](entity-watch.md)
 
 ## 🟠 Actionable signal: Quantum Networking
@@ -117,14 +109,14 @@ _Updated 2026-12-24 00:16 UTC_
 - 🎯 Quantum Sensing is actionable with high confidence.
 - [Open supporting view](signals.md)
 
-## 🟠 Actionable signal: Standards / Government 🆕
+## 🟠 Actionable signal: Standards / Government
 
 - Severity: **high**
 - Status: **actionable**
 - 🎯 Standards / Government is actionable with high confidence.
 - [Open supporting view](signals.md)
 
-## 🟠 Changed: CONFERENCE: QUANTUM ARTIFICIAL INTELLIGENCE FOR ENGINEERING EDUCATION -THIS PROJECT SERVES THE NATIONAL INTEREST BY BUILDING A COMMUNITY OF EDUCATORS AND RESEARCHERS IN… 🆕
+## 🟠 Changed: CONFERENCE: QUANTUM ARTIFICIAL INTELLIGENCE FOR ENGINEERING EDUCATION -THIS PROJECT SERVES THE NATIONAL INTEREST BY BUILDING A COMMUNITY OF EDUCATORS AND RESEARCHERS IN…
 
 - Severity: **high**
 - Status: **changed**
@@ -168,7 +160,7 @@ _Updated 2026-12-24 00:16 UTC_
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 20 versus 7 in the prior period.
+- ↗️ Recent evidence is 22 versus 8 in the prior period.
 - [Open supporting view](signals.md)
 
 ## 🟠 Rising momentum: Quantum Sensing
@@ -178,7 +170,7 @@ _Updated 2026-12-24 00:16 UTC_
 - ↗️ Recent evidence is 3 versus 1 in the prior period.
 - [Open supporting view](signals.md)
 
-## 🟠 Rising momentum: Standards / Government 🆕
+## 🟠 Rising momentum: Standards / Government
 
 - Severity: **high**
 - Status: **rising**
@@ -257,6 +249,13 @@ _Updated 2026-12-24 00:16 UTC_
 - The latest dated item is from 2026-10-16; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
+## 🟡 Source stale: Grants.gov · Artificial Intelligence 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-12-10; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
 ## 🟡 Source stale: Grants.gov · Genesis Mission
 
 - Severity: **medium**
@@ -276,6 +275,13 @@ _Updated 2026-12-24 00:16 UTC_
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-10-27; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: Grants.gov · Project Triad 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-12-10; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
 ## 🟡 Source stale: Grants.gov · Quantum Benchmarking Initiative
@@ -306,18 +312,53 @@ _Updated 2026-12-24 00:16 UTC_
 - The latest dated item is from 2026-10-15; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: NIST Research News 🆕
+## 🟡 Source stale: NCSC UK News 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-12-09; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: NIST CSRC News 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-12-10; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: NIST Cybersecurity Insights 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-12-09; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: NIST Research News
 
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-12-08; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
+## 🟡 Source stale: Open Quantum Safe 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-12-09; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: PsiQuantum News 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-12-09; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
 ## 🟡 Source stale: QuEra Press Releases
 
 - Severity: **medium**
 - Status: **stale**
-- The latest dated item is from 2026-11-10; collection may be healthy but the content stream is stale.
+- The latest dated item is from 2026-12-08; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
 ## 🟡 Source stale: USAspending · AI Forge
@@ -325,39 +366,4 @@ _Updated 2026-12-24 00:16 UTC_
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-09-28; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: USAspending · Genesis Mission
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-05-19; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: USAspending · Golden Dome
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-08-10; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: USAspending · Quantum Benchmarking Initiative
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2025-10-06; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: White House Science and Technology Missions
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-09-29; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: Wiz Post-Quantum Security
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-12-03; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
