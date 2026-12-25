@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T01:45:29.551711+00:00",
+  "updated_at": "2026-12-25T02:44:56.724734+00:00",
   "records": {
     "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide": {
       "page_url": "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide",
@@ -1028,6 +1028,11 @@
       "fetched_at": "2026-12-21T00:13:46.083341+00:00",
       "status": "ok"
     },
+    "https://www.usaspending.gov/award/CONT_AWD_1333ND27F0012_1341_47QTCA25D0044_4732": {
+      "page_url": "https://www.usaspending.gov/award/CONT_AWD_1333ND27F0012_1341_47QTCA25D0044_4732",
+      "status": "unavailable",
+      "fetched_at": "2026-12-25T01:45:29.551711+00:00"
+    },
     "https://thequantuminsider.com/2026/12/18/scientists-demonstrate-quantum-spin-control-inside-living-human-cells-at-room-temperature": {
       "image_url": "https://thequantuminsider.com/wp-content/uploads/2026/12/Flavin-Driven-Protein-Signal-in-a-Living-Cell-1.png",
       "page_url": "https://thequantuminsider.com/2026/12/18/scientists-demonstrate-quantum-spin-control-inside-living-human-cells-at-room-temperature",
@@ -1269,16 +1274,10 @@
       "fetched_at": "2026-12-18T13:45:18.355219+00:00",
       "status": "ok"
     },
-    "https://www.usaspending.gov/award/CONT_AWD_1333ND27F0012_1341_47QTCA25D0044_4732": {
-      "page_url": "https://www.usaspending.gov/award/CONT_AWD_1333ND27F0012_1341_47QTCA25D0044_4732",
-      "fetched_at": "2026-12-25T01:45:29.551711+00:00",
-      "status": "unavailable"
-    },
     "https://www.war.gov/News/News-Stories/Article/Article/4679676/army-launches-first-theater-resupply-autonomous-surface-vessel": {
       "page_url": "https://www.war.gov/News/News-Stories/Article/Article/4679676/army-launches-first-theater-resupply-autonomous-surface-vessel",
-      "fetched_at": "2026-12-25T01:45:29.551711+00:00",
       "status": "failed",
-      "reason": "http_403"
+      "fetched_at": "2026-12-25T01:45:29.551711+00:00"
     }
   }
 }
