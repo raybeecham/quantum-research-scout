@@ -6609,6 +6609,207 @@
         }
       ]
     },
+    "https://arxiv.org/abs/2612.39902": {
+      "captures": [
+        {
+          "excerpts": [
+            "Site-selective manipulation of trapped-ion and neutral-atom arrays often requires independent control of the amplitude and phase of the optical driving field at each qubit",
+            "Existing methods for generating such complex beam arrays generally sacrifice optical efficiency or spatial resolution, impose constraints on array geometry, or require multiple optoelectronic devices"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-24",
+              "report_date": "2026-12-24",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.39902"
+            }
+          ],
+          "title": "High-Efficiency Beam Arrays with Simultaneous Phase and Amplitude Control for Qubit Manipulation"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.39954": {
+      "captures": [
+        {
+          "excerpts": [
+            "We propose a trapped-ion quantum error correction (QEC) experiment to constrain additional spin-qubit noise that may arise in objective-collapse models with a nonzero projection onto the encoded degrees of freedom",
+            "Whether such noise survives QEC depends on its operator and correlations; local correctable collapse channels do not necessarily produce a logical error floor"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-24",
+              "report_date": "2026-12-24",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.39954"
+            }
+          ],
+          "title": "A Proposed Surface-Code Search for Spin-Sector Collapse Noise on an Ion-Trap Quantum Computer"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.40065": {
+      "captures": [
+        {
+          "excerpts": [
+            "The OpenID Foundation (OIDF) and its Connect Working Group began active work on post-quantum (PQ) migration in 2026, following the publication of ML-DSA for JOSE (RFC 9964) and hybrid ML-KEM key agreement for TLS...",
+            "Most of the debate concerns interoperability and crypto agility; quantitative data on the cost of migration remains scarce"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-24",
+              "report_date": "2026-12-24",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.40065"
+            }
+          ],
+          "title": "Post-Quantum OpenID Connect: Measuring the Performance Overhead of ML-DSA Token Signatures and Hybrid TLS in Authorization Code Flows"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.40139": {
+      "captures": [
+        {
+          "excerpts": [
+            "Here, we introduce a classically trainable variational ansatz for preparing approximate Gibbs states and use it to study a quantum spin glass on Quantinuum's trapped-ion quantum computer",
+            "Preparing Gibbs states on quantum computers offers a route to exploring equilibrium phases and finite-temperature dynamics"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-24",
+              "report_date": "2026-12-24",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.40139"
+            }
+          ],
+          "title": "Classically trained IQP ensembles for Gibbs state preparation on a quantum computer"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.40263": {
+      "captures": [
+        {
+          "excerpts": [
+            "Fault-tolerant quantum computers running Shor's algorithm threaten widely deployed RSA and elliptic-curve cryptography",
+            "Migrating affected software to post-quantum cryptography requires identifying which source occurrences need modification and which can be dismissed",
+            "TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report — already featured in Strategic Signals. [Open item](https://arxiv.org/abs/2612.40402)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-24",
+              "report_date": "2026-12-24",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.40263"
+            }
+          ],
+          "title": "Don't Trust, Certify: Neuro-Symbolic Triage of Quantum-Vulnerable Cryptography"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.40270": {
+      "captures": [
+        {
+          "excerpts": [
+            "Neutral-atom quantum computers (NAQCs) partition the atom array into long-lived storage zones and Rydberg-active entanglement zones",
+            "On such zoned hardware, atom transfer between zones takes ~42x longer than a Rydberg pulse, making movement the dominant compilation cost"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-24",
+              "report_date": "2026-12-24",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.40270"
+            }
+          ],
+          "title": "CASCO: Communication-Aware Circuit Co-Design Compiler for Zoned Neutral-Atom Architectures"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.40384": {
+      "captures": [
+        {
+          "excerpts": [
+            "We develop a unified framework based on the universal exclusivity of local linear combinations that offers considerable flexibility in designing explicit nonlinear Bell inequalities for general quantum networks..."
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-24",
+              "report_date": "2026-12-24",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.40384"
+            }
+          ],
+          "title": "A systematic framework for constructing explicit Bell inequalities in general quantum networks"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.40402": {
+      "captures": [
+        {
+          "excerpts": [
+            "Existing tools each answer one part of the question, and large language models (LLMs) that could write the incident report are both prone to unsupported claims and exposed to prompt injection through the evidence itself",
+            "Ransomware and credential-stealing malware leave their most useful evidence in RAM: injected code, the ciphers they load, live keys and session tokens"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-24",
+              "report_date": "2026-12-24",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.40402"
+            }
+          ],
+          "title": "TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.41225": {
+      "captures": [
+        {
+          "excerpts": [
+            "Data encrypted today can be recorded and decrypted once a large quantum computer exists, and the standards that answer this threat, ML-KEM (FIPS 203) and ML-DSA (FIPS 204), were published in 2024",
+            "We give a reproducible account of a partial, measured migration of a small platform that runs on managed cloud services and uses IBM Quantum hardware"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-24",
+              "report_date": "2026-12-24",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.41225"
+            }
+          ],
+          "title": "Post-quantum migration of a deployed quantum-computing web platform: key-storage repair, ML-DSA attestation and remote readiness measurement"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.41280": {
+      "captures": [
+        {
+          "excerpts": [
+            "AI agents are being given direct access to enterprise data, and one compromised identity can then take everything its role can reach, as the 2024 Snowflake and 2025 Salesloft Drift campaigns showed",
+            "Identity management and Zero Trust decide who may ask; neither bounds how much a permitted identity can extract",
+            "This paper describes headless, ontology-driven data mediation"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-24",
+              "report_date": "2026-12-24",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.41280"
+            }
+          ],
+          "title": "Shrinking the Exposure Envelope: Headless Data Mediation for Agentic Access in the Post-Quantum Era"
+        }
+      ]
+    },
     "https://aws.amazon.com/blogs/quantum-computing/combating-quantum-noise-with-aws-university-of-washington-capstone-project": {
       "captures": [
         {
