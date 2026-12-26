@@ -24401,6 +24401,26 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/photonic-qubits-frequency-encoding-timing-error-sidestep": {
+      "captures": [
+        {
+          "excerpts": [
+            "A timing fluctuation of just 5ps at the receiver side produces a phase shift of approximately 0.79 rad when subjected to a frequency separation of 25GHz, highlighting an inherent challenge in photonic quantum...",
+            "This work proposes a new approach that circumvents demanding synchronization requirements with ancilla assisted measurements utilising linear optics and time/frequency non-resolving detectors"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-26",
+              "report_date": "2026-12-26",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/photonic-qubits-frequency-encoding-timing-error-sidestep"
+            }
+          ],
+          "title": "Frequency encoding sidesteps timing errors in photonic qubits"
+        }
+      ]
+    },
     "https://quantumzeitgeist.com/physics-astronomy-topological-qubit-protection-machine": {
       "captures": [
         {
@@ -25652,6 +25672,27 @@
             }
           ],
           "title": "European firms back QKD alongside post-quantum cryptography"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/qldpc-codes-classical-simulation-spectral-agreement": {
+      "captures": [
+        {
+          "excerpts": [
+            "For quantum low-density parity-check (qLDPC) stabilizer codes interacting with thermal baths, spectra matching those of corresponding classical Markov chains appear below a constant value, cβ > 0",
+            "Establishing this agreement allows researchers to transfer error correction analysis from complex quantum systems to more easily studied classical spin models",
+            "This offers new tools like lower bounds for the Davies gap based on analogous properties in these simpler systems"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-26",
+              "report_date": "2026-12-26",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/qldpc-codes-classical-simulation-spectral-agreement"
+            }
+          ],
+          "title": "Qldpc codes’ stability mirrored in simpler classical simulations"
         }
       ]
     },
@@ -28864,6 +28905,26 @@
             }
           ],
           "title": "Single-qubit measurement is universally applicable to quantum cryptography"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/south-florida-rank-metric-racss-uses": {
+      "captures": [
+        {
+          "excerpts": [
+            "The rank metric represents a promising foundation for post-quantum cryptography, presenting smaller public keys than the Hamming metric at comparable signature sizes",
+            "RaCSS adapts the rank-metric analogue of the CVE identification scheme into a competitive signature scheme, attaining a public key of roughly $40$ bytes and a signature under $10$ kB at $128$ bits of security"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-26",
+              "report_date": "2026-12-26",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/south-florida-rank-metric-racss-uses"
+            }
+          ],
+          "title": "RaCSS uses rank metric for smaller keys in post-quantum crypto"
         }
       ]
     },
