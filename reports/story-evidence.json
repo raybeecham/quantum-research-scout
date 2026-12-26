@@ -9951,6 +9951,67 @@
         }
       ]
     },
+    "https://eprint.iacr.org/2026/3607": {
+      "captures": [
+        {
+          "excerpts": [
+            "Post-quantum digital signatures can introduce substantial communication overhead when deployed in conventional public-key infrastructure, particularly for resource-constrained devices",
+            "A significant portion of this overhead comes from explicit certificates, which transmit both a user's verification key and a certificate authority signature"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-24",
+              "report_date": "2026-12-26",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3607"
+            }
+          ],
+          "title": "Implicit Certificates from Message-Recoverable FALCON"
+        }
+      ]
+    },
+    "https://eprint.iacr.org/2026/3610": {
+      "captures": [
+        {
+          "excerpts": [
+            "We present compact post-quantum digital signature verifier implementations for IoT firmware updates based on SQIsign 3.0 (NIST level I, 83-byte public key, 200-byte signature), allowing low-cost microcontrollers to...",
+            "Firmware updates in IoT networks are typically authenticated with RSA or ECC signatures, which a sufficiently capable quantum computer running Shor's algorithm can break"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-24",
+              "report_date": "2026-12-26",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3610"
+            }
+          ],
+          "title": "Compact SQIsign Verification for Post-Quantum Firmware Updates on Arm Cortex-M33 and Cortex-M4 Microcontrollers"
+        }
+      ]
+    },
+    "https://eprint.iacr.org/2026/3614": {
+      "captures": [
+        {
+          "excerpts": [
+            "SQIsign is a compact isogeny-based signature scheme and a third-round candidate in NIST's additional-signatures standardization process",
+            "Its classical security proof relies on the $2$-soundness of the underlying $\\Sigma$-protocol, and rewinding the adversary to produce a contradiction",
+            "However, such rewinding cannot be carried out on quantum adversaries in general, and $2$-soundness does not suffice to prove security against quantum adversaries"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-24",
+              "report_date": "2026-12-26",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3614"
+            }
+          ],
+          "title": "A QROM security proof of (a variant of) SQIsign"
+        }
+      ]
+    },
     "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0": {
       "captures": [
         {
@@ -20817,6 +20878,13 @@
               "sequence": 0,
               "source": "Quantum Zeitgeist",
               "url": "https://quantumzeitgeist.com/eu-parliament-post-quantum-openai-anthropic"
+            },
+            {
+              "published_date": "2026-12-25",
+              "report_date": "2026-12-26",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/eu-parliament-post-quantum-openai-anthropic"
             }
           ],
           "title": "EU lawmakers want faster quantum-safe move after OpenAI and Anthropic findings"
@@ -21325,6 +21393,13 @@
             {
               "published_date": "2026-12-25",
               "report_date": "2026-12-25",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/fujitsu-post-quantum-cryptography-2029-roadmap"
+            },
+            {
+              "published_date": "2026-12-25",
+              "report_date": "2026-12-26",
               "sequence": 0,
               "source": "Quantum Zeitgeist",
               "url": "https://quantumzeitgeist.com/fujitsu-post-quantum-cryptography-2029-roadmap"
@@ -24867,6 +24942,13 @@
               "sequence": 0,
               "source": "Quantum Zeitgeist",
               "url": "https://quantumzeitgeist.com/post-quantum-institute-cryptosec-brand-ivezic"
+            },
+            {
+              "published_date": "2026-12-24",
+              "report_date": "2026-12-26",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/post-quantum-institute-cryptosec-brand-ivezic"
             }
           ],
           "title": "Cryptosec, a Post-Quantum Institute brand, names Ivezic as CEO"
@@ -28002,6 +28084,13 @@
               "sequence": 1,
               "source": "Quantum Zeitgeist",
               "url": "https://quantumzeitgeist.com/qutech-quantum-network-scalable-link-diamond"
+            },
+            {
+              "published_date": "2026-12-24",
+              "report_date": "2026-12-26",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/qutech-quantum-network-scalable-link-diamond"
             }
           ],
           "title": "Delft links two diamond chip qubits in a step towards faster quantum networks"
@@ -29176,6 +29265,13 @@
               "sequence": 0,
               "source": "Quantum Zeitgeist",
               "url": "https://quantumzeitgeist.com/titan-pqc-upgrade-ellipal-uses"
+            },
+            {
+              "published_date": "2026-12-18",
+              "report_date": "2026-12-18",
+              "sequence": 2,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/titan-pqc-upgrade-ellipal-uses"
             }
           ],
           "title": "Ellipal’s Titan PQC upgrade uses quantum-safe keys offline in 2027"
@@ -29724,6 +29820,13 @@
             {
               "published_date": "2026-12-24",
               "report_date": "2026-12-25",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/umd-quantum-state-transfer-robustness-bounds"
+            },
+            {
+              "published_date": "2026-12-24",
+              "report_date": "2026-12-26",
               "sequence": 0,
               "source": "Quantum Zeitgeist",
               "url": "https://quantumzeitgeist.com/umd-quantum-state-transfer-robustness-bounds"
