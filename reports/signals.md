@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-25 00:13 UTC_
+_Updated 2026-12-26 00:09 UTC_
 
 Signals are deduplicated across retained reports and preserved in `signals.json` as the durable evidence ledger.
 
@@ -14,10 +14,10 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 | Quantum Sensing | ↗️ rising (3 vs 1) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-16 | 63 |
 | Standards / Government | ↗️ rising (4 vs 2) | 🔴 critical | high | 🎯 actionable | 2026-07-21 | 2026-12-23 | 107 |
 | AI Security | ↘️ declining (1 vs 2) | 🔴 critical | high | 👁️ watching | 2026-07-01 | 2026-12-23 | 45 |
-| PQC / Crypto Agility | ➡️ stable (27 vs 38) | 🔴 critical | high | 👁️ watching | 2026-06-21 | 2026-12-24 | 528 |
+| PQC / Crypto Agility | ↘️ declining (24 vs 38) | 🔴 critical | high | 👁️ watching | 2026-06-21 | 2026-12-25 | 530 |
 | QEC / Fault Tolerance | ↘️ declining (5 vs 8) | 🔴 critical | high | 👁️ watching | 2026-06-23 | 2026-12-21 | 170 |
-| Quantum Hardware | ➡️ stable (19 vs 23) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-24 | 519 |
-| Quantum Software / Tooling | ↘️ declining (4 vs 9) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-23 | 154 |
+| Quantum Hardware | ➡️ stable (16 vs 23) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-25 | 521 |
+| Quantum Software / Tooling | ↘️ declining (3 vs 11) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-25 | 155 |
 | Patent Intelligence | ↘️ declining (2 vs 8) | 🔴 critical | high | 💤 stale | 2026-12-02 | 2026-12-09 | 10 |
 | Vendor / Industry | ↗️ rising (1 vs 0) | 🟡 medium | low | 💤 stale | 2026-12-10 | 2026-12-10 | 1 |
 
@@ -70,11 +70,11 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 - Organizations/sources: The Quantum Insider, Quantum Zeitgeist, QuantumNews.ai, Quantum Computing Report, IACR ePrint
 - Recommended follow-up: Validate standards alignment and look for concrete migration, inventory, and deployment evidence.
 - Recent supporting evidence:
+  - 2026-12-25 — [EU lawmakers want faster quantum-safe move after OpenAI and Anthropic findings](https://quantumzeitgeist.com/eu-parliament-post-quantum-openai-anthropic) (Quantum Zeitgeist, score 83)
+  - 2026-12-25 — [Fujitsu sets 2029 target for post-quantum cryptography across its products](https://quantumzeitgeist.com/fujitsu-post-quantum-cryptography-2029-roadmap) (Quantum Zeitgeist, score 55)
   - 2026-12-24 — [Cryptosec, a Post-Quantum Institute brand, names Ivezic as CEO](https://quantumzeitgeist.com/post-quantum-institute-cryptosec-brand-ivezic) (Quantum Zeitgeist, score 55)
   - 2026-12-23 — [AUDC and Quantum Chain Sign MoU to Explore Quantum-Secure Stablecoins](https://thequantuminsider.com/2026/12/23/audc-quantum-chain-post-quantum-stablecoin-infrastructure) (The Quantum Insider, score 47)
   - 2026-12-22 — [Dovetail: Efficient Aggregation of ML-DSA Signatures](https://eprint.iacr.org/2026/3543) (IACR ePrint, score 163)
-  - 2026-12-22 — [Merlin Cyber and Keyfactor Partner on Federal PQC Readiness](https://thequantuminsider.com/2026/12/22/merlin-cyber-keyfactor-federal-pqc-readiness) (The Quantum Insider, score 113)
-  - 2026-12-22 — [Clock Glitching based Fault Injection Attack on ML-KEM Key Generation](https://eprint.iacr.org/2026/3527) (IACR ePrint, score 106)
 
 ## QEC / Fault Tolerance
 
@@ -92,22 +92,22 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 - Organizations/sources: Quantum Zeitgeist, The Quantum Insider, QuantumNews.ai, Quantum Computing Report, arXiv RSS quant-ph
 - Recommended follow-up: Compare scaling claims with error rates, manufacturability, integration, and delivered systems.
 - Recent supporting evidence:
+  - 2026-12-25 — [Northrop Grumman chip switches qubits in 5.6 nanoseconds but disturbs neighbours](https://quantumzeitgeist.com/northrop-grumman-soliton-dac-transmon-qubits) (Quantum Zeitgeist, score 39)
+  - 2026-12-25 — [Photonic chip finds the right item in a quantum search 99.77% of the time](https://quantumzeitgeist.com/grover-search-photonic-chip-deterministic) (Quantum Zeitgeist, score 32)
   - 2026-12-24 — [Particle collisions can be read from noisy quantum simulations, at a steep price](https://quantumzeitgeist.com/quantum-simulations-scattering-phases-noise-extraction) (Quantum Zeitgeist, score 63)
   - 2026-12-24 — [Sturdier quantum state transfer comes at the cost of speed](https://quantumzeitgeist.com/umd-quantum-state-transfer-robustness-bounds) (Quantum Zeitgeist, score 50)
   - 2026-12-23 — [Strong channels could let stray particles past a key qubit defence](https://quantumzeitgeist.com/gap-engineered-transmons-decay-path-spectroscopy) (Quantum Zeitgeist, score 37)
-  - 2026-12-23 — [A superconducting circuit could offer a new way to build Majorana states](https://quantumzeitgeist.com/texas-m-majorana-modes-resonator-control) (Quantum Zeitgeist, score 28)
-  - 2026-12-23 — [IBM chip estimates magnet energies with help from an ordinary computer](https://quantumzeitgeist.com/s-n-algorithm-adapts-basis-quantum) (Quantum Zeitgeist, score 28)
 
 ## Quantum Software / Tooling
 
 - Organizations/sources: Quantum Zeitgeist, The Quantum Insider, QuantumNews.ai, Quantum Computing Report, Quantum Journal
 - Recommended follow-up: Look for reproducible benchmarks, hardware targets, adoption, and production use.
 - Recent supporting evidence:
+  - 2026-12-25 — [AI compiler cuts IBM quantum chip errors by up to three times in tests](https://quantumzeitgeist.com/ai-quantum-compiler-ibm-heron-errors) (Quantum Zeitgeist, score 34)
   - 2026-12-23 — [Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation](https://blog.cloudflare.com/tepd-disaggregation) (Cloudflare Blog, score 23)
   - 2026-12-20 — [A benchmark tests how well LLMs update quantum code](https://quantumzeitgeist.com/tensorflow-framework-llms-update-quantum-benchmark) (Quantum Zeitgeist, score 44)
   - 2026-12-18 — [Classiq and Inserimex Partner to Support Vietnam’s National Quantum Programme](https://thequantuminsider.com/2026/12/18/classiq-inserimex-vietnam-quantum-programme-partnership) (The Quantum Insider, score 100)
   - 2026-12-17 — [Quote.Trade adds post-quantum API keys for trading](https://quantumzeitgeist.com/post-quantum-api-keys-quotetrade-trading) (Quantum Zeitgeist, score 88)
-  - 2026-12-16 — [Xanadu Releases PennyLane 2.0 for Fault-Tolerant Quantum Computing](https://thequantuminsider.com/2026/12/16/xanadu-releases-pennylane-2-fault-tolerant-quantum-computing) (The Quantum Insider, score 76)
 
 ## Patent Intelligence
 

@@ -4,11 +4,11 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-25 00:13 UTC_
+_Updated 2026-12-26 00:09 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 50 | 7 | 12 | 13 | 25 |
+| 50 | 2 | 12 | 11 | 27 |
 
 ## 🔴 Critical theme: AI Security
 
@@ -21,7 +21,7 @@ _Updated 2026-12-25 00:13 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 PQC / Crypto Agility has critical strategic importance and stable momentum.
+- 🔴 PQC / Crypto Agility has critical strategic importance and declining momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Patent Intelligence
@@ -77,14 +77,14 @@ _Updated 2026-12-25 00:13 UTC_
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 75.6% reliability with 16 warning day(s).
+- 🔴 74.1% reliability with 17 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🔴 Source failing: ETSI Quantum Standards News
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 58.4% reliability with 28 warning day(s).
+- 🔴 57.4% reliability with 29 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🔴 Vulnerability: CISA
@@ -177,22 +177,6 @@ _Updated 2026-12-25 00:13 UTC_
 - ↗️ Recent evidence is 4 versus 2 in the prior period.
 - [Open supporting view](signals.md)
 
-## 🟠 Standard: ETSI
-
-- Severity: **high**
-- Status: **standard**
-- ETSI matched a standard event: ETSI quantum-safe cryptography standards guide for EU compliance
-- [Open direct evidence](https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide)
-- [Open supporting view](entity-watch.md)
-
-## 🟠 Standard: PQShield
-
-- Severity: **high**
-- Status: **standard**
-- PQShield matched a standard event: ETSI quantum-safe cryptography standards guide for EU compliance
-- [Open direct evidence](https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide)
-- [Open supporting view](entity-watch.md)
-
 ## 🟡 Source stale: Accenture Quantum and PQC News
 
 - Severity: **medium**
@@ -235,6 +219,13 @@ _Updated 2026-12-25 00:13 UTC_
 - The latest dated item is from 2026-12-03; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
+## 🟡 Source stale: Google Security Blog 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-12-10; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
 ## 🟡 Source stale: Grants.gov · AI Forge
 
 - Severity: **medium**
@@ -249,7 +240,7 @@ _Updated 2026-12-25 00:13 UTC_
 - The latest dated item is from 2026-10-16; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: Grants.gov · Artificial Intelligence 🆕
+## 🟡 Source stale: Grants.gov · Artificial Intelligence
 
 - Severity: **medium**
 - Status: **stale**
@@ -277,7 +268,7 @@ _Updated 2026-12-25 00:13 UTC_
 - The latest dated item is from 2026-10-27; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: Grants.gov · Project Triad 🆕
+## 🟡 Source stale: Grants.gov · Project Triad
 
 - Severity: **medium**
 - Status: **stale**
@@ -312,21 +303,21 @@ _Updated 2026-12-25 00:13 UTC_
 - The latest dated item is from 2026-10-15; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: NCSC UK News 🆕
+## 🟡 Source stale: NCSC UK News
 
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-12-09; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: NIST CSRC News 🆕
+## 🟡 Source stale: NIST CSRC News
 
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-12-10; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: NIST Cybersecurity Insights 🆕
+## 🟡 Source stale: NIST Cybersecurity Insights
 
 - Severity: **medium**
 - Status: **stale**
@@ -340,14 +331,14 @@ _Updated 2026-12-25 00:13 UTC_
 - The latest dated item is from 2026-12-08; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: Open Quantum Safe 🆕
+## 🟡 Source stale: Open Quantum Safe
 
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-12-09; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: PsiQuantum News 🆕
+## 🟡 Source stale: PsiQuantum News
 
 - Severity: **medium**
 - Status: **stale**
@@ -366,4 +357,11 @@ _Updated 2026-12-25 00:13 UTC_
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-09-28; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: USAspending · Genesis Mission 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-05-19; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)

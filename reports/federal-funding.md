@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Federal Missions](federal-missions.md) · [Patent Intelligence](patents.md)
 
-_Updated 2026-12-25 00:05 UTC_
+_Updated 2026-12-26 00:06 UTC_
 
 Official federal awards and opportunities admitted through explicit mission-name or in-scope technology evidence. Weak query and agency/domain inferences are quarantined.
 
@@ -16,7 +16,7 @@ USAspending records describe reported awards; Grants.gov and SAM.gov records des
 - Opportunity radar: **3 mission-linked**, **1 closing within 30 days**, **0 new since yesterday**
 - Mission-linked records: **23**
 - Missions with activity: **5 of 10**
-- Named recipients and contractors: **318**
+- Named recipients and contractors: **320**
 - Known reported award value: **$1.84B**
 
 ## Opportunity Radar
@@ -104,7 +104,7 @@ Momentum compares collected awards in the latest 365 days with the preceding 365
 | PURDUE UNIVERSITY | UEI YRXVL4JYCEF5 | **48 · DEVELOPING** | Emerging Entrant | New Entrant | 7 | $4.1M | Department of Agriculture, National Science Foundation | Not linked | 0 |
 | THE REGENTS OF THE UNIVERSITY OF COLORADO | UEI SPVKK1RC2MZ3 | **47 · DEVELOPING** | Emerging Entrant | New Entrant | 4 | $28.1M | NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA GODDARD SPACE FLIGHT CENTER, National Science Foundation | Not linked | 0 |
 | ARIZONA STATE UNIVERSITY | UEI NTLHJXM55KZ6 | **47 · DEVELOPING** | Emerging Entrant | New Entrant | 6 | $1.9M | National Science Foundation | Not linked | 0 |
-| GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC. | UEI SMNWM6HN79X5 | **46 · DEVELOPING** | Emerging Entrant | New Entrant | 6 | $26.7M | Department of Commerce, Department of Homeland Security, Department of the Interior | Not linked | 0 |
+| GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC. | UEI SMNWM6HN79X5 | **46 · DEVELOPING** | Emerging Entrant | New Entrant | 5 | $26.1M | Department of Commerce, Department of Homeland Security, Environmental Protection Agency | Not linked | 0 |
 | LOUISIANA STATE UNIVERSITY | UEI ECQEYCHRNKJ4 | **46 · DEVELOPING** | Emerging Entrant | New Entrant | 5 | $3.4M | National Science Foundation | Not linked | 0 |
 | BROWN UNIVERSITY | UEI E3FDXZ6TBHW3 | **45 · DEVELOPING** | Emerging Entrant | New Entrant | 4 | $2.9M | National Science Foundation | Not linked | 0 |
 | UNIVERSITY OF WISCONSIN SYSTEM | UEI LCLSJAGTNZQ7 | **44 · DEVELOPING** | Emerging Entrant | New Entrant | 4 | $2.3M | National Science Foundation | Not linked | 0 |

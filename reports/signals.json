@@ -5179,13 +5179,31 @@
           "source": "Quantum Zeitgeist",
           "title": "Cryptosec, a Post-Quantum Institute brand, names Ivezic as CEO",
           "url": "https://quantumzeitgeist.com/post-quantum-institute-cryptosec-brand-ivezic"
+        },
+        {
+          "date": "2026-12-25",
+          "key": "https://quantumzeitgeist.com/fujitsu-post-quantum-cryptography-2029-roadmap",
+          "report": "2026-12/2026-12-25-digest.md",
+          "score": 55,
+          "source": "Quantum Zeitgeist",
+          "title": "Fujitsu sets 2029 target for post-quantum cryptography across its products",
+          "url": "https://quantumzeitgeist.com/fujitsu-post-quantum-cryptography-2029-roadmap"
+        },
+        {
+          "date": "2026-12-25",
+          "key": "https://quantumzeitgeist.com/eu-parliament-post-quantum-openai-anthropic",
+          "report": "2026-12/2026-12-25-digest.md",
+          "score": 83,
+          "source": "Quantum Zeitgeist",
+          "title": "EU lawmakers want faster quantum-safe move after OpenAI and Anthropic findings",
+          "url": "https://quantumzeitgeist.com/eu-parliament-post-quantum-openai-anthropic"
         }
       ],
       "first_seen": "2026-06-21",
       "follow_up": "Validate standards alignment and look for concrete migration, inventory, and deployment evidence.",
       "importance": "critical",
-      "latest_seen": "2026-12-24",
-      "momentum": "stable",
+      "latest_seen": "2026-12-25",
+      "momentum": "declining",
       "organizations": [
         "The Quantum Insider",
         "Quantum Zeitgeist",
@@ -5194,7 +5212,7 @@
         "IACR ePrint"
       ],
       "prior_count": 38,
-      "recent_count": 27,
+      "recent_count": 24,
       "status": "watching"
     },
     "Patent Intelligence": {
@@ -11529,12 +11547,30 @@
           "source": "Quantum Zeitgeist",
           "title": "Particle collisions can be read from noisy quantum simulations, at a steep price",
           "url": "https://quantumzeitgeist.com/quantum-simulations-scattering-phases-noise-extraction"
+        },
+        {
+          "date": "2026-12-25",
+          "key": "https://quantumzeitgeist.com/grover-search-photonic-chip-deterministic",
+          "report": "2026-12/2026-12-25-digest.md",
+          "score": 32,
+          "source": "Quantum Zeitgeist",
+          "title": "Photonic chip finds the right item in a quantum search 99.77% of the time",
+          "url": "https://quantumzeitgeist.com/grover-search-photonic-chip-deterministic"
+        },
+        {
+          "date": "2026-12-25",
+          "key": "https://quantumzeitgeist.com/northrop-grumman-soliton-dac-transmon-qubits",
+          "report": "2026-12/2026-12-25-digest.md",
+          "score": 39,
+          "source": "Quantum Zeitgeist",
+          "title": "Northrop Grumman chip switches qubits in 5.6 nanoseconds but disturbs neighbours",
+          "url": "https://quantumzeitgeist.com/northrop-grumman-soliton-dac-transmon-qubits"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Compare scaling claims with error rates, manufacturability, integration, and delivered systems.",
       "importance": "critical",
-      "latest_seen": "2026-12-24",
+      "latest_seen": "2026-12-25",
       "momentum": "stable",
       "organizations": [
         "Quantum Zeitgeist",
@@ -11544,7 +11580,7 @@
         "arXiv RSS quant-ph"
       ],
       "prior_count": 23,
-      "recent_count": 19,
+      "recent_count": 16,
       "status": "watching"
     },
     "Quantum Networking": {
@@ -15909,12 +15945,21 @@
           "source": "Cloudflare Blog",
           "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
           "url": "https://blog.cloudflare.com/tepd-disaggregation"
+        },
+        {
+          "date": "2026-12-25",
+          "key": "https://quantumzeitgeist.com/ai-quantum-compiler-ibm-heron-errors",
+          "report": "2026-12/2026-12-25-digest.md",
+          "score": 34,
+          "source": "Quantum Zeitgeist",
+          "title": "AI compiler cuts IBM quantum chip errors by up to three times in tests",
+          "url": "https://quantumzeitgeist.com/ai-quantum-compiler-ibm-heron-errors"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Look for reproducible benchmarks, hardware targets, adoption, and production use.",
       "importance": "critical",
-      "latest_seen": "2026-12-23",
+      "latest_seen": "2026-12-25",
       "momentum": "declining",
       "organizations": [
         "Quantum Zeitgeist",
@@ -15923,8 +15968,8 @@
         "Quantum Computing Report",
         "Quantum Journal"
       ],
-      "prior_count": 9,
-      "recent_count": 4,
+      "prior_count": 11,
+      "recent_count": 3,
       "status": "watching"
     },
     "Standards / Government": {
@@ -16936,6 +16981,6 @@
       "status": "stale"
     }
   },
-  "updated_at": "2026-12-25T00:13:04.841111+00:00",
+  "updated_at": "2026-12-26T00:09:55.878043+00:00",
   "version": 1
 }

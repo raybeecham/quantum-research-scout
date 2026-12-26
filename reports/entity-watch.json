@@ -384,7 +384,7 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 68,
+      "evidence_count": 69,
       "first_party_evidence_count": 6,
       "name": "IBM",
       "priority": "high",
@@ -1133,8 +1133,20 @@
         "IBM Research"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 65,
+      "current_evidence_count": 66,
       "evidence": [
+        {
+          "date": "2026-12-25",
+          "key": "https://quantumzeitgeist.com/ai-quantum-compiler-ibm-heron-errors",
+          "report": "2026-12/2026-12-25-digest.md",
+          "score": 34,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "Quantum Software / Tooling"
+          ],
+          "title": "AI compiler cuts IBM quantum chip errors by up to three times in tests",
+          "url": "https://quantumzeitgeist.com/ai-quantum-compiler-ibm-heron-errors"
+        },
         {
           "date": "2026-12-23",
           "key": "https://quantumzeitgeist.com/s-n-algorithm-adapts-basis-quantum",
@@ -1638,27 +1650,15 @@
           ],
           "title": "IBM Expands Qiskit Beyond Python with Native C API Bindings for Fortran, C++, and Julia",
           "url": "https://quantumcomputingreport.com/ibm-expands-qiskit-beyond-python-with-native-c-api-bindings-for-fortran-c-and-julia"
-        },
-        {
-          "date": "2026-10-06",
-          "key": "https://quantumcomputingreport.com/zapata-quantum-joins-ibm-quantum-network-to-accelerate-enterprise-application-development",
-          "report": "2026-10/2026-10-06-digest.md",
-          "score": 67,
-          "source": "Quantum Computing Report",
-          "themes": [
-            "Quantum Networking"
-          ],
-          "title": "Zapata Quantum Joins IBM Quantum Network to Accelerate Enterprise Application Development",
-          "url": "https://quantumcomputingreport.com/zapata-quantum-joins-ibm-quantum-network-to-accelerate-enterprise-application-development"
         }
       ],
-      "evidence_count": 68,
+      "evidence_count": 69,
       "first_seen": "2026-06-23",
       "historical_evidence_count": 3,
-      "latest_seen": "2026-12-23",
-      "momentum": "rising",
+      "latest_seen": "2026-12-25",
+      "momentum": "stable",
       "name": "IBM",
-      "prior_count": 2,
+      "prior_count": 3,
       "priority": "high",
       "recent_count": 3,
       "status": "active",
@@ -2295,11 +2295,11 @@
       "first_seen": "2026-06-22",
       "historical_evidence_count": 12,
       "latest_seen": "2026-12-18",
-      "momentum": "rising",
+      "momentum": "declining",
       "name": "IonQ",
-      "prior_count": 1,
+      "prior_count": 3,
       "priority": "high",
-      "recent_count": 2,
+      "recent_count": 0,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -4339,9 +4339,9 @@
       "latest_seen": "2026-12-22",
       "momentum": "rising",
       "name": "PQShield",
-      "prior_count": 0,
+      "prior_count": 2,
       "priority": "high",
-      "recent_count": 5,
+      "recent_count": 3,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -4611,9 +4611,9 @@
       "first_seen": "2026-06-23",
       "historical_evidence_count": 0,
       "latest_seen": "2026-12-23",
-      "momentum": "stable",
+      "momentum": "rising",
       "name": "Cloudflare",
-      "prior_count": 1,
+      "prior_count": 0,
       "priority": "high",
       "recent_count": 1,
       "status": "active",
@@ -5988,7 +5988,7 @@
       "prior_count": 5,
       "priority": "high",
       "recent_count": 0,
-      "status": "active",
+      "status": "quiet",
       "themes": [
         "PQC / Crypto Agility"
       ],
@@ -6143,7 +6143,7 @@
       "prior_count": 4,
       "priority": "high",
       "recent_count": 0,
-      "status": "active",
+      "status": "quiet",
       "themes": [
         "PQC / Crypto Agility"
       ],
@@ -6667,11 +6667,11 @@
       "first_seen": "2026-03-24",
       "historical_evidence_count": 1,
       "latest_seen": "2026-12-18",
-      "momentum": "rising",
+      "momentum": "declining",
       "name": "Google Quantum AI",
-      "prior_count": 0,
+      "prior_count": 1,
       "priority": "high",
-      "recent_count": 1,
+      "recent_count": 0,
       "status": "active",
       "themes": [
         "AI Security",
@@ -7657,7 +7657,7 @@
       "prior_count": 1,
       "priority": "high",
       "recent_count": 0,
-      "status": "active",
+      "status": "quiet",
       "themes": [
         "PQC / Crypto Agility",
         "Quantum Software / Tooling"
@@ -9838,11 +9838,11 @@
       "first_seen": "2026-06-23",
       "historical_evidence_count": 0,
       "latest_seen": "2026-12-21",
-      "momentum": "stable",
+      "momentum": "declining",
       "name": "Quantum error correction",
-      "prior_count": 2,
+      "prior_count": 3,
       "priority": "critical",
-      "recent_count": 2,
+      "recent_count": 1,
       "status": "active",
       "themes": [
         "AI Security",
@@ -10344,11 +10344,11 @@
       "first_seen": "2026-03-16",
       "historical_evidence_count": 1,
       "latest_seen": "2026-12-21",
-      "momentum": "stable",
+      "momentum": "declining",
       "name": "Logical qubits",
-      "prior_count": 4,
+      "prior_count": 5,
       "priority": "critical",
-      "recent_count": 3,
+      "recent_count": 2,
       "status": "active",
       "themes": [
         "Patent Intelligence",
@@ -12180,9 +12180,9 @@
       "latest_seen": "2026-12-19",
       "momentum": "rising",
       "name": "Quantum key distribution",
-      "prior_count": 0,
+      "prior_count": 1,
       "priority": "high",
-      "recent_count": 3,
+      "recent_count": 2,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -12528,9 +12528,9 @@
       "first_seen": "2026-07-16",
       "historical_evidence_count": 0,
       "latest_seen": "2026-12-24",
-      "momentum": "stable",
+      "momentum": "rising",
       "name": "Quantum networking",
-      "prior_count": 1,
+      "prior_count": 0,
       "priority": "high",
       "recent_count": 1,
       "status": "active",
@@ -12967,6 +12967,6 @@
     }
   ],
   "unseen_technologies": [],
-  "updated_at": "2026-12-25T00:13:04.856392+00:00",
+  "updated_at": "2026-12-26T00:09:55.899111+00:00",
   "version": 2
 }
