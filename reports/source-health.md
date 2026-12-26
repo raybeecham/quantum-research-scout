@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-26 22:45 UTC_
+_Updated 2026-12-26 23:45 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -14,7 +14,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 
 | Source | Type | Success rate | Failure days | Advisory days | Last checked | Latest item | Freshness | Status |
 |---|---|---:|---:|---:|---|---|---|---|
-| ETSI Quantum Standards News | watch | 57% | 29 | 0 | 2026-12-26 | 2026-09-24 | stale | 🔴 failing |
+| ETSI Quantum Standards News | watch | 56% | 29 | 0 | 2026-12-26 | 2026-09-24 | stale | 🔴 failing |
 | DOE Office of Science Updates | watch | 73% | 17 | 1 | 2026-12-26 | 2026-12-15 | fresh | 🔴 failing |
 | SAM.gov Opportunities | procurement | 97% | 2 | 4 | 2026-12-26 | 2026-12-23 | fresh | 🟢 healthy |
 | NIST CSRC News | url | 98% | 2 | 3 | 2026-12-26 | 2026-12-10 | stale | 🟢 healthy |
@@ -42,7 +42,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | DARPA Strategic Technology Missions | watch | 100% | 0 | 0 | 2026-12-26 | 2026-12-16 | fresh | 🟢 healthy |
 | Deloitte Quantum Cyber Readiness | watch | 100% | 0 | 0 | 2026-12-26 | — | reference | 🟢 healthy |
 | Department of War Strategic Technology News | watch | 92% | 0 | 0 | 2026-12-26 | 2026-12-24 | fresh | 🟢 healthy |
-| Department of War Strategic Technology Releases | watch | 100% | 0 | 0 | 2026-12-26 | 2026-12-11 | fresh | 🟢 healthy |
+| Department of War Strategic Technology Releases | watch | 100% | 0 | 0 | 2026-12-26 | 2026-12-11 | stale | 🟢 healthy |
 | DigiCert Blog | rss | 100% | 0 | 0 | 2026-12-26 | 2026-12-21 | fresh | 🟢 healthy |
 | Distributed Sensing and Smart Dust Patents | patent | 99% | 0 | 0 | 2026-12-26 | 2026-11-19 | stale | 🟢 healthy |
 | Fortanix Quantum Security | watch | 100% | 0 | 0 | 2026-12-26 | 2026-12-03 | stale | 🟢 healthy |
