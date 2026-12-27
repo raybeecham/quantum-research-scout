@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-27 05:46 UTC_
+_Updated 2026-12-27 06:45 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -25,7 +25,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | arXiv RSS cs.CR | arxiv_rss | 97% | 0 | 16 | 2026-12-27 | 2026-12-25 | fresh | 🟢 healthy |
 | arXiv RSS quant-ph | arxiv_rss | 97% | 0 | 16 | 2026-12-27 | 2026-12-25 | fresh | 🟢 healthy |
 | ENISA Cryptography and PQC | watch | 100% | 0 | 11 | 2026-12-27 | 2024-03-12 | reference | 🟢 healthy |
-| DOE Federal Science Missions | watch | 100% | 0 | 1 | 2026-12-27 | 2026-11-19 | stale | 🟠 partial |
+| DOE Federal Science Missions | watch | 100% | 0 | 1 | 2026-12-27 | 2026-11-19 | stale | 🟢 healthy |
 | AWS Quantum Technologies Blog | rss | 100% | 0 | 0 | 2026-12-27 | 2026-12-15 | fresh | 🟢 healthy |
 | AWS Security Blog | rss | 100% | 0 | 0 | 2026-12-27 | 2026-12-22 | fresh | 🟢 healthy |
 | Accenture Federal Services Quantum Readiness | watch | 100% | 0 | 0 | 2026-12-27 | 2026-08-04 | reference | 🟢 healthy |
@@ -134,10 +134,9 @@ RSS and API are measured separately. Standby means no API request was made; work
 ## Operational Coverage
 
 - Coverage status: **WATCH**
-- Healthy sources: **102** of **108**
-- Partial-coverage sources: **1**
+- Healthy sources: **103** of **108**
+- Partial-coverage sources: **0**
 - Critical sources failing: **0**
-- Partial coverage: DOE Federal Science Missions
 
 ## Disabled Sources
 
