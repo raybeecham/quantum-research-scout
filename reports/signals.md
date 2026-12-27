@@ -4,19 +4,19 @@
 
 [Report Index](README.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-26 00:09 UTC_
+_Updated 2026-12-27 00:13 UTC_
 
 Signals are deduplicated across retained reports and preserved in `signals.json` as the durable evidence ledger.
 
 | Signal | Momentum | Importance | Confidence | Status | First seen | Latest seen | Evidence |
 |---|---|---|---|---|---|---|---:|
-| Quantum Networking | ↗️ rising (22 vs 8) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-24 | 263 |
+| Quantum Networking | ↗️ rising (18 vs 8) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-26 | 264 |
 | Quantum Sensing | ↗️ rising (3 vs 1) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-16 | 63 |
-| Standards / Government | ↗️ rising (4 vs 2) | 🔴 critical | high | 🎯 actionable | 2026-07-21 | 2026-12-23 | 107 |
+| Standards / Government | ↗️ rising (3 vs 2) | 🔴 critical | high | 🎯 actionable | 2026-07-21 | 2026-12-26 | 108 |
 | AI Security | ↘️ declining (1 vs 2) | 🔴 critical | high | 👁️ watching | 2026-07-01 | 2026-12-23 | 45 |
-| PQC / Crypto Agility | ↘️ declining (24 vs 38) | 🔴 critical | high | 👁️ watching | 2026-06-21 | 2026-12-25 | 530 |
+| PQC / Crypto Agility | ↘️ declining (23 vs 40) | 🔴 critical | high | 👁️ watching | 2026-06-21 | 2026-12-26 | 532 |
 | QEC / Fault Tolerance | ↘️ declining (5 vs 8) | 🔴 critical | high | 👁️ watching | 2026-06-23 | 2026-12-21 | 170 |
-| Quantum Hardware | ➡️ stable (16 vs 23) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-25 | 521 |
+| Quantum Hardware | ↘️ declining (13 vs 22) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-26 | 522 |
 | Quantum Software / Tooling | ↘️ declining (3 vs 11) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-25 | 155 |
 | Patent Intelligence | ↘️ declining (2 vs 8) | 🔴 critical | high | 💤 stale | 2026-12-02 | 2026-12-09 | 10 |
 | Vendor / Industry | ↗️ rising (1 vs 0) | 🟡 medium | low | 💤 stale | 2026-12-10 | 2026-12-10 | 1 |
@@ -26,11 +26,11 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 - Organizations/sources: Quantum Zeitgeist, The Quantum Insider, QuantumNews.ai, Quantum Computing Report, arXiv RSS quant-ph
 - Recommended follow-up: Watch for measured entanglement distance, fidelity, repeater progress, and deployed links.
 - Recent supporting evidence:
+  - 2026-12-26 — [Optical memories could boost neutral-atom qubits with 67.5% photon recovery](https://quantumzeitgeist.com/optical-memories-boost-neutral-atom-qubit-recovery) (Quantum Zeitgeist, score 80)
   - 2026-12-24 — [Delft links two diamond chip qubits in a step towards faster quantum networks](https://quantumzeitgeist.com/qutech-quantum-network-scalable-link-diamond) (Quantum Zeitgeist, score 44)
   - 2026-12-24 — [The Conversation: The Quantum Internet is Coming – Here’s What it Will Do and Why We Need It](https://thequantuminsider.com/2026/12/24/the-conversation-the-quantum-internet-is-coming-heres-what-it-will-do-and-why-we-need-it) (The Quantum Insider, score 40)
   - 2026-12-24 — [Hidden three-way entanglement gives away a quantum phase of matter](https://quantumzeitgeist.com/quantum-systems-symmetry-protected-multipartite-entanglement-signal) (Quantum Zeitgeist, score 27)
   - 2026-12-23 — [Splitting quantum networks into segments keeps control manageable](https://quantumzeitgeist.com/quantum-network-argonne-chicago-innsbruck-optimal) (Quantum Zeitgeist, score 45)
-  - 2026-12-23 — [Faster simulations reach quantum networks made of mixed parts](https://quantumzeitgeist.com/stabilizer-circuits-noise-modelling-continuous-variable-hybrids) (Quantum Zeitgeist, score 40)
 
 ## Quantum Sensing
 
@@ -48,11 +48,11 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 - Organizations/sources: The Quantum Insider, USAspending · Quantum Technologies, QuantumNews.ai, Quantum Zeitgeist, Quantum Computing Report
 - Recommended follow-up: Monitor deadlines, procurement language, final standards, and implementation guidance.
 - Recent supporting evidence:
+  - 2026-12-26 — [Quantum discretisation could make chaos integrable for cellular automata models](https://quantumzeitgeist.com/quantum-discretisation-integrable-chaos-cellular-automata-models) (Quantum Zeitgeist, score 54)
   - 2026-12-23 — [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog) (CISA Cybersecurity Advisories, score 100)
   - 2026-12-23 — [TQI’s Top Quantum Industry, Policy and Funding Stories of 2026](https://thequantuminsider.com/2026/12/23/tqis-top-quantum-industry-policy-and-funding-stories-of-2026) (The Quantum Insider, score 100)
   - 2026-12-17 — [Northwest Quantum Nexus and PNWER Sign Two-Year Quantum Partnership](https://thequantuminsider.com/2026/12/17/northwest-quantum-nexus-pnwer-two-year-partnership) (The Quantum Insider, score 100)
   - 2026-12-17 — [Terra Quantum Submits Confidential Form F-4 for $3.5 Billion Business Combination with Axiom Intelligence Acquisition Corp 1](https://quantumcomputingreport.com/terra-quantum-submits-confidential-form-f-4-for-3-5-billion-business-combination-with-axiom-intelligence-acquisition-corp-1) (Quantum Computing Report, score 21)
-  - 2026-12-10 — [NEW DELIVERY ORDER IN THE AMOUNT OF $1,090,628.00 FOR UAS WITH A DELIVERY DATE OF 07/19/27. THIS REQUIREMENT IS IN SUPPORT OF THE INL SECTION AT THE U.S. EMBASSY ISLAMABAD.](https://www.usaspending.gov/award/CONT_AWD_191NLE27F0004_1900_19AQMM25D0182_1900) (USAspending · Quantum Technologies, score 100)
 
 ## AI Security
 
@@ -70,11 +70,11 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 - Organizations/sources: The Quantum Insider, Quantum Zeitgeist, QuantumNews.ai, Quantum Computing Report, IACR ePrint
 - Recommended follow-up: Validate standards alignment and look for concrete migration, inventory, and deployment evidence.
 - Recent supporting evidence:
+  - 2026-12-26 — [X25519MLKEM768 gains quantum-safe support across six endpoints tested](https://quantumzeitgeist.com/sonicium-quantum-x25519mlkem768-gains-safe-support) (Quantum Zeitgeist, score 97)
+  - 2026-12-26 — [RaCSS uses rank metric for smaller keys in post-quantum crypto](https://quantumzeitgeist.com/south-florida-rank-metric-racss-uses) (Quantum Zeitgeist, score 55)
   - 2026-12-25 — [EU lawmakers want faster quantum-safe move after OpenAI and Anthropic findings](https://quantumzeitgeist.com/eu-parliament-post-quantum-openai-anthropic) (Quantum Zeitgeist, score 83)
   - 2026-12-25 — [Fujitsu sets 2029 target for post-quantum cryptography across its products](https://quantumzeitgeist.com/fujitsu-post-quantum-cryptography-2029-roadmap) (Quantum Zeitgeist, score 55)
   - 2026-12-24 — [Cryptosec, a Post-Quantum Institute brand, names Ivezic as CEO](https://quantumzeitgeist.com/post-quantum-institute-cryptosec-brand-ivezic) (Quantum Zeitgeist, score 55)
-  - 2026-12-23 — [AUDC and Quantum Chain Sign MoU to Explore Quantum-Secure Stablecoins](https://thequantuminsider.com/2026/12/23/audc-quantum-chain-post-quantum-stablecoin-infrastructure) (The Quantum Insider, score 47)
-  - 2026-12-22 — [Dovetail: Efficient Aggregation of ML-DSA Signatures](https://eprint.iacr.org/2026/3543) (IACR ePrint, score 163)
 
 ## QEC / Fault Tolerance
 
@@ -92,11 +92,11 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 - Organizations/sources: Quantum Zeitgeist, The Quantum Insider, QuantumNews.ai, Quantum Computing Report, arXiv RSS quant-ph
 - Recommended follow-up: Compare scaling claims with error rates, manufacturability, integration, and delivered systems.
 - Recent supporting evidence:
+  - 2026-12-26 — [Sixteen-qubit simulations reveal protected currents in perturbed systems](https://quantumzeitgeist.com/quantum-cellular-automata-sixteen-qubit-simulations-currents) (Quantum Zeitgeist, score 59)
   - 2026-12-25 — [Northrop Grumman chip switches qubits in 5.6 nanoseconds but disturbs neighbours](https://quantumzeitgeist.com/northrop-grumman-soliton-dac-transmon-qubits) (Quantum Zeitgeist, score 39)
   - 2026-12-25 — [Photonic chip finds the right item in a quantum search 99.77% of the time](https://quantumzeitgeist.com/grover-search-photonic-chip-deterministic) (Quantum Zeitgeist, score 32)
   - 2026-12-24 — [Particle collisions can be read from noisy quantum simulations, at a steep price](https://quantumzeitgeist.com/quantum-simulations-scattering-phases-noise-extraction) (Quantum Zeitgeist, score 63)
   - 2026-12-24 — [Sturdier quantum state transfer comes at the cost of speed](https://quantumzeitgeist.com/umd-quantum-state-transfer-robustness-bounds) (Quantum Zeitgeist, score 50)
-  - 2026-12-23 — [Strong channels could let stray particles past a key qubit defence](https://quantumzeitgeist.com/gap-engineered-transmons-decay-path-spectroscopy) (Quantum Zeitgeist, score 37)
 
 ## Quantum Software / Tooling
 

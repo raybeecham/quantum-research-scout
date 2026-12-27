@@ -5197,12 +5197,30 @@
           "source": "Quantum Zeitgeist",
           "title": "EU lawmakers want faster quantum-safe move after OpenAI and Anthropic findings",
           "url": "https://quantumzeitgeist.com/eu-parliament-post-quantum-openai-anthropic"
+        },
+        {
+          "date": "2026-12-26",
+          "key": "https://quantumzeitgeist.com/south-florida-rank-metric-racss-uses",
+          "report": "2026-12/2026-12-26-digest.md",
+          "score": 55,
+          "source": "Quantum Zeitgeist",
+          "title": "RaCSS uses rank metric for smaller keys in post-quantum crypto",
+          "url": "https://quantumzeitgeist.com/south-florida-rank-metric-racss-uses"
+        },
+        {
+          "date": "2026-12-26",
+          "key": "https://quantumzeitgeist.com/sonicium-quantum-x25519mlkem768-gains-safe-support",
+          "report": "2026-12/2026-12-26-digest.md",
+          "score": 97,
+          "source": "Quantum Zeitgeist",
+          "title": "X25519MLKEM768 gains quantum-safe support across six endpoints tested",
+          "url": "https://quantumzeitgeist.com/sonicium-quantum-x25519mlkem768-gains-safe-support"
         }
       ],
       "first_seen": "2026-06-21",
       "follow_up": "Validate standards alignment and look for concrete migration, inventory, and deployment evidence.",
       "importance": "critical",
-      "latest_seen": "2026-12-25",
+      "latest_seen": "2026-12-26",
       "momentum": "declining",
       "organizations": [
         "The Quantum Insider",
@@ -5211,8 +5229,8 @@
         "Quantum Computing Report",
         "IACR ePrint"
       ],
-      "prior_count": 38,
-      "recent_count": 24,
+      "prior_count": 40,
+      "recent_count": 23,
       "status": "watching"
     },
     "Patent Intelligence": {
@@ -11565,13 +11583,22 @@
           "source": "Quantum Zeitgeist",
           "title": "Northrop Grumman chip switches qubits in 5.6 nanoseconds but disturbs neighbours",
           "url": "https://quantumzeitgeist.com/northrop-grumman-soliton-dac-transmon-qubits"
+        },
+        {
+          "date": "2026-12-26",
+          "key": "https://quantumzeitgeist.com/quantum-cellular-automata-sixteen-qubit-simulations-currents",
+          "report": "2026-12/2026-12-26-digest.md",
+          "score": 59,
+          "source": "Quantum Zeitgeist",
+          "title": "Sixteen-qubit simulations reveal protected currents in perturbed systems",
+          "url": "https://quantumzeitgeist.com/quantum-cellular-automata-sixteen-qubit-simulations-currents"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Compare scaling claims with error rates, manufacturability, integration, and delivered systems.",
       "importance": "critical",
-      "latest_seen": "2026-12-25",
-      "momentum": "stable",
+      "latest_seen": "2026-12-26",
+      "momentum": "declining",
       "organizations": [
         "Quantum Zeitgeist",
         "The Quantum Insider",
@@ -11579,8 +11606,8 @@
         "Quantum Computing Report",
         "arXiv RSS quant-ph"
       ],
-      "prior_count": 23,
-      "recent_count": 16,
+      "prior_count": 22,
+      "recent_count": 13,
       "status": "watching"
     },
     "Quantum Networking": {
@@ -13952,12 +13979,21 @@
           "source": "Quantum Zeitgeist",
           "title": "Delft links two diamond chip qubits in a step towards faster quantum networks",
           "url": "https://quantumzeitgeist.com/qutech-quantum-network-scalable-link-diamond"
+        },
+        {
+          "date": "2026-12-26",
+          "key": "https://quantumzeitgeist.com/optical-memories-boost-neutral-atom-qubit-recovery",
+          "report": "2026-12/2026-12-26-digest.md",
+          "score": 80,
+          "source": "Quantum Zeitgeist",
+          "title": "Optical memories could boost neutral-atom qubits with 67.5% photon recovery",
+          "url": "https://quantumzeitgeist.com/optical-memories-boost-neutral-atom-qubit-recovery"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Watch for measured entanglement distance, fidelity, repeater progress, and deployed links.",
       "importance": "critical",
-      "latest_seen": "2026-12-24",
+      "latest_seen": "2026-12-26",
       "momentum": "rising",
       "organizations": [
         "Quantum Zeitgeist",
@@ -13967,7 +14003,7 @@
         "arXiv RSS quant-ph"
       ],
       "prior_count": 8,
-      "recent_count": 22,
+      "recent_count": 18,
       "status": "actionable"
     },
     "Quantum Sensing": {
@@ -16937,12 +16973,21 @@
           "source": "The Quantum Insider",
           "title": "TQI\u2019s Top Quantum Industry, Policy and Funding Stories of 2026",
           "url": "https://thequantuminsider.com/2026/12/23/tqis-top-quantum-industry-policy-and-funding-stories-of-2026"
+        },
+        {
+          "date": "2026-12-26",
+          "key": "https://quantumzeitgeist.com/quantum-discretisation-integrable-chaos-cellular-automata-models",
+          "report": "2026-12/2026-12-26-digest.md",
+          "score": 54,
+          "source": "Quantum Zeitgeist",
+          "title": "Quantum discretisation could make chaos integrable for cellular automata models",
+          "url": "https://quantumzeitgeist.com/quantum-discretisation-integrable-chaos-cellular-automata-models"
         }
       ],
       "first_seen": "2026-07-21",
       "follow_up": "Monitor deadlines, procurement language, final standards, and implementation guidance.",
       "importance": "critical",
-      "latest_seen": "2026-12-23",
+      "latest_seen": "2026-12-26",
       "momentum": "rising",
       "organizations": [
         "The Quantum Insider",
@@ -16952,7 +16997,7 @@
         "Quantum Computing Report"
       ],
       "prior_count": 2,
-      "recent_count": 4,
+      "recent_count": 3,
       "status": "actionable"
     },
     "Vendor / Industry": {
@@ -16981,6 +17026,6 @@
       "status": "stale"
     }
   },
-  "updated_at": "2026-12-26T00:09:55.878043+00:00",
+  "updated_at": "2026-12-27T00:13:25.670289+00:00",
   "version": 1
 }

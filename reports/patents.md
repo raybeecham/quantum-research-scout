@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Federal Funding](federal-funding.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-26T00:06:07.305862+00:00_
+_Updated 2026-12-27T00:05:51.762814+00:00_
 
 Patent publications are early intelligence indicators, not proof of implementation, validity, deployment, commercial readiness, infringement, or freedom to operate.
 
@@ -13,11 +13,11 @@ Patent publications are early intelligence indicators, not proof of implementati
 - Tracked publications: **250**
 - Curated notable patents: **2**
 - Automated recent discoveries: **248**
-- Published in the last 30 days: **24**
+- Published in the last 30 days: **19**
 - Unique named assignees: **142**
 - Patent families: **302**
 - Applications / grants: **242 / 8**
-- Known legal status: **229 of 250**
+- Known legal status: **228 of 250**
 - Publications with citation evidence: **0**
 
 ## Highest-Significance Patent Families
@@ -309,4 +309,4 @@ The rolling two-year discovery ledger is populated by the USPTO Open Data Portal
 | [APPARATUS AND METHOD FOR PERFORMING ENTANGLEMENT DISTILLATION PROTOCOL BY USING BIDIRECTIONAL QECCS AND QPA AS ADAPTIVE MODE IN QUANTUM COMMUNICATION SYSTEM](https://data.uspto.gov/patent-file-wrapper/search/details/19501247/application-data)<br><small>Publication number unavailable</small> | Application · Pending | LG ELECTRONICS INC. | 1 member(s) · 0 citation(s) | **60 · HIGH** |
 | [APPARATUS AND METHOD FOR DETERMINING RESOURCE-EFFICIENT OPTIMAL LINK SET OF ENTANGLEMENT ROUTING IN QUANTUM COMMUNICATION SYSTEM](https://data.uspto.gov/patent-file-wrapper/search/details/19501825/application-data)<br><small>Publication number unavailable</small> | Application · Pending | LG ELECTRONICS INC. | 1 member(s) · 0 citation(s) | **60 · HIGH** |
 | [JOINT MODULAR MULTIPLICATIVE INVERSE OPERATIONS FOR ACTIVE VOLUME QUANTUM COMPUTING](https://data.uspto.gov/patent-file-wrapper/search/details/19489704/application-data)<br><small>Publication number unavailable</small> | Application · Pending | PsiQuantum, Corp. | 1 member(s) · 0 citation(s) | **60 · HIGH** |
-| [LARGE LANGUAGE MODEL RESPONSE OPTIMIZATION FOR DATA PIPELINE GENERATION](https://data.uspto.gov/patent-file-wrapper/search/details/19723600/application-data)<br><small>US20260329885A1</small> | Application · Pending | Palantir Technologies Inc. | 2 member(s) · 0 citation(s) | **60 · HIGH** |
+| [PERMISSION-BASED ACCESS CONTROL AND RESOURCE ALLOCATION FOR QUANTUM-COMPUTING UTILITIES](https://data.uspto.gov/patent-file-wrapper/search/details/19749797/application-data)<br><small>US20260370647A1</small> | Application · Unknown | 8ORCAS, Inc. | 1 member(s) · 0 citation(s) | **57 · NOTABLE** |
