@@ -174,8 +174,8 @@
     },
     {
       "confidence": "high",
-      "evidence_count": 27,
-      "historical_evidence_count": 11,
+      "evidence_count": 16,
+      "historical_evidence_count": 0,
       "latest_evidence_at": "2026-12-22",
       "name": "Cisco",
       "priority": "high",
@@ -303,146 +303,6 @@
           "source": "Quantum Zeitgeist",
           "title": "Cisco says don\u2019t pause your quantum-safe upgrade yet",
           "url": "https://quantumzeitgeist.com/quantum-safe-upgrade-cisco-dont-your"
-        }
-      ],
-      "type": "company"
-    },
-    {
-      "confidence": "high",
-      "evidence_count": 9,
-      "historical_evidence_count": 7,
-      "latest_evidence_at": "2026-12-18",
-      "name": "IonQ",
-      "priority": "high",
-      "source_count": 3,
-      "stage": "pilot",
-      "stage_label": "Pilot / Testing",
-      "stage_rank": 4,
-      "supporting_evidence": [
-        {
-          "date": "2026-09-18",
-          "date_confidence": "high",
-          "date_kind": "unknown",
-          "historical": true,
-          "matched_patterns": [
-            "demonstrated"
-          ],
-          "observed_stage": "pilot",
-          "observed_stage_label": "Pilot / Testing",
-          "rank": 4,
-          "source": "IonQ Technical Blog",
-          "title": "IonQ | Innovating, Manufacturing, and Scaling: Highlights from IonQ Investor Day 2026",
-          "url": "https://ionq.com/blog/innovating-manufacturing-and-scaling-highlights-from-ionq-investor-day-2026"
-        },
-        {
-          "date": "2026-12-18",
-          "date_confidence": "high",
-          "date_kind": "unknown",
-          "historical": true,
-          "matched_patterns": [
-            "quantum-safe"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "IonQ Technical Blog",
-          "title": "IonQ | Quantum-Safe Security Is Becoming a Core Skill for Security Teams",
-          "url": "https://ionq.com/blog/quantum-safe-security-is-becoming-a-core-skill-for-security-teams"
-        },
-        {
-          "date": "2026-12-18",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "pqc"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "Quantum Computing Report",
-          "title": "Help AG Partners with IonQ to Integrate PQC and QKD into Quantum 360 Managed Security Offering",
-          "url": "https://quantumcomputingreport.com/help-ag-partners-with-ionq-to-integrate-pqc-and-qkd-into-quantum-360-managed-security-offering"
-        },
-        {
-          "date": "2026-12-07",
-          "date_confidence": "high",
-          "date_kind": "unknown",
-          "historical": true,
-          "matched_patterns": [
-            "post-quantum",
-            "cnsa 2.0"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "IonQ Technical Blog",
-          "title": "IonQ | The Post-Quantum Perimeter and How IonQ and Elisity Use \u201cZero Trust\u201d to Strengthen Enterprise Cybersecurity",
-          "url": "https://ionq.com/blog/the-post-quantum-perimeter-and-how-ionq-and-elisity-use-zero-trust-to-strengthen-enterprise-cybersecurity"
-        },
-        {
-          "date": "2026-11-23",
-          "date_confidence": "high",
-          "date_kind": "unknown",
-          "historical": true,
-          "matched_patterns": [
-            "post-quantum",
-            "pqc"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "IonQ Technical Blog",
-          "title": "IonQ | PQC and QKD: What Mission Owners Need to Know About Quantum-Era Security",
-          "url": "https://ionq.com/blog/pqc-and-qkd-what-mission-owners-need-to-know-about-quantum-era-security"
-        },
-        {
-          "date": "2026-10-29",
-          "date_confidence": "high",
-          "date_kind": "unknown",
-          "historical": true,
-          "matched_patterns": [
-            "pqc",
-            "quantum-safe"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "IonQ Technical Blog",
-          "title": "IonQ | Protect Network Corridors Before Native PQC Arrives | IonQ",
-          "url": "https://ionq.com/blog/protecting-the-network-before-the-network-is-ready"
-        },
-        {
-          "date": "2026-10-26",
-          "date_confidence": "high",
-          "date_kind": "unknown",
-          "historical": true,
-          "matched_patterns": [
-            "post-quantum",
-            "pqc",
-            "quantum-safe"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "IonQ Technical Blog",
-          "title": "IonQ | Leading with Proof: IonQ\u2019s Blueprint for Quantum-Safe Enterprise Security",
-          "url": "https://ionq.com/blog/leading-with-proof-ionqs-blueprint-for-quantum-safe-enterprise-security"
-        },
-        {
-          "date": "2026-09-16",
-          "date_confidence": "high",
-          "date_kind": "unknown",
-          "historical": true,
-          "matched_patterns": [
-            "pqc"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "IonQ Technical Blog",
-          "title": "IonQ | PQC Migration Timelines: The Four Clocks That Don't Agree",
-          "url": "https://ionq.com/blog/the-four-clocks-of-pqc-migration-and-why-they-dont-agree"
         }
       ],
       "type": "company"
@@ -586,7 +446,7 @@
       "confidence": "high",
       "evidence_count": 31,
       "historical_evidence_count": 20,
-      "latest_evidence_at": "2026-12-17",
+      "latest_evidence_at": "2026-12-23",
       "name": "QuSecure",
       "priority": "high",
       "source_count": 4,
@@ -623,6 +483,21 @@
           "source": "QuSecure Press Releases",
           "title": "When Encryption Breaks: Why Cryptographic Agility Is the Answer",
           "url": "https://www.qusecure.com/when-encryption-breaks/"
+        },
+        {
+          "date": "2026-12-23",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "historical": true,
+          "matched_patterns": [
+            "crypto-agility"
+          ],
+          "observed_stage": "planning",
+          "observed_stage_label": "Planning",
+          "rank": 3,
+          "source": "QuSecure Press Releases",
+          "title": "QuSecure Crypto-Agility Platform Now Available Through GovSmart as Agencies Must Answer NSA Call to Accelerate PQC Migration",
+          "url": "https://www.qusecure.com/qusecure-govsmart-post-quantum-cryptography/"
         },
         {
           "date": "2026-12-07",
@@ -698,22 +573,6 @@
           "source": "QuSecure Press Releases",
           "title": "Upgrade to Post-Quantum Cryptography and Crypto-Agility Today: QuSecure Responds to NSA's Call for Immediate Transition",
           "url": "https://www.qusecure.com/qusecure-nsa-post-quantum-cryptography-transition"
-        },
-        {
-          "date": "2026-09-02",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "historical": true,
-          "matched_patterns": [
-            "readiness",
-            "crypto-agility"
-          ],
-          "observed_stage": "planning",
-          "observed_stage_label": "Planning",
-          "rank": 3,
-          "source": "QuSecure Press Releases",
-          "title": "QuSecure Delivers Field-Ready Post-Quantum Cryptography and Crypto-Agility for U.S. Army at Project Convergence Capstone 6",
-          "url": "https://www.qusecure.com/qusecure-army-project-convergence-capstone-6-trl-7/"
         }
       ],
       "type": "company"
@@ -1363,9 +1222,9 @@
     },
     {
       "confidence": "high",
-      "evidence_count": 12,
-      "historical_evidence_count": 6,
-      "latest_evidence_at": "2026-12-17",
+      "evidence_count": 13,
+      "historical_evidence_count": 7,
+      "latest_evidence_at": "2026-12-23",
       "name": "NSA",
       "priority": "high",
       "source_count": 6,
@@ -1373,6 +1232,21 @@
       "stage_label": "Planning",
       "stage_rank": 3,
       "supporting_evidence": [
+        {
+          "date": "2026-12-23",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "historical": true,
+          "matched_patterns": [
+            "crypto-agility"
+          ],
+          "observed_stage": "planning",
+          "observed_stage_label": "Planning",
+          "rank": 3,
+          "source": "QuSecure Press Releases",
+          "title": "QuSecure Crypto-Agility Platform Now Available Through GovSmart as Agencies Must Answer NSA Call to Accelerate PQC Migration",
+          "url": "https://www.qusecure.com/qusecure-govsmart-post-quantum-cryptography/"
+        },
         {
           "date": "2026-12-03",
           "date_confidence": "high",
@@ -1478,22 +1352,6 @@
           "source": "Quantum Zeitgeist",
           "title": "FinHarbor adopts NSA\u2019s post-quantum cryptography for core platform",
           "url": "https://quantumzeitgeist.com/post-quantum-cryptography-finharbor-adopts-core"
-        },
-        {
-          "date": "2026-12-07",
-          "date_confidence": "high",
-          "date_kind": "unknown",
-          "historical": true,
-          "matched_patterns": [
-            "post-quantum",
-            "cnsa 2.0"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "IonQ Technical Blog",
-          "title": "IonQ | The Post-Quantum Perimeter and How IonQ and Elisity Use \u201cZero Trust\u201d to Strengthen Enterprise Cybersecurity",
-          "url": "https://ionq.com/blog/the-post-quantum-perimeter-and-how-ionq-and-elisity-use-zero-trust-to-strengthen-enterprise-cybersecurity"
         }
       ],
       "type": "government"
@@ -2010,6 +1868,115 @@
         }
       ],
       "type": "standards"
+    },
+    {
+      "confidence": "high",
+      "evidence_count": 6,
+      "historical_evidence_count": 4,
+      "latest_evidence_at": "2026-12-18",
+      "name": "IonQ",
+      "priority": "high",
+      "source_count": 3,
+      "stage": "awareness",
+      "stage_label": "Awareness",
+      "stage_rank": 1,
+      "supporting_evidence": [
+        {
+          "date": "2026-12-18",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "pqc"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "Quantum Computing Report",
+          "title": "Help AG Partners with IonQ to Integrate PQC and QKD into Quantum 360 Managed Security Offering",
+          "url": "https://quantumcomputingreport.com/help-ag-partners-with-ionq-to-integrate-pqc-and-qkd-into-quantum-360-managed-security-offering"
+        },
+        {
+          "date": "2026-12-07",
+          "date_confidence": "high",
+          "date_kind": "unknown",
+          "historical": true,
+          "matched_patterns": [
+            "post-quantum",
+            "cnsa 2.0"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "IonQ Technical Blog",
+          "title": "IonQ | The Post-Quantum Perimeter and How IonQ and Elisity Use \u201cZero Trust\u201d to Strengthen Enterprise Cybersecurity",
+          "url": "https://ionq.com/blog/the-post-quantum-perimeter-and-how-ionq-and-elisity-use-zero-trust-to-strengthen-enterprise-cybersecurity"
+        },
+        {
+          "date": "2026-11-23",
+          "date_confidence": "high",
+          "date_kind": "unknown",
+          "historical": true,
+          "matched_patterns": [
+            "post-quantum",
+            "pqc"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "IonQ Technical Blog",
+          "title": "IonQ | PQC and QKD: What Mission Owners Need to Know About Quantum-Era Security",
+          "url": "https://ionq.com/blog/pqc-and-qkd-what-mission-owners-need-to-know-about-quantum-era-security"
+        },
+        {
+          "date": "2026-10-26",
+          "date_confidence": "high",
+          "date_kind": "unknown",
+          "historical": true,
+          "matched_patterns": [
+            "post-quantum",
+            "pqc",
+            "quantum-safe"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "IonQ Technical Blog",
+          "title": "IonQ | Leading with Proof: IonQ\u2019s Blueprint for Quantum-Safe Enterprise Security",
+          "url": "https://ionq.com/blog/leading-with-proof-ionqs-blueprint-for-quantum-safe-enterprise-security"
+        },
+        {
+          "date": "2026-09-16",
+          "date_confidence": "high",
+          "date_kind": "unknown",
+          "historical": true,
+          "matched_patterns": [
+            "pqc"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "IonQ Technical Blog",
+          "title": "IonQ | PQC Migration Timelines: The Four Clocks That Don't Agree",
+          "url": "https://ionq.com/blog/the-four-clocks-of-pqc-migration-and-why-they-dont-agree"
+        },
+        {
+          "date": "2026-09-08",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "quantum-safe"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "QuantumNews.ai",
+          "title": "IonQ and Congruity360 Execute $8.18 Million Commercial Quantum-Safe Network Agreement",
+          "url": "https://quantumcomputingreport.com/ionq-and-congruity360-execute-8-18-million-commercial-quantum-safe-network-agreement"
+        }
+      ],
+      "type": "company"
     },
     {
       "confidence": "medium",
@@ -2552,16 +2519,16 @@
   "summary": {
     "assessed": 25,
     "by_stage": {
-      "awareness": 9,
+      "awareness": 10,
       "inventory": 2,
       "not_assessed": 18,
-      "pilot": 6,
+      "pilot": 5,
       "planning": 7,
       "production": 1
     },
     "not_assessed": 18,
     "organizations": 43
   },
-  "updated_at": "2026-12-27T00:13:26.786316+00:00",
+  "updated_at": "2026-12-27T09:43:13.455985+00:00",
   "version": 1
 }
