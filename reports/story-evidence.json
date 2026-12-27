@@ -10012,6 +10012,87 @@
         }
       ]
     },
+    "https://eprint.iacr.org/2026/3624": {
+      "captures": [
+        {
+          "excerpts": [
+            "WPA3 uses Simultaneous Authentication of Equals (SAE), a Dragonfly-based password-authenticated key exchange whose elliptic-curve operations are vulnerable to Shor’s algorithm on a sufficiently capable quantum computer",
+            "This paper presents PQ-SAE, an experimental hybrid extension that adds Module-Lattice-Based Key-Encapsulation Mechanism (ML- KEM) to the SAE Commit exchange"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-25",
+              "report_date": "2026-12-26",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3624"
+            }
+          ],
+          "title": "PQ-SAE: A Hybrid Post-Quantum Handshake for WPA3-SAE"
+        }
+      ]
+    },
+    "https://eprint.iacr.org/2026/3625": {
+      "captures": [
+        {
+          "excerpts": [
+            "Ethereum's draft design for aggregating post-quantum attestations gives a committee aggregator 2.4 seconds after vote collection to prove and broadcast an aggregate of up to 2,048 hash-based signatures",
+            "A single proof over all votes cannot start until collection ends",
+            "An aggregator can save time by proving groups of votes as they arrive, but a group is fixed once its proof starts"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-25",
+              "report_date": "2026-12-26",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3625"
+            }
+          ],
+          "title": "StreamSig: Forecast-Free Streaming Aggregation of Post-Quantum Signatures for Ethereum"
+        }
+      ]
+    },
+    "https://eprint.iacr.org/2026/3637": {
+      "captures": [
+        {
+          "excerpts": [
+            "In the standardization and concrete parameter selection of lattice-based Fiat–Shamir signatures—such as ML-DSA (Dilithium), HAETAE, Gärtner's schemes, and Shuttle—security analyses routinely treat self-target..."
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-25",
+              "report_date": "2026-12-26",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3637"
+            }
+          ],
+          "title": "A Linear-Loss Reduction from Self-Target Problems to MLWE and better parameter condition"
+        }
+      ]
+    },
+    "https://eprint.iacr.org/2026/3640": {
+      "captures": [
+        {
+          "excerpts": [
+            "Post-quantum signatures can make quorum certificates expensive to transmit",
+            "QUASI is a recently introduced family of post-quantum aggregate signature protocols operating in a newly conceived regime: when honest parties already agree on a statement, each party authenticates only a few...",
+            "We introduce Reed, a Byzantine fault-tolerant state machine replication protocol that adapts QUASI and integrates it into consensus voting"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-25",
+              "report_date": "2026-12-26",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3640"
+            }
+          ],
+          "title": "Reed: Post-Quantum-Secure Byzantine Consensus via Coded Authentication"
+        }
+      ]
+    },
     "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0": {
       "captures": [
         {
@@ -18363,6 +18444,26 @@
         }
       ]
     },
+    "https://quantumcomputingreport.com/uscc-urges-congress-to-mandate-binding-federal-post-quantum-cryptography-migration": {
+      "captures": [
+        {
+          "excerpts": [
+            "The U.S.-China Economic and Security Review Commission's 2026 report urges Congress to mandate and fund an accelerated, binding federal migration to post-quantum cryptography",
+            "Citing severe agency readiness gaps and ongoing \"Harvest Now, Decrypt Later\" threats from China, the proposal recommends strict six-month progress certifications and PQC procurement requirements"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-26",
+              "report_date": "2026-12-26",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/uscc-urges-congress-to-mandate-binding-federal-post-quantum-cryptography-migration"
+            }
+          ],
+          "title": "USCC Urges Congress to Mandate Binding Federal Post-Quantum Cryptography Migration"
+        }
+      ]
+    },
     "https://quantumcomputingreport.com/ustc-demonstrates-123-qubit-ultracold-atom-optical-lattice-processor-using-spin-selective-orbit-qubits": {
       "captures": [
         {
@@ -18450,6 +18551,26 @@
             }
           ],
           "title": "VTT Launches €500 Million ($541.4 Million USD) Kvanttinova Chip and Quantum Hub in Espoo Alongside Finnish EU Semiconductor Push"
+        }
+      ]
+    },
+    "https://quantumcomputingreport.com/waseda-riken-and-nict-couple-over-100-individually-addressable-atoms-to-a-single-optical-nanofiber": {
+      "captures": [
+        {
+          "excerpts": [
+            "This architecture achieves long trap lifetimes without active cooling and enables site-resolved single-atom addressing, offering a promising platform for distributed quantum computing and waveguide QED",
+            "Researchers from Waseda University, RIKEN, and NICT have coupled an average of 155 individually addressable cesium atoms to a single optical nanofiber using holographic optical tweezers"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-26",
+              "report_date": "2026-12-26",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/waseda-riken-and-nict-couple-over-100-individually-addressable-atoms-to-a-single-optical-nanofiber"
+            }
+          ],
+          "title": "Waseda, RIKEN, and NICT Couple Over 100 Individually Addressable Atoms to a Single Optical Nanofiber"
         }
       ]
     },
