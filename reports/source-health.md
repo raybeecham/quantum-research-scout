@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-28 19:45 UTC_
+_Updated 2026-12-28 20:45 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -32,7 +32,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Atom Computing News and Research | watch | 100% | 0 | 0 | 2026-12-28 | 2026-12-15 | fresh | 🟢 healthy |
 | BSI Germany Quantum-Safe Guidance | watch | 100% | 0 | 0 | 2026-12-28 | 2026-10-21 | reference | 🟢 healthy |
 | Booz Allen Quantum and PQC | watch | 100% | 0 | 0 | 2026-12-28 | 2026-09-29 | stale | 🟢 healthy |
-| CISA Cybersecurity Advisories | rss | 98% | 0 | 0 | 2026-12-28 | 2026-12-23 | fresh | 🟢 healthy |
+| CISA Cybersecurity Advisories | rss | 98% | 0 | 0 | 2026-12-28 | 2026-12-28 | fresh | 🟢 healthy |
 | Cisco Quantum-Safe Updates | watch | 100% | 0 | 0 | 2026-12-28 | 2026-12-22 | fresh | 🟢 healthy |
 | Cloud and Edge Infrastructure Patents | patent | 100% | 0 | 0 | 2026-12-28 | 2026-12-24 | fresh | 🟢 healthy |
 | Cloudflare Blog | rss | 100% | 0 | 0 | 2026-12-28 | 2026-12-23 | fresh | 🟢 healthy |
@@ -95,7 +95,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | QuSecure Press Releases | watch | 100% | 0 | 0 | 2026-12-28 | 2026-12-23 | fresh | 🟢 healthy |
 | Quantinuum News | url | 100% | 0 | 0 | 2026-12-28 | 2026-12-15 | fresh | 🟢 healthy |
 | Quantum Computing Patents | patent | 92% | 0 | 0 | 2026-12-28 | 2026-12-24 | fresh | 🟢 healthy |
-| Quantum Computing Report | rss | 98% | 0 | 0 | 2026-12-28 | 2026-12-27 | fresh | 🟢 healthy |
+| Quantum Computing Report | rss | 98% | 0 | 0 | 2026-12-28 | 2026-12-28 | fresh | 🟢 healthy |
 | Quantum Zeitgeist | rss | 99% | 0 | 0 | 2026-12-28 | 2026-12-28 | fresh | 🟢 healthy |
 | SandboxAQ Blog | url | 100% | 0 | 0 | 2026-12-28 | 2026-12-17 | fresh | 🟢 healthy |
 | Strategic AI Systems Patents | patent | 99% | 0 | 0 | 2026-12-28 | 2026-12-24 | fresh | 🟢 healthy |
