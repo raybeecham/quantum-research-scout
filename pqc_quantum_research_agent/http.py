@@ -157,16 +157,20 @@ class HttpClient:
         url: str,
         payload: dict[str, Any],
         headers: dict[str, str] | None = None,
+        timeout_seconds: float | None = None,
     ) -> tuple[str, str]:
         last_error: Exception | None = None
         request_headers = {"Content-Type": "application/json", **(headers or {})}
+        # A slow provider (USAspending's award search) can get a longer read
+        # window per call without slowing every other source.
+        timeout = timeout_seconds if timeout_seconds else self.timeout_seconds
         for attempt in range(self.retries + 1):
             try:
                 response = self.session.post(
                     url,
                     json=payload,
                     headers=request_headers,
-                    timeout=self.timeout_seconds,
+                    timeout=timeout,
                 )
                 response.raise_for_status()
                 response.encoding = _best_response_encoding(response)

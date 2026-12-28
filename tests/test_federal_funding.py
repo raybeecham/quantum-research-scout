@@ -17,14 +17,21 @@ class FakeFundingClient:
         self.post_calls: list[tuple[str, dict]] = []
         self.get_calls: list[tuple[str, dict]] = []
         self.sam_total_records = 0
+        self.post_timeouts: list[float | None] = []
+        self.usaspending_failures = 0
 
     def post_text(
         self,
         url: str,
         payload: dict,
         headers: dict | None = None,
+        timeout_seconds: float | None = None,
     ) -> tuple[str, str]:
         self.post_calls.append((url, payload))
+        self.post_timeouts.append(timeout_seconds)
+        if self.usaspending_failures and "usaspending" in url:
+            self.usaspending_failures -= 1
+            raise RuntimeError("Failed to post to usaspending: Read timed out.")
         if "usaspending" in url:
             return (
                 json.dumps(
@@ -549,6 +556,52 @@ class FederalFundingTests(unittest.TestCase):
             "agency_domain_inference",
             quarantined[0]["admission"]["reason_codes"],
         )
+
+    def _usaspending_only_config(self, query_count: int) -> dict:
+        return {
+            "enabled": True,
+            "lookback_days": 365,
+            "usaspending": {
+                "endpoint": "https://api.usaspending.gov/search",
+                "award_type_codes": ["A"],
+                "timeout_seconds": 60,
+                "stop_after_consecutive_failures": 2,
+            },
+            "grants_gov": {"enabled": False},
+            "sam_gov": {"enabled": False},
+            "queries": [
+                {"name": f"Mission {index}", "keyword": f"Mission {index}"}
+                for index in range(query_count)
+            ],
+        }
+
+    def test_usaspending_uses_its_configured_timeout(self) -> None:
+        client = FakeFundingClient()
+        collect_federal_funding(client, self._usaspending_only_config(2), 20)
+
+        self.assertEqual(client.post_timeouts, [60.0, 60.0])
+
+    def test_usaspending_stops_after_consecutive_failures(self) -> None:
+        client = FakeFundingClient()
+        client.usaspending_failures = 10
+        result = collect_federal_funding(client, self._usaspending_only_config(5), 20)
+
+        self.assertEqual(len(client.post_calls), 2)
+        self.assertEqual(
+            [warning.source_name for warning in result.warnings],
+            [f"USAspending · Mission {index}" for index in range(5)],
+        )
+        self.assertTrue(all(w.source_type == "federal_award" for w in result.warnings))
+        self.assertIn("skipped after 2 consecutive", result.warnings[4].message)
+
+    def test_one_slow_usaspending_query_does_not_skip_the_rest(self) -> None:
+        client = FakeFundingClient()
+        client.usaspending_failures = 1
+        result = collect_federal_funding(client, self._usaspending_only_config(4), 20)
+
+        self.assertEqual(len(client.post_calls), 4)
+        self.assertEqual(len(result.warnings), 1)
+        self.assertEqual(result.warnings[0].source_name, "USAspending · Mission 0")
 
 
 if __name__ == "__main__":

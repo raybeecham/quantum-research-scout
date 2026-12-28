@@ -184,6 +184,11 @@ federal_funding:
     enabled: true
     endpoint: "https://api.usaspending.gov/api/v2/search/spending_by_award/"
     max_items_per_query: 20
+    # The award search can answer slower than the shared 20s read timeout.
+    # After this many queries in a row fail, the rest are recorded as blind
+    # spots without a request, so an outage stays well inside the job timeout.
+    timeout_seconds: 60
+    stop_after_consecutive_failures: 2
   grants_gov:
     enabled: true
     endpoint: "https://api.grants.gov/v1/api/search2"
