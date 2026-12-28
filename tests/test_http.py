@@ -42,6 +42,21 @@ class HttpClientTests(unittest.TestCase):
         self.assertNotIn(key, resolved_url)
         self.assertIn("limit=1", resolved_url)
 
+    def test_post_timeout_override_applies_to_that_call_only(self) -> None:
+        response = requests.Response()
+        response.status_code = 200
+        response.url = "https://api.usaspending.gov/search"
+        response._content = b"{}"
+        post = Mock(return_value=response)
+        client = HttpClient("test", timeout_seconds=20, retries=0)
+        client.session.post = post  # type: ignore[method-assign]
+
+        client.post_text("https://api.usaspending.gov/search", {}, timeout_seconds=60)
+        client.post_text("https://api.usaspending.gov/search", {})
+
+        self.assertEqual(post.call_args_list[0].kwargs["timeout"], 60)
+        self.assertEqual(post.call_args_list[1].kwargs["timeout"], 20)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -471,6 +471,15 @@ def _collect_usaspending_awards(
     )
     max_items = int(provider.get("max_items_per_query", max_items_per_source))
     start_date, end_date = _funding_date_range(funding_config)
+    # USAspending's keyword award search sometimes takes longer than the shared
+    # 20 second read timeout (Dec 10 and Dec 27 daily briefings). A longer
+    # per-call window absorbs those slow answers; the consecutive-failure stop
+    # keeps a real outage from multiplying that window across every query.
+    post_kwargs: dict[str, float] = {}
+    if provider.get("timeout_seconds"):
+        post_kwargs["timeout_seconds"] = float(provider["timeout_seconds"])
+    stop_after_failures = max(1, int(provider.get("stop_after_consecutive_failures", 2)))
+    consecutive_failures = 0
     result = CollectionResult()
     seen: set[str] = set()
     fields = [
@@ -505,14 +514,28 @@ def _collect_usaspending_awards(
             "order": "desc",
             "subawards": False,
         }
+        if consecutive_failures >= stop_after_failures:
+            # Every USAspending query is a critical source, so the run is
+            # already blocked; skipping saves minutes against the job timeout.
+            result.warnings.append(
+                SourceWarning(
+                    query_name,
+                    "federal_award",
+                    f"USAspending skipped after {consecutive_failures} consecutive failed queries",
+                    endpoint,
+                )
+            )
+            continue
         try:
             response_text, resolved_url = client.post_text(
                 endpoint,
                 payload,
                 headers={"Accept": "application/json"},
+                **post_kwargs,
             )
             response = json.loads(response_text)
         except (RuntimeError, json.JSONDecodeError, TypeError) as exc:
+            consecutive_failures += 1
             result.warnings.append(
                 SourceWarning(
                     query_name,
@@ -522,6 +545,7 @@ def _collect_usaspending_awards(
                 )
             )
             continue
+        consecutive_failures = 0
         for award in response.get("results", []) if isinstance(response, dict) else []:
             if not isinstance(award, dict):
                 continue
