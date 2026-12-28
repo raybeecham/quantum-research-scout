@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-27 00:13 UTC_
+_Updated 2026-12-28 04:20 UTC_
 
 Signals are deduplicated across retained reports and preserved in `signals.json` as the durable evidence ledger.
 
@@ -14,9 +14,9 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 | Quantum Sensing | ↗️ rising (3 vs 1) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-16 | 63 |
 | Standards / Government | ↗️ rising (3 vs 2) | 🔴 critical | high | 🎯 actionable | 2026-07-21 | 2026-12-26 | 108 |
 | AI Security | ↘️ declining (1 vs 2) | 🔴 critical | high | 👁️ watching | 2026-07-01 | 2026-12-23 | 45 |
-| PQC / Crypto Agility | ↘️ declining (23 vs 40) | 🔴 critical | high | 👁️ watching | 2026-06-21 | 2026-12-26 | 532 |
-| QEC / Fault Tolerance | ↘️ declining (5 vs 8) | 🔴 critical | high | 👁️ watching | 2026-06-23 | 2026-12-21 | 170 |
-| Quantum Hardware | ↘️ declining (13 vs 22) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-26 | 522 |
+| PQC / Crypto Agility | ↘️ declining (25 vs 38) | 🔴 critical | high | 👁️ watching | 2026-06-21 | 2026-12-27 | 535 |
+| QEC / Fault Tolerance | ↘️ declining (3 vs 6) | 🔴 critical | high | 👁️ watching | 2026-06-23 | 2026-12-27 | 171 |
+| Quantum Hardware | ↘️ declining (14 vs 21) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-27 | 524 |
 | Quantum Software / Tooling | ↘️ declining (3 vs 11) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-25 | 155 |
 | Patent Intelligence | ↘️ declining (2 vs 8) | 🔴 critical | high | 💤 stale | 2026-12-02 | 2026-12-09 | 10 |
 | Vendor / Industry | ↗️ rising (1 vs 0) | 🟡 medium | low | 💤 stale | 2026-12-10 | 2026-12-10 | 1 |
@@ -70,33 +70,33 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 - Organizations/sources: The Quantum Insider, Quantum Zeitgeist, QuantumNews.ai, Quantum Computing Report, IACR ePrint
 - Recommended follow-up: Validate standards alignment and look for concrete migration, inventory, and deployment evidence.
 - Recent supporting evidence:
+  - 2026-12-27 — [2027 Predictions: Frontier AI will turn cryptographic resilience into a boardroom priority](https://pqshield.com/2027-predictions-frontier-ai-will-turn-cryptographic-resilience-into-a-boardroom-priority) (PQShield, score 100)
+  - 2026-12-27 — [Cryptography Consulting Releases Post-Quantum Transition Guide](https://quantumzeitgeist.com/cryptography-consulting-transition-guide-post-quantum) (Quantum Zeitgeist, score 55)
+  - 2026-12-27 — [Vellore Institute of Technology tests quantum-safe Wi-Fi handshake](https://quantumzeitgeist.com/quantum-safe-wi-fi-vellore-technology) (Quantum Zeitgeist, score 55)
   - 2026-12-26 — [X25519MLKEM768 gains quantum-safe support across six endpoints tested](https://quantumzeitgeist.com/sonicium-quantum-x25519mlkem768-gains-safe-support) (Quantum Zeitgeist, score 97)
   - 2026-12-26 — [RaCSS uses rank metric for smaller keys in post-quantum crypto](https://quantumzeitgeist.com/south-florida-rank-metric-racss-uses) (Quantum Zeitgeist, score 55)
-  - 2026-12-25 — [EU lawmakers want faster quantum-safe move after OpenAI and Anthropic findings](https://quantumzeitgeist.com/eu-parliament-post-quantum-openai-anthropic) (Quantum Zeitgeist, score 83)
-  - 2026-12-25 — [Fujitsu sets 2029 target for post-quantum cryptography across its products](https://quantumzeitgeist.com/fujitsu-post-quantum-cryptography-2029-roadmap) (Quantum Zeitgeist, score 55)
-  - 2026-12-24 — [Cryptosec, a Post-Quantum Institute brand, names Ivezic as CEO](https://quantumzeitgeist.com/post-quantum-institute-cryptosec-brand-ivezic) (Quantum Zeitgeist, score 55)
 
 ## QEC / Fault Tolerance
 
 - Organizations/sources: Quantum Zeitgeist, Quantum Computing Report, arXiv RSS quant-ph, The Quantum Insider, QuantumNews.ai
 - Recommended follow-up: Track logical error rates, code overhead, decoder performance, and hardware demonstrations.
 - Recent supporting evidence:
+  - 2026-12-27 — [New algorithm could speed real-time decoding of atom loss in qubits](https://quantumzeitgeist.com/timeleap-decoder-for-atom-loss-in-qubits) (Quantum Zeitgeist, score 65)
   - 2026-12-21 — [Google backs early fault-tolerant quantum algorithms with awards up to $100k](https://quantumzeitgeist.com/google-quantum-low-resource-algorithms-challenges) (Quantum Zeitgeist, score 122)
   - 2026-12-21 — [IBM Silicon Spin Qubit Team Demonstrates Multi-Code QEC and Sub-ppm Repetition Codes on 18-Qubit Processor](https://quantumcomputingreport.com/ibm-silicon-spin-qubit-team-demonstrates-multi-code-qec-and-sub-ppm-repetition-codes-on-18-qubit-processor) (Quantum Computing Report, score 74)
   - 2026-12-18 — [‘Diting’ decoder cuts quantum logic errors by roughly 20% at d=](https://quantumzeitgeist.com/diting-decoder-reduces-quantum-logic-errors) (Quantum Zeitgeist, score 97)
   - 2026-12-18 — [Quantum error correction shows coherence scales quartically with qubits](https://quantumzeitgeist.com/universite-grenoble-qec-coherence-scales-quartically) (Quantum Zeitgeist, score 84)
-  - 2026-12-15 — [Quantum Art Unveils Clifford Compiler Compressing Arbitrary Operations to Four or Fewer Multiqubit Gates](https://quantumcomputingreport.com/quantum-art-unveils-clifford-compiler-compressing-arbitrary-operations-to-four-or-fewer-multiqubit-gates) (Quantum Computing Report, score 103)
 
 ## Quantum Hardware
 
 - Organizations/sources: Quantum Zeitgeist, The Quantum Insider, QuantumNews.ai, Quantum Computing Report, arXiv RSS quant-ph
 - Recommended follow-up: Compare scaling claims with error rates, manufacturability, integration, and delivered systems.
 - Recent supporting evidence:
+  - 2026-12-27 — [New algorithm cuts error rates in neutral-atom quantum error correction](https://quantumzeitgeist.com/carnegie-mellon-error-rates-algorithm-cuts) (Quantum Zeitgeist, score 64)
+  - 2026-12-27 — [Fault tolerance road map separates quantum needs from hardware limits now](https://quantumzeitgeist.com/fault-tolerant-quantum-computing-roadmap-hardware-limits) (Quantum Zeitgeist, score 50)
   - 2026-12-26 — [Sixteen-qubit simulations reveal protected currents in perturbed systems](https://quantumzeitgeist.com/quantum-cellular-automata-sixteen-qubit-simulations-currents) (Quantum Zeitgeist, score 59)
   - 2026-12-25 — [Northrop Grumman chip switches qubits in 5.6 nanoseconds but disturbs neighbours](https://quantumzeitgeist.com/northrop-grumman-soliton-dac-transmon-qubits) (Quantum Zeitgeist, score 39)
   - 2026-12-25 — [Photonic chip finds the right item in a quantum search 99.77% of the time](https://quantumzeitgeist.com/grover-search-photonic-chip-deterministic) (Quantum Zeitgeist, score 32)
-  - 2026-12-24 — [Particle collisions can be read from noisy quantum simulations, at a steep price](https://quantumzeitgeist.com/quantum-simulations-scattering-phases-noise-extraction) (Quantum Zeitgeist, score 63)
-  - 2026-12-24 — [Sturdier quantum state transfer comes at the cost of speed](https://quantumzeitgeist.com/umd-quantum-state-transfer-robustness-bounds) (Quantum Zeitgeist, score 50)
 
 ## Quantum Software / Tooling
 

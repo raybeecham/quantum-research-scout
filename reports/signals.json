@@ -5215,12 +5215,39 @@
           "source": "Quantum Zeitgeist",
           "title": "X25519MLKEM768 gains quantum-safe support across six endpoints tested",
           "url": "https://quantumzeitgeist.com/sonicium-quantum-x25519mlkem768-gains-safe-support"
+        },
+        {
+          "date": "2026-12-27",
+          "key": "https://quantumzeitgeist.com/cryptography-consulting-transition-guide-post-quantum",
+          "report": "2026-12/2026-12-27-digest.md",
+          "score": 55,
+          "source": "Quantum Zeitgeist",
+          "title": "Cryptography Consulting Releases Post-Quantum Transition Guide",
+          "url": "https://quantumzeitgeist.com/cryptography-consulting-transition-guide-post-quantum"
+        },
+        {
+          "date": "2026-12-27",
+          "key": "https://quantumzeitgeist.com/quantum-safe-wi-fi-vellore-technology",
+          "report": "2026-12/2026-12-27-digest.md",
+          "score": 55,
+          "source": "Quantum Zeitgeist",
+          "title": "Vellore Institute of Technology tests quantum-safe Wi-Fi handshake",
+          "url": "https://quantumzeitgeist.com/quantum-safe-wi-fi-vellore-technology"
+        },
+        {
+          "date": "2026-12-27",
+          "key": "https://pqshield.com/2027-predictions-frontier-ai-will-turn-cryptographic-resilience-into-a-boardroom-priority",
+          "report": "2026-12/2026-12-27-digest.md",
+          "score": 100,
+          "source": "PQShield",
+          "title": "2027 Predictions: Frontier AI will turn cryptographic resilience into a boardroom priority",
+          "url": "https://pqshield.com/2027-predictions-frontier-ai-will-turn-cryptographic-resilience-into-a-boardroom-priority"
         }
       ],
       "first_seen": "2026-06-21",
       "follow_up": "Validate standards alignment and look for concrete migration, inventory, and deployment evidence.",
       "importance": "critical",
-      "latest_seen": "2026-12-26",
+      "latest_seen": "2026-12-27",
       "momentum": "declining",
       "organizations": [
         "The Quantum Insider",
@@ -5229,8 +5256,8 @@
         "Quantum Computing Report",
         "IACR ePrint"
       ],
-      "prior_count": 40,
-      "recent_count": 23,
+      "prior_count": 38,
+      "recent_count": 25,
       "status": "watching"
     },
     "Patent Intelligence": {
@@ -6874,12 +6901,21 @@
           "source": "Quantum Zeitgeist",
           "title": "Google backs early fault-tolerant quantum algorithms with awards up to $100k",
           "url": "https://quantumzeitgeist.com/google-quantum-low-resource-algorithms-challenges"
+        },
+        {
+          "date": "2026-12-27",
+          "key": "https://quantumzeitgeist.com/timeleap-decoder-for-atom-loss-in-qubits",
+          "report": "2026-12/2026-12-27-digest.md",
+          "score": 65,
+          "source": "Quantum Zeitgeist",
+          "title": "New algorithm could speed real-time decoding of atom loss in qubits",
+          "url": "https://quantumzeitgeist.com/timeleap-decoder-for-atom-loss-in-qubits"
         }
       ],
       "first_seen": "2026-06-23",
       "follow_up": "Track logical error rates, code overhead, decoder performance, and hardware demonstrations.",
       "importance": "critical",
-      "latest_seen": "2026-12-21",
+      "latest_seen": "2026-12-27",
       "momentum": "declining",
       "organizations": [
         "Quantum Zeitgeist",
@@ -6888,8 +6924,8 @@
         "The Quantum Insider",
         "QuantumNews.ai"
       ],
-      "prior_count": 8,
-      "recent_count": 5,
+      "prior_count": 6,
+      "recent_count": 3,
       "status": "watching"
     },
     "Quantum Hardware": {
@@ -11592,12 +11628,30 @@
           "source": "Quantum Zeitgeist",
           "title": "Sixteen-qubit simulations reveal protected currents in perturbed systems",
           "url": "https://quantumzeitgeist.com/quantum-cellular-automata-sixteen-qubit-simulations-currents"
+        },
+        {
+          "date": "2026-12-27",
+          "key": "https://quantumzeitgeist.com/fault-tolerant-quantum-computing-roadmap-hardware-limits",
+          "report": "2026-12/2026-12-27-digest.md",
+          "score": 50,
+          "source": "Quantum Zeitgeist",
+          "title": "Fault tolerance road map separates quantum needs from hardware limits now",
+          "url": "https://quantumzeitgeist.com/fault-tolerant-quantum-computing-roadmap-hardware-limits"
+        },
+        {
+          "date": "2026-12-27",
+          "key": "https://quantumzeitgeist.com/carnegie-mellon-error-rates-algorithm-cuts",
+          "report": "2026-12/2026-12-27-digest.md",
+          "score": 64,
+          "source": "Quantum Zeitgeist",
+          "title": "New algorithm cuts error rates in neutral-atom quantum error correction",
+          "url": "https://quantumzeitgeist.com/carnegie-mellon-error-rates-algorithm-cuts"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Compare scaling claims with error rates, manufacturability, integration, and delivered systems.",
       "importance": "critical",
-      "latest_seen": "2026-12-26",
+      "latest_seen": "2026-12-27",
       "momentum": "declining",
       "organizations": [
         "Quantum Zeitgeist",
@@ -11606,8 +11660,8 @@
         "Quantum Computing Report",
         "arXiv RSS quant-ph"
       ],
-      "prior_count": 22,
-      "recent_count": 13,
+      "prior_count": 21,
+      "recent_count": 14,
       "status": "watching"
     },
     "Quantum Networking": {
@@ -17026,6 +17080,6 @@
       "status": "stale"
     }
   },
-  "updated_at": "2026-12-27T00:13:25.670289+00:00",
+  "updated_at": "2026-12-28T04:20:02.129105+00:00",
   "version": 1
 }

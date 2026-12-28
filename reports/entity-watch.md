@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Alerts](alerts.md)
 
-_Updated 2026-12-27 09:43 UTC_
+_Updated 2026-12-28 04:20 UTC_
 
 ## Organizations
 
@@ -15,8 +15,8 @@ _Updated 2026-12-27 09:43 UTC_
 | IonQ | ↘️ declining (0 vs 2) | 🟠 high | quiet | 2026-06-22 | 2026-12-18 | 47 | 7 |
 | QuSecure | ➡️ stable (4 vs 3) | 🟠 high | active | 2026-07-07 | 2026-12-23 | 39 | 20 |
 | Cisco | ↗️ rising (2 vs 1) | 🟠 high | active | 2026-03-25 | 2026-12-22 | 29 | 1 |
+| PQShield | ↗️ rising (4 vs 2) | 🟠 high | active | 2026-07-03 | 2026-12-27 | 24 | 0 |
 | Keyfactor | ↘️ declining (1 vs 2) | 🟠 high | active | 2026-07-06 | 2026-12-22 | 23 | 5 |
-| PQShield | ↗️ rising (3 vs 2) | 🟠 high | active | 2026-07-03 | 2026-12-22 | 23 | 0 |
 | Cloudflare | ↗️ rising (1 vs 0) | 🟠 high | active | 2026-06-23 | 2026-12-23 | 21 | 0 |
 | Quantinuum | ➡️ stable (0 vs 0) | 🟠 high | quiet | 2026-06-22 | 2026-12-07 | 20 | 0 |
 | Fortanix | ➡️ stable (0 vs 0) | 🟠 high | quiet | 2025-05-06 | 2026-12-03 | 17 | 17 |
@@ -55,15 +55,15 @@ _Updated 2026-12-27 09:43 UTC_
 
 | Watch item | Momentum | Priority | Status | First seen | Latest seen | Evidence | Historical |
 |---|---|---|---|---|---|---:|---:|
-| Quantum error correction | ↘️ declining (1 vs 3) | 🔴 critical | active | 2026-06-23 | 2026-12-21 | 75 | 0 |
-| Logical qubits | ↘️ declining (1 vs 5) | 🔴 critical | active | 2026-03-16 | 2026-12-21 | 51 | 1 |
+| Quantum error correction | ↘️ declining (2 vs 3) | 🔴 critical | active | 2026-06-23 | 2026-12-27 | 76 | 0 |
+| Logical qubits | ↘️ declining (1 vs 4) | 🔴 critical | active | 2026-03-16 | 2026-12-21 | 51 | 1 |
 | Crypto-agility | ↘️ declining (1 vs 3) | 🔴 critical | active | 2025-08-06 | 2026-12-23 | 46 | 22 |
 | ML-DSA | ↗️ rising (1 vs 0) | 🔴 critical | active | 2026-06-29 | 2026-12-22 | 10 | 2 |
 | ML-KEM | ➡️ stable (1 vs 1) | 🔴 critical | active | 2026-09-21 | 2026-12-22 | 10 | 3 |
 | CNSA 2.0 | ➡️ stable (0 vs 0) | 🔴 critical | quiet | 2026-12-07 | 2026-12-07 | 1 | 1 |
 | Quantum key distribution | ↘️ declining (0 vs 3) | 🟠 high | quiet | 2026-06-29 | 2026-12-19 | 42 | 3 |
 | Quantum networking | ↗️ rising (1 vs 0) | 🟠 high | active | 2026-07-16 | 2026-12-24 | 27 | 0 |
-| Hybrid TLS | ↘️ declining (0 vs 1) | 🟠 high | quiet | 2026-10-08 | 2026-12-13 | 2 | 0 |
+| Hybrid TLS | ➡️ stable (0 vs 0) | 🟠 high | quiet | 2026-10-08 | 2026-12-13 | 2 | 0 |
 | Quantum sensing | ↘️ declining (0 vs 1) | 🟡 medium | quiet | 2026-06-24 | 2026-12-15 | 20 | 1 |
 
 **Configured, awaiting evidence (1):** SLH-DSA
@@ -103,7 +103,7 @@ _Updated 2026-12-27 09:43 UTC_
 | Microsoft Quantum | covered | 1 | 3 |
 | Open Quantum Safe | covered | 1 | 4 |
 | PQCA | covered | 2 | 11 |
-| PQShield | covered | 1 | 23 |
+| PQShield | covered | 1 | 24 |
 | PsiQuantum | covered | 1 | 6 |
 | QuEra | covered | 1 | 17 |
 | QuSecure | covered | 1 | 39 |

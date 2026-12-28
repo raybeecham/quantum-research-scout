@@ -4,7 +4,7 @@
 
 [Readiness Scorecards](readiness.md) · [Entity Watch](entity-watch.md) · [Report Index](README.md)
 
-_Updated 2026-12-27 09:43 UTC_
+_Updated 2026-12-28 04:20 UTC_
 
 Tracking **15 milestones**: 6 completed, 1 due within 90 days, 3 overdue.
 

@@ -4,11 +4,11 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-27 00:13 UTC_
+_Updated 2026-12-28 04:20 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 50 | 1 | 11 | 11 | 28 |
+| 50 | 0 | 11 | 11 | 28 |
 
 ## 🔴 Critical theme: AI Security
 
@@ -77,14 +77,14 @@ _Updated 2026-12-27 00:13 UTC_
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 72.8% reliability with 18 warning day(s).
+- 🔴 71.3% reliability with 19 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🔴 Source failing: ETSI Quantum Standards News
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 56.4% reliability with 30 warning day(s).
+- 🔴 55.3% reliability with 31 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🟠 Actionable signal: Quantum Networking
@@ -190,7 +190,7 @@ _Updated 2026-12-27 00:13 UTC_
 - The latest dated item is from 2026-11-19; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: Department of War Strategic Technology Releases 🆕
+## 🟡 Source stale: Department of War Strategic Technology Releases
 
 - Severity: **medium**
 - Status: **stale**
