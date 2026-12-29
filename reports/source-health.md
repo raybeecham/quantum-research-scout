@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-29 15:45 UTC_
+_Updated 2026-12-29 16:47 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -81,7 +81,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | NIST Cybersecurity Insights | watch | 100% | 0 | 0 | 2026-12-29 | 2026-12-09 | stale | 🟢 healthy |
 | NIST Post-Quantum Cryptography Project | watch | 100% | 0 | 0 | 2026-12-29 | 2025-03-07 | reference | 🟢 healthy |
 | NIST Research News | watch | 100% | 0 | 0 | 2026-12-29 | 2026-12-08 | stale | 🟢 healthy |
-| NSF Strategic Science and Technology Missions | watch | 100% | 0 | 0 | 2026-12-29 | 2026-12-14 | fresh | 🟢 healthy |
+| NSF Strategic Science and Technology Missions | watch | 100% | 0 | 0 | 2026-12-29 | 2026-12-14 | stale | 🟢 healthy |
 | Open Quantum Safe | rss | 100% | 0 | 0 | 2026-12-29 | 2026-12-09 | stale | 🟢 healthy |
 | OpenSSL Library Releases | rss | 100% | 0 | 0 | 2026-12-29 | 2026-12-01 | fresh | 🟢 healthy |
 | PQCA Blog and News | rss | 100% | 0 | 0 | 2026-12-29 | 2026-12-17 | fresh | 🟢 healthy |
@@ -100,7 +100,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | SandboxAQ Blog | url | 100% | 0 | 0 | 2026-12-29 | 2026-12-17 | fresh | 🟢 healthy |
 | Strategic AI Systems Patents | patent | 99% | 0 | 0 | 2026-12-29 | 2026-12-24 | fresh | 🟢 healthy |
 | Thales Cybersecurity Blog | url | 100% | 0 | 0 | 2026-12-29 | 2026-12-22 | fresh | 🟢 healthy |
-| The Quantum Insider | rss | 100% | 0 | 0 | 2026-12-29 | 2026-12-29 | fresh | 🟢 healthy |
+| The Quantum Insider | rss | 100% | 0 | 0 | 2026-12-29 | 2026-12-29 | fresh | 🔴 failing |
 | Trail of Bits Cryptography | rss | 100% | 0 | 0 | 2026-12-29 | 2026-12-23 | fresh | 🟢 healthy |
 | USAspending · AI Forge | federal_award | 100% | 0 | 0 | 2026-12-29 | 2026-09-28 | stale | 🟢 healthy |
 | USAspending · Advanced Computing | federal_award | 100% | 0 | 0 | 2026-12-29 | 2026-12-21 | fresh | 🟢 healthy |
@@ -134,7 +134,7 @@ RSS and API are measured separately. Standby means no API request was made; work
 ## Operational Coverage
 
 - Coverage status: **WATCH**
-- Healthy sources: **100** of **108**
+- Healthy sources: **99** of **108**
 - Partial-coverage sources: **3**
 - Critical sources failing: **0**
 - Partial coverage: ENISA Cryptography and PQC, arXiv RSS cs.CR, arXiv RSS quant-ph
