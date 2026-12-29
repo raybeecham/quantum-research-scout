@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T17:45:30.270797+00:00",
+  "updated_at": "2026-12-29T18:45:56.143484+00:00",
   "records": {
     "https://pqshield.com/explainer-articles/pqc-to-existing-embedded-products": {
       "page_url": "https://pqshield.com/explainer-articles/pqc-to-existing-embedded-products",
@@ -572,11 +572,6 @@
       "status": "unavailable",
       "fetched_at": "2026-12-28T21:46:16.527568+00:00"
     },
-    "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide": {
-      "page_url": "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide",
-      "status": "unavailable",
-      "fetched_at": "2026-12-28T17:45:53.781746+00:00"
-    },
     "https://eprint.iacr.org/2026/3543": {
       "image_url": "https://eprint.iacr.org/img/iacrlogo.png",
       "page_url": "https://eprint.iacr.org/2026/3543",
@@ -896,6 +891,17 @@
       "page_url": "https://live.paloaltonetworks.com/t5/community-blogs/ga-announcement-prisma-sase-and-prisma-airs-ai-gateway/ba-p/1435010",
       "status": "failed",
       "fetched_at": "2026-12-29T01:46:01.800068+00:00"
+    },
+    "https://www.war.gov/News/News-Stories/Article/Article/4686845/modern-technology-supports-historic-horse-cavalry-detachment-mission": {
+      "page_url": "https://www.war.gov/News/News-Stories/Article/Article/4686845/modern-technology-supports-historic-horse-cavalry-detachment-mission",
+      "fetched_at": "2026-12-29T18:45:56.143484+00:00",
+      "status": "failed",
+      "reason": "http_403"
+    },
+    "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide": {
+      "page_url": "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide",
+      "fetched_at": "2026-12-29T18:45:56.143484+00:00",
+      "status": "unavailable"
     }
   }
 }
