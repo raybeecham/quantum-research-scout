@@ -6880,6 +6880,170 @@
         }
       ]
     },
+    "https://arxiv.org/abs/2612.41458": {
+      "captures": [
+        {
+          "excerpts": [
+            "Legislative initiatives have proposed explicit shutdown capabilities for frontier AI models, while the EU AI Act already provides for human interruption of high-risk AI systems through a stop button or similar safe...",
+            "The command that activates such a switch is a high-value target, and its authentication must remain secure even against an adversary aided by advanced AI"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-28",
+              "report_date": "2026-12-29",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.41458"
+            }
+          ],
+          "title": "Unconditionally Secure Authentication for AI Emergency Shutdown Commands"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.41462": {
+      "captures": [
+        {
+          "excerpts": [
+            "Indirect prompt injection lets an attacker redirect an LLM agent by planting unauthorized instructions in content the agent reads",
+            "Dual LLM designs defend against this attack by preventing untrusted content from reaching the planner LLM",
+            "However, these designs can cost utility as the planner is less able to adapt to external information"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-28",
+              "report_date": "2026-12-29",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.41462"
+            }
+          ],
+          "title": "Say More (or Less): Balancing Utility and Security in Dual LLM Prompt Injection Defenses"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.41496": {
+      "captures": [
+        {
+          "excerpts": [
+            "This paper significantly extends the framework of Bastioni et al. [6] by investigating successive square roots and controlled operations as mechanisms for constructing gates in higher levels",
+            "The Clifford hierarchy plays a fundamental role in fault-tolerant quantum computation, yet its structure beyond the first few levels remains only partially understood"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-28",
+              "report_date": "2026-12-29",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.41496"
+            }
+          ],
+          "title": "Climbing the Clifford Hierarchy II"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.41579": {
+      "captures": [
+        {
+          "excerpts": [
+            "Large language models (LLMs) are increasingly used as agents that complete tasks by interacting with external tools, applications, and resources",
+            "These interactions can expose agents to malicious instructions that steer their actions toward an adversary's objective",
+            "Some existing defenses derive a reference for acceptable behavior from the user task"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-28",
+              "report_date": "2026-12-29",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.41579"
+            }
+          ],
+          "title": "CAVAL: Calibrated Runtime Action Verification for LLM Agents without a Trusted Runtime Reference"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.41762": {
+      "captures": [
+        {
+          "excerpts": [
+            "Existing approaches based on large language models (LLMs) often rely on a single source of intelligence and give limited attention to how analysts and responders share evidence",
+            "The growing volume and complexity of security alerts make timely incident response increasingly challenging",
+            "Security operations teams must correlate alerts with heterogeneous cyber threat intelligence to assess threats and determine how to respond"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-28",
+              "report_date": "2026-12-29",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.41762"
+            }
+          ],
+          "title": "ALERTA: Alert-to-Response LLM Engine for Role-Aligned Threat Analysis"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.41979": {
+      "captures": [
+        {
+          "excerpts": [
+            "Bosonic quantum error correction (QEC) has reached the break-even point, yet a quantitative measure that directly connects the code structure and noise model to the logical lifetime in repeated QEC cycles is still...",
+            "Here we develop a reliability theory for bosonic QEC codes, where the reliability of a quantum memory is defined as the total weight of the quantum trajectories that remain in a survival subspace at all monitoring times"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-28",
+              "report_date": "2026-12-29",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.41979"
+            }
+          ],
+          "title": "Towards Reliable Bosonic Quantum Error Correction: A Theory of Code Reliability"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.42235": {
+      "captures": [
+        {
+          "excerpts": [
+            "In the surface code, conventional inter-module lattice surgery requires $2d$ noisy links per round and $d$ rounds of syndrome extraction to preserve the full fault distance $d$",
+            "Modular architectures are a promising route to large-scale fault-tolerant quantum computers",
+            "However, the links between modules are much noisier than the gates within a module, so the number of inter-module links and rounds should be kept small"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-28",
+              "report_date": "2026-12-29",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.42235"
+            }
+          ],
+          "title": "Inter-Module Surface-Code Communication at Full Distance with $\\boldsymbol{d}$ Noisy Links and $\\boldsymbol{d/2}$ Rounds"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.42606": {
+      "captures": [
+        {
+          "excerpts": [
+            "Large language model (LLM) agents are increasingly deployed in personal and enterprise environments, where they invoke tools to access data and act on users' behalf",
+            "They operate in an iterative loop: a remote model proposes tool calls, and a local runtime executes them and returns the outputs to guide subsequent actions"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-28",
+              "report_date": "2026-12-29",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.42606"
+            }
+          ],
+          "title": "SGuard: A Semantic Firewall for LLM Agents at the Network Gateway"
+        }
+      ]
+    },
     "https://aws.amazon.com/blogs/quantum-computing/combating-quantum-noise-with-aws-university-of-washington-capstone-project": {
       "captures": [
         {
@@ -22556,6 +22720,26 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/iisc-post-quantum-workloads-65nm-chip": {
+      "captures": [
+        {
+          "excerpts": [
+            "As Post-Quantum Cryptography (PQC) is widely deployed to counter quantum threats, its computational complexity poses significant challenges for efficient hardware implementation, especially for resource-constrained...",
+            "This work presents the first ASIC-oriented PQC-aware reconfigurable Keccak architecture with integrated padding and efficient multi-squeeze state reuse, tailored for post-quantum workloads, synthesized in 65nm CMOS..."
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-29",
+              "report_date": "2026-12-29",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/iisc-post-quantum-workloads-65nm-chip"
+            }
+          ],
+          "title": "65nm chip reconfigures Keccak hash for post-quantum workloads"
+        }
+      ]
+    },
     "https://quantumzeitgeist.com/ikerlan-technology-nine-quantum-processors-cloud": {
       "captures": [
         {
@@ -28895,6 +29079,27 @@
             }
           ],
           "title": "Rigetti to deliver full-stack quantum system to UK in two-year deal"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/riken-surface-code-need-fewer-links": {
+      "captures": [
+        {
+          "excerpts": [
+            "Modular architectures are a promising route to large-scale fault-tolerant quantum computers, but the links between modules are much noisier than the gates within a module",
+            "This paper proposes inter-module surface-code communication protocols that require only d noisy links per round and d/2 syndrome-extraction rounds while preserving the full fault distance",
+            "The work comes from researchers at RIKEN Center for Quantum Computing and Keio University"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-29",
+              "report_date": "2026-12-29",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/riken-surface-code-need-fewer-links"
+            }
+          ],
+          "title": "Surface code may need fewer links to scale to larger quantum computers"
         }
       ]
     },
