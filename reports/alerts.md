@@ -4,11 +4,11 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-28 04:20 UTC_
+_Updated 2026-12-29 00:11 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 50 | 0 | 11 | 11 | 28 |
+| 50 | 2 | 11 | 9 | 30 |
 
 ## 🔴 Critical theme: AI Security
 
@@ -56,7 +56,7 @@ _Updated 2026-12-28 04:20 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Quantum Sensing has critical strategic importance and rising momentum.
+- 🔴 Quantum Sensing has critical strategic importance and declining momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Quantum Software / Tooling
@@ -77,14 +77,14 @@ _Updated 2026-12-28 04:20 UTC_
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 71.3% reliability with 19 warning day(s).
+- 🔴 70.2% reliability with 20 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🔴 Source failing: ETSI Quantum Standards News
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 55.3% reliability with 31 warning day(s).
+- 🔴 54.6% reliability with 31 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🟠 Actionable signal: Quantum Networking
@@ -92,13 +92,6 @@ _Updated 2026-12-28 04:20 UTC_
 - Severity: **high**
 - Status: **actionable**
 - 🎯 Quantum Networking is actionable with high confidence.
-- [Open supporting view](signals.md)
-
-## 🟠 Actionable signal: Quantum Sensing
-
-- Severity: **high**
-- Status: **actionable**
-- 🎯 Quantum Sensing is actionable with high confidence.
 - [Open supporting view](signals.md)
 
 ## 🟠 Actionable signal: Standards / Government
@@ -155,18 +148,11 @@ _Updated 2026-12-28 04:20 UTC_
 - ↗️ Recent evidence is 18 versus 8 in the prior period.
 - [Open supporting view](signals.md)
 
-## 🟠 Rising momentum: Quantum Sensing
-
-- Severity: **high**
-- Status: **rising**
-- ↗️ Recent evidence is 3 versus 1 in the prior period.
-- [Open supporting view](signals.md)
-
 ## 🟠 Rising momentum: Standards / Government
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 3 versus 2 in the prior period.
+- ↗️ Recent evidence is 4 versus 2 in the prior period.
 - [Open supporting view](signals.md)
 
 ## 🟡 Source stale: Accenture Quantum and PQC News
@@ -295,6 +281,13 @@ _Updated 2026-12-28 04:20 UTC_
 - The latest dated item is from 2026-07-14; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
+## 🟡 Source stale: Microsoft Quantum Blog 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-12-14; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
 ## 🟡 Source stale: NCSC UK Guidance
 
 - Severity: **medium**
@@ -363,4 +356,11 @@ _Updated 2026-12-28 04:20 UTC_
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-05-19; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: USAspending · Golden Dome 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-08-10; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
