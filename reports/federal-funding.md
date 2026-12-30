@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Federal Missions](federal-missions.md) · [Patent Intelligence](patents.md)
 
-_Updated 2026-12-29 00:06 UTC_
+_Updated 2026-12-30 00:05 UTC_
 
 Official federal awards and opportunities admitted through explicit mission-name or in-scope technology evidence. Weak query and agency/domain inferences are quarantined.
 
@@ -17,7 +17,7 @@ USAspending records describe reported awards; Grants.gov and SAM.gov records des
 - Mission-linked records: **23**
 - Missions with activity: **5 of 10**
 - Named recipients and contractors: **321**
-- Known reported award value: **$1.84B**
+- Known reported award value: **$1.85B**
 
 ## Opportunity Radar
 
@@ -131,8 +131,8 @@ Momentum compares collected awards in the latest 365 days with the preceding 365
 | UNIVERSITY OF CALIFORNIA, SAN DIEGO | UEI UYTTZT6G9DT1 | **35 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $3.2M | Department of Defense, National Science Foundation | Not linked | 0 |
 | THE RESEARCH FOUNDATION FOR THE STATE UNIVERSITY OF NEW YORK | UEI LMCJKRFW5R81 | **35 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $1.1M | National Science Foundation | Not linked | 0 |
 | TRUSTEES OF BOSTON UNIVERSITY | UEI THL6A6JLE1S7 | **34 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $2.3M | National Science Foundation | Not linked | 0 |
+| GOOGLE PUBLIC SECTOR LLC | UEI N424F1LU4FK3 | **34 · DEVELOPING** | Emerging Entrant | New Entrant | 1 | $8.0K | Department of Defense | Not linked | 6 |
 | ACCENTURE FEDERAL SERVICES LLC | UEI C47BNA8GM833 | **33 · DEVELOPING** | Emerging Entrant | New Entrant | 2 | $28.8M | Department of Energy, General Services Administration | Not linked | 0 |
-| DELOITTE & TOUCHE LLP | UEI F9KSDU7L9VP6 | **33 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $2.8M | Department of the Treasury, Social Security Administration | Not linked | 0 |
 
 ## Recipient and Contractor Patent Connections
 
@@ -146,6 +146,7 @@ These are assignee-name matches, not proof that an award funded a patent.
 | UNIVERSITY OF SOUTH FLORIDA | 4 | $3.2M | 1 | Not linked |
 | UNIVERSITY OF MARYLAND, COLLEGE PARK | 3 | $9.5M | 1 | darpa-qbi |
 | REGENTS OF THE UNIVERSITY OF CALIFORNIA, THE | 4 | $4.2M | 1 | Not linked |
+| GOOGLE PUBLIC SECTOR LLC | 1 | $8.0K | 6 | Not linked |
 | NEW YORK UNIVERSITY | 1 | $640.0K | 2 | Not linked |
 | THALES DEFENSE & SECURITY INC | 2 | $378.1K | 1 | Not linked |
 | REGENTS OF THE UNIVERSITY OF CALIFORNIA, SAN FRANCISCO, THE | 1 | $1.0M | 1 | Not linked |

@@ -4,11 +4,11 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-29 00:11 UTC_
+_Updated 2026-12-30 00:17 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 50 | 2 | 11 | 9 | 30 |
+| 50 | 5 | 11 | 9 | 30 |
 
 ## 🔴 Critical theme: AI Security
 
@@ -35,28 +35,28 @@ _Updated 2026-12-29 00:11 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 QEC / Fault Tolerance has critical strategic importance and declining momentum.
+- 🔴 QEC / Fault Tolerance has critical strategic importance and stable momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Quantum Hardware
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Quantum Hardware has critical strategic importance and declining momentum.
+- 🔴 Quantum Hardware has critical strategic importance and stable momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Quantum Networking
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Quantum Networking has critical strategic importance and rising momentum.
+- 🔴 Quantum Networking has critical strategic importance and declining momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Quantum Sensing
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Quantum Sensing has critical strategic importance and declining momentum.
+- 🔴 Quantum Sensing has critical strategic importance and rising momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Quantum Software / Tooling
@@ -77,21 +77,21 @@ _Updated 2026-12-29 00:11 UTC_
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 70.2% reliability with 20 warning day(s).
+- 🔴 69.0% reliability with 21 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🔴 Source failing: ETSI Quantum Standards News
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 54.6% reliability with 31 warning day(s).
+- 🔴 53.7% reliability with 31 warning day(s).
 - [Open supporting view](source-health.md)
 
-## 🟠 Actionable signal: Quantum Networking
+## 🟠 Actionable signal: Quantum Sensing 🆕
 
 - Severity: **high**
 - Status: **actionable**
-- 🎯 Quantum Networking is actionable with high confidence.
+- 🎯 Quantum Sensing is actionable with high confidence.
 - [Open supporting view](signals.md)
 
 ## 🟠 Actionable signal: Standards / Government
@@ -141,11 +141,11 @@ _Updated 2026-12-29 00:11 UTC_
 - [Open direct evidence](https://www.grants.gov/search-results-detail/361526)
 - [Open supporting view](intelligence-changes.md)
 
-## 🟠 Rising momentum: Quantum Networking
+## 🟠 Rising momentum: Quantum Sensing 🆕
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 18 versus 8 in the prior period.
+- ↗️ Recent evidence is 2 versus 1 in the prior period.
 - [Open supporting view](signals.md)
 
 ## 🟠 Rising momentum: Standards / Government
@@ -281,7 +281,7 @@ _Updated 2026-12-29 00:11 UTC_
 - The latest dated item is from 2026-07-14; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: Microsoft Quantum Blog 🆕
+## 🟡 Source stale: Microsoft Quantum Blog
 
 - Severity: **medium**
 - Status: **stale**
@@ -302,13 +302,6 @@ _Updated 2026-12-29 00:11 UTC_
 - The latest dated item is from 2026-12-09; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: NIST CSRC News
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-12-10; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
 ## 🟡 Source stale: NIST Cybersecurity Insights
 
 - Severity: **medium**
@@ -321,6 +314,13 @@ _Updated 2026-12-29 00:11 UTC_
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-12-08; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: NSF Strategic Science and Technology Missions 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-12-14; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
 ## 🟡 Source stale: Open Quantum Safe
@@ -344,6 +344,13 @@ _Updated 2026-12-29 00:11 UTC_
 - The latest dated item is from 2026-12-08; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
+## 🟡 Source stale: Quantinuum News 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-12-15; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
 ## 🟡 Source stale: USAspending · AI Forge
 
 - Severity: **medium**
@@ -351,16 +358,9 @@ _Updated 2026-12-29 00:11 UTC_
 - The latest dated item is from 2026-09-28; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: USAspending · Genesis Mission
+## 🟡 Source stale: USAspending · Artificial Intelligence 🆕
 
 - Severity: **medium**
 - Status: **stale**
-- The latest dated item is from 2026-05-19; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: USAspending · Golden Dome 🆕
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-08-10; collection may be healthy but the content stream is stale.
+- The latest dated item is from 2026-12-15; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)

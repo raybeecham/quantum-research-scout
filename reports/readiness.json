@@ -309,9 +309,9 @@
     },
     {
       "confidence": "high",
-      "evidence_count": 17,
+      "evidence_count": 18,
       "historical_evidence_count": 0,
-      "latest_evidence_at": "2026-12-27",
+      "latest_evidence_at": "2026-12-29",
       "name": "PQShield",
       "priority": "high",
       "source_count": 3,
@@ -380,6 +380,21 @@
           "url": "https://pqshield.com/eudi-wallet-security-and-quantum-readiness"
         },
         {
+          "date": "2026-12-29",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "pqc"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "PQShield",
+          "title": "How to add PQC to an existing embedded product without redesigning the hardware",
+          "url": "https://pqshield.com/explainer-articles/pqc-to-existing-embedded-products"
+        },
+        {
           "date": "2026-12-27",
           "date_confidence": "unknown",
           "date_kind": "unknown",
@@ -423,21 +438,6 @@
           "source": "Quantum Zeitgeist",
           "title": "PQShield lists 12 questions to answer before switching to quantum-safe encryption",
           "url": "https://quantumzeitgeist.com/organizations-nist-quantum-safe-standards-drive"
-        },
-        {
-          "date": "2026-12-21",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "pqc"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "PQShield",
-          "title": "PQC integration checklist: 12 questions to answer before implementation",
-          "url": "https://pqshield.com/explainer-articles/pqc-integration-checklist"
         }
       ],
       "type": "company"
@@ -2529,6 +2529,6 @@
     "not_assessed": 18,
     "organizations": 43
   },
-  "updated_at": "2026-12-29T00:11:49.976331+00:00",
+  "updated_at": "2026-12-30T00:17:25.325054+00:00",
   "version": 1
 }
