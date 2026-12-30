@@ -10619,6 +10619,27 @@
         }
       ]
     },
+    "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput": {
+      "captures": [
+        {
+          "excerpts": [
+            "With enough disk performance headroom, etcd is able to sustain very large clusters, while kube-apiserver hits a hard Go garbage collection wall",
+            "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame",
+            "This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from etcd"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-29",
+              "report_date": "2026-12-29",
+              "sequence": 0,
+              "source": "Kubernetes Blog",
+              "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput"
+            }
+          ],
+          "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations"
+        }
+      ]
+    },
     "https://lists.pqca.org/g/wg-readiness-tracking/message/19": {
       "captures": [
         {
@@ -14754,6 +14775,26 @@
         }
       ]
     },
+    "https://quantumcomputingreport.com/israel-innovation-authority-and-bank-of-israel-launch-quantum-financial-regulatory-sandbox": {
+      "captures": [
+        {
+          "excerpts": [
+            "Companies can apply to conduct pilots along two primary tracks: Quantum-Safe Security and Quantum Financial Optimization",
+            "The Israel Innovation Authority and the Bank of Israel have announced the launch of a joint Regulatory Sandbox designed to let Israeli technology companies pilot quantum technologies within a controlled, operational..."
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-29",
+              "report_date": "2026-12-29",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/israel-innovation-authority-and-bank-of-israel-launch-quantum-financial-regulatory-sandbox"
+            }
+          ],
+          "title": "Israel Innovation Authority and Bank of Israel Launch Quantum Financial Regulatory Sandbox"
+        }
+      ]
+    },
     "https://quantumcomputingreport.com/jij-launches-sqoa-solver-in-ibm-quantum-functions-catalog-to-tackle-combinatorial-optimization-beyond-qubit-counts": {
       "captures": [
         {
@@ -17449,6 +17490,26 @@
             }
           ],
           "title": "RhymeQ Joins QuEra Quantum Alliance to Develop Circuit-Free Workflows for Fault-Tolerant Neutral-Atom Hardware"
+        }
+      ]
+    },
+    "https://quantumcomputingreport.com/rigetti-108-qubit-cepheus-class-system-passes-customer-acceptance-at-indias-c-dac": {
+      "captures": [
+        {
+          "excerpts": [
+            "Rigetti Computing has successfully installed and passed customer acceptance for its 108-qubit Cepheus-class quantum computer at India's C-DAC in Bengaluru",
+            "Valued at $8.4 million, this modular system is currently the largest operational quantum computer deployed in India"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-29",
+              "report_date": "2026-12-29",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/rigetti-108-qubit-cepheus-class-system-passes-customer-acceptance-at-indias-c-dac"
+            }
+          ],
+          "title": "Rigetti 108-Qubit Cepheus-Class System Passes Customer Acceptance at India’s C-DAC"
         }
       ]
     },
