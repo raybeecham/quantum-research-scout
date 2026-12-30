@@ -1731,6 +1731,27 @@
         }
       ]
     },
+    "https://arxiv.org/abs/2611.08108": {
+      "captures": [
+        {
+          "excerpts": [
+            "We study post-quantum authentication of IoT data on Ethereum from the device to the contract",
+            "We present, to our knowledge, the first Ethereum verifier for the standardized hash-based signatures LMS and HSS that passes the RFC 8554 and RFC 9858 test vectors and prove the authenticity of the anchoring system",
+            "Announce Type: cross Abstract: IoT devices deployed today will still be signing records when quantum computers may break their signatures"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-29",
+              "report_date": "2026-12-30",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2611.08108"
+            }
+          ],
+          "title": "End-to-End Post-Quantum Authentication of IoT Data on Ethereum with Stateful Hash-Based Signatures"
+        }
+      ]
+    },
     "https://arxiv.org/abs/2611.08200": {
       "captures": [
         {
@@ -7065,6 +7086,151 @@
         }
       ]
     },
+    "https://arxiv.org/abs/2612.45418": {
+      "captures": [
+        {
+          "excerpts": [
+            "We study a planar surface code entangled with a reference qubit",
+            "With perfect readout, measuring more qubits can reduce the classical communication needed to recover a Bell pair",
+            "Alice receives the outcomes of one round of random destructive $X$ measurements at publicly known locations, and Bob retains the unmeasured qubits"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-29",
+              "report_date": "2026-12-30",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.45418"
+            }
+          ],
+          "title": "Percolation and the Communication Cost of Recovering a Monitored Surface-Code Qubit"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.45424": {
+      "captures": [
+        {
+          "excerpts": [
+            "Topological quantum error correcting codes are among the leading candidates for fault-tolerant large-scale quantum computation",
+            "Yet compilation efforts in this context have so far focused almost exclusively on the surface code",
+            "Lattice surgery has emerged as a core paradigm for performing logical operations on two-dimensional architectures with nearest-neighbor connectivity using topological codes in general"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-29",
+              "report_date": "2026-12-30",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.45424"
+            }
+          ],
+          "title": "Leveraging Flexible Auxiliary Qubit Placement for Lattice Surgery Compilation on Color Codes"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.45638": {
+      "captures": [
+        {
+          "excerpts": [
+            "We study environmental information leakage in entanglement-based quantum communication protocols, including E91 quantum key distribution, Greenberger-Horne-Zeilinger quantum secret sharing, and deterministic quantum...",
+            "Using a system-apparatus-environment model, we quantify leakage through optimal discrimination of environmental records"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-29",
+              "report_date": "2026-12-30",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.45638"
+            }
+          ],
+          "title": "Decoherence-based vulnerabilities in entanglement-based quantum networks"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.45647": {
+      "captures": [
+        {
+          "excerpts": [
+            "Large language models (LLMs) can classify network flows from a short prompt and need little or no training data",
+            "However, the performance of a single LLM varies strongly with the model, the prompting mode and the chosen examples",
+            "Network attacks continue to grow in number and complexity, which calls for accurate and adaptable intrusion detection"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-29",
+              "report_date": "2026-12-30",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.45647"
+            }
+          ],
+          "title": "ENS-LLM-IDS: Ensembles of Large Language Models for Network Intrusion Detection"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.45826": {
+      "captures": [
+        {
+          "excerpts": [
+            "Here, we probe the GME activation hierarchy beyond the two-copy regime on a superconducting quantum processor",
+            "Genuine multipartite entanglement (GME) exhibits this phenomenon even for identical copies of a biseparable state, giving rise to an activation hierarchy determined by the minimum number of copies required",
+            "Quantum resources can sometimes emerge from the mere combination of states that individually lack them"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-29",
+              "report_date": "2026-12-30",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.45826"
+            }
+          ],
+          "title": "Demonstrating three-copy activation of genuine multipartite entanglement from a two-copy biseparable state: Climbing the activation hierarchy"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.45976": {
+      "captures": [
+        {
+          "excerpts": [
+            "How much quantum communication is required to estimate a joint observable across two laboratories while matching the sample complexity of a global measurement?",
+            "For $N=\\Theta(\\varepsilon^{-2})$ pairs of $n$-qubit registers with $2^n\\geq\\varepsilon^{-2}$, we show that estimating a bounded observable to accuracy $\\varepsilon$ requires $\\Theta(nN)$ qubits in the worst case under..."
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-29",
+              "report_date": "2026-12-30",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.45976"
+            }
+          ],
+          "title": "Classical Feedback Enables Quadratic Savings in Distributed Quantum Readout"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.46389": {
+      "captures": [
+        {
+          "excerpts": [
+            "Detect-then-remove defenses protect language model agents from indirect prompt injection by stripping suspicious spans from untrusted tool outputs",
+            "We show how this overlap turns sanitization into an attacker-controlled deletion primitive",
+            "An adaptive attacker places a mild trigger near a value they cannot modify directly"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-29",
+              "report_date": "2026-12-30",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.46389"
+            }
+          ],
+          "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents"
+        }
+      ]
+    },
     "https://aws.amazon.com/blogs/quantum-computing/combating-quantum-noise-with-aws-university-of-washington-capstone-project": {
       "captures": [
         {
@@ -11211,6 +11377,13 @@
               "sequence": 0,
               "source": "PQShield",
               "url": "https://pqshield.com/explainer-articles/pqc-to-existing-embedded-products"
+            },
+            {
+              "published_date": "2026-12-29",
+              "report_date": "2026-12-30",
+              "sequence": 0,
+              "source": "PQShield",
+              "url": "https://pqshield.com/explainer-articles/pqc-to-existing-embedded-products"
             }
           ],
           "title": "How to add PQC to an existing embedded product without redesigning the hardware"
@@ -14786,6 +14959,13 @@
             {
               "published_date": "2026-12-29",
               "report_date": "2026-12-29",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/israel-innovation-authority-and-bank-of-israel-launch-quantum-financial-regulatory-sandbox"
+            },
+            {
+              "published_date": "2026-12-29",
+              "report_date": "2026-12-30",
               "sequence": 0,
               "source": "Quantum Computing Report",
               "url": "https://quantumcomputingreport.com/israel-innovation-authority-and-bank-of-israel-launch-quantum-financial-regulatory-sandbox"
@@ -20266,6 +20446,13 @@
               "sequence": 1,
               "source": "Quantum Zeitgeist",
               "url": "https://quantumzeitgeist.com/certik-vperp-15m-post-quantum-perpetuals"
+            },
+            {
+              "published_date": "2026-12-22",
+              "report_date": "2026-12-22",
+              "sequence": 3,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/certik-vperp-15m-post-quantum-perpetuals"
             }
           ],
           "title": "VPERP raises $15m and opens a post-quantum futures exchange for testing"
@@ -21107,6 +21294,13 @@
             {
               "published_date": "2026-12-29",
               "report_date": "2026-12-29",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/embedded-products-pqshield-details-steps-quantum"
+            },
+            {
+              "published_date": "2026-12-29",
+              "report_date": "2026-12-30",
               "sequence": 0,
               "source": "Quantum Zeitgeist",
               "url": "https://quantumzeitgeist.com/embedded-products-pqshield-details-steps-quantum"
@@ -30354,6 +30548,13 @@
               "sequence": 0,
               "source": "Quantum Zeitgeist",
               "url": "https://quantumzeitgeist.com/swiss-post-quantum-threats-bank-currency"
+            },
+            {
+              "published_date": "2026-12-29",
+              "report_date": "2026-12-30",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/swiss-post-quantum-threats-bank-currency"
             }
           ],
           "title": "Swiss National Bank explores digital currency due to post-quantum threats"
@@ -39030,6 +39231,13 @@
               "sequence": 0,
               "source": "The Quantum Insider",
               "url": "https://thequantuminsider.com/2026/12/28/quantum-computing-predictions-2027-infrastructure-applications"
+            },
+            {
+              "published_date": "2026-12-28",
+              "report_date": "2026-12-30",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/28/quantum-computing-predictions-2027-infrastructure-applications"
             }
           ],
           "title": "Guest Post: Quantum Computing Predictions for 2027"
@@ -39092,6 +39300,13 @@
             {
               "published_date": "2026-12-29",
               "report_date": "2026-12-29",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/29/israel-launches-regulatory-sandbox-for-quantum-technologies-in-finance"
+            },
+            {
+              "published_date": "2026-12-29",
+              "report_date": "2026-12-30",
               "sequence": 0,
               "source": "The Quantum Insider",
               "url": "https://thequantuminsider.com/2026/12/29/israel-launches-regulatory-sandbox-for-quantum-technologies-in-finance"
