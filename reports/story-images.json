@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T19:15:42.208535+00:00",
+  "updated_at": "2026-12-30T20:15:47.463630+00:00",
   "records": {
     "https://pqshield.com/explainer-articles/ml-kem-implementation": {
       "page_url": "https://pqshield.com/explainer-articles/ml-kem-implementation",
@@ -139,6 +139,11 @@
       "provenance": "og:image",
       "fetched_at": "2026-12-30T13:15:43.146225+00:00",
       "status": "ok"
+    },
+    "https://www.war.gov/News/News-Stories/Article/Article/4686845/modern-technology-supports-historic-horse-cavalry-detachment-mission": {
+      "page_url": "https://www.war.gov/News/News-Stories/Article/Article/4686845/modern-technology-supports-historic-horse-cavalry-detachment-mission",
+      "status": "failed",
+      "fetched_at": "2026-12-30T19:15:42.208535+00:00"
     },
     "https://quantumzeitgeist.com/penta-security-centre-guide-firms-post": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/penta-security-centre-guide-firms-post-1200x630.png",
@@ -720,6 +725,11 @@
       "status": "unavailable",
       "fetched_at": "2026-12-29T22:45:44.316123+00:00"
     },
+    "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide": {
+      "page_url": "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide",
+      "status": "unavailable",
+      "fetched_at": "2026-12-30T19:15:42.208535+00:00"
+    },
     "https://eprint.iacr.org/2026/3543": {
       "image_url": "https://eprint.iacr.org/img/iacrlogo.png",
       "page_url": "https://eprint.iacr.org/2026/3543",
@@ -884,17 +894,6 @@
       "provenance": "og:image",
       "fetched_at": "2026-12-24T13:45:14.713648+00:00",
       "status": "ok"
-    },
-    "https://www.war.gov/News/News-Stories/Article/Article/4686845/modern-technology-supports-historic-horse-cavalry-detachment-mission": {
-      "page_url": "https://www.war.gov/News/News-Stories/Article/Article/4686845/modern-technology-supports-historic-horse-cavalry-detachment-mission",
-      "fetched_at": "2026-12-30T19:15:42.208535+00:00",
-      "status": "failed",
-      "reason": "http_403"
-    },
-    "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide": {
-      "page_url": "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide",
-      "fetched_at": "2026-12-30T19:15:42.208535+00:00",
-      "status": "unavailable"
     }
   }
 }
