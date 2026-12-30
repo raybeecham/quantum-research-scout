@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-30 09:16 UTC_
+_Updated 2026-12-30 10:15 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -15,7 +15,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Source | Type | Success rate | Failure days | Advisory days | Last checked | Latest item | Freshness | Status |
 |---|---|---:|---:|---:|---|---|---|---|
 | ETSI Quantum Standards News | watch | 53% | 31 | 0 | 2026-12-30 | 2026-09-24 | stale | 🔴 failing |
-| DOE Office of Science Updates | watch | 69% | 21 | 1 | 2026-12-30 | 2026-12-15 | fresh | 🔴 failing |
+| DOE Office of Science Updates | watch | 68% | 21 | 1 | 2026-12-30 | 2026-12-15 | fresh | 🔴 failing |
 | SAM.gov Opportunities | procurement | 97% | 2 | 4 | 2026-12-30 | 2026-12-28 | fresh | 🟢 healthy |
 | NIST CSRC News | url | 98% | 2 | 3 | 2026-12-30 | 2026-12-28 | fresh | 🟢 healthy |
 | IACR ePrint | iacr_eprint | 96% | 1 | 0 | 2026-12-30 | 2026-12-26 | fresh | 🟢 healthy |
@@ -100,7 +100,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | SandboxAQ Blog | url | 100% | 0 | 0 | 2026-12-30 | 2026-12-17 | fresh | 🟢 healthy |
 | Strategic AI Systems Patents | patent | 99% | 0 | 0 | 2026-12-30 | 2026-12-24 | fresh | 🟢 healthy |
 | Thales Cybersecurity Blog | url | 100% | 0 | 0 | 2026-12-30 | 2026-12-22 | fresh | 🟢 healthy |
-| The Quantum Insider | rss | 100% | 0 | 0 | 2026-12-30 | 2026-12-29 | fresh | 🟢 healthy |
+| The Quantum Insider | rss | 100% | 0 | 0 | 2026-12-30 | 2026-12-30 | fresh | 🟢 healthy |
 | Trail of Bits Cryptography | rss | 100% | 0 | 0 | 2026-12-30 | 2026-12-23 | fresh | 🟢 healthy |
 | USAspending · AI Forge | federal_award | 100% | 0 | 0 | 2026-12-30 | 2026-09-28 | stale | 🟢 healthy |
 | USAspending · Advanced Computing | federal_award | 100% | 0 | 0 | 2026-12-30 | 2026-12-21 | fresh | 🟢 healthy |
