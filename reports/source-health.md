@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-31 04:16 UTC_
+_Updated 2026-12-31 05:15 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -18,10 +18,10 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | DOE Office of Science Updates | watch | 68% | 22 | 1 | 2026-12-31 | 2026-12-15 | stale | 🔴 failing |
 | SAM.gov Opportunities | procurement | 97% | 2 | 4 | 2026-12-31 | 2026-12-28 | fresh | 🟢 healthy |
 | NIST CSRC News | url | 98% | 2 | 3 | 2026-12-31 | 2026-12-30 | fresh | 🟢 healthy |
-| IACR ePrint | iacr_eprint | 96% | 1 | 0 | 2026-12-31 | 2026-12-30 | fresh | 🟢 healthy |
+| IACR ePrint | iacr_eprint | 96% | 1 | 0 | 2026-12-31 | 2026-12-31 | fresh | 🟢 healthy |
 | Quantum Journal | rss | 95% | 1 | 0 | 2026-12-31 | 2026-12-29 | fresh | 🟢 healthy |
-| arXiv RSS cs.CR | arxiv_rss | 97% | 0 | 18 | 2026-12-31 | 2026-12-30 | fresh | 🟠 partial |
-| arXiv RSS quant-ph | arxiv_rss | 97% | 0 | 18 | 2026-12-31 | 2026-12-30 | fresh | 🟠 partial |
+| arXiv RSS cs.CR | arxiv_rss | 97% | 0 | 18 | 2026-12-31 | 2026-12-30 | fresh | 🟢 healthy |
+| arXiv RSS quant-ph | arxiv_rss | 97% | 0 | 18 | 2026-12-31 | 2026-12-30 | fresh | 🟢 healthy |
 | ENISA Cryptography and PQC | watch | 100% | 0 | 11 | 2026-12-31 | 2024-03-12 | reference | 🟢 healthy |
 | DOE Federal Science Missions | watch | 100% | 0 | 1 | 2026-12-31 | 2026-11-19 | stale | 🟢 healthy |
 | AWS Quantum Technologies Blog | rss | 100% | 0 | 0 | 2026-12-31 | 2026-12-15 | fresh | 🟢 healthy |
@@ -134,10 +134,9 @@ RSS and API are measured separately. Standby means no API request was made; work
 ## Operational Coverage
 
 - Coverage status: **WATCH**
-- Healthy sources: **101** of **108**
-- Partial-coverage sources: **2**
+- Healthy sources: **103** of **108**
+- Partial-coverage sources: **0**
 - Critical sources failing: **0**
-- Partial coverage: arXiv RSS cs.CR, arXiv RSS quant-ph
 
 ## Disabled Sources
 

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T04:16:13.394159+00:00",
+  "updated_at": "2026-12-31T05:15:50.507757+00:00",
   "records": {
     "https://pqshield.com/explainer-articles/ml-kem-implementation": {
       "page_url": "https://pqshield.com/explainer-articles/ml-kem-implementation",
@@ -89,6 +89,14 @@
       "fetched_at": "2026-12-31T02:15:54.549330+00:00",
       "status": "ok"
     },
+    "https://eprint.iacr.org/2026/3703": {
+      "image_url": "https://eprint.iacr.org/img/iacrlogo.png",
+      "page_url": "https://eprint.iacr.org/2026/3703",
+      "publisher": "IACR ePrint",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-31T04:16:13.394159+00:00",
+      "status": "ok"
+    },
     "https://arxiv.org/abs/2612.45424": {
       "page_url": "https://arxiv.org/abs/2612.45424",
       "status": "unavailable",
@@ -98,6 +106,14 @@
       "page_url": "https://arxiv.org/abs/2612.45638",
       "status": "unavailable",
       "fetched_at": "2026-12-30T06:15:24.060738+00:00"
+    },
+    "https://eprint.iacr.org/2026/3709": {
+      "image_url": "https://eprint.iacr.org/img/iacrlogo.png",
+      "page_url": "https://eprint.iacr.org/2026/3709",
+      "publisher": "IACR ePrint",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-31T04:16:13.394159+00:00",
+      "status": "ok"
     },
     "https://eprint.iacr.org/2026/3663": {
       "image_url": "https://eprint.iacr.org/img/iacrlogo.png",
@@ -198,6 +214,14 @@
       "status": "unavailable",
       "fetched_at": "2026-12-30T06:15:24.060738+00:00"
     },
+    "https://eprint.iacr.org/2026/3684": {
+      "image_url": "https://eprint.iacr.org/img/iacrlogo.png",
+      "page_url": "https://eprint.iacr.org/2026/3684",
+      "publisher": "IACR ePrint",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-31T04:16:13.394159+00:00",
+      "status": "ok"
+    },
     "https://quantumzeitgeist.com/ibm-quantum-seed-data-mib-chaotic": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/quantum-seed-data-32-mib-chaotic-1200x630.jpg",
       "page_url": "https://quantumzeitgeist.com/ibm-quantum-seed-data-mib-chaotic",
@@ -250,16 +274,6 @@
       "provenance": "og:image",
       "fetched_at": "2026-12-30T00:18:07.155968+00:00",
       "status": "ok"
-    },
-    "https://quantumcomputingreport.com/rigetti-108-qubit-cepheus-class-system-passes-customer-acceptance-at-indias-c-dac": {
-      "page_url": "https://quantumcomputingreport.com/rigetti-108-qubit-cepheus-class-system-passes-customer-acceptance-at-indias-c-dac",
-      "status": "unavailable",
-      "fetched_at": "2026-12-30T05:15:35.045018+00:00"
-    },
-    "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput": {
-      "page_url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput",
-      "status": "unavailable",
-      "fetched_at": "2026-12-30T05:15:35.045018+00:00"
     },
     "https://arxiv.org/abs/2612.42235": {
       "page_url": "https://arxiv.org/abs/2612.42235",
@@ -961,29 +975,15 @@
       "fetched_at": "2026-12-24T13:45:14.713648+00:00",
       "status": "ok"
     },
-    "https://eprint.iacr.org/2026/3703": {
-      "image_url": "https://eprint.iacr.org/img/iacrlogo.png",
-      "page_url": "https://eprint.iacr.org/2026/3703",
-      "publisher": "IACR ePrint",
-      "provenance": "og:image",
-      "fetched_at": "2026-12-31T04:16:13.394159+00:00",
-      "status": "ok"
+    "https://quantumcomputingreport.com/rigetti-108-qubit-cepheus-class-system-passes-customer-acceptance-at-indias-c-dac": {
+      "page_url": "https://quantumcomputingreport.com/rigetti-108-qubit-cepheus-class-system-passes-customer-acceptance-at-indias-c-dac",
+      "fetched_at": "2026-12-31T05:15:50.507757+00:00",
+      "status": "unavailable"
     },
-    "https://eprint.iacr.org/2026/3709": {
-      "image_url": "https://eprint.iacr.org/img/iacrlogo.png",
-      "page_url": "https://eprint.iacr.org/2026/3709",
-      "publisher": "IACR ePrint",
-      "provenance": "og:image",
-      "fetched_at": "2026-12-31T04:16:13.394159+00:00",
-      "status": "ok"
-    },
-    "https://eprint.iacr.org/2026/3684": {
-      "image_url": "https://eprint.iacr.org/img/iacrlogo.png",
-      "page_url": "https://eprint.iacr.org/2026/3684",
-      "publisher": "IACR ePrint",
-      "provenance": "og:image",
-      "fetched_at": "2026-12-31T04:16:13.394159+00:00",
-      "status": "ok"
+    "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput": {
+      "page_url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput",
+      "fetched_at": "2026-12-31T05:15:50.507757+00:00",
+      "status": "unavailable"
     }
   }
 }
