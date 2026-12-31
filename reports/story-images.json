@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T23:15:55.515582+00:00",
+  "updated_at": "2026-12-31T00:04:05.938815+00:00",
   "records": {
     "https://pqshield.com/explainer-articles/ml-kem-implementation": {
       "page_url": "https://pqshield.com/explainer-articles/ml-kem-implementation",
@@ -26,6 +26,14 @@
       "publisher": "Quantum Zeitgeist",
       "provenance": "og:image",
       "fetched_at": "2026-12-30T00:18:07.155968+00:00",
+      "status": "ok"
+    },
+    "https://quantumzeitgeist.com/post-quantum-crypto-migration-optional-ncsc": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/post-quantum-crypto-migration-optional-ncsc-1200x630.png",
+      "page_url": "https://quantumzeitgeist.com/post-quantum-crypto-migration-optional-ncsc",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-30T23:15:55.515582+00:00",
       "status": "ok"
     },
     "https://quantumzeitgeist.com/pharos-quantum-resistant-devnet-real-asset": {
@@ -110,6 +118,14 @@
       "page_url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
       "status": "unavailable",
       "fetched_at": "2026-12-30T22:15:50.503722+00:00"
+    },
+    "https://quantumzeitgeist.com/quantum-security-nist-trump-order": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/us-nist-trumps-2026-order-drives-1200x630.jpeg",
+      "page_url": "https://quantumzeitgeist.com/quantum-security-nist-trump-order",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-30T23:15:55.515582+00:00",
+      "status": "ok"
     },
     "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration": {
       "image_url": "https://www.ncsc.gov.uk/sites/default/files/styles/uncropped_lg/public/images/alert-no-logo-red%402x.png?itok=CV-7SlZL",
@@ -749,6 +765,11 @@
       "fetched_at": "2026-12-26T00:10:35.252026+00:00",
       "status": "ok"
     },
+    "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog": {
+      "page_url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "status": "unavailable",
+      "fetched_at": "2026-12-30T23:15:55.515582+00:00"
+    },
     "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide": {
       "page_url": "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide",
       "status": "unavailable",
@@ -918,27 +939,6 @@
       "provenance": "og:image",
       "fetched_at": "2026-12-24T13:45:14.713648+00:00",
       "status": "ok"
-    },
-    "https://quantumzeitgeist.com/post-quantum-crypto-migration-optional-ncsc": {
-      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/post-quantum-crypto-migration-optional-ncsc-1200x630.png",
-      "page_url": "https://quantumzeitgeist.com/post-quantum-crypto-migration-optional-ncsc",
-      "publisher": "Quantum Zeitgeist",
-      "provenance": "og:image",
-      "fetched_at": "2026-12-30T23:15:55.515582+00:00",
-      "status": "ok"
-    },
-    "https://quantumzeitgeist.com/quantum-security-nist-trump-order": {
-      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/us-nist-trumps-2026-order-drives-1200x630.jpeg",
-      "page_url": "https://quantumzeitgeist.com/quantum-security-nist-trump-order",
-      "publisher": "Quantum Zeitgeist",
-      "provenance": "og:image",
-      "fetched_at": "2026-12-30T23:15:55.515582+00:00",
-      "status": "ok"
-    },
-    "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog": {
-      "page_url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "fetched_at": "2026-12-30T23:15:55.515582+00:00",
-      "status": "unavailable"
     }
   }
 }
