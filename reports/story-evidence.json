@@ -7249,6 +7249,23 @@
             }
           ],
           "title": "Same Hardware, New Trust: Towards Post-Quantum Secure Boot with U-Boot"
+        },
+        {
+          "excerpts": [
+            "Although post quantum cryptography (PQC) is proposed as a mitigation to address this threat, adapting such PQC techniques into immutable classical Boot ROMs of embedded controllers is challenging",
+            "Cryptographically relevant quantum computers pose a new threat of private key extraction in RSA-based firmware authentication",
+            "U.S. Government Issues Accelerated PQC Migration Timelines and Specific Algorithm Warnings Following Frontier SI Lab Disclosures — already featured in Strategic Signals. [Open item](https://quantumcomputingreport.com/u-s-government-issues-accelerated-pqc-migration-timelines-and-specific-algorithm-warnings-following-frontier-si-lab-disclosures)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-30",
+              "report_date": "2026-12-31",
+              "sequence": 1,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.47454"
+            }
+          ],
+          "title": "Same Hardware, New Trust: Towards Post-Quantum Secure Boot with U-Boot"
         }
       ]
     },
@@ -40815,6 +40832,13 @@
               "published_date": "2026-12-30",
               "report_date": "2026-12-31",
               "sequence": 0,
+              "source": "NCSC UK News",
+              "url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration"
+            },
+            {
+              "published_date": "2026-12-30",
+              "report_date": "2026-12-31",
+              "sequence": 2,
               "source": "NCSC UK News",
               "url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration"
             }
