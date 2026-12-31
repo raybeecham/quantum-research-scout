@@ -10544,6 +10544,46 @@
         }
       ]
     },
+    "https://eprint.iacr.org/2026/3703": {
+      "captures": [
+        {
+          "excerpts": [
+            "While single-trace Soft-Analytical Side-Channel Attacks (SASCA) on the Number Theoretic Transform (NTT) are well studied, Falcon has largely remained unexplored due to its floating-point Fast Fourier Transform (FFT)",
+            "Recent embedded implementations of Falcon adopt constant-time 64- to 128-bit fixed-point arithmetic, whose single-trace security has not yet been evaluated"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-30",
+              "report_date": "2026-12-30",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3703"
+            }
+          ],
+          "title": "When SASCA Meets FFT: A Single-Trace Side-Channel Attack on Fixed-Point Falcon FFT"
+        }
+      ]
+    },
+    "https://eprint.iacr.org/2026/3709": {
+      "captures": [
+        {
+          "excerpts": [
+            "Ballots published today may be decrypted by a quantum computer in the future, so electronic voting needs post-quantum privacy long before such a computer exists",
+            "While post-quantum cryptography is now being standardized and deployed, post-quantum electronic voting remains a research topic, but it has lately moved from isolated building blocks to complete protocols with..."
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-30",
+              "report_date": "2026-12-30",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3709"
+            }
+          ],
+          "title": "SoK: Post-Quantum Electronic Voting"
+        }
+      ]
+    },
     "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0": {
       "captures": [
         {
@@ -40595,6 +40635,13 @@
               "published_date": "2026-12-30",
               "report_date": "2026-12-30",
               "sequence": 3,
+              "source": "NCSC UK News",
+              "url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration"
+            },
+            {
+              "published_date": "2026-12-30",
+              "report_date": "2026-12-30",
+              "sequence": 5,
               "source": "NCSC UK News",
               "url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration"
             }
