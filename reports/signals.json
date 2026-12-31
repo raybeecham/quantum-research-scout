@@ -5314,22 +5314,76 @@
           "source": "PQShield",
           "title": "How to add PQC to an existing embedded product without redesigning the hardware",
           "url": "https://pqshield.com/explainer-articles/pqc-to-existing-embedded-products"
+        },
+        {
+          "date": "2026-12-30",
+          "key": "https://quantumzeitgeist.com/pharos-quantum-resistant-devnet-real-asset",
+          "report": "2026-12/2026-12-30-digest.md",
+          "score": 67,
+          "source": "Quantum Zeitgeist",
+          "title": "Pharos launches quantum-resistant devnet for real-world asset custody",
+          "url": "https://quantumzeitgeist.com/pharos-quantum-resistant-devnet-real-asset"
+        },
+        {
+          "date": "2026-12-30",
+          "key": "https://quantumzeitgeist.com/post-quantum-crypto-migration-optional-ncsc",
+          "report": "2026-12/2026-12-30-digest.md",
+          "score": 71,
+          "source": "Quantum Zeitgeist",
+          "title": "NCSC says high-value data needs quantum protection now",
+          "url": "https://quantumzeitgeist.com/post-quantum-crypto-migration-optional-ncsc"
+        },
+        {
+          "date": "2026-12-30",
+          "key": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
+          "report": "2026-12/2026-12-30-digest.md",
+          "score": 100,
+          "source": "NCSC UK News",
+          "title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+          "url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration"
+        },
+        {
+          "date": "2026-12-30",
+          "key": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+          "report": "2026-12/2026-12-30-digest.md",
+          "score": 100,
+          "source": "NIST Research News",
+          "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+          "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+        },
+        {
+          "date": "2026-12-30",
+          "key": "https://quantumzeitgeist.com/quantum-security-nist-trump-order",
+          "report": "2026-12/2026-12-30-digest.md",
+          "score": 102,
+          "source": "Quantum Zeitgeist",
+          "title": "US NIST cites Trump order driving post-quantum security push",
+          "url": "https://quantumzeitgeist.com/quantum-security-nist-trump-order"
+        },
+        {
+          "date": "2026-12-30",
+          "key": "https://pqshield.com/explainer-articles/ml-kem-implementation",
+          "report": "2026-12/2026-12-30-digest.md",
+          "score": 154,
+          "source": "PQShield",
+          "title": "ML-KEM implementation: The engineering decisions behind deployment",
+          "url": "https://pqshield.com/explainer-articles/ml-kem-implementation"
         }
       ],
       "first_seen": "2026-06-21",
       "follow_up": "Validate standards alignment and look for concrete migration, inventory, and deployment evidence.",
       "importance": "critical",
-      "latest_seen": "2026-12-29",
-      "momentum": "declining",
+      "latest_seen": "2026-12-30",
+      "momentum": "stable",
       "organizations": [
-        "The Quantum Insider",
         "Quantum Zeitgeist",
+        "The Quantum Insider",
         "QuantumNews.ai",
         "Quantum Computing Report",
         "IACR ePrint"
       ],
-      "prior_count": 39,
-      "recent_count": 17,
+      "prior_count": 32,
+      "recent_count": 22,
       "status": "watching"
     },
     "Patent Intelligence": {
@@ -7000,12 +7054,21 @@
           "source": "Quantum Zeitgeist",
           "title": "Tsing Hua Team shows surface code cuts error to 1 in 37,000",
           "url": "https://quantumzeitgeist.com/fluxonium-qubit-surface-code-error-correction-result"
+        },
+        {
+          "date": "2026-12-30",
+          "key": "https://quantumzeitgeist.com/flexible-qubit-placement-cuts-depth-quantum",
+          "report": "2026-12/2026-12-30-digest.md",
+          "score": 91,
+          "source": "Quantum Zeitgeist",
+          "title": "How flexible qubit placement cuts depth in quantum error correction",
+          "url": "https://quantumzeitgeist.com/flexible-qubit-placement-cuts-depth-quantum"
         }
       ],
       "first_seen": "2026-06-23",
       "follow_up": "Track logical error rates, code overhead, decoder performance, and hardware demonstrations.",
       "importance": "critical",
-      "latest_seen": "2026-12-29",
+      "latest_seen": "2026-12-30",
       "momentum": "stable",
       "organizations": [
         "Quantum Zeitgeist",
@@ -7015,7 +7078,7 @@
         "QuantumNews.ai"
       ],
       "prior_count": 4,
-      "recent_count": 3,
+      "recent_count": 4,
       "status": "watching"
     },
     "Quantum Hardware": {
@@ -11781,13 +11844,22 @@
           "source": "Quantum Zeitgeist",
           "title": "72 superconducting qubits tested in a feed-forward experiment",
           "url": "https://quantumzeitgeist.com/queen-mary-superconducting-qubits-tested-feed"
+        },
+        {
+          "date": "2026-12-30",
+          "key": "https://quantumzeitgeist.com/qtrex-quantum-hardware-firm-technology-computing",
+          "report": "2026-12/2026-12-30-digest.md",
+          "score": 78,
+          "source": "Quantum Zeitgeist",
+          "title": "QTREX to build vertical QPU interface for fault-tolerant quantum computer",
+          "url": "https://quantumzeitgeist.com/qtrex-quantum-hardware-firm-technology-computing"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Compare scaling claims with error rates, manufacturability, integration, and delivered systems.",
       "importance": "critical",
-      "latest_seen": "2026-12-29",
-      "momentum": "stable",
+      "latest_seen": "2026-12-30",
+      "momentum": "declining",
       "organizations": [
         "Quantum Zeitgeist",
         "The Quantum Insider",
@@ -11795,8 +11867,8 @@
         "Quantum Computing Report",
         "arXiv RSS quant-ph"
       ],
-      "prior_count": 22,
-      "recent_count": 15,
+      "prior_count": 21,
+      "recent_count": 13,
       "status": "watching"
     },
     "Quantum Networking": {
@@ -14186,12 +14258,21 @@
           "source": "The Quantum Insider",
           "title": "Israel Launches Regulatory Sandbox for Quantum Technologies in Finance",
           "url": "https://thequantuminsider.com/2026/12/29/israel-launches-regulatory-sandbox-for-quantum-technologies-in-finance"
+        },
+        {
+          "date": "2026-12-30",
+          "key": "https://thequantuminsider.com/2026/12/30/european-commission-awards-e25-million-contract-to-test-quantum-key-distribution-in-space",
+          "report": "2026-12/2026-12-30-digest.md",
+          "score": 55,
+          "source": "The Quantum Insider",
+          "title": "European Commission Awards \u20ac25 Million Contract to Test Quantum Key Distribution in Space",
+          "url": "https://thequantuminsider.com/2026/12/30/european-commission-awards-e25-million-contract-to-test-quantum-key-distribution-in-space"
         }
       ],
       "first_seen": "2026-06-22",
       "follow_up": "Watch for measured entanglement distance, fidelity, repeater progress, and deployed links.",
       "importance": "critical",
-      "latest_seen": "2026-12-29",
+      "latest_seen": "2026-12-30",
       "momentum": "declining",
       "organizations": [
         "Quantum Zeitgeist",
@@ -14200,8 +14281,8 @@
         "Quantum Computing Report",
         "arXiv RSS quant-ph"
       ],
-      "prior_count": 18,
-      "recent_count": 8,
+      "prior_count": 20,
+      "recent_count": 6,
       "status": "watching"
     },
     "Quantum Sensing": {
@@ -17251,6 +17332,6 @@
       "status": "stale"
     }
   },
-  "updated_at": "2026-12-30T00:17:24.389379+00:00",
+  "updated_at": "2026-12-31T00:14:54.681794+00:00",
   "version": 1
 }

@@ -38,9 +38,9 @@
   "organizations": [
     {
       "confidence": "high",
-      "evidence_count": 15,
+      "evidence_count": 17,
       "historical_evidence_count": 2,
-      "latest_evidence_at": "2026-12-06",
+      "latest_evidence_at": "2026-12-30",
       "name": "NIST",
       "priority": "critical",
       "source_count": 8,
@@ -94,6 +94,36 @@
           "url": "https://quantumzeitgeist.com/microsoft-nist-defines-crypto-agility-key"
         },
         {
+          "date": "2026-12-30",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "NIST Research News",
+          "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+          "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+        },
+        {
+          "date": "2026-12-30",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "Quantum Zeitgeist",
+          "title": "US NIST cites Trump order driving post-quantum security push",
+          "url": "https://quantumzeitgeist.com/quantum-security-nist-trump-order"
+        },
+        {
           "date": "2026-12-06",
           "date_confidence": "high",
           "date_kind": "published",
@@ -137,37 +167,6 @@
           "source": "The Quantum Insider",
           "title": "NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards",
           "url": "https://thequantuminsider.com/2026/10/27/nist-report-provides-guidelines-for-transition-to-post-quantum-cryptography-standards"
-        },
-        {
-          "date": "2026-10-26",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "pqc",
-            "quantum-resistant"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "Quantum Computing Report",
-          "title": "IDEMIA and KT Deploy Quantum-Resistant SIMs Supporting Dual NIST and KpqC Algorithms for South Korean Military Networks",
-          "url": "https://quantumcomputingreport.com/idemia-and-kt-deploy-quantum-resistant-sims-supporting-dual-nist-and-kpqc-algorithms-for-south-korean-military-networks"
-        },
-        {
-          "date": "2026-10-06",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "quantum cyber"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "Quantum Computing Report",
-          "title": "Florida Atlantic University Receives NIST Grant to Build South Florida Quantum Cybersecurity Workforce Ecosystem",
-          "url": "https://quantumcomputingreport.com/florida-atlantic-university-receives-nist-grant-to-build-south-florida-quantum-cybersecurity-workforce-ecosystem"
         }
       ],
       "type": "government"
@@ -2529,6 +2528,6 @@
     "not_assessed": 18,
     "organizations": 43
   },
-  "updated_at": "2026-12-30T00:17:25.325054+00:00",
+  "updated_at": "2026-12-31T00:14:55.518312+00:00",
   "version": 1
 }

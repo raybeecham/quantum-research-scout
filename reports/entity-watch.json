@@ -140,8 +140,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 27,
-      "first_party_evidence_count": 3,
+      "evidence_count": 29,
+      "first_party_evidence_count": 4,
       "name": "NIST",
       "priority": "critical",
       "status": "covered",
@@ -533,8 +533,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 26,
-      "first_party_evidence_count": 22,
+      "evidence_count": 27,
+      "first_party_evidence_count": 23,
       "name": "PQShield",
       "priority": "high",
       "status": "covered",
@@ -744,8 +744,32 @@
         "National Institute of Standards and Technology"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 24,
+      "current_evidence_count": 26,
       "evidence": [
+        {
+          "date": "2026-12-30",
+          "key": "https://quantumzeitgeist.com/quantum-security-nist-trump-order",
+          "report": "2026-12/2026-12-30-digest.md",
+          "score": 102,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "US NIST cites Trump order driving post-quantum security push",
+          "url": "https://quantumzeitgeist.com/quantum-security-nist-trump-order"
+        },
+        {
+          "date": "2026-12-30",
+          "key": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+          "report": "2026-12/2026-12-30-digest.md",
+          "score": 100,
+          "source": "NIST Research News",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+          "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+        },
         {
           "date": "2026-12-07",
           "key": "https://quantumcomputingreport.com/epb-secures-4-2-million-nist-grant-to-expand-quantum-computing-fellowship-and-grid-optimization-program",
@@ -1107,16 +1131,16 @@
           "url": "https://www.nist.gov/blogs/cybersecurity-insights/impact-artificial-intelligence-cybersecurity-workforce"
         }
       ],
-      "evidence_count": 27,
+      "evidence_count": 29,
       "first_seen": "2025-06-12",
       "historical_evidence_count": 3,
-      "latest_seen": "2026-12-07",
-      "momentum": "stable",
+      "latest_seen": "2026-12-30",
+      "momentum": "rising",
       "name": "NIST",
       "prior_count": 0,
       "priority": "critical",
-      "recent_count": 0,
-      "status": "quiet",
+      "recent_count": 2,
+      "status": "active",
       "themes": [
         "PQC / Crypto Agility",
         "Quantum Hardware",
@@ -1658,9 +1682,9 @@
       "latest_seen": "2026-12-25",
       "momentum": "declining",
       "name": "IBM",
-      "prior_count": 3,
+      "prior_count": 4,
       "priority": "high",
-      "recent_count": 2,
+      "recent_count": 1,
       "status": "active",
       "themes": [
         "AI Security",
@@ -2986,9 +3010,9 @@
       "latest_seen": "2026-12-23",
       "momentum": "declining",
       "name": "QuSecure",
-      "prior_count": 5,
+      "prior_count": 7,
       "priority": "high",
-      "recent_count": 2,
+      "recent_count": 0,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -3370,10 +3394,10 @@
       "latest_seen": "2026-12-22",
       "momentum": "declining",
       "name": "Cisco",
-      "prior_count": 3,
+      "prior_count": 2,
       "priority": "high",
       "recent_count": 0,
-      "status": "active",
+      "status": "quiet",
       "themes": [
         "PQC / Crypto Agility",
         "Quantum Hardware",
@@ -3384,8 +3408,20 @@
     {
       "aliases": [],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 26,
+      "current_evidence_count": 27,
       "evidence": [
+        {
+          "date": "2026-12-30",
+          "key": "https://pqshield.com/explainer-articles/ml-kem-implementation",
+          "report": "2026-12/2026-12-30-digest.md",
+          "score": 154,
+          "source": "PQShield",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "ML-KEM implementation: The engineering decisions behind deployment",
+          "url": "https://pqshield.com/explainer-articles/ml-kem-implementation"
+        },
         {
           "date": "2026-12-29",
           "key": "https://pqshield.com/explainer-articles/pqc-to-existing-embedded-products",
@@ -3699,15 +3735,15 @@
           "url": "https://pqshield.com/why-crypto-agility-requires-real-governance"
         }
       ],
-      "evidence_count": 26,
+      "evidence_count": 27,
       "first_seen": "2026-07-03",
       "historical_evidence_count": 0,
-      "latest_seen": "2026-12-29",
-      "momentum": "declining",
+      "latest_seen": "2026-12-30",
+      "momentum": "stable",
       "name": "PQShield",
       "prior_count": 5,
       "priority": "high",
-      "recent_count": 3,
+      "recent_count": 4,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -4066,7 +4102,7 @@
       "prior_count": 1,
       "priority": "high",
       "recent_count": 0,
-      "status": "active",
+      "status": "quiet",
       "themes": [
         "PQC / Crypto Agility",
         "Standards / Government"
@@ -4335,11 +4371,11 @@
       "first_seen": "2026-06-23",
       "historical_evidence_count": 0,
       "latest_seen": "2026-12-23",
-      "momentum": "rising",
+      "momentum": "declining",
       "name": "Cloudflare",
-      "prior_count": 0,
+      "prior_count": 1,
       "priority": "high",
-      "recent_count": 1,
+      "recent_count": 0,
       "status": "active",
       "themes": [
         "AI Security",
@@ -5733,9 +5769,9 @@
       "latest_seen": "2026-12-23",
       "momentum": "declining",
       "name": "NSA",
-      "prior_count": 2,
+      "prior_count": 3,
       "priority": "high",
-      "recent_count": 1,
+      "recent_count": 0,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility"
@@ -5898,9 +5934,9 @@
       "first_seen": "2026-07-27",
       "historical_evidence_count": 0,
       "latest_seen": "2026-12-29",
-      "momentum": "declining",
+      "momentum": "stable",
       "name": "PQCA",
-      "prior_count": 3,
+      "prior_count": 1,
       "priority": "high",
       "recent_count": 1,
       "status": "active",
@@ -6973,11 +7009,11 @@
       "first_seen": "2026-09-03",
       "historical_evidence_count": 0,
       "latest_seen": "2026-12-23",
-      "momentum": "rising",
+      "momentum": "declining",
       "name": "CISA",
-      "prior_count": 0,
+      "prior_count": 1,
       "priority": "high",
-      "recent_count": 1,
+      "recent_count": 0,
       "status": "active",
       "themes": [
         "AI Security",
@@ -7063,7 +7099,7 @@
       "prior_count": 1,
       "priority": "high",
       "recent_count": 0,
-      "status": "active",
+      "status": "quiet",
       "themes": [
         "PQC / Crypto Agility",
         "Quantum Networking",
@@ -9111,8 +9147,20 @@
         "quantum LDPC"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 77,
+      "current_evidence_count": 78,
       "evidence": [
+        {
+          "date": "2026-12-30",
+          "key": "https://quantumzeitgeist.com/flexible-qubit-placement-cuts-depth-quantum",
+          "report": "2026-12/2026-12-30-digest.md",
+          "score": 91,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "QEC / Fault Tolerance"
+          ],
+          "title": "How flexible qubit placement cuts depth in quantum error correction",
+          "url": "https://quantumzeitgeist.com/flexible-qubit-placement-cuts-depth-quantum"
+        },
         {
           "date": "2026-12-29",
           "key": "https://quantumzeitgeist.com/fluxonium-qubit-surface-code-error-correction-result",
@@ -9580,29 +9628,17 @@
           ],
           "title": "Riverlane and NVIDIA Demonstrate Accelerated QEC Decoder Calibration Using GPU Processing",
           "url": "https://quantumcomputingreport.com/riverlane-and-nvidia-demonstrate-accelerated-qec-decoder-calibration-using-gpu-processing"
-        },
-        {
-          "date": "2026-10-10",
-          "key": "https://quantumcomputingreport.com/university-of-saskatchewan-researchers-achieve-record-hyperbolic-surface-code-efficiency-for-modular-fault-tolerant-architectures",
-          "report": "2026-10/2026-10-10-digest.md",
-          "score": 150,
-          "source": "Quantum Computing Report",
-          "themes": [
-            "QEC / Fault Tolerance"
-          ],
-          "title": "University of Saskatchewan Researchers Achieve Record Hyperbolic Surface Code Efficiency for Modular Fault-Tolerant Architectures",
-          "url": "https://quantumcomputingreport.com/university-of-saskatchewan-researchers-achieve-record-hyperbolic-surface-code-efficiency-for-modular-fault-tolerant-architectures"
         }
       ],
-      "evidence_count": 77,
+      "evidence_count": 78,
       "first_seen": "2026-06-23",
       "historical_evidence_count": 0,
-      "latest_seen": "2026-12-29",
-      "momentum": "stable",
+      "latest_seen": "2026-12-30",
+      "momentum": "rising",
       "name": "Quantum error correction",
       "prior_count": 2,
       "priority": "critical",
-      "recent_count": 2,
+      "recent_count": 3,
       "status": "active",
       "themes": [
         "AI Security",
@@ -9617,8 +9653,20 @@
         "fault-tolerant quantum"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 50,
+      "current_evidence_count": 51,
       "evidence": [
+        {
+          "date": "2026-12-30",
+          "key": "https://quantumzeitgeist.com/qtrex-quantum-hardware-firm-technology-computing",
+          "report": "2026-12/2026-12-30-digest.md",
+          "score": 78,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "QTREX to build vertical QPU interface for fault-tolerant quantum computer",
+          "url": "https://quantumzeitgeist.com/qtrex-quantum-hardware-firm-technology-computing"
+        },
         {
           "date": "2026-12-21",
           "key": "https://quantumzeitgeist.com/google-quantum-low-resource-algorithms-challenges",
@@ -10086,30 +10134,18 @@
           ],
           "title": "UCLA-Led Consortium Secures $4 Million NSF Grant for 60 Logical Qubit Trapped-Ion Architecture",
           "url": "https://quantumcomputingreport.com/ucla-led-consortium-secures-4-million-nsf-grant-for-60-logical-qubit-trapped-ion-architecture"
-        },
-        {
-          "date": "2026-08-06",
-          "key": "https://thequantuminsider.com/2026/08/06/photons-for-reach-atoms-for-entanglement-compound-photon-atom-blueprint-fault-tolerant-quantum-computing",
-          "report": "2026-08/2026-08-06-digest.md",
-          "score": 74,
-          "source": "QuantumNews.ai",
-          "themes": [
-            "Quantum Networking"
-          ],
-          "title": "Photons for Reach, Atoms for Entanglement: A Compound Photon-Atom Blueprint for Fault-Tolerant Quantum Computing",
-          "url": "https://thequantuminsider.com/2026/08/06/photons-for-reach-atoms-for-entanglement-compound-photon-atom-blueprint-fault-tolerant-quantum-computing"
         }
       ],
-      "evidence_count": 51,
+      "evidence_count": 52,
       "first_seen": "2026-03-16",
       "historical_evidence_count": 1,
-      "latest_seen": "2026-12-21",
+      "latest_seen": "2026-12-30",
       "momentum": "declining",
       "name": "Logical qubits",
-      "prior_count": 4,
+      "prior_count": 3,
       "priority": "critical",
-      "recent_count": 0,
-      "status": "quiet",
+      "recent_count": 1,
+      "status": "active",
       "themes": [
         "Patent Intelligence",
         "QEC / Fault Tolerance",
@@ -10808,15 +10844,207 @@
       "first_seen": "2025-08-06",
       "historical_evidence_count": 22,
       "latest_seen": "2026-12-23",
-      "momentum": "rising",
+      "momentum": "declining",
       "name": "Crypto-agility",
-      "prior_count": 0,
+      "prior_count": 1,
       "priority": "critical",
-      "recent_count": 1,
+      "recent_count": 0,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
         "Standards / Government"
+      ],
+      "type": "technology"
+    },
+    {
+      "aliases": [
+        "FIPS 203",
+        "Kyber"
+      ],
+      "case_sensitive_aliases": [],
+      "current_evidence_count": 8,
+      "evidence": [
+        {
+          "date": "2026-12-30",
+          "key": "https://pqshield.com/explainer-articles/ml-kem-implementation",
+          "report": "2026-12/2026-12-30-digest.md",
+          "score": 154,
+          "source": "PQShield",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "ML-KEM implementation: The engineering decisions behind deployment",
+          "url": "https://pqshield.com/explainer-articles/ml-kem-implementation"
+        },
+        {
+          "date": "2026-12-22",
+          "key": "https://eprint.iacr.org/2026/3527",
+          "report": "2026-12/2026-12-22-digest.md",
+          "score": 106,
+          "source": "IACR ePrint",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Clock Glitching based Fault Injection Attack on ML-KEM Key Generation",
+          "url": "https://eprint.iacr.org/2026/3527"
+        },
+        {
+          "date": "2026-12-16",
+          "key": "https://lists.pqca.org/g/wg-readiness-tracking/message/21",
+          "report": "2026-12/2026-12-16-digest.md",
+          "score": 109,
+          "source": "PQCA Readiness Tracking",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Re: Proposal: tracker for ML-KEM detection in TLS scanning tools",
+          "url": "https://lists.pqca.org/g/wg-readiness-tracking/message/21"
+        },
+        {
+          "date": "2026-12-07",
+          "key": "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption",
+          "report": "2026-12/2026-12-07-digest.md",
+          "score": 97,
+          "source": "AWS Security Blog",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Using ML-KEM keys in AWS KMS to replace RSA encryption",
+          "url": "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption"
+        },
+        {
+          "date": "2026-12-05",
+          "key": "https://lists.pqca.org/g/wg-readiness-tracking/message/19",
+          "report": "2026-12/2026-12-05-digest.md",
+          "score": 109,
+          "source": "PQCA Readiness Tracking",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Proposal: tracker for ML-KEM detection in TLS scanning tools",
+          "url": "https://lists.pqca.org/g/wg-readiness-tracking/message/19"
+        },
+        {
+          "alert_eligible": false,
+          "category": "Crypto Agility",
+          "date": "2026-12-03",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "json_ld:datePublished",
+          "entities": [
+            "Fortanix"
+          ],
+          "historical": true,
+          "key": "https://www.fortanix.com/blog/post-quantum-cryptography-migration-accelerates-amid-cryptanalytic-findings",
+          "observed_at": "2026-12-27T09:43:13.455985+00:00",
+          "published_at": "2026-12-03T00:00:00+00:00",
+          "score": 166,
+          "source": "Fortanix Quantum Security",
+          "source_type": "watch",
+          "summary": "New lattice cryptanalysis doesn't break ML-KEM or ML-DSA. Learn what experts and the NSA advise, and how Fortanix helps accelerate your PQC migration.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Post Quantum Cryptography Migration Accelerates Amid Cryptanalytic Findings",
+          "url": "https://www.fortanix.com/blog/post-quantum-cryptography-migration-accelerates-amid-cryptanalytic-findings"
+        },
+        {
+          "alert_eligible": false,
+          "category": "PQC",
+          "date": "2026-12-02",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "rss_feed_timestamp:watch",
+          "entities": [
+            "QuSecure"
+          ],
+          "historical": true,
+          "key": "https://www.qusecure.com/afgsc-post-quantum-certified-defense-system-case-study",
+          "observed_at": "2026-12-27T09:43:13.455985+00:00",
+          "published_at": "2026-12-02T09:00:00+00:00",
+          "score": 90,
+          "source": "QuSecure Press Releases",
+          "source_type": "watch",
+          "summary": "QuSecure demonstrated ML-KEM and mTLS protection for a certified Air Force system in four weeks, with no code changes and no re-certification.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Air Force Case Study Demonstrated Quantum-Resistant Protection",
+          "url": "https://www.qusecure.com/afgsc-post-quantum-certified-defense-system-case-study/"
+        },
+        {
+          "alert_eligible": false,
+          "category": "PQC",
+          "date": "2026-12-01",
+          "date_confidence": "high",
+          "date_kind": "published",
+          "date_source": "rss_feed_timestamp:watch",
+          "entities": [
+            "IBM"
+          ],
+          "historical": true,
+          "key": "https://research.ibm.com/blog/anthropic-pqc-security",
+          "observed_at": "2026-12-27T09:43:13.455985+00:00",
+          "published_at": "2026-12-01T06:00:00+00:00",
+          "score": 154,
+          "source": "IBM Research Quantum and Cryptography",
+          "source_type": "watch",
+          "summary": "New research from Anthropic has identified a novel approach to attacking ML-KEM and ML-DSA.",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "What Anthropic\u2019s new research means for PQC",
+          "url": "https://research.ibm.com/blog/anthropic-pqc-security?utm_medium=rss&utm_source=rss"
+        },
+        {
+          "date": "2026-12-01",
+          "key": "https://arxiv.org/abs/2612.00403",
+          "report": "2026-12/2026-12-01-digest.md",
+          "score": 123,
+          "source": "arXiv RSS quant-ph",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Hybrid Physical-Layer and ML-KEM-768 Key Establishment for 5G NR: Composing Entropy-Bounded Channel Keys with a Post-Quantum KEM over RRC",
+          "url": "https://arxiv.org/abs/2612.00403"
+        },
+        {
+          "date": "2026-10-14",
+          "key": "https://thequantuminsider.com/2026/10/14/sealsq-research-side-channel-attacks-ml-kem",
+          "report": "2026-10/2026-10-14-digest.md",
+          "score": 124,
+          "source": "The Quantum Insider",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "SEALSQ Presents Research on Side-Channel Attacks Against ML-KEM",
+          "url": "https://thequantuminsider.com/2026/10/14/sealsq-research-side-channel-attacks-ml-kem"
+        },
+        {
+          "date": "2026-09-21",
+          "key": "https://eprint.iacr.org/2026/2137",
+          "report": "2026-09/2026-09-21-digest.md",
+          "score": 112,
+          "source": "IACR ePrint",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Too Small to Hide: Single-Trace Key Recovery from ML-KEM Key Generation",
+          "url": "https://eprint.iacr.org/2026/2137"
+        }
+      ],
+      "evidence_count": 11,
+      "first_seen": "2026-09-21",
+      "historical_evidence_count": 3,
+      "latest_seen": "2026-12-30",
+      "momentum": "stable",
+      "name": "ML-KEM",
+      "prior_count": 1,
+      "priority": "critical",
+      "recent_count": 1,
+      "status": "active",
+      "themes": [
+        "PQC / Crypto Agility"
       ],
       "type": "technology"
     },
@@ -10982,187 +11210,7 @@
       "prior_count": 1,
       "priority": "critical",
       "recent_count": 0,
-      "status": "active",
-      "themes": [
-        "PQC / Crypto Agility"
-      ],
-      "type": "technology"
-    },
-    {
-      "aliases": [
-        "FIPS 203",
-        "Kyber"
-      ],
-      "case_sensitive_aliases": [],
-      "current_evidence_count": 7,
-      "evidence": [
-        {
-          "date": "2026-12-22",
-          "key": "https://eprint.iacr.org/2026/3527",
-          "report": "2026-12/2026-12-22-digest.md",
-          "score": 106,
-          "source": "IACR ePrint",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Clock Glitching based Fault Injection Attack on ML-KEM Key Generation",
-          "url": "https://eprint.iacr.org/2026/3527"
-        },
-        {
-          "date": "2026-12-16",
-          "key": "https://lists.pqca.org/g/wg-readiness-tracking/message/21",
-          "report": "2026-12/2026-12-16-digest.md",
-          "score": 109,
-          "source": "PQCA Readiness Tracking",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Re: Proposal: tracker for ML-KEM detection in TLS scanning tools",
-          "url": "https://lists.pqca.org/g/wg-readiness-tracking/message/21"
-        },
-        {
-          "date": "2026-12-07",
-          "key": "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption",
-          "report": "2026-12/2026-12-07-digest.md",
-          "score": 97,
-          "source": "AWS Security Blog",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Using ML-KEM keys in AWS KMS to replace RSA encryption",
-          "url": "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption"
-        },
-        {
-          "date": "2026-12-05",
-          "key": "https://lists.pqca.org/g/wg-readiness-tracking/message/19",
-          "report": "2026-12/2026-12-05-digest.md",
-          "score": 109,
-          "source": "PQCA Readiness Tracking",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Proposal: tracker for ML-KEM detection in TLS scanning tools",
-          "url": "https://lists.pqca.org/g/wg-readiness-tracking/message/19"
-        },
-        {
-          "alert_eligible": false,
-          "category": "Crypto Agility",
-          "date": "2026-12-03",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "json_ld:datePublished",
-          "entities": [
-            "Fortanix"
-          ],
-          "historical": true,
-          "key": "https://www.fortanix.com/blog/post-quantum-cryptography-migration-accelerates-amid-cryptanalytic-findings",
-          "observed_at": "2026-12-27T09:43:13.455985+00:00",
-          "published_at": "2026-12-03T00:00:00+00:00",
-          "score": 166,
-          "source": "Fortanix Quantum Security",
-          "source_type": "watch",
-          "summary": "New lattice cryptanalysis doesn't break ML-KEM or ML-DSA. Learn what experts and the NSA advise, and how Fortanix helps accelerate your PQC migration.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Post Quantum Cryptography Migration Accelerates Amid Cryptanalytic Findings",
-          "url": "https://www.fortanix.com/blog/post-quantum-cryptography-migration-accelerates-amid-cryptanalytic-findings"
-        },
-        {
-          "alert_eligible": false,
-          "category": "PQC",
-          "date": "2026-12-02",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "rss_feed_timestamp:watch",
-          "entities": [
-            "QuSecure"
-          ],
-          "historical": true,
-          "key": "https://www.qusecure.com/afgsc-post-quantum-certified-defense-system-case-study",
-          "observed_at": "2026-12-27T09:43:13.455985+00:00",
-          "published_at": "2026-12-02T09:00:00+00:00",
-          "score": 90,
-          "source": "QuSecure Press Releases",
-          "source_type": "watch",
-          "summary": "QuSecure demonstrated ML-KEM and mTLS protection for a certified Air Force system in four weeks, with no code changes and no re-certification.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Air Force Case Study Demonstrated Quantum-Resistant Protection",
-          "url": "https://www.qusecure.com/afgsc-post-quantum-certified-defense-system-case-study/"
-        },
-        {
-          "alert_eligible": false,
-          "category": "PQC",
-          "date": "2026-12-01",
-          "date_confidence": "high",
-          "date_kind": "published",
-          "date_source": "rss_feed_timestamp:watch",
-          "entities": [
-            "IBM"
-          ],
-          "historical": true,
-          "key": "https://research.ibm.com/blog/anthropic-pqc-security",
-          "observed_at": "2026-12-27T09:43:13.455985+00:00",
-          "published_at": "2026-12-01T06:00:00+00:00",
-          "score": 154,
-          "source": "IBM Research Quantum and Cryptography",
-          "source_type": "watch",
-          "summary": "New research from Anthropic has identified a novel approach to attacking ML-KEM and ML-DSA.",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "What Anthropic\u2019s new research means for PQC",
-          "url": "https://research.ibm.com/blog/anthropic-pqc-security?utm_medium=rss&utm_source=rss"
-        },
-        {
-          "date": "2026-12-01",
-          "key": "https://arxiv.org/abs/2612.00403",
-          "report": "2026-12/2026-12-01-digest.md",
-          "score": 123,
-          "source": "arXiv RSS quant-ph",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Hybrid Physical-Layer and ML-KEM-768 Key Establishment for 5G NR: Composing Entropy-Bounded Channel Keys with a Post-Quantum KEM over RRC",
-          "url": "https://arxiv.org/abs/2612.00403"
-        },
-        {
-          "date": "2026-10-14",
-          "key": "https://thequantuminsider.com/2026/10/14/sealsq-research-side-channel-attacks-ml-kem",
-          "report": "2026-10/2026-10-14-digest.md",
-          "score": 124,
-          "source": "The Quantum Insider",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "SEALSQ Presents Research on Side-Channel Attacks Against ML-KEM",
-          "url": "https://thequantuminsider.com/2026/10/14/sealsq-research-side-channel-attacks-ml-kem"
-        },
-        {
-          "date": "2026-09-21",
-          "key": "https://eprint.iacr.org/2026/2137",
-          "report": "2026-09/2026-09-21-digest.md",
-          "score": 112,
-          "source": "IACR ePrint",
-          "themes": [
-            "PQC / Crypto Agility"
-          ],
-          "title": "Too Small to Hide: Single-Trace Key Recovery from ML-KEM Key Generation",
-          "url": "https://eprint.iacr.org/2026/2137"
-        }
-      ],
-      "evidence_count": 10,
-      "first_seen": "2026-09-21",
-      "historical_evidence_count": 3,
-      "latest_seen": "2026-12-22",
-      "momentum": "declining",
-      "name": "ML-KEM",
-      "prior_count": 2,
-      "priority": "critical",
-      "recent_count": 0,
-      "status": "active",
+      "status": "quiet",
       "themes": [
         "PQC / Crypto Agility"
       ],
@@ -11223,8 +11271,20 @@
       "case_sensitive_aliases": [
         "QKD"
       ],
-      "current_evidence_count": 39,
+      "current_evidence_count": 40,
       "evidence": [
+        {
+          "date": "2026-12-30",
+          "key": "https://thequantuminsider.com/2026/12/30/european-commission-awards-e25-million-contract-to-test-quantum-key-distribution-in-space",
+          "report": "2026-12/2026-12-30-digest.md",
+          "score": 55,
+          "source": "The Quantum Insider",
+          "themes": [
+            "Quantum Networking"
+          ],
+          "title": "European Commission Awards \u20ac25 Million Contract to Test Quantum Key Distribution in Space",
+          "url": "https://thequantuminsider.com/2026/12/30/european-commission-awards-e25-million-contract-to-test-quantum-key-distribution-in-space"
+        },
         {
           "date": "2026-12-19",
           "key": "https://quantumcomputingreport.com/german-industry-association-divqsec-publishes-position-paper-advocating-phased-hybrid-pqc-and-qkd-deployment",
@@ -11716,30 +11776,18 @@
           ],
           "title": "Tsinghua University Team Proposes Geometrical-Configuration Modulation Framework for Free-Space QKD",
           "url": "https://quantumzeitgeist.com/tsinghua-university-proposes-geometrical-configuration-modulation"
-        },
-        {
-          "date": "2026-07-01",
-          "key": "https://quantumnews.ai/cryptography/monetizing-quantum-safe-networks-telecom-giants-2026-qkd-pqc-strategies",
-          "report": "2026-07/2026-07-01-digest.md",
-          "score": 66,
-          "source": "QuantumNews.ai",
-          "themes": [
-            "Quantum Networking"
-          ],
-          "title": "Monetizing Quantum Safe Networks: Telecom Giants' 2026 QKD & PQC Strategies",
-          "url": "https://quantumnews.ai/cryptography/monetizing-quantum-safe-networks-telecom-giants-2026-qkd-pqc-strategies"
         }
       ],
-      "evidence_count": 42,
+      "evidence_count": 43,
       "first_seen": "2026-06-29",
       "historical_evidence_count": 3,
-      "latest_seen": "2026-12-19",
+      "latest_seen": "2026-12-30",
       "momentum": "declining",
       "name": "Quantum key distribution",
       "prior_count": 3,
       "priority": "high",
-      "recent_count": 0,
-      "status": "quiet",
+      "recent_count": 1,
+      "status": "active",
       "themes": [
         "PQC / Crypto Agility",
         "Quantum Networking"
@@ -12486,6 +12534,6 @@
       "type": "technology"
     }
   ],
-  "updated_at": "2026-12-30T00:17:24.406257+00:00",
+  "updated_at": "2026-12-31T00:14:54.695005+00:00",
   "version": 2
 }

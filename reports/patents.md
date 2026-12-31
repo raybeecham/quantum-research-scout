@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Federal Funding](federal-funding.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-30T00:05:55.719433+00:00_
+_Updated 2026-12-31T00:06:15.805135+00:00_
 
 Patent publications are early intelligence indicators, not proof of implementation, validity, deployment, commercial readiness, infringement, or freedom to operate.
 
@@ -15,9 +15,9 @@ Patent publications are early intelligence indicators, not proof of implementati
 - Automated recent discoveries: **248**
 - Published in the last 30 days: **19**
 - Unique named assignees: **142**
-- Patent families: **302**
+- Patent families: **303**
 - Applications / grants: **242 / 8**
-- Known legal status: **228 of 250**
+- Known legal status: **229 of 250**
 - Publications with citation evidence: **0**
 
 ## Highest-Significance Patent Families
@@ -308,5 +308,5 @@ The rolling two-year discovery ledger is populated by the USPTO Open Data Portal
 | [APPARATUS AND METHOD FOR PERFORMING QUANTUM STATE MODULATION ON BASIS OF QUANTUM SECURE DIRECT COMMUNICATION IN QUANTUM COMMUNICATION SYSTEM](https://data.uspto.gov/patent-file-wrapper/search/details/19128044/application-data)<br><small>Publication number unavailable</small> | Application · Pending | LG ELECTRONICS INC. | 1 member(s) · 0 citation(s) | **60 · HIGH** |
 | [APPARATUS AND METHOD FOR PERFORMING ENTANGLEMENT DISTILLATION PROTOCOL BY USING BIDIRECTIONAL QECCS AND QPA AS ADAPTIVE MODE IN QUANTUM COMMUNICATION SYSTEM](https://data.uspto.gov/patent-file-wrapper/search/details/19501247/application-data)<br><small>Publication number unavailable</small> | Application · Pending | LG ELECTRONICS INC. | 1 member(s) · 0 citation(s) | **60 · HIGH** |
 | [APPARATUS AND METHOD FOR DETERMINING RESOURCE-EFFICIENT OPTIMAL LINK SET OF ENTANGLEMENT ROUTING IN QUANTUM COMMUNICATION SYSTEM](https://data.uspto.gov/patent-file-wrapper/search/details/19501825/application-data)<br><small>Publication number unavailable</small> | Application · Pending | LG ELECTRONICS INC. | 1 member(s) · 0 citation(s) | **60 · HIGH** |
+| [A TUNABLE NANOBEAM CAVITY RESONATOR, QUANTUM REGISTER, QUANTUM NETWORK QUANTUM COMPUTER, USE, METHOD OF ADJUSTING THE RESONANCE FREQUENCY OF A FIRST OPTICAL CAVITY, AND METHOD OF MANUFACTURING A TUNABLE NANOBEAM CAVITY](https://data.uspto.gov/patent-file-wrapper/search/details/19511814/application-data)<br><small>Publication number unavailable</small> | Application · Pending | Universität Heidelberg | 1 member(s) · 0 citation(s) | **60 · HIGH** |
 | [JOINT MODULAR MULTIPLICATIVE INVERSE OPERATIONS FOR ACTIVE VOLUME QUANTUM COMPUTING](https://data.uspto.gov/patent-file-wrapper/search/details/19489704/application-data)<br><small>Publication number unavailable</small> | Application · Pending | PsiQuantum, Corp. | 1 member(s) · 0 citation(s) | **60 · HIGH** |
-| [PERMISSION-BASED ACCESS CONTROL AND RESOURCE ALLOCATION FOR QUANTUM-COMPUTING UTILITIES](https://data.uspto.gov/patent-file-wrapper/search/details/19749797/application-data)<br><small>US20260370647A1</small> | Application · Unknown | 8ORCAS, Inc. | 1 member(s) · 0 citation(s) | **57 · NOTABLE** |

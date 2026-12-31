@@ -4,11 +4,11 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-30 00:17 UTC_
+_Updated 2026-12-31 00:14 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 50 | 5 | 11 | 9 | 30 |
+| 50 | 3 | 11 | 9 | 30 |
 
 ## 🔴 Critical theme: AI Security
 
@@ -21,7 +21,7 @@ _Updated 2026-12-30 00:17 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 PQC / Crypto Agility has critical strategic importance and declining momentum.
+- 🔴 PQC / Crypto Agility has critical strategic importance and stable momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Patent Intelligence
@@ -42,7 +42,7 @@ _Updated 2026-12-30 00:17 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Quantum Hardware has critical strategic importance and stable momentum.
+- 🔴 Quantum Hardware has critical strategic importance and declining momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Quantum Networking
@@ -77,17 +77,17 @@ _Updated 2026-12-30 00:17 UTC_
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 69.0% reliability with 21 warning day(s).
+- 🔴 67.8% reliability with 22 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🔴 Source failing: ETSI Quantum Standards News
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 53.7% reliability with 31 warning day(s).
+- 🔴 52.8% reliability with 31 warning day(s).
 - [Open supporting view](source-health.md)
 
-## 🟠 Actionable signal: Quantum Sensing 🆕
+## 🟠 Actionable signal: Quantum Sensing
 
 - Severity: **high**
 - Status: **actionable**
@@ -141,7 +141,7 @@ _Updated 2026-12-30 00:17 UTC_
 - [Open direct evidence](https://www.grants.gov/search-results-detail/361526)
 - [Open supporting view](intelligence-changes.md)
 
-## 🟠 Rising momentum: Quantum Sensing 🆕
+## 🟠 Rising momentum: Quantum Sensing
 
 - Severity: **high**
 - Status: **rising**
@@ -162,6 +162,13 @@ _Updated 2026-12-30 00:17 UTC_
 - The latest dated item is from 2025-10-20; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
+## 🟡 Source stale: Atom Computing News and Research 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-12-15; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
 ## 🟡 Source stale: Booz Allen Quantum and PQC
 
 - Severity: **medium**
@@ -174,6 +181,13 @@ _Updated 2026-12-30 00:17 UTC_
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-11-19; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: DOE Office of Science Updates 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-12-15; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
 ## 🟡 Source stale: Department of War Strategic Technology Releases
@@ -239,6 +253,13 @@ _Updated 2026-12-30 00:17 UTC_
 - The latest dated item is from 2026-12-03; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
+## 🟡 Source stale: Grants.gov · Golden Dome 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-12-16; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
 ## 🟡 Source stale: Grants.gov · Military AI Pace-Setting Projects
 
 - Severity: **medium**
@@ -295,13 +316,6 @@ _Updated 2026-12-30 00:17 UTC_
 - The latest dated item is from 2026-10-15; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: NCSC UK News
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-12-09; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
 ## 🟡 Source stale: NIST Cybersecurity Insights
 
 - Severity: **medium**
@@ -309,14 +323,7 @@ _Updated 2026-12-30 00:17 UTC_
 - The latest dated item is from 2026-12-09; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: NIST Research News
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-12-08; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: NSF Strategic Science and Technology Missions 🆕
+## 🟡 Source stale: NSF Strategic Science and Technology Missions
 
 - Severity: **medium**
 - Status: **stale**
@@ -344,7 +351,7 @@ _Updated 2026-12-30 00:17 UTC_
 - The latest dated item is from 2026-12-08; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: Quantinuum News 🆕
+## 🟡 Source stale: Quantinuum News
 
 - Severity: **medium**
 - Status: **stale**
@@ -356,11 +363,4 @@ _Updated 2026-12-30 00:17 UTC_
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-09-28; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: USAspending · Artificial Intelligence 🆕
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-12-15; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)

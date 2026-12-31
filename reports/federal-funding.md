@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Federal Missions](federal-missions.md) · [Patent Intelligence](patents.md)
 
-_Updated 2026-12-30 00:05 UTC_
+_Updated 2026-12-31 00:06 UTC_
 
 Official federal awards and opportunities admitted through explicit mission-name or in-scope technology evidence. Weak query and agency/domain inferences are quarantined.
 
@@ -17,7 +17,7 @@ USAspending records describe reported awards; Grants.gov and SAM.gov records des
 - Mission-linked records: **23**
 - Missions with activity: **5 of 10**
 - Named recipients and contractors: **321**
-- Known reported award value: **$1.85B**
+- Known reported award value: **$1.87B**
 
 ## Opportunity Radar
 
@@ -129,10 +129,10 @@ Momentum compares collected awards in the latest 365 days with the preceding 365
 | V3GATE, LLC | UEI J4KHM5JY79E3 | **37 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $3.0M | Department of Justice, Department of Veterans Affairs, VETERANS AFFAIRS, DEPARTMENT OF.VETERANS AFFAIRS, DEPARTMENT OF.241-NETWORK CONTRACT OFFICE 01 (36C241) | Not linked | 0 |
 | THE TRUSTEES OF COLUMBIA UNIVERSITY IN THE CITY OF NEW YORK | UEI F4N1QNPB95M4 | **36 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $1.7M | National Science Foundation | Not linked | 0 |
 | UNIVERSITY OF CALIFORNIA, SAN DIEGO | UEI UYTTZT6G9DT1 | **35 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $3.2M | Department of Defense, National Science Foundation | Not linked | 0 |
-| THE RESEARCH FOUNDATION FOR THE STATE UNIVERSITY OF NEW YORK | UEI LMCJKRFW5R81 | **35 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $1.1M | National Science Foundation | Not linked | 0 |
 | TRUSTEES OF BOSTON UNIVERSITY | UEI THL6A6JLE1S7 | **34 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $2.3M | National Science Foundation | Not linked | 0 |
 | GOOGLE PUBLIC SECTOR LLC | UEI N424F1LU4FK3 | **34 · DEVELOPING** | Emerging Entrant | New Entrant | 1 | $8.0K | Department of Defense | Not linked | 6 |
 | ACCENTURE FEDERAL SERVICES LLC | UEI C47BNA8GM833 | **33 · DEVELOPING** | Emerging Entrant | New Entrant | 2 | $28.8M | Department of Energy, General Services Administration | Not linked | 0 |
+| TRUE ZERO TECHNOLOGIES, LLC | UEI T7FZY7L6JRX6 | **33 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $2.4M | Department of Commerce | Not linked | 0 |
 
 ## Recipient and Contractor Patent Connections
 
