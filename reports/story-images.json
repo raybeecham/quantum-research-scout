@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T06:07:07.297213+00:00",
+  "updated_at": "2026-12-31T07:15:41.108377+00:00",
   "records": {
     "https://pqshield.com/explainer-articles/ml-kem-implementation": {
       "page_url": "https://pqshield.com/explainer-articles/ml-kem-implementation",
@@ -25,6 +25,11 @@
       "fetched_at": "2026-12-30T12:15:45.232016+00:00",
       "status": "ok"
     },
+    "https://arxiv.org/abs/2612.47454": {
+      "page_url": "https://arxiv.org/abs/2612.47454",
+      "status": "unavailable",
+      "fetched_at": "2026-12-31T06:07:07.297213+00:00"
+    },
     "https://eprint.iacr.org/2026/3703": {
       "image_url": "https://eprint.iacr.org/img/iacrlogo.png",
       "page_url": "https://eprint.iacr.org/2026/3703",
@@ -32,6 +37,11 @@
       "provenance": "og:image",
       "fetched_at": "2026-12-31T04:16:13.394159+00:00",
       "status": "ok"
+    },
+    "https://arxiv.org/abs/2612.47623": {
+      "page_url": "https://arxiv.org/abs/2612.47623",
+      "status": "unavailable",
+      "fetched_at": "2026-12-31T06:07:07.297213+00:00"
     },
     "https://eprint.iacr.org/2026/3709": {
       "image_url": "https://eprint.iacr.org/img/iacrlogo.png",
@@ -155,16 +165,6 @@
       "fetched_at": "2026-12-31T02:15:54.549330+00:00",
       "status": "ok"
     },
-    "https://arxiv.org/abs/2612.45424": {
-      "page_url": "https://arxiv.org/abs/2612.45424",
-      "status": "unavailable",
-      "fetched_at": "2026-12-30T06:15:24.060738+00:00"
-    },
-    "https://arxiv.org/abs/2612.45638": {
-      "page_url": "https://arxiv.org/abs/2612.45638",
-      "status": "unavailable",
-      "fetched_at": "2026-12-30T06:15:24.060738+00:00"
-    },
     "https://eprint.iacr.org/2026/3663": {
       "image_url": "https://eprint.iacr.org/img/iacrlogo.png",
       "page_url": "https://eprint.iacr.org/2026/3663",
@@ -172,26 +172,6 @@
       "provenance": "og:image",
       "fetched_at": "2026-12-31T02:15:54.549330+00:00",
       "status": "ok"
-    },
-    "https://arxiv.org/abs/2612.45976": {
-      "page_url": "https://arxiv.org/abs/2612.45976",
-      "status": "unavailable",
-      "fetched_at": "2026-12-30T06:15:24.060738+00:00"
-    },
-    "https://arxiv.org/abs/2611.08108": {
-      "page_url": "https://arxiv.org/abs/2611.08108",
-      "status": "unavailable",
-      "fetched_at": "2026-12-30T06:15:24.060738+00:00"
-    },
-    "https://arxiv.org/abs/2612.45418": {
-      "page_url": "https://arxiv.org/abs/2612.45418",
-      "status": "unavailable",
-      "fetched_at": "2026-12-30T06:15:24.060738+00:00"
-    },
-    "https://arxiv.org/abs/2612.45826": {
-      "page_url": "https://arxiv.org/abs/2612.45826",
-      "status": "unavailable",
-      "fetched_at": "2026-12-30T06:15:24.060738+00:00"
     },
     "https://thequantuminsider.com/2026/12/28/quantum-computing-predictions-2027-infrastructure-applications": {
       "image_url": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-15_13-55.png",
@@ -216,16 +196,6 @@
       "provenance": "og:image",
       "fetched_at": "2026-12-30T10:15:34.120922+00:00",
       "status": "ok"
-    },
-    "https://arxiv.org/abs/2612.45647": {
-      "page_url": "https://arxiv.org/abs/2612.45647",
-      "status": "unavailable",
-      "fetched_at": "2026-12-30T06:15:24.060738+00:00"
-    },
-    "https://arxiv.org/abs/2612.46389": {
-      "page_url": "https://arxiv.org/abs/2612.46389",
-      "status": "unavailable",
-      "fetched_at": "2026-12-30T06:15:24.060738+00:00"
     },
     "https://quantumzeitgeist.com/ibm-quantum-seed-data-mib-chaotic": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/quantum-seed-data-32-mib-chaotic-1200x630.jpg",
@@ -815,14 +785,44 @@
       "status": "unavailable",
       "fetched_at": "2026-12-30T23:15:55.515582+00:00"
     },
-    "https://arxiv.org/abs/2612.47454": {
-      "page_url": "https://arxiv.org/abs/2612.47454",
-      "fetched_at": "2026-12-31T06:07:07.297213+00:00",
+    "https://arxiv.org/abs/2612.45424": {
+      "page_url": "https://arxiv.org/abs/2612.45424",
+      "fetched_at": "2026-12-31T07:15:41.108377+00:00",
       "status": "unavailable"
     },
-    "https://arxiv.org/abs/2612.47623": {
-      "page_url": "https://arxiv.org/abs/2612.47623",
-      "fetched_at": "2026-12-31T06:07:07.297213+00:00",
+    "https://arxiv.org/abs/2612.45638": {
+      "page_url": "https://arxiv.org/abs/2612.45638",
+      "fetched_at": "2026-12-31T07:15:41.108377+00:00",
+      "status": "unavailable"
+    },
+    "https://arxiv.org/abs/2612.45976": {
+      "page_url": "https://arxiv.org/abs/2612.45976",
+      "fetched_at": "2026-12-31T07:15:41.108377+00:00",
+      "status": "unavailable"
+    },
+    "https://arxiv.org/abs/2611.08108": {
+      "page_url": "https://arxiv.org/abs/2611.08108",
+      "fetched_at": "2026-12-31T07:15:41.108377+00:00",
+      "status": "unavailable"
+    },
+    "https://arxiv.org/abs/2612.45418": {
+      "page_url": "https://arxiv.org/abs/2612.45418",
+      "fetched_at": "2026-12-31T07:15:41.108377+00:00",
+      "status": "unavailable"
+    },
+    "https://arxiv.org/abs/2612.45826": {
+      "page_url": "https://arxiv.org/abs/2612.45826",
+      "fetched_at": "2026-12-31T07:15:41.108377+00:00",
+      "status": "unavailable"
+    },
+    "https://arxiv.org/abs/2612.45647": {
+      "page_url": "https://arxiv.org/abs/2612.45647",
+      "fetched_at": "2026-12-31T07:15:41.108377+00:00",
+      "status": "unavailable"
+    },
+    "https://arxiv.org/abs/2612.46389": {
+      "page_url": "https://arxiv.org/abs/2612.46389",
+      "fetched_at": "2026-12-31T07:15:41.108377+00:00",
       "status": "unavailable"
     }
   }

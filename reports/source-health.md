@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-31 06:07 UTC_
+_Updated 2026-12-31 07:15 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -15,7 +15,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Source | Type | Success rate | Failure days | Advisory days | Last checked | Latest item | Freshness | Status |
 |---|---|---:|---:|---:|---|---|---|---|
 | ETSI Quantum Standards News | watch | 53% | 31 | 0 | 2026-12-31 | 2026-09-24 | stale | 🔴 failing |
-| DOE Office of Science Updates | watch | 68% | 22 | 1 | 2026-12-31 | 2026-12-15 | stale | 🔴 failing |
+| DOE Office of Science Updates | watch | 67% | 22 | 1 | 2026-12-31 | 2026-12-15 | stale | 🔴 failing |
 | SAM.gov Opportunities | procurement | 97% | 2 | 4 | 2026-12-31 | 2026-12-28 | fresh | 🟢 healthy |
 | NIST CSRC News | url | 98% | 2 | 3 | 2026-12-31 | 2026-12-30 | fresh | 🟢 healthy |
 | IACR ePrint | iacr_eprint | 96% | 1 | 0 | 2026-12-31 | 2026-12-31 | fresh | 🟢 healthy |
