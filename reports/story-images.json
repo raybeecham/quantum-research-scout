@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T19:15:42.416476+00:00",
+  "updated_at": "2026-12-31T20:15:30.377384+00:00",
   "records": {
     "https://pqshield.com/explainer-articles/ml-kem-implementation": {
       "page_url": "https://pqshield.com/explainer-articles/ml-kem-implementation",
@@ -98,6 +98,14 @@
       "fetched_at": "2026-12-31T14:16:45.198060+00:00",
       "status": "ok"
     },
+    "https://pqshield.com/nists-post-quantum-deadlines-have-moved-forward-by-years": {
+      "image_url": "https://pqshield.com/wp-content/uploads/2026/12/PQShield-NIST-LinkedIn-square.png",
+      "page_url": "https://pqshield.com/nists-post-quantum-deadlines-have-moved-forward-by-years",
+      "publisher": "PQShield",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-31T19:15:42.416476+00:00",
+      "status": "ok"
+    },
     "https://quantumzeitgeist.com/qtrex-quantum-hardware-firm-technology-computing": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/quantum-hardware-firm-qtrex-technology-suitable-1200x630.jpg",
       "page_url": "https://quantumzeitgeist.com/qtrex-quantum-hardware-firm-technology-computing",
@@ -121,6 +129,11 @@
       "provenance": "og:image",
       "fetched_at": "2026-12-31T11:15:40.997406+00:00",
       "status": "ok"
+    },
+    "https://www.war.gov/News/News-Stories/Article/Article/4686845/modern-technology-supports-historic-horse-cavalry-detachment-mission": {
+      "page_url": "https://www.war.gov/News/News-Stories/Article/Article/4686845/modern-technology-supports-historic-horse-cavalry-detachment-mission",
+      "status": "failed",
+      "fetched_at": "2026-12-31T19:15:42.416476+00:00"
     },
     "https://quantumzeitgeist.com/embedded-products-pqshield-details-steps-quantum": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/pqshield-details-4-steps-embedded-products-1200x630.jpg",
@@ -845,20 +858,6 @@
       "page_url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
       "status": "unavailable",
       "fetched_at": "2026-12-30T23:15:55.515582+00:00"
-    },
-    "https://pqshield.com/nists-post-quantum-deadlines-have-moved-forward-by-years": {
-      "image_url": "https://pqshield.com/wp-content/uploads/2026/12/PQShield-NIST-LinkedIn-square.png",
-      "page_url": "https://pqshield.com/nists-post-quantum-deadlines-have-moved-forward-by-years",
-      "publisher": "PQShield",
-      "provenance": "og:image",
-      "fetched_at": "2026-12-31T19:15:42.416476+00:00",
-      "status": "ok"
-    },
-    "https://www.war.gov/News/News-Stories/Article/Article/4686845/modern-technology-supports-historic-horse-cavalry-detachment-mission": {
-      "page_url": "https://www.war.gov/News/News-Stories/Article/Article/4686845/modern-technology-supports-historic-horse-cavalry-detachment-mission",
-      "fetched_at": "2026-12-31T19:15:42.416476+00:00",
-      "status": "failed",
-      "reason": "http_403"
     }
   }
 }
