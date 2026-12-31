@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T01:15:41.604225+00:00",
+  "updated_at": "2026-12-31T02:15:54.549330+00:00",
   "records": {
     "https://pqshield.com/explainer-articles/ml-kem-implementation": {
       "page_url": "https://pqshield.com/explainer-articles/ml-kem-implementation",
@@ -312,6 +312,11 @@
       "provenance": "og:image",
       "fetched_at": "2026-12-28T09:45:05.618886+00:00",
       "status": "ok"
+    },
+    "https://lists.pqca.org/g/wg-readiness-tracking/message/22": {
+      "page_url": "https://lists.pqca.org/g/wg-readiness-tracking/message/22",
+      "status": "unavailable",
+      "fetched_at": "2026-12-31T01:15:41.604225+00:00"
     },
     "https://quantumzeitgeist.com/ny-creates-tantalum-quantum-circuits-chemical": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/chemical-polish-suppress-hydroxyls-tantalum-quantum-1200x630.jpg",
@@ -935,10 +940,21 @@
       "fetched_at": "2026-12-24T13:45:14.713648+00:00",
       "status": "ok"
     },
-    "https://lists.pqca.org/g/wg-readiness-tracking/message/22": {
-      "page_url": "https://lists.pqca.org/g/wg-readiness-tracking/message/22",
-      "fetched_at": "2026-12-31T01:15:41.604225+00:00",
-      "status": "unavailable"
+    "https://eprint.iacr.org/2026/3662": {
+      "image_url": "https://eprint.iacr.org/img/iacrlogo.png",
+      "page_url": "https://eprint.iacr.org/2026/3662",
+      "publisher": "IACR ePrint",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-31T02:15:54.549330+00:00",
+      "status": "ok"
+    },
+    "https://eprint.iacr.org/2026/3663": {
+      "image_url": "https://eprint.iacr.org/img/iacrlogo.png",
+      "page_url": "https://eprint.iacr.org/2026/3663",
+      "publisher": "IACR ePrint",
+      "provenance": "og:image",
+      "fetched_at": "2026-12-31T02:15:54.549330+00:00",
+      "status": "ok"
     }
   }
 }

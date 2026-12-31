@@ -10504,6 +10504,46 @@
         }
       ]
     },
+    "https://eprint.iacr.org/2026/3662": {
+      "captures": [
+        {
+          "excerpts": [
+            "The terminology in use is ambiguous: ``quantum-safe,'' ``quantum-resistant,'' and ``quantum-secure'' are often conflated, which creates security, compliance, and interoperability risks",
+            "he prospect of Cryptanalytically Relevant Quantum Computers (CRQCs) makes the transition to post-quantum cryptography urgent",
+            "We propose a systematic methodology and a five-type taxonomy that categorizes cryptographic concepts from foundational algorithms to distributed networks"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-29",
+              "report_date": "2026-12-30",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3662"
+            }
+          ],
+          "title": "Post-Quantum Cryptography: Taxonomy and Terms"
+        }
+      ]
+    },
+    "https://eprint.iacr.org/2026/3663": {
+      "captures": [
+        {
+          "excerpts": [
+            "Post-quantum security proofs in the quantum random-oracle model, especially for the Fujisaki-Okamoto (FO) transform underlying modern KEMs, rely on one-way to hiding (O2H) lemmas, whose classic single-sided square..."
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-29",
+              "report_date": "2026-12-30",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3663"
+            }
+          ],
+          "title": "Finite One-Way to Hiding and Linear-Loss Fujisaki-Okamoto Reductions without QRAM"
+        }
+      ]
+    },
     "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0": {
       "captures": [
         {
