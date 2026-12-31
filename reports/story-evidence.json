@@ -7231,6 +7231,48 @@
         }
       ]
     },
+    "https://arxiv.org/abs/2612.47454": {
+      "captures": [
+        {
+          "excerpts": [
+            "Although post quantum cryptography (PQC) is proposed as a mitigation to address this threat, adapting such PQC techniques into immutable classical Boot ROMs of embedded controllers is challenging",
+            "Cryptographically relevant quantum computers pose a new threat of private key extraction in RSA-based firmware authentication",
+            "US NIST cites Trump order driving post-quantum security push — already featured in Strategic Signals. [Open item](https://quantumzeitgeist.com/quantum-security-nist-trump-order)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-30",
+              "report_date": "2026-12-31",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.47454"
+            }
+          ],
+          "title": "Same Hardware, New Trust: Towards Post-Quantum Secure Boot with U-Boot"
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2612.47623": {
+      "captures": [
+        {
+          "excerpts": [
+            "Fault-tolerant quantum computing (FTQC) requires coordinated control, communication, error decoding, and runtime processing",
+            "This paper presents a cycle-level simulator for exploring FTQC system architectures",
+            "The simulator models these functions as reusable components with configurable timing behavior, while separating workloads from system configurations"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-30",
+              "report_date": "2026-12-31",
+              "sequence": 0,
+              "source": "arXiv RSS quant-ph",
+              "url": "https://arxiv.org/abs/2612.47623"
+            }
+          ],
+          "title": "A Cycle-Level Simulator for FTQC Architecture Exploration"
+        }
+      ]
+    },
     "https://aws.amazon.com/blogs/quantum-computing/combating-quantum-noise-with-aws-university-of-washington-capstone-project": {
       "captures": [
         {
@@ -8501,6 +8543,13 @@
             {
               "published_date": "2026-12-29",
               "report_date": "2026-12-30",
+              "sequence": 0,
+              "source": "NIST CSRC News",
+              "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition"
+            },
+            {
+              "published_date": "2026-12-29",
+              "report_date": "2026-12-31",
               "sequence": 0,
               "source": "NIST CSRC News",
               "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition"
@@ -10558,6 +10607,13 @@
               "sequence": 0,
               "source": "IACR ePrint",
               "url": "https://eprint.iacr.org/2026/3703"
+            },
+            {
+              "published_date": "2026-12-30",
+              "report_date": "2026-12-31",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3703"
             }
           ],
           "title": "When SASCA Meets FFT: A Single-Trace Side-Channel Attack on Fixed-Point Falcon FFT"
@@ -10575,6 +10631,13 @@
             {
               "published_date": "2026-12-30",
               "report_date": "2026-12-30",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3709"
+            },
+            {
+              "published_date": "2026-12-30",
+              "report_date": "2026-12-31",
               "sequence": 0,
               "source": "IACR ePrint",
               "url": "https://eprint.iacr.org/2026/3709"
@@ -11442,6 +11505,13 @@
               "sequence": 0,
               "source": "PQShield",
               "url": "https://pqshield.com/explainer-articles/ml-kem-implementation"
+            },
+            {
+              "published_date": "2026-12-30",
+              "report_date": "2026-12-31",
+              "sequence": 0,
+              "source": "PQShield",
+              "url": "https://pqshield.com/explainer-articles/ml-kem-implementation"
             }
           ],
           "title": "ML-KEM implementation: The engineering decisions behind deployment"
@@ -11500,6 +11570,13 @@
             {
               "published_date": "2026-12-29",
               "report_date": "2026-12-30",
+              "sequence": 0,
+              "source": "PQShield",
+              "url": "https://pqshield.com/explainer-articles/pqc-to-existing-embedded-products"
+            },
+            {
+              "published_date": "2026-12-29",
+              "report_date": "2026-12-31",
               "sequence": 0,
               "source": "PQShield",
               "url": "https://pqshield.com/explainer-articles/pqc-to-existing-embedded-products"
@@ -18536,6 +18613,13 @@
               "sequence": 0,
               "source": "Quantum Computing Report",
               "url": "https://quantumcomputingreport.com/u-s-government-issues-accelerated-pqc-migration-timelines-and-specific-algorithm-warnings-following-frontier-si-lab-disclosures"
+            },
+            {
+              "published_date": "2026-12-30",
+              "report_date": "2026-12-31",
+              "sequence": 0,
+              "source": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/u-s-government-issues-accelerated-pqc-migration-timelines-and-specific-algorithm-warnings-following-frontier-si-lab-disclosures"
             }
           ],
           "title": "U.S. Government Issues Accelerated PQC Migration Timelines and Specific Algorithm Warnings Following Frontier SI Lab Disclosures"
@@ -22289,6 +22373,13 @@
             {
               "published_date": "2026-12-30",
               "report_date": "2026-12-30",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/flexible-qubit-placement-cuts-depth-quantum"
+            },
+            {
+              "published_date": "2026-12-30",
+              "report_date": "2026-12-31",
               "sequence": 0,
               "source": "Quantum Zeitgeist",
               "url": "https://quantumzeitgeist.com/flexible-qubit-placement-cuts-depth-quantum"
@@ -27135,6 +27226,13 @@
               "sequence": 0,
               "source": "Quantum Zeitgeist",
               "url": "https://quantumzeitgeist.com/qtrex-quantum-hardware-firm-technology-computing"
+            },
+            {
+              "published_date": "2026-12-30",
+              "report_date": "2026-12-31",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/qtrex-quantum-hardware-firm-technology-computing"
             }
           ],
           "title": "QTREX to build vertical QPU interface for fault-tolerant quantum computer"
@@ -28999,6 +29097,13 @@
             {
               "published_date": "2026-12-30",
               "report_date": "2026-12-30",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/quantum-security-nist-trump-order"
+            },
+            {
+              "published_date": "2026-12-30",
+              "report_date": "2026-12-31",
               "sequence": 0,
               "source": "Quantum Zeitgeist",
               "url": "https://quantumzeitgeist.com/quantum-security-nist-trump-order"
@@ -40644,6 +40749,13 @@
               "sequence": 5,
               "source": "NCSC UK News",
               "url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration"
+            },
+            {
+              "published_date": "2026-12-30",
+              "report_date": "2026-12-31",
+              "sequence": 0,
+              "source": "NCSC UK News",
+              "url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration"
             }
           ],
           "title": "NCSC statement on algorithms requiring post-quantum cryptography migration"
@@ -40709,6 +40821,13 @@
             {
               "published_date": "2026-12-30",
               "report_date": "2026-12-30",
+              "sequence": 0,
+              "source": "NIST Research News",
+              "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+            },
+            {
+              "published_date": "2026-12-30",
+              "report_date": "2026-12-31",
               "sequence": 0,
               "source": "NIST Research News",
               "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
