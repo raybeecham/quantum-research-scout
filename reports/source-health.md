@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-31 02:15 UTC_
+_Updated 2026-12-31 03:15 UTC_
 
 Rolling health is inferred from **31** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -94,7 +94,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | QuSecure Press Releases | watch | 100% | 0 | 0 | 2026-12-31 | 2026-12-23 | fresh | 🟢 healthy |
 | Quantinuum News | url | 100% | 0 | 0 | 2026-12-31 | 2026-12-15 | stale | 🟢 healthy |
 | Quantum Computing Patents | patent | 92% | 0 | 0 | 2026-12-31 | 2026-12-24 | fresh | 🟢 healthy |
-| Quantum Computing Report | rss | 98% | 0 | 0 | 2026-12-31 | 2026-12-30 | fresh | 🟢 healthy |
+| Quantum Computing Report | rss | 98% | 0 | 0 | 2026-12-31 | 2026-12-31 | fresh | 🟢 healthy |
 | Quantum Networking and Sensing Patents | patent | 98% | 0 | 0 | 2026-12-31 | 2026-12-17 | fresh | 🟢 healthy |
 | Quantum Zeitgeist | rss | 99% | 0 | 0 | 2026-12-31 | 2026-12-30 | fresh | 🟢 healthy |
 | SandboxAQ Blog | url | 100% | 0 | 0 | 2026-12-31 | 2026-12-17 | fresh | 🟢 healthy |
