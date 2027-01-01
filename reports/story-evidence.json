@@ -22691,6 +22691,27 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/fortigate-adds-ml-kem-ikev2-post-quantum-vpns": {
+      "captures": [
+        {
+          "excerpts": [
+            "FortiGate now supports ML-KEM in IPsec and IKEv2, enhancing VPNs against future quantum decryption",
+            "U.S. Government Issues Accelerated PQC Migration Timelines and Specific Algorithm Warnings Following Frontier SI Lab Disclosures — already featured in Strategic Signals. [Open item](https://quantumcomputingreport.com/u-s-government-issues-accelerated-pqc-migration-timelines-and-specific-algorithm-warnings-following-frontier-si-lab-disclosures)",
+            "US NIST bans P-256 encryption at the end of 2027. What now? — already featured in Strategic Signals. [Open item](https://quantumzeitgeist.com/us-nist-bans-p-256-encryption-end)"
+          ],
+          "observations": [
+            {
+              "published_date": "2027-01-01",
+              "report_date": "2027-01-01",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/fortigate-adds-ml-kem-ikev2-post-quantum-vpns"
+            }
+          ],
+          "title": "FortiGate adds ML-KEM to IKEv2 for post-quantum VPNs"
+        }
+      ]
+    },
     "https://quantumzeitgeist.com/framework-visualises-qkd-algorithms-communication": {
       "captures": [
         {
@@ -25158,6 +25179,26 @@
             }
           ],
           "title": "Niagara Networks launches 90 Gbps TLS decryption with post-quantum crypto"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/nist-dates-keyfactor-require-faster": {
+      "captures": [
+        {
+          "excerpts": [
+            "NIST has accelerated its timeline for phasing out many current encryption methods",
+            "The agency now plans to discontinue use of widely-implemented elliptic curves like P-256 and Ed25519 for new signatures and key establishment by December 31, 2027, eight years sooner than previously scheduled"
+          ],
+          "observations": [
+            {
+              "published_date": "2027-01-01",
+              "report_date": "2027-01-01",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/nist-dates-keyfactor-require-faster"
+            }
+          ],
+          "title": "Keyfactor says NIST’s new dates require faster PQC work"
         }
       ]
     },
@@ -32404,6 +32445,26 @@
             }
           ],
           "title": "Quantum error correction gains from tracking helper state errors"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/us-nist-bans-p-256-encryption-end": {
+      "captures": [
+        {
+          "excerpts": [
+            "New acquisitions for US national security systems must meet CNSA 2.0 standards from January 1, 2027, binding both the systems and their suppliers",
+            "From March 15, 2027, Chrome will block public TLS chains using ECDSA P-256 CA keys, impacting every public website that uses them"
+          ],
+          "observations": [
+            {
+              "published_date": "2027-01-01",
+              "report_date": "2027-01-01",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/us-nist-bans-p-256-encryption-end"
+            }
+          ],
+          "title": "US NIST bans P-256 encryption at the end of 2027. What now?"
         }
       ]
     },
