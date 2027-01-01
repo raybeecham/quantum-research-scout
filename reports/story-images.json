@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T15:16:40.015014+00:00",
+  "updated_at": "2027-01-01T16:15:28.581277+00:00",
   "records": {
     "https://quantumzeitgeist.com/post-quantum-cryptography-nist-accelerating-transition": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/us-nist-accelerating-transition-post-quantum-1200x630.png",
@@ -88,12 +88,25 @@
       "fetched_at": "2026-12-30T22:15:50.503722+00:00",
       "status": "ok"
     },
+    "https://quantumcomputingreport.com/canton-network-and-zcash-activate-post-quantum-digital-signatures-on-mainnet": {
+      "page_url": "https://quantumcomputingreport.com/canton-network-and-zcash-activate-post-quantum-digital-signatures-on-mainnet",
+      "status": "unavailable",
+      "fetched_at": "2027-01-01T15:16:40.015014+00:00"
+    },
     "https://quantumzeitgeist.com/superconducting-islands-multi-qubit-logic-gates-design": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/tsukuba-team-designs-superconducting-islands-for-simpler-multi-qubit-logic-gates-1200x630.jpg",
       "page_url": "https://quantumzeitgeist.com/superconducting-islands-multi-qubit-logic-gates-design",
       "publisher": "Quantum Zeitgeist",
       "provenance": "og:image",
       "fetched_at": "2027-01-01T14:15:17.443574+00:00",
+      "status": "ok"
+    },
+    "https://quantumzeitgeist.com/p-256-ed25519-nsa-names-quantum": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/nsa-names-p-256-and-ed25519-for-urgent-1200x630.jpg",
+      "page_url": "https://quantumzeitgeist.com/p-256-ed25519-nsa-names-quantum",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2027-01-01T15:16:40.015014+00:00",
       "status": "ok"
     },
     "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration": {
@@ -127,6 +140,11 @@
       "provenance": "og:image",
       "fetched_at": "2027-01-01T00:21:17.796973+00:00",
       "status": "ok"
+    },
+    "https://quantumcomputingreport.com/ibm-collaborates-with-california-on-5-million-quantum-fast-challenge-awards-across-28-campuses": {
+      "page_url": "https://quantumcomputingreport.com/ibm-collaborates-with-california-on-5-million-quantum-fast-challenge-awards-across-28-campuses",
+      "status": "unavailable",
+      "fetched_at": "2027-01-01T00:18:14.432137+00:00"
     },
     "https://eprint.iacr.org/2026/3684": {
       "image_url": "https://eprint.iacr.org/img/iacrlogo.png",
@@ -195,11 +213,6 @@
       "provenance": "og:image",
       "fetched_at": "2026-12-30T15:16:10.878881+00:00",
       "status": "ok"
-    },
-    "https://quantumcomputingreport.com/ibm-collaborates-with-california-on-5-million-quantum-fast-challenge-awards-across-28-campuses": {
-      "page_url": "https://quantumcomputingreport.com/ibm-collaborates-with-california-on-5-million-quantum-fast-challenge-awards-across-28-campuses",
-      "status": "unavailable",
-      "fetched_at": "2027-01-01T00:18:14.432137+00:00"
     },
     "https://www.usaspending.gov/award/ASST_NON_2615824_049": {
       "page_url": "https://www.usaspending.gov/award/ASST_NON_2615824_049",
@@ -841,18 +854,10 @@
       "fetched_at": "2026-12-25T00:13:46.256421+00:00",
       "status": "ok"
     },
-    "https://quantumcomputingreport.com/canton-network-and-zcash-activate-post-quantum-digital-signatures-on-mainnet": {
-      "page_url": "https://quantumcomputingreport.com/canton-network-and-zcash-activate-post-quantum-digital-signatures-on-mainnet",
-      "fetched_at": "2027-01-01T15:16:40.015014+00:00",
+    "https://arxiv.org/abs/2612.50981": {
+      "page_url": "https://arxiv.org/abs/2612.50981",
+      "fetched_at": "2027-01-01T16:15:28.581277+00:00",
       "status": "unavailable"
-    },
-    "https://quantumzeitgeist.com/p-256-ed25519-nsa-names-quantum": {
-      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/nsa-names-p-256-and-ed25519-for-urgent-1200x630.jpg",
-      "page_url": "https://quantumzeitgeist.com/p-256-ed25519-nsa-names-quantum",
-      "publisher": "Quantum Zeitgeist",
-      "provenance": "og:image",
-      "fetched_at": "2027-01-01T15:16:40.015014+00:00",
-      "status": "ok"
     }
   }
 }
