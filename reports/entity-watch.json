@@ -140,7 +140,7 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 29,
+      "evidence_count": 32,
       "first_party_evidence_count": 4,
       "name": "NIST",
       "priority": "critical",
@@ -241,7 +241,7 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 29,
+      "evidence_count": 30,
       "first_party_evidence_count": 21,
       "name": "Cisco",
       "priority": "high",
@@ -384,7 +384,7 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 69,
+      "evidence_count": 70,
       "first_party_evidence_count": 6,
       "name": "IBM",
       "priority": "high",
@@ -533,8 +533,8 @@
         }
       ],
       "disabled_sources": [],
-      "evidence_count": 27,
-      "first_party_evidence_count": 23,
+      "evidence_count": 28,
+      "first_party_evidence_count": 24,
       "name": "PQShield",
       "priority": "high",
       "status": "covered",
@@ -744,8 +744,44 @@
         "National Institute of Standards and Technology"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 26,
+      "current_evidence_count": 29,
       "evidence": [
+        {
+          "date": "2026-12-31",
+          "key": "https://quantumzeitgeist.com/post-quantum-cryptography-nist-accelerating-transition",
+          "report": "2026-12/2026-12-31-digest.md",
+          "score": 176,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "US NIST is accelerating the transition to post-quantum cryptography",
+          "url": "https://quantumzeitgeist.com/post-quantum-cryptography-nist-accelerating-transition"
+        },
+        {
+          "date": "2026-12-31",
+          "key": "https://quantumcomputingreport.com/taiwans-ahp-tech-receives-nist-sp-800-90b-validation-for-photonic-quantum-entropy-source",
+          "report": "2026-12/2026-12-31-digest.md",
+          "score": 94,
+          "source": "Quantum Computing Report",
+          "themes": [
+            "Quantum Hardware"
+          ],
+          "title": "Taiwan\u2019s AhP-Tech Receives NIST SP 800-90B Validation for Photonic Quantum Entropy Source",
+          "url": "https://quantumcomputingreport.com/taiwans-ahp-tech-receives-nist-sp-800-90b-validation-for-photonic-quantum-entropy-source"
+        },
+        {
+          "date": "2026-12-31",
+          "key": "https://pqshield.com/nists-post-quantum-deadlines-have-moved-forward-by-years",
+          "report": "2026-12/2026-12-31-digest.md",
+          "score": 90,
+          "source": "PQShield",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "NIST\u2019s post-quantum deadlines have moved forward by years",
+          "url": "https://pqshield.com/nists-post-quantum-deadlines-have-moved-forward-by-years"
+        },
         {
           "date": "2026-12-30",
           "key": "https://quantumzeitgeist.com/quantum-security-nist-trump-order",
@@ -1131,15 +1167,15 @@
           "url": "https://www.nist.gov/blogs/cybersecurity-insights/impact-artificial-intelligence-cybersecurity-workforce"
         }
       ],
-      "evidence_count": 29,
+      "evidence_count": 32,
       "first_seen": "2025-06-12",
       "historical_evidence_count": 3,
-      "latest_seen": "2026-12-30",
+      "latest_seen": "2026-12-31",
       "momentum": "rising",
       "name": "NIST",
       "prior_count": 0,
       "priority": "critical",
-      "recent_count": 2,
+      "recent_count": 5,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -1157,8 +1193,20 @@
         "IBM Research"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 66,
+      "current_evidence_count": 67,
       "evidence": [
+        {
+          "date": "2026-12-31",
+          "key": "https://quantumcomputingreport.com/ibm-collaborates-with-california-on-5-million-quantum-fast-challenge-awards-across-28-campuses",
+          "report": "2026-12/2026-12-31-digest.md",
+          "score": 67,
+          "source": "Quantum Computing Report",
+          "themes": [
+            "Quantum Software / Tooling"
+          ],
+          "title": "IBM Collaborates with California on $5 Million Quantum FAST Challenge Awards Across 28 Campuses",
+          "url": "https://quantumcomputingreport.com/ibm-collaborates-with-california-on-5-million-quantum-fast-challenge-awards-across-28-campuses"
+        },
         {
           "date": "2026-12-25",
           "key": "https://quantumzeitgeist.com/ai-quantum-compiler-ibm-heron-errors",
@@ -1662,29 +1710,17 @@
           ],
           "title": "IBM Launches Directed Execution Model and Executor Primitive to Give Researchers Client-Side Control Over QEC Workflows",
           "url": "https://quantumcomputingreport.com/ibm-launches-directed-execution-model-and-executor-primitive-to-give-researchers-client-side-control-over-qec-workflows"
-        },
-        {
-          "date": "2026-10-10",
-          "key": "https://quantumcomputingreport.com/ibm-expands-qiskit-beyond-python-with-native-c-api-bindings-for-fortran-c-and-julia",
-          "report": "2026-10/2026-10-10-digest.md",
-          "score": 44,
-          "source": "Quantum Computing Report",
-          "themes": [
-            "Quantum Software / Tooling"
-          ],
-          "title": "IBM Expands Qiskit Beyond Python with Native C API Bindings for Fortran, C++, and Julia",
-          "url": "https://quantumcomputingreport.com/ibm-expands-qiskit-beyond-python-with-native-c-api-bindings-for-fortran-c-and-julia"
         }
       ],
-      "evidence_count": 69,
+      "evidence_count": 70,
       "first_seen": "2026-06-23",
       "historical_evidence_count": 3,
-      "latest_seen": "2026-12-25",
+      "latest_seen": "2026-12-31",
       "momentum": "declining",
       "name": "IBM",
-      "prior_count": 4,
+      "prior_count": 3,
       "priority": "high",
-      "recent_count": 1,
+      "recent_count": 2,
       "status": "active",
       "themes": [
         "AI Security",
@@ -2273,7 +2309,7 @@
       "latest_seen": "2026-12-18",
       "momentum": "declining",
       "name": "IonQ",
-      "prior_count": 2,
+      "prior_count": 1,
       "priority": "high",
       "recent_count": 0,
       "status": "quiet",
@@ -3010,10 +3046,10 @@
       "latest_seen": "2026-12-23",
       "momentum": "declining",
       "name": "QuSecure",
-      "prior_count": 7,
+      "prior_count": 4,
       "priority": "high",
       "recent_count": 0,
-      "status": "active",
+      "status": "quiet",
       "themes": [
         "PQC / Crypto Agility",
         "Quantum Networking"
@@ -3025,8 +3061,20 @@
         "Cisco Systems"
       ],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 28,
+      "current_evidence_count": 29,
       "evidence": [
+        {
+          "date": "2026-12-31",
+          "key": "https://quantumzeitgeist.com/post-quantum-cryptography-cisco-systems-terms",
+          "report": "2026-12/2026-12-31-digest.md",
+          "score": 93,
+          "source": "Quantum Zeitgeist",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "Cisco Systems proposes post-quantum cryptography taxonomy",
+          "url": "https://quantumzeitgeist.com/post-quantum-cryptography-cisco-systems-terms"
+        },
         {
           "date": "2026-12-22",
           "key": "https://blogs.cisco.com/security/cisco-secure-access-post-quantum-cryptography-readiness",
@@ -3388,16 +3436,16 @@
           "url": "https://atom-computing.com/atom-computing-announces-strategic-collaboration-with-cisco-to-advance-scalable-networked-and-distributed-quantum-computing/"
         }
       ],
-      "evidence_count": 29,
+      "evidence_count": 30,
       "first_seen": "2026-03-25",
       "historical_evidence_count": 1,
-      "latest_seen": "2026-12-22",
+      "latest_seen": "2026-12-31",
       "momentum": "declining",
       "name": "Cisco",
       "prior_count": 2,
       "priority": "high",
-      "recent_count": 0,
-      "status": "quiet",
+      "recent_count": 1,
+      "status": "active",
       "themes": [
         "PQC / Crypto Agility",
         "Quantum Hardware",
@@ -3408,8 +3456,20 @@
     {
       "aliases": [],
       "case_sensitive_aliases": [],
-      "current_evidence_count": 27,
+      "current_evidence_count": 28,
       "evidence": [
+        {
+          "date": "2026-12-31",
+          "key": "https://pqshield.com/nists-post-quantum-deadlines-have-moved-forward-by-years",
+          "report": "2026-12/2026-12-31-digest.md",
+          "score": 90,
+          "source": "PQShield",
+          "themes": [
+            "PQC / Crypto Agility"
+          ],
+          "title": "NIST\u2019s post-quantum deadlines have moved forward by years",
+          "url": "https://pqshield.com/nists-post-quantum-deadlines-have-moved-forward-by-years"
+        },
         {
           "date": "2026-12-30",
           "key": "https://pqshield.com/explainer-articles/ml-kem-implementation",
@@ -3735,15 +3795,15 @@
           "url": "https://pqshield.com/why-crypto-agility-requires-real-governance"
         }
       ],
-      "evidence_count": 27,
+      "evidence_count": 28,
       "first_seen": "2026-07-03",
       "historical_evidence_count": 0,
-      "latest_seen": "2026-12-30",
+      "latest_seen": "2026-12-31",
       "momentum": "stable",
       "name": "PQShield",
       "prior_count": 5,
       "priority": "high",
-      "recent_count": 4,
+      "recent_count": 5,
       "status": "active",
       "themes": [
         "PQC / Crypto Agility",
@@ -4376,7 +4436,7 @@
       "prior_count": 1,
       "priority": "high",
       "recent_count": 0,
-      "status": "active",
+      "status": "quiet",
       "themes": [
         "AI Security",
         "PQC / Crypto Agility",
@@ -5769,10 +5829,10 @@
       "latest_seen": "2026-12-23",
       "momentum": "declining",
       "name": "NSA",
-      "prior_count": 3,
+      "prior_count": 1,
       "priority": "high",
       "recent_count": 0,
-      "status": "active",
+      "status": "quiet",
       "themes": [
         "PQC / Crypto Agility"
       ],
@@ -5934,9 +5994,9 @@
       "first_seen": "2026-07-27",
       "historical_evidence_count": 0,
       "latest_seen": "2026-12-29",
-      "momentum": "stable",
+      "momentum": "rising",
       "name": "PQCA",
-      "prior_count": 1,
+      "prior_count": 0,
       "priority": "high",
       "recent_count": 1,
       "status": "active",
@@ -7014,7 +7074,7 @@
       "prior_count": 1,
       "priority": "high",
       "recent_count": 0,
-      "status": "active",
+      "status": "quiet",
       "themes": [
         "AI Security",
         "PQC / Crypto Agility",
@@ -7448,9 +7508,9 @@
       "first_seen": "2026-07-27",
       "historical_evidence_count": 0,
       "latest_seen": "2026-12-17",
-      "momentum": "declining",
+      "momentum": "stable",
       "name": "Open Quantum Safe",
-      "prior_count": 1,
+      "prior_count": 0,
       "priority": "high",
       "recent_count": 0,
       "status": "quiet",
@@ -10849,7 +10909,7 @@
       "prior_count": 1,
       "priority": "critical",
       "recent_count": 0,
-      "status": "active",
+      "status": "quiet",
       "themes": [
         "PQC / Crypto Agility",
         "Standards / Government"
@@ -12132,11 +12192,11 @@
       "first_seen": "2026-07-16",
       "historical_evidence_count": 0,
       "latest_seen": "2026-12-24",
-      "momentum": "rising",
+      "momentum": "declining",
       "name": "Quantum networking",
-      "prior_count": 0,
+      "prior_count": 1,
       "priority": "high",
-      "recent_count": 1,
+      "recent_count": 0,
       "status": "active",
       "themes": [
         "Patent Intelligence",
@@ -12534,6 +12594,6 @@
       "type": "technology"
     }
   ],
-  "updated_at": "2026-12-31T00:14:54.695005+00:00",
+  "updated_at": "2027-01-01T00:17:33.704733+00:00",
   "version": 2
 }

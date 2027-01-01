@@ -4,11 +4,19 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2026-12-31 00:14 UTC_
+_Updated 2027-01-01 00:17 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 50 | 3 | 11 | 9 | 30 |
+| 50 | 3 | 12 | 9 | 29 |
+
+## 🔴 Contract: IBM 🆕
+
+- Severity: **critical**
+- Status: **contract**
+- IBM matched a contract event: IBM Collaborates with California on $5 Million Quantum FAST Challenge Awards Across 28 Campuses
+- [Open direct evidence](https://quantumcomputingreport.com/ibm-collaborates-with-california-on-5-million-quantum-fast-challenge-awards-across-28-campuses)
+- [Open supporting view](entity-watch.md)
 
 ## 🔴 Critical theme: AI Security
 
@@ -77,14 +85,14 @@ _Updated 2026-12-31 00:14 UTC_
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 67.8% reliability with 22 warning day(s).
+- 🔴 66.7% reliability with 23 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🔴 Source failing: ETSI Quantum Standards News
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 52.8% reliability with 31 warning day(s).
+- 🔴 52.0% reliability with 32 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🟠 Actionable signal: Quantum Sensing
@@ -152,7 +160,7 @@ _Updated 2026-12-31 00:14 UTC_
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 4 versus 2 in the prior period.
+- ↗️ Recent evidence is 8 versus 2 in the prior period.
 - [Open supporting view](signals.md)
 
 ## 🟡 Source stale: Accenture Quantum and PQC News
@@ -162,7 +170,7 @@ _Updated 2026-12-31 00:14 UTC_
 - The latest dated item is from 2025-10-20; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: Atom Computing News and Research 🆕
+## 🟡 Source stale: Atom Computing News and Research
 
 - Severity: **medium**
 - Status: **stale**
@@ -176,6 +184,13 @@ _Updated 2026-12-31 00:14 UTC_
 - The latest dated item is from 2026-09-29; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
+## 🟡 Source stale: DARPA Strategic Technology Missions 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-12-16; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
 ## 🟡 Source stale: DOE Federal Science Missions
 
 - Severity: **medium**
@@ -183,7 +198,7 @@ _Updated 2026-12-31 00:14 UTC_
 - The latest dated item is from 2026-11-19; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: DOE Office of Science Updates 🆕
+## 🟡 Source stale: DOE Office of Science Updates
 
 - Severity: **medium**
 - Status: **stale**
@@ -253,7 +268,7 @@ _Updated 2026-12-31 00:14 UTC_
 - The latest dated item is from 2026-12-03; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: Grants.gov · Golden Dome 🆕
+## 🟡 Source stale: Grants.gov · Golden Dome
 
 - Severity: **medium**
 - Status: **stale**
@@ -293,6 +308,13 @@ _Updated 2026-12-31 00:14 UTC_
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-06-30; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: IonQ News 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-12-16; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
 ## 🟡 Source stale: Lockheed Martin Quantum Technology
@@ -342,25 +364,4 @@ _Updated 2026-12-31 00:14 UTC_
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-12-09; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: QuEra Press Releases
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-12-08; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: Quantinuum News
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-12-15; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: USAspending · AI Forge
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-09-28; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)

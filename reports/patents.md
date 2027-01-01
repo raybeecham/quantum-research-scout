@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Federal Funding](federal-funding.md) · [Signal Tracker](signals.md)
 
-_Updated 2026-12-31T00:06:15.805135+00:00_
+_Updated 2027-01-01T00:05:49.447148+00:00_
 
 Patent publications are early intelligence indicators, not proof of implementation, validity, deployment, commercial readiness, infringement, or freedom to operate.
 
@@ -13,9 +13,9 @@ Patent publications are early intelligence indicators, not proof of implementati
 - Tracked publications: **250**
 - Curated notable patents: **2**
 - Automated recent discoveries: **248**
-- Published in the last 30 days: **19**
-- Unique named assignees: **142**
-- Patent families: **303**
+- Published in the last 30 days: **23**
+- Unique named assignees: **144**
+- Patent families: **307**
 - Applications / grants: **242 / 8**
 - Known legal status: **229 of 250**
 - Publications with citation evidence: **0**
@@ -69,6 +69,8 @@ The rolling two-year discovery ledger is populated by the USPTO Open Data Portal
 | [METHOD AND APPARATUS FOR PROTECTING CRYPTOGRAPHIC KEYS IN THE PROCESS OF MIGRATION TO POST-QUANTUM CRYPTOGRAPHY](https://data.uspto.gov/patent-file-wrapper/search/details/19336026/application-data)<br><small>US20260088983A1</small> | Application · Pending | ARRIS Enterprises LLC | 2 member(s) · 0 citation(s) | **76 · HIGH** |
 | [METHOD AND SYSTEM FOR SECURING POST-QUANTUM BLOCKCHAINS](https://data.uspto.gov/patent-file-wrapper/search/details/19404287/application-data)<br><small>12640949</small> | Grant · Granted | King Fahd University of Petroleum and Minerals | 1 member(s) · 0 citation(s) | **75 · HIGH** |
 | [POST-QUANTUM VERIFIABLE JOINT-WATERMARKING FOR MULTIPARTY ARTIFICIAL INTELLIGENCE MODELS](https://data.uspto.gov/patent-file-wrapper/search/details/19360921/application-data)<br><small>Publication number unavailable</small> | Application · Pending | Circle Internet Group, Inc. | 2 member(s) · 0 citation(s) | **74 · HIGH** |
+| [SYSTEM AND METHOD FOR POST-QUANTUM SECURE COMMUNICATION BASED ON DISTRIBUTED RANDOM ROUTING, MULTI-LAYER ENCRYPTION, AND OTP KEY CHAIN](https://data.uspto.gov/patent-file-wrapper/search/details/19679893/application-data)<br><small>US20260425422A1</small> | Application · Pending | Yuwen Wang | 1 member(s) · 0 citation(s) | **73 · HIGH** |
+| [QUANTUM-RESISTANT SECURE OVERLAY ROUTING FOR EVPN-VXLAN ARCHITECTURES](https://data.uspto.gov/patent-file-wrapper/search/details/19700531/application-data)<br><small>US20260425469A1</small> | Application · Pending | Humana Inc. | 1 member(s) · 0 citation(s) | **73 · HIGH** |
 | [SECURE SERVER DIGITAL SIGNATURE GENERATION FOR POST-QUANTUM CRYPTOGRAPHY KEY ENCAPSULATIONS](https://data.uspto.gov/patent-file-wrapper/search/details/19660652/application-data)<br><small>US20260407774A1</small> | Application · Pending | Adeia Emerging Technologies Inc. | 1 member(s) · 0 citation(s) | **73 · HIGH** |
 | [METHOD FOR DATA COMMUNICATION AND COMPUTER PROGRAM FOR POST-QUANTUM CRYPTOGRAPHIC PROXYING](https://data.uspto.gov/patent-file-wrapper/search/details/19682568/application-data)<br><small>US20260379652A1</small> | Application · Pending | SEQURE SpA | 1 member(s) · 0 citation(s) | **73 · HIGH** |
 | [QUANTUM-RESISTANT ATTESTED KEY AND MODEL LIFECYCLE MANAGEMENT SYSTEM](https://data.uspto.gov/patent-file-wrapper/search/details/19714456/application-data)<br><small>US20260352451A1</small> | Application · Pending | Not listed | 2 member(s) · 0 citation(s) | **73 · HIGH** |
@@ -92,6 +94,7 @@ The rolling two-year discovery ledger is populated by the USPTO Open Data Portal
 | [MULTI-PARTY AND MULTI-USE QUANTUM RESISTANT SIGNATURES AND KEY ESTABLISHMENT](https://data.uspto.gov/patent-file-wrapper/search/details/19347195/application-data)<br><small>US20260025282A1</small> | Application · Pending | PRIVATEGRITY CORPORATION | 1 member(s) · 0 citation(s) | **73 · HIGH** |
 | [RECONFIGURABLE PROCESSING UNITS FOR EFFICIENT SUPPORT OF MULTIPLE POST-QUANTUM CRYPTOGRAPHIC ALGORITHMS](https://data.uspto.gov/patent-file-wrapper/search/details/19489836/application-data)<br><small>Publication number unavailable</small> | Application · Pending | CRYPTOGRAPHY RESEARCH, INC. | 2 member(s) · 0 citation(s) | **71 · HIGH** |
 | [AI-ORCHESTRATED DIRECTED ELECTROMAGNETIC WIRELESS POWER INFRASTRUCTURE WITH POST-QUANTUM BLOCKCHAIN-AUTHENTICATED DEVICE AUTHORIZATION](https://data.uspto.gov/patent-file-wrapper/search/details/19675215/application-data)<br><small>Publication number unavailable</small> | Application · Pending | VOICE LIFE HOLDINGS Limited | 2 member(s) · 0 citation(s) | **71 · HIGH** |
+| [HYBRID POST-QUANTUM ENCRYPTION FRAMEWORK FOR ENTERPRISE KEY AND CERTIFICATE MANAGEMENT](https://data.uspto.gov/patent-file-wrapper/search/details/19784465/application-data)<br><small>US20260425464A1</small> | Application · Pending | Not listed | 1 member(s) · 0 citation(s) | **70 · HIGH** |
 | [SYSTEM AND METHOD FOR QUANTUM-RESISTANT CRYPTOGRAPHIC REFLECTION ARCHITECTURE FOR DISTRIBUTED-LEDGER TRANSACTION DATA](https://data.uspto.gov/patent-file-wrapper/search/details/19661073/application-data)<br><small>US20260342601A1</small> | Application · Pending | Not listed | 1 member(s) · 0 citation(s) | **70 · HIGH** |
 | [QUANTUM RESISTANT TRUST ORCHESTRATION FOR BRAIN COMPUTER INTERFACES](https://data.uspto.gov/patent-file-wrapper/search/details/19453312/application-data)<br><small>US20260310787A1</small> | Application · Pending | Not listed | 1 member(s) · 0 citation(s) | **70 · HIGH** |
 | [RECOGNITION-STATE QUANTUM INFORMATIONAL ENCRYPTION (RSQIE) FOR QUANTUM-RESISTANT SECURE DIGITAL COMMUNICATION AND DATA PROTECTION](https://data.uspto.gov/patent-file-wrapper/search/details/19562605/application-data)<br><small>US20260280876A1</small> | Application · Pending | Not listed | 1 member(s) · 0 citation(s) | **70 · HIGH** |
@@ -171,6 +174,7 @@ The rolling two-year discovery ledger is populated by the USPTO Open Data Portal
 | [APPARATUS FOR GENERATING GROUP VELOCITY DISPERSION AND QUANTUM COMMUNICATION SYSTEM USING THE SAME](https://data.uspto.gov/patent-file-wrapper/search/details/19264727/application-data)<br><small>US20260063508A1</small> | Application · Pending | POSTECH RESEARCH AND BUSINESS DEVELOPMENT FOUNDATION | 1 member(s) · 0 citation(s) | **65 · HIGH** |
 | [METHOD, CONTROL PROGRAM, COMPUTER-READABLE DATA CARRIER, CONTROL UNIT, QUANTUM DEVICE, QUANTUM NETWORK, APPARATUS, AND QUANTUM COMPUTING ARRANGEMENT FOR ESTABLISHING A QUANTUM COMMUNICATION CHANNEL](https://data.uspto.gov/patent-file-wrapper/search/details/19289705/application-data)<br><small>US20260051959A1</small> | Application · Pending | Airbus SAS | 1 member(s) · 0 citation(s) | **65 · HIGH** |
 | [Denoising Qubit Calibration Data with Deep Learning](https://data.uspto.gov/patent-file-wrapper/search/details/19695955/application-data)<br><small>US20260289378A1</small> | Application · Pending | Google LLC | 1 member(s) · 0 citation(s) | **65 · HIGH** |
+| [SYSTEMS AND METHODS FOR HEIGHTENED DATA SECURITY VIA ARTIFICIAL INTELLIGENCE-ENHANCED ELECTRONIC MESSAGE THREAT DETECTION](https://data.uspto.gov/patent-file-wrapper/search/details/19796696/application-data)<br><small>US20260425714A1</small> | Application · Pending | BANK OF AMERICA CORPORATION | 1 member(s) · 0 citation(s) | **65 · HIGH** |
 | [QUANTUM COMPUTING SYSTEM WITH SCALABLE MULTI-ZONE IMAGE SLICING OPTICS](https://data.uspto.gov/patent-file-wrapper/search/details/19711194/application-data)<br><small>US20260413586A1</small> | Application · Pending | IonQ, Inc. | 1 member(s) · 0 citation(s) | **65 · HIGH** |
 | [QUANTUM COMPUTING DEVICE FOR QUANTUM SYSTEM SIMULATION AND DESIGN VALIDATION AND METHOD THEREOF](https://data.uspto.gov/patent-file-wrapper/search/details/19680659/application-data)<br><small>US20260397898A1</small> | Application · Pending | LG ELECTRONICS INC. | 1 member(s) · 0 citation(s) | **65 · HIGH** |
 | [DETECTING MALWARE INFECTION PATH IN A CLOUD COMPUTING ENVIRONMENT UTILIZING A SECURITY GRAPH](https://data.uspto.gov/patent-file-wrapper/search/details/19784765/application-data)<br><small>US20260399995A1</small> | Application · Pending | Wiz, Inc. | 1 member(s) · 0 citation(s) | **65 · HIGH** |
@@ -306,7 +310,3 @@ The rolling two-year discovery ledger is populated by the USPTO Open Data Portal
 | [DEVICE AND METHOD FOR UPDATING NETWORK INFORMATION IN QUANTUM COMMUNICATION SYSTEM](https://data.uspto.gov/patent-file-wrapper/search/details/19147505/application-data)<br><small>Publication number unavailable</small> | Application · Pending | LG ELECTRONICS INC. | 1 member(s) · 0 citation(s) | **60 · HIGH** |
 | [DEVICE AND METHOD FOR DETERMINING PATH OF ENTANGLEMENT ROUTING IN QUANTUM COMMUNICATION SYSTEM](https://data.uspto.gov/patent-file-wrapper/search/details/19505598/application-data)<br><small>Publication number unavailable</small> | Application · Pending | LG ELECTRONICS INC. | 1 member(s) · 0 citation(s) | **60 · HIGH** |
 | [APPARATUS AND METHOD FOR PERFORMING QUANTUM STATE MODULATION ON BASIS OF QUANTUM SECURE DIRECT COMMUNICATION IN QUANTUM COMMUNICATION SYSTEM](https://data.uspto.gov/patent-file-wrapper/search/details/19128044/application-data)<br><small>Publication number unavailable</small> | Application · Pending | LG ELECTRONICS INC. | 1 member(s) · 0 citation(s) | **60 · HIGH** |
-| [APPARATUS AND METHOD FOR PERFORMING ENTANGLEMENT DISTILLATION PROTOCOL BY USING BIDIRECTIONAL QECCS AND QPA AS ADAPTIVE MODE IN QUANTUM COMMUNICATION SYSTEM](https://data.uspto.gov/patent-file-wrapper/search/details/19501247/application-data)<br><small>Publication number unavailable</small> | Application · Pending | LG ELECTRONICS INC. | 1 member(s) · 0 citation(s) | **60 · HIGH** |
-| [APPARATUS AND METHOD FOR DETERMINING RESOURCE-EFFICIENT OPTIMAL LINK SET OF ENTANGLEMENT ROUTING IN QUANTUM COMMUNICATION SYSTEM](https://data.uspto.gov/patent-file-wrapper/search/details/19501825/application-data)<br><small>Publication number unavailable</small> | Application · Pending | LG ELECTRONICS INC. | 1 member(s) · 0 citation(s) | **60 · HIGH** |
-| [A TUNABLE NANOBEAM CAVITY RESONATOR, QUANTUM REGISTER, QUANTUM NETWORK QUANTUM COMPUTER, USE, METHOD OF ADJUSTING THE RESONANCE FREQUENCY OF A FIRST OPTICAL CAVITY, AND METHOD OF MANUFACTURING A TUNABLE NANOBEAM CAVITY](https://data.uspto.gov/patent-file-wrapper/search/details/19511814/application-data)<br><small>Publication number unavailable</small> | Application · Pending | Universität Heidelberg | 1 member(s) · 0 citation(s) | **60 · HIGH** |
-| [JOINT MODULAR MULTIPLICATIVE INVERSE OPERATIONS FOR ACTIVE VOLUME QUANTUM COMPUTING](https://data.uspto.gov/patent-file-wrapper/search/details/19489704/application-data)<br><small>Publication number unavailable</small> | Application · Pending | PsiQuantum, Corp. | 1 member(s) · 0 citation(s) | **60 · HIGH** |

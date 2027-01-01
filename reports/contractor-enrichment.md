@@ -2,14 +2,14 @@
 
 [Report Index](README.md) · [Federal Funding](federal-funding.md) · [Pursuit Workspace](pursuits.md)
 
-_Updated 2026-12-31T00:06:15.805135+00:00_
+_Updated 2027-01-01T00:05:49.447148+00:00_
 
 Public SAM.gov entity-registration, business-type, NAICS, PSC, and hierarchy evidence. Name searches resolve only on an exact normalized legal-name or alias match.
 
 - Tracked contractor profiles: **75**
-- SAM.gov-resolved entities: **116** (**154.7%** coverage)
-- Newly resolved this run: **0**
-- Pending bounded enrichment: **114**
+- SAM.gov-resolved entities: **117** (**156.0%** coverage)
+- Newly resolved this run: **1**
+- Pending bounded enrichment: **113**
 - Ambiguous / no match: **7 / 1**
 
 | Contractor | SAM.gov entity | UEI | CAGE | Registration | Business types |
@@ -80,15 +80,15 @@ Public SAM.gov entity-registration, business-type, NAICS, PSC, and hierarchy evi
 | ILLINOIS INSTITUTE OF TECHNOLOGY | [ILLINOIS INSTITUTE OF TECHNOLOGY](https://sam.gov/entity/E2NDENMDUEG8/coreData) | E2NDENMDUEG8 | 8B088 | Active | Business or Organization, Educational Institution, Non-Profit Organization |
 | CREDENCE MANAGEMENT SOLUTIONS LIMITED LIABILITY COMPANY | [CREDENCE MANAGEMENT SOLUTIONS LIMITED LIABILITY COMPANY](https://sam.gov/entity/FZNCSKF4X6D9/coreData) | FZNCSKF4X6D9 | 4WPK2 | Active | Business or Organization, For Profit Organization, Limited Liability Company |
 | CARNEGIE ROBOTICS LLC | [CARNEGIE ROBOTICS LLC](https://sam.gov/entity/WKVNZKNJQS84/coreData) | WKVNZKNJQS84 | 4QND3 | Active | Business or Organization, For Profit Organization, Limited Liability Company |
+| Agility Consulting, LLC | [Agility Consulting, LLC](https://sam.gov/entity/CYT1KU28KDY5/coreData) | CYT1KU28KDY5 | 8PSQ0 | Active | Business or Organization, For Profit Organization, Limited Liability Company |
 | VANDERBILT UNIVERSITY | [VANDERBILT UNIVERSITY](https://sam.gov/entity/GTNBNWXJ12D5/coreData) | GTNBNWXJ12D5 | 5E694 | Active | Business or Organization, Educational Institution, Non-Profit Organization |
 | UNIVERSITY OF NORTH DAKOTA | [UNIVERSITY OF NORTH DAKOTA](https://sam.gov/entity/RSWNKK6J8CF3/coreData) | RSWNKK6J8CF3 | 4B858 | Active | Business or Organization, Educational Institution, Other Not For Profit Organization |
 | UNIVERSITY OF KANSAS CENTER FOR RESEARCH INC | [UNIVERSITY OF KANSAS CENTER FOR RESEARCH INC](https://sam.gov/entity/SSUJB3GSH8A5/coreData) | SSUJB3GSH8A5 | 0A198 | Active | Business or Organization, Educational Institution, Non-Profit Organization |
+| UNIVERSITY OF HOUSTON SYSTEM | [UNIVERSITY OF HOUSTON SYSTEM](https://sam.gov/entity/QKWEF8XLMTT3/coreData) | QKWEF8XLMTT3 | 9B955 | Active | Educational Institution, Hispanic Servicing Institution, State Controlled Institution of Higher Learning |
 | UNIVERSITY OF CALIFORNIA, SAN DIEGO | [UNIVERSITY OF CALIFORNIA, SAN DIEGO](https://sam.gov/entity/UYTTZT6G9DT1/coreData) | UYTTZT6G9DT1 | 50854 | Active | 1862 Land Grant College, Business or Organization, Educational Institution |
 | OLD DOMINION UNIVERSITY RESEARCH FOUNDATION | [OLD DOMINION UNIVERSITY RESEARCH FOUNDATION](https://sam.gov/entity/DSLXBD7UWRV6/coreData) | DSLXBD7UWRV6 | 5D075 | Active | Business or Organization, Foundation, Non-Profit Organization |
 | NORTHEASTERN UNIVERSITY | [NORTHEASTERN UNIVERSITY](https://sam.gov/entity/HLTMVS2JZBS6/coreData) | HLTMVS2JZBS6 | 9A140 | Active | Business or Organization, Educational Institution, Non-Profit Organization |
 | NATIONAL ACADEMY OF SCIENCES | [NATIONAL ACADEMY OF SCIENCES](https://sam.gov/entity/PKFJZHG2MLG9/coreData) | PKFJZHG2MLG9 | 1D969 | Active | Business or Organization, Non-Profit Organization |
-| FLORIDA INTERNATIONAL UNIVERSITY | [FLORIDA INTERNATIONAL UNIVERSITY](https://sam.gov/entity/Q3KCVK5S9CP1/coreData) | Q3KCVK5S9CP1 | 1JHM5 | Active | Educational Institution, Hispanic Servicing Institution, Minority Institution |
-| ANDURIL INDUSTRIES, INC. | [ANDURIL INDUSTRIES, INC.](https://sam.gov/entity/KC3CH2MSK7Q3/coreData) | KC3CH2MSK7Q3 | 85LD7 | Active | Business or Organization, For Profit Organization |
 
 ## Method
 

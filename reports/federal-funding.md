@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Federal Missions](federal-missions.md) · [Patent Intelligence](patents.md)
 
-_Updated 2026-12-31 00:06 UTC_
+_Updated 2027-01-01 00:05 UTC_
 
 Official federal awards and opportunities admitted through explicit mission-name or in-scope technology evidence. Weak query and agency/domain inferences are quarantined.
 
@@ -16,7 +16,7 @@ USAspending records describe reported awards; Grants.gov and SAM.gov records des
 - Opportunity radar: **3 mission-linked**, **1 closing within 30 days**, **0 new since yesterday**
 - Mission-linked records: **23**
 - Missions with activity: **5 of 10**
-- Named recipients and contractors: **321**
+- Named recipients and contractors: **322**
 - Known reported award value: **$1.87B**
 
 ## Opportunity Radar
@@ -124,7 +124,6 @@ Momentum compares collected awards in the latest 365 days with the preceding 365
 | UNIVERSITY OF ILLINOIS | UEI Y8CWNJRCNN91 | **39 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $2.7M | National Science Foundation | Not linked | 0 |
 | FCN, INC. | UEI JEANDJTZ8HJ3 | **38 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $16.8M | Department of Homeland Security, Department of the Treasury | Not linked | 0 |
 | SCIENCE APPLICATIONS INTERNATIONAL CORPORATION | UEI MMLKPW9JLX64 | **37 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $10.6M | Department of Commerce, Department of Homeland Security | Not linked | 0 |
-| OREGON STATE UNIVERSITY | UEI MZ4DYXE1SL98 | **37 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $8.4M | Department of Commerce, National Science Foundation | Not linked | 0 |
 | KEAN UNIVERSITY | UEI SQ62WM5KNSV8 | **37 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $3.4M | National Aeronautics and Space Administration, National Science Foundation | Not linked | 0 |
 | V3GATE, LLC | UEI J4KHM5JY79E3 | **37 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $3.0M | Department of Justice, Department of Veterans Affairs, VETERANS AFFAIRS, DEPARTMENT OF.VETERANS AFFAIRS, DEPARTMENT OF.241-NETWORK CONTRACT OFFICE 01 (36C241) | Not linked | 0 |
 | THE TRUSTEES OF COLUMBIA UNIVERSITY IN THE CITY OF NEW YORK | UEI F4N1QNPB95M4 | **36 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $1.7M | National Science Foundation | Not linked | 0 |
@@ -133,6 +132,7 @@ Momentum compares collected awards in the latest 365 days with the preceding 365
 | GOOGLE PUBLIC SECTOR LLC | UEI N424F1LU4FK3 | **34 · DEVELOPING** | Emerging Entrant | New Entrant | 1 | $8.0K | Department of Defense | Not linked | 6 |
 | ACCENTURE FEDERAL SERVICES LLC | UEI C47BNA8GM833 | **33 · DEVELOPING** | Emerging Entrant | New Entrant | 2 | $28.8M | Department of Energy, General Services Administration | Not linked | 0 |
 | TRUE ZERO TECHNOLOGIES, LLC | UEI T7FZY7L6JRX6 | **33 · DEVELOPING** | Emerging Entrant | New Entrant | 3 | $2.4M | Department of Commerce | Not linked | 0 |
+| GENERAL ELECTRIC COMPANY | Name-resolved | **32 · DEVELOPING** | Emerging Entrant | New Entrant | 2 | $48.5M | DEPT OF DEFENSE.DEFENSE LOGISTICS AGENCY.DLA AVIATION.DLA AVIATION OKLAHOMA CITY.DLA AVIATION AT OKLAHOMA CITY, OK | Not linked | 0 |
 
 ## Recipient and Contractor Patent Connections
 

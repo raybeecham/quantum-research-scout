@@ -39,6 +39,29 @@
       "admission": {
         "basis": "The collector query names the mission, but the evidence title, summary, and URL do not.",
         "confidence": "low",
+        "matched_alias": "Executive Order 14412",
+        "reason_codes": [
+          "non_government_source",
+          "query_metadata_only",
+          "no_contextual_match"
+        ],
+        "score": 10,
+        "status": "quarantined"
+      },
+      "date": "2026-12-31",
+      "key": "https://quantumzeitgeist.com/post-quantum-cryptography-nist-accelerating-transition",
+      "mission_id": "federal-pqc-transition",
+      "mission_name": "Federal Post-Quantum Cryptography Transition",
+      "scope": "Federal missions",
+      "source": "Quantum Zeitgeist",
+      "stage": "mission evidence admission",
+      "title": "US NIST is accelerating the transition to post-quantum cryptography",
+      "url": "https://quantumzeitgeist.com/post-quantum-cryptography-nist-accelerating-transition"
+    },
+    {
+      "admission": {
+        "basis": "The collector query names the mission, but the evidence title, summary, and URL do not.",
+        "confidence": "low",
         "matched_alias": "Genesis Mission",
         "reason_codes": [
           "non_government_source",
@@ -2262,29 +2285,6 @@
       "stage": "funding evidence admission",
       "title": "U.S. Embassy Jakarta Media Small Grants Competition",
       "url": "https://www.grants.gov/search-results-detail/363370"
-    },
-    {
-      "admission": {
-        "basis": "The collector query names the mission, but the evidence title, summary, and URL do not.",
-        "confidence": "low",
-        "matched_alias": "Project Triad",
-        "reason_codes": [
-          "official_source",
-          "query_metadata_only",
-          "no_contextual_match"
-        ],
-        "score": 25,
-        "status": "quarantined"
-      },
-      "date": "2026-07-28",
-      "key": "https://www.grants.gov/search-results-detail/363369",
-      "mission_id": "project-triad",
-      "mission_name": "Project Triad",
-      "scope": "Federal missions",
-      "source": "Grants.gov \u00b7 Project Triad",
-      "stage": "mission evidence admission",
-      "title": "NIOSH Centers of Excellence for Total Worker Health\u00ae (U19)",
-      "url": "https://www.grants.gov/search-results-detail/363369"
     }
   ],
   "reason_counts": [
@@ -2300,12 +2300,12 @@
     },
     {
       "code": "official_source",
-      "count": 98,
+      "count": 97,
       "label": "Official government source"
     },
     {
       "code": "non_government_source",
-      "count": 47,
+      "count": 48,
       "label": "Source is not an official .gov or .mil domain"
     },
     {
@@ -2324,6 +2324,6 @@
     "quarantined": 148,
     "relationship_quarantine": 3
   },
-  "updated_at": "2026-12-31T00:06:15.805135+00:00",
+  "updated_at": "2027-01-01T00:05:49.447148+00:00",
   "version": 1
 }

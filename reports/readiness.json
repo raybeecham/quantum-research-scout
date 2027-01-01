@@ -38,12 +38,12 @@
   "organizations": [
     {
       "confidence": "high",
-      "evidence_count": 17,
+      "evidence_count": 19,
       "historical_evidence_count": 2,
-      "latest_evidence_at": "2026-12-30",
+      "latest_evidence_at": "2026-12-31",
       "name": "NIST",
       "priority": "critical",
-      "source_count": 8,
+      "source_count": 9,
       "stage": "production",
       "stage_label": "Production",
       "stage_rank": 5,
@@ -94,6 +94,36 @@
           "url": "https://quantumzeitgeist.com/microsoft-nist-defines-crypto-agility-key"
         },
         {
+          "date": "2026-12-31",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "Quantum Zeitgeist",
+          "title": "US NIST is accelerating the transition to post-quantum cryptography",
+          "url": "https://quantumzeitgeist.com/post-quantum-cryptography-nist-accelerating-transition"
+        },
+        {
+          "date": "2026-12-31",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "PQShield",
+          "title": "NIST\u2019s post-quantum deadlines have moved forward by years",
+          "url": "https://pqshield.com/nists-post-quantum-deadlines-have-moved-forward-by-years"
+        },
+        {
           "date": "2026-12-30",
           "date_confidence": "unknown",
           "date_kind": "unknown",
@@ -137,45 +167,15 @@
           "source": "QuSecure Press Releases",
           "title": "Anthropic and OpenAI's Cryptography Statement, Explained",
           "url": "https://www.qusecure.com/anthropic-openai-cryptography-statement/"
-        },
-        {
-          "date": "2026-10-28",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "The Quantum Insider",
-          "title": "What NIST\u2019s Post-Quantum Cryptography Plan Means For Companies And Their Suppliers",
-          "url": "https://thequantuminsider.com/2026/10/28/what-nists-post-quantum-cryptography-plan-means-for-companies-and-their-suppliers"
-        },
-        {
-          "date": "2026-10-27",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "post-quantum"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "The Quantum Insider",
-          "title": "NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards",
-          "url": "https://thequantuminsider.com/2026/10/27/nist-report-provides-guidelines-for-transition-to-post-quantum-cryptography-standards"
         }
       ],
       "type": "government"
     },
     {
       "confidence": "high",
-      "evidence_count": 16,
+      "evidence_count": 17,
       "historical_evidence_count": 0,
-      "latest_evidence_at": "2026-12-22",
+      "latest_evidence_at": "2026-12-31",
       "name": "Cisco",
       "priority": "high",
       "source_count": 3,
@@ -244,6 +244,21 @@
           "url": "https://blogs.cisco.com/gov/the-quantum-security-transition-a-policy-agenda-for-post-quantum-readiness-in-asia-pacific"
         },
         {
+          "date": "2026-12-31",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "Quantum Zeitgeist",
+          "title": "Cisco Systems proposes post-quantum cryptography taxonomy",
+          "url": "https://quantumzeitgeist.com/post-quantum-cryptography-cisco-systems-terms"
+        },
+        {
           "date": "2026-12-21",
           "date_confidence": "unknown",
           "date_kind": "unknown",
@@ -287,30 +302,15 @@
           "source": "Cisco Quantum-Safe Updates",
           "title": "Map the cryptography in your Cisco network: A PQC field guide",
           "url": "https://blogs.cisco.com/networking/map-the-cryptography-in-your-cisco-network-a-pqc-field-guide"
-        },
-        {
-          "date": "2026-12-03",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "quantum-safe"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "Quantum Zeitgeist",
-          "title": "Cisco says don\u2019t pause your quantum-safe upgrade yet",
-          "url": "https://quantumzeitgeist.com/quantum-safe-upgrade-cisco-dont-your"
         }
       ],
       "type": "company"
     },
     {
       "confidence": "high",
-      "evidence_count": 18,
+      "evidence_count": 19,
       "historical_evidence_count": 0,
-      "latest_evidence_at": "2026-12-29",
+      "latest_evidence_at": "2026-12-31",
       "name": "PQShield",
       "priority": "high",
       "source_count": 3,
@@ -379,6 +379,21 @@
           "url": "https://pqshield.com/eudi-wallet-security-and-quantum-readiness"
         },
         {
+          "date": "2026-12-31",
+          "date_confidence": "unknown",
+          "date_kind": "unknown",
+          "historical": false,
+          "matched_patterns": [
+            "post-quantum"
+          ],
+          "observed_stage": "awareness",
+          "observed_stage_label": "Awareness",
+          "rank": 1,
+          "source": "PQShield",
+          "title": "NIST\u2019s post-quantum deadlines have moved forward by years",
+          "url": "https://pqshield.com/nists-post-quantum-deadlines-have-moved-forward-by-years"
+        },
+        {
           "date": "2026-12-29",
           "date_confidence": "unknown",
           "date_kind": "unknown",
@@ -422,21 +437,6 @@
           "source": "PQShield",
           "title": "ETSI quantum-safe cryptography standards guide for EU compliance",
           "url": "https://pqshield.com/explainer-articles/etsi-quantum-safe-cryptography-standards-guide"
-        },
-        {
-          "date": "2026-12-21",
-          "date_confidence": "unknown",
-          "date_kind": "unknown",
-          "historical": false,
-          "matched_patterns": [
-            "quantum-safe"
-          ],
-          "observed_stage": "awareness",
-          "observed_stage_label": "Awareness",
-          "rank": 1,
-          "source": "Quantum Zeitgeist",
-          "title": "PQShield lists 12 questions to answer before switching to quantum-safe encryption",
-          "url": "https://quantumzeitgeist.com/organizations-nist-quantum-safe-standards-drive"
         }
       ],
       "type": "company"
@@ -2528,6 +2528,6 @@
     "not_assessed": 18,
     "organizations": 43
   },
-  "updated_at": "2026-12-31T00:14:55.518312+00:00",
+  "updated_at": "2027-01-01T00:17:34.817113+00:00",
   "version": 1
 }

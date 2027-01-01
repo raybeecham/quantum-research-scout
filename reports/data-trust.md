@@ -1,6 +1,6 @@
 # Data Trust and Evidence Admission
 
-_Updated 2026-12-31T00:06:15.805135+00:00_
+_Updated 2027-01-01T00:05:49.447148+00:00_
 
 Evidence must pass a deterministic admission gate before it can influence mission, funding, claim, relationship, or forecast intelligence.
 
@@ -19,8 +19,8 @@ Evidence must pass a deterministic admission gate before it can influence missio
 
 - **Match appears only in collector query metadata**: 145
 - **No relevant term in the evidence itself**: 145
-- **Official government source**: 98
-- **Source is not an official .gov or .mil domain**: 47
+- **Official government source**: 97
+- **Source is not an official .gov or .mil domain**: 48
 - **Agency and technology inference only**: 3
 
 ## Quarantined Evidence
@@ -31,6 +31,13 @@ Evidence must pass a deterministic admission gate before it can influence missio
 - Stage: relationship admission
 - Reason: Agency and technology inference only
 - Admission score: 65
+
+### [US NIST is accelerating the transition to post-quantum cryptography](https://quantumzeitgeist.com/post-quantum-cryptography-nist-accelerating-transition)
+
+- Scope: Federal missions
+- Stage: mission evidence admission
+- Reason: Source is not an official .gov or .mil domain, Match appears only in collector query metadata, No relevant term in the evidence itself
+- Admission score: 10
 
 ### [AMD powers Lux supercomputer for US science and sovereign AI](https://quantumzeitgeist.com/lux-supercomputer-amd-powers-science-sovereign)
 
@@ -715,13 +722,6 @@ Evidence must pass a deterministic admission gate before it can influence missio
 
 - Scope: Federal funding
 - Stage: funding evidence admission
-- Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
-- Admission score: 25
-
-### [NIOSH Centers of Excellence for Total Worker Health® (U19)](https://www.grants.gov/search-results-detail/363369)
-
-- Scope: Federal missions
-- Stage: mission evidence admission
 - Reason: Official government source, Match appears only in collector query metadata, No relevant term in the evidence itself
 - Admission score: 25
 
