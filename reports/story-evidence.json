@@ -10726,6 +10726,13 @@
               "sequence": 0,
               "source": "IACR ePrint",
               "url": "https://eprint.iacr.org/2026/3709"
+            },
+            {
+              "published_date": "2026-12-30",
+              "report_date": "2027-01-01",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3709"
             }
           ],
           "title": "SoK: Post-Quantum Electronic Voting"
@@ -30766,6 +30773,27 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/soft-v3-simulator-cuts-time-error": {
+      "captures": [
+        {
+          "excerpts": [
+            "SOFT v3 is an exact simulator for circuits that compile to commuting X-type rotations with deferrable measurements, addressing the complications of coherent noise in classical simulation of fault-tolerant quantum...",
+            "The simulator combines the generalized stabilizer tableau with tensor network contraction, achieving speedups of 875× and 321× as fast as the fastest competing simulator at distance d = 3 and 5, respectively",
+            "The work comes from researchers at the Chinese Academy of Sciences"
+          ],
+          "observations": [
+            {
+              "published_date": "2027-01-01",
+              "report_date": "2027-01-01",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/soft-v3-simulator-cuts-time-error"
+            }
+          ],
+          "title": "SOFT v3 simulator cuts time for quantum error correction modelling"
+        }
+      ]
+    },
     "https://quantumzeitgeist.com/sok-post-quantum-cryptography-software-developers": {
       "captures": [
         {
@@ -40039,6 +40067,13 @@
             {
               "published_date": "2026-12-31",
               "report_date": "2026-12-31",
+              "sequence": 0,
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/31/u-s-government-offers-join-follow-up-statement-on-post-quantum-cryptography"
+            },
+            {
+              "published_date": "2026-12-31",
+              "report_date": "2027-01-01",
               "sequence": 0,
               "source": "The Quantum Insider",
               "url": "https://thequantuminsider.com/2026/12/31/u-s-government-offers-join-follow-up-statement-on-post-quantum-cryptography"

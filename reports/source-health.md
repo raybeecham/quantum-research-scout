@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2027-01-01 11:15 UTC_
+_Updated 2027-01-01 12:15 UTC_
 
 Rolling health is inferred from **32** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -19,7 +19,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | SAM.gov Opportunities | procurement | 97% | 2 | 4 | 2027-01-01 | 2026-12-31 | fresh | 🟢 healthy |
 | NIST CSRC News | url | 98% | 2 | 3 | 2027-01-01 | 2026-12-30 | fresh | 🟢 healthy |
 | IACR ePrint | iacr_eprint | 96% | 1 | 0 | 2027-01-01 | 2026-12-31 | fresh | 🟢 healthy |
-| Quantum Journal | rss | 95% | 1 | 0 | 2027-01-01 | 2026-12-31 | fresh | 🔴 failing |
+| Quantum Journal | rss | 95% | 1 | 0 | 2027-01-01 | 2026-12-31 | fresh | 🟢 healthy |
 | arXiv RSS cs.CR | arxiv_rss | 97% | 0 | 19 | 2027-01-01 | 2027-01-01 | fresh | 🟠 partial |
 | arXiv RSS quant-ph | arxiv_rss | 97% | 0 | 19 | 2027-01-01 | 2027-01-01 | fresh | 🟠 partial |
 | ENISA Cryptography and PQC | watch | 100% | 0 | 11 | 2027-01-01 | 2024-03-12 | reference | 🟢 healthy |
@@ -134,7 +134,7 @@ RSS and API are measured separately. Standby means no API request was made; work
 ## Operational Coverage
 
 - Coverage status: **WATCH**
-- Healthy sources: **100** of **108**
+- Healthy sources: **101** of **108**
 - Partial-coverage sources: **2**
 - Critical sources failing: **0**
 - Partial coverage: arXiv RSS cs.CR, arXiv RSS quant-ph
