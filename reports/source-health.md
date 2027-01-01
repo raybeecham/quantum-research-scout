@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md)
 
-_Updated 2027-01-01 00:17 UTC_
+_Updated 2027-01-01 00:21 UTC_
 
 Rolling health is inferred from **32** retained daily report(s). A successful attempt means no source failure was recorded; advisory coverage limits are tracked separately.
 
@@ -71,7 +71,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | IonQ News | rss | 100% | 0 | 0 | 2027-01-01 | 2026-12-16 | stale | 🟢 healthy |
 | IonQ Technical Blog | watch | 100% | 0 | 0 | 2027-01-01 | 2026-12-18 | fresh | 🟢 healthy |
 | Keyfactor Quantum and Crypto-Agility | watch | 100% | 0 | 0 | 2027-01-01 | 2026-12-22 | fresh | 🟢 healthy |
-| Kubernetes Blog | rss | 100% | 0 | 0 | 2027-01-01 | 2026-12-29 | fresh | 🟢 healthy |
+| Kubernetes Blog | rss | 100% | 0 | 0 | 2027-01-01 | 2026-12-31 | fresh | 🟢 healthy |
 | Lockheed Martin Quantum Technology | watch | 100% | 0 | 0 | 2027-01-01 | 2026-07-14 | stale | 🟢 healthy |
 | Microsoft Quantum Blog | watch | 100% | 0 | 0 | 2027-01-01 | 2026-12-14 | stale | 🟢 healthy |
 | NCSC UK Guidance | rss | 100% | 0 | 0 | 2027-01-01 | 2026-10-15 | stale | 🟢 healthy |
@@ -96,7 +96,7 @@ Weekend arXiv feeds with no entries are counted as expected idle days, not failu
 | Quantum Computing Patents | patent | 92% | 0 | 0 | 2027-01-01 | 2026-12-24 | fresh | 🟢 healthy |
 | Quantum Computing Report | rss | 98% | 0 | 0 | 2027-01-01 | 2026-12-31 | fresh | 🟢 healthy |
 | Quantum Networking and Sensing Patents | patent | 98% | 0 | 0 | 2027-01-01 | 2026-12-17 | stale | 🟢 healthy |
-| Quantum Zeitgeist | rss | 99% | 0 | 0 | 2027-01-01 | 2026-12-31 | fresh | 🟢 healthy |
+| Quantum Zeitgeist | rss | 99% | 0 | 0 | 2027-01-01 | 2027-01-01 | fresh | 🟢 healthy |
 | SandboxAQ Blog | url | 100% | 0 | 0 | 2027-01-01 | 2026-12-17 | stale | 🟢 healthy |
 | Strategic AI Systems Patents | patent | 99% | 0 | 0 | 2027-01-01 | 2026-12-31 | fresh | 🟢 healthy |
 | Thales Cybersecurity Blog | url | 100% | 0 | 0 | 2027-01-01 | 2026-12-22 | fresh | 🟢 healthy |
