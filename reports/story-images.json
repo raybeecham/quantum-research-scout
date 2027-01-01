@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T20:15:46.952208+00:00",
+  "updated_at": "2027-01-01T21:14:55.876770+00:00",
   "records": {
     "https://quantumzeitgeist.com/falcon-hqc-remain-nist-post-quantum-standardisation": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/falcon-hqc-remain-nists-post-quantum-1200x630.webp",
@@ -288,6 +288,11 @@
       "page_url": "https://www.usaspending.gov/award/ASST_NON_RGM159240UDH8Z7_075",
       "status": "unavailable",
       "fetched_at": "2027-01-01T00:18:14.432137+00:00"
+    },
+    "https://www.war.gov/News/News-Stories/Article/Article/4686845/modern-technology-supports-historic-horse-cavalry-detachment-mission": {
+      "page_url": "https://www.war.gov/News/News-Stories/Article/Article/4686845/modern-technology-supports-historic-horse-cavalry-detachment-mission",
+      "status": "failed",
+      "fetched_at": "2027-01-01T20:15:46.952208+00:00"
     },
     "https://quantumzeitgeist.com/embedded-products-pqshield-details-steps-quantum": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/pqshield-details-4-steps-embedded-products-1200x630.jpg",
@@ -893,12 +898,6 @@
       "provenance": "og:image",
       "fetched_at": "2026-12-25T00:13:46.256421+00:00",
       "status": "ok"
-    },
-    "https://www.war.gov/News/News-Stories/Article/Article/4686845/modern-technology-supports-historic-horse-cavalry-detachment-mission": {
-      "page_url": "https://www.war.gov/News/News-Stories/Article/Article/4686845/modern-technology-supports-historic-horse-cavalry-detachment-mission",
-      "fetched_at": "2027-01-01T20:15:46.952208+00:00",
-      "status": "failed",
-      "reason": "http_403"
     }
   }
 }
