@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T02:15:38.911294+00:00",
+  "updated_at": "2027-01-01T03:16:42.212963+00:00",
   "records": {
     "https://quantumzeitgeist.com/post-quantum-cryptography-nist-accelerating-transition": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/us-nist-accelerating-transition-post-quantum-1200x630.png",
@@ -14,11 +14,6 @@
       "page_url": "https://pqshield.com/explainer-articles/ml-kem-implementation",
       "status": "unavailable",
       "fetched_at": "2026-12-31T16:16:57.343631+00:00"
-    },
-    "https://quantumcomputingreport.com/u-s-government-issues-accelerated-pqc-migration-timelines-and-specific-algorithm-warnings-following-frontier-si-lab-disclosures": {
-      "page_url": "https://quantumcomputingreport.com/u-s-government-issues-accelerated-pqc-migration-timelines-and-specific-algorithm-warnings-following-frontier-si-lab-disclosures",
-      "status": "unavailable",
-      "fetched_at": "2026-12-31T03:15:49.543929+00:00"
     },
     "https://thequantuminsider.com/2026/12/31/u-s-government-offers-join-follow-up-statement-on-post-quantum-cryptography": {
       "image_url": "https://thequantuminsider.com/wp-content/uploads/2026/12/Screenshot-2026-12-31-at-4.33.59-AM.png",
@@ -469,6 +464,11 @@
       "fetched_at": "2026-12-28T09:45:05.618886+00:00",
       "status": "ok"
     },
+    "https://lists.pqca.org/g/wg-readiness-tracking/message/22": {
+      "page_url": "https://lists.pqca.org/g/wg-readiness-tracking/message/22",
+      "status": "unavailable",
+      "fetched_at": "2027-01-01T02:15:38.911294+00:00"
+    },
     "https://quantumzeitgeist.com/ny-creates-tantalum-quantum-circuits-chemical": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/chemical-polish-suppress-hydroxyls-tantalum-quantum-1200x630.jpg",
       "page_url": "https://quantumzeitgeist.com/ny-creates-tantalum-quantum-circuits-chemical",
@@ -531,11 +531,6 @@
       "status": "unavailable",
       "fetched_at": "2026-12-31T22:15:41.987274+00:00"
     },
-    "https://quantumcomputingreport.com/uscc-urges-congress-to-mandate-binding-federal-post-quantum-cryptography-migration": {
-      "page_url": "https://quantumcomputingreport.com/uscc-urges-congress-to-mandate-binding-federal-post-quantum-cryptography-migration",
-      "status": "unavailable",
-      "fetched_at": "2026-12-31T03:15:49.543929+00:00"
-    },
     "https://quantumzeitgeist.com/quantum-x-ai-error-correction-labs": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/quantum-x-labs-receives-us-patent-1200x630.png",
       "page_url": "https://quantumzeitgeist.com/quantum-x-ai-error-correction-labs",
@@ -567,16 +562,6 @@
       "provenance": "og:image",
       "fetched_at": "2026-12-26T23:45:29.224739+00:00",
       "status": "ok"
-    },
-    "https://quantumcomputingreport.com/waseda-riken-and-nict-couple-over-100-individually-addressable-atoms-to-a-single-optical-nanofiber": {
-      "page_url": "https://quantumcomputingreport.com/waseda-riken-and-nict-couple-over-100-individually-addressable-atoms-to-a-single-optical-nanofiber",
-      "status": "unavailable",
-      "fetched_at": "2026-12-31T03:15:49.543929+00:00"
-    },
-    "https://quantumcomputingreport.com/srsti-quantum-and-srmist-unveil-10-qubit-superconducting-processor-in-amaravati-target-65-qubits-in-mid-2027": {
-      "page_url": "https://quantumcomputingreport.com/srsti-quantum-and-srmist-unveil-10-qubit-superconducting-processor-in-amaravati-target-65-qubits-in-mid-2027",
-      "status": "unavailable",
-      "fetched_at": "2026-12-31T03:15:49.543929+00:00"
     },
     "https://quantumzeitgeist.com/security-operations-firm-sealsq-allocates-150m": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/firm-sealsq-allocates-150mn-us-quantum-1200x630.png",
@@ -921,9 +906,24 @@
       "status": "unavailable",
       "fetched_at": "2027-01-01T00:18:14.432137+00:00"
     },
-    "https://lists.pqca.org/g/wg-readiness-tracking/message/22": {
-      "page_url": "https://lists.pqca.org/g/wg-readiness-tracking/message/22",
-      "fetched_at": "2027-01-01T02:15:38.911294+00:00",
+    "https://quantumcomputingreport.com/u-s-government-issues-accelerated-pqc-migration-timelines-and-specific-algorithm-warnings-following-frontier-si-lab-disclosures": {
+      "page_url": "https://quantumcomputingreport.com/u-s-government-issues-accelerated-pqc-migration-timelines-and-specific-algorithm-warnings-following-frontier-si-lab-disclosures",
+      "fetched_at": "2027-01-01T03:16:42.212963+00:00",
+      "status": "unavailable"
+    },
+    "https://quantumcomputingreport.com/uscc-urges-congress-to-mandate-binding-federal-post-quantum-cryptography-migration": {
+      "page_url": "https://quantumcomputingreport.com/uscc-urges-congress-to-mandate-binding-federal-post-quantum-cryptography-migration",
+      "fetched_at": "2027-01-01T03:16:42.212963+00:00",
+      "status": "unavailable"
+    },
+    "https://quantumcomputingreport.com/waseda-riken-and-nict-couple-over-100-individually-addressable-atoms-to-a-single-optical-nanofiber": {
+      "page_url": "https://quantumcomputingreport.com/waseda-riken-and-nict-couple-over-100-individually-addressable-atoms-to-a-single-optical-nanofiber",
+      "fetched_at": "2027-01-01T03:16:42.212963+00:00",
+      "status": "unavailable"
+    },
+    "https://quantumcomputingreport.com/srsti-quantum-and-srmist-unveil-10-qubit-superconducting-processor-in-amaravati-target-65-qubits-in-mid-2027": {
+      "page_url": "https://quantumcomputingreport.com/srsti-quantum-and-srmist-unveil-10-qubit-superconducting-processor-in-amaravati-target-65-qubits-in-mid-2027",
+      "fetched_at": "2027-01-01T03:16:42.212963+00:00",
       "status": "unavailable"
     }
   }
