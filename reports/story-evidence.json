@@ -10702,6 +10702,23 @@
             }
           ],
           "title": "When SASCA Meets FFT: A Single-Trace Side-Channel Attack on Fixed-Point Falcon FFT"
+        },
+        {
+          "excerpts": [
+            "While single-trace Soft-Analytical Side-Channel Attacks (SASCA) on the Number Theoretic Transform (NTT) are well studied, Falcon has largely remained unexplored due to its floating-point Fast Fourier Transform (FFT)",
+            "Recent embedded implementations of Falcon adopt constant-time 64- to 128-bit fixed-point arithmetic, whose single-trace security has not yet been evaluated",
+            "Taiwan’s AhP-Tech Receives NIST SP 800-90B Validation for Photonic Quantum Entropy Source — already featured in Strategic Signals. [Open item](https://quantumcomputingreport.com/taiwans-ahp-tech-receives-nist-sp-800-90b-validation-for-photonic-quantum-entropy-source)"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-30",
+              "report_date": "2027-01-01",
+              "sequence": 1,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2026/3703"
+            }
+          ],
+          "title": "When SASCA Meets FFT: A Single-Trace Side-Channel Attack on Fixed-Point Falcon FFT"
         }
       ]
     },
@@ -24252,6 +24269,26 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/lean-verifies-108-qubit-circuit-later": {
+      "captures": [
+        {
+          "excerpts": [
+            "Measurement-based uncomputation reduces the cost of fault-tolerant arithmetic circuits, and Lean verifies a 108-qubit circuit with 38,376 instructions and 133 measurements that have deferred corrections",
+            "The framework rests on a single rule, verifying the classical condition for every input with clean ancillas"
+          ],
+          "observations": [
+            {
+              "published_date": "2027-01-01",
+              "report_date": "2027-01-01",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/lean-verifies-108-qubit-circuit-later"
+            }
+          ],
+          "title": "Lean verifies a 108-qubit circuit with corrections applied later"
+        }
+      ]
+    },
     "https://quantumzeitgeist.com/leiden-university-quantum-repeater-speed-optimising": {
       "captures": [
         {
@@ -31151,6 +31188,27 @@
             }
           ],
           "title": "StudioX deploys post-quantum encryption after NSA warning"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/superconducting-islands-multi-qubit-logic-gates-design": {
+      "captures": [
+        {
+          "excerpts": [
+            "Such an architecture offers a potentially simpler route towards building scalable quantum computers with over 100 logical qubits",
+            "An energy difference of approximately 0.060 t1 (12 meV) at zero external current enables complex quantum operations within proposed superconducting circuits",
+            "Theoretical calculations reveal both Toffoli and CCCNOT gates, essential for fully fault-tolerant computing, can occur via a single electrical transition across just three or five nanoscale islands"
+          ],
+          "observations": [
+            {
+              "published_date": "2027-01-01",
+              "report_date": "2027-01-01",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/superconducting-islands-multi-qubit-logic-gates-design"
+            }
+          ],
+          "title": "Tsukuba Team designs superconducting islands for simpler multi-qubit logic gates"
         }
       ]
     },
