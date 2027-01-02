@@ -11117,6 +11117,27 @@
         }
       ]
     },
+    "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions": {
+      "captures": [
+        {
+          "excerpts": [
+            "When a Kubernetes administrator runs kubectl drain on a Node, the operation is visible through the command's output",
+            "There are also signs that the Node is cordoned and that Pods are being evicted, but there is no clear signal showing when the command completes or whether a drain is in fact ongoing",
+            "Other components would benefit from knowing whether a Node is currently being drained and whether its drain criteria have been met"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-31",
+              "report_date": "2027-01-01",
+              "sequence": 0,
+              "source": "Kubernetes Blog",
+              "url": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions"
+            }
+          ],
+          "title": "Kubernetes v1.38: Reporting Node Drain Progress"
+        }
+      ]
+    },
     "https://lists.pqca.org/g/wg-readiness-tracking/message/19": {
       "captures": [
         {
@@ -25031,6 +25052,26 @@
             }
           ],
           "title": "Chiral magnets and superconductors may host stable Majorana quantum states"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/moscow-physics-resonance-fluorescence-spectra-two": {
+      "captures": [
+        {
+          "excerpts": [
+            "Bichromatic excitation of a superconducting artificial atom reveals insights via its resonance fluorescence (RF)",
+            "The work comes from researchers at Moscow Institute of Physics and Technology and Skolkovo Institute of Science and Technology"
+          ],
+          "observations": [
+            {
+              "published_date": "2027-01-01",
+              "report_date": "2027-01-01",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/moscow-physics-resonance-fluorescence-spectra-two"
+            }
+          ],
+          "title": "Resonance fluorescence spectra reveal two regimes for qubit states"
         }
       ]
     },
