@@ -10796,6 +10796,26 @@
         }
       ]
     },
+    "https://eprint.iacr.org/2027/002": {
+      "captures": [
+        {
+          "excerpts": [
+            "This paper studies this tradeoff in the quantum random-permutation and ideal-cipher models, where the adversary retains $S$ qubits of advice about the public primitive and can query both the primitive and its...",
+            "With unlimited preprocessing, the security of a symmetric-key construction depends on how much advice an adversary can retain and how many queries it can make online"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-31",
+              "report_date": "2027-01-02",
+              "sequence": 0,
+              "source": "IACR ePrint",
+              "url": "https://eprint.iacr.org/2027/002"
+            }
+          ],
+          "title": "Security of Symmetric-Key Cryptography with Quantum Auxiliary Input"
+        }
+      ]
+    },
     "https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0": {
       "captures": [
         {
@@ -32718,6 +32738,27 @@
             }
           ],
           "title": "Unitary Foundation wins NSF award to build open quantum software"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/universidad-murcia-finds-8-8-percent-gap-quantum-price": {
+      "captures": [
+        {
+          "excerpts": [
+            "Understanding how efficiently entanglement can be created determines resources needed for quantum communication and computation",
+            "This result establishes that the minimum cost to create entanglement via networks directly relates to fundamental properties of matrix multiplication complexity",
+            "On three sites every spectral point prices the shared bit at its extremal action if and only if ω = 2; when ω=9/4 there exists a relative gap of 1/9 in this pricing"
+          ],
+          "observations": [
+            {
+              "published_date": "2027-01-02",
+              "report_date": "2027-01-02",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/universidad-murcia-finds-8-8-percent-gap-quantum-price"
+            }
+          ],
+          "title": "Tetrahedron shows 8.8% gap in quantum price calculation"
         }
       ]
     },
