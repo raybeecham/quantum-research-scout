@@ -7330,6 +7330,26 @@
         }
       ]
     },
+    "https://arxiv.org/abs/2612.50533": {
+      "captures": [
+        {
+          "excerpts": [
+            "LLM agents that read untrusted content can be steered by indirect prompt injection, and an agent with tools usually has a network path to act on it",
+            "We describe Volent, a sealed virtual machine image for running many agents under one supervisor"
+          ],
+          "observations": [
+            {
+              "published_date": "2026-12-31",
+              "report_date": "2027-01-01",
+              "sequence": 0,
+              "source": "arXiv RSS cs.CR",
+              "url": "https://arxiv.org/abs/2612.50533"
+            }
+          ],
+          "title": "Volent: A Sealed, Attestable VM Image for LLM Agents with a Single Audited Egress Gate and a Side-Effect Journal"
+        }
+      ]
+    },
     "https://arxiv.org/abs/2612.50981": {
       "captures": [
         {
@@ -30292,6 +30312,21 @@
               "published_date": "2027-01-01",
               "report_date": "2027-01-01",
               "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/quip-account-only-post-quantum-ethereum-wallet-mainnet"
+            }
+          ],
+          "title": "Quip Account and Kohaku pq-account offer post-quantum Ethereum signatures"
+        },
+        {
+          "excerpts": [
+            "Ethereum can now use post-quantum signatures via smart contracts, and options like Quip Accounts are live on Ethereum and Base mainnet"
+          ],
+          "observations": [
+            {
+              "published_date": "2027-01-01",
+              "report_date": "2027-01-01",
+              "sequence": 1,
               "source": "Quantum Zeitgeist",
               "url": "https://quantumzeitgeist.com/quip-account-only-post-quantum-ethereum-wallet-mainnet"
             }
