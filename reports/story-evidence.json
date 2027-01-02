@@ -21235,6 +21235,27 @@
         }
       ]
     },
+    "https://quantumzeitgeist.com/compiler-cuts-qubit-swaps-dynamic-quantum-circuits": {
+      "captures": [
+        {
+          "excerpts": [
+            "A new framework called DynaMAP preserves multiple mappings during computation, reducing the expected number of required qubit swaps by up to 50.20% on average compared with existing methods like DynamiQ",
+            "Can quantum circuits adapt their qubit mappings mid-run without incurring substantial performance penalties?",
+            "This lowers execution overhead for advanced applications such as adaptive algorithms and error correction"
+          ],
+          "observations": [
+            {
+              "published_date": "2027-01-02",
+              "report_date": "2027-01-02",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/compiler-cuts-qubit-swaps-dynamic-quantum-circuits"
+            }
+          ],
+          "title": "A new compiler cuts qubit swaps in dynamic quantum circuits by 45%"
+        }
+      ]
+    },
     "https://quantumzeitgeist.com/conditional-thermal-qubits-precision-temperature-measurements": {
       "captures": [
         {
@@ -22839,6 +22860,26 @@
             }
           ],
           "title": "FortiGate adds ML-KEM to IKEv2 for post-quantum VPNs"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/four-qubit-processor-bidirectional-state-transfer": {
+      "captures": [
+        {
+          "excerpts": [
+            "Researchers demonstrated bidirectional state transfer using a trapped-ion system, realizing key algorithm primitives on a programmable hybrid quantum device with up to four qubits",
+            "The work comes from researchers at the University of Maryland, North Carolina State University and National Institute of Standards and Technology"
+          ],
+          "observations": [
+            {
+              "published_date": "2027-01-02",
+              "report_date": "2027-01-02",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/four-qubit-processor-bidirectional-state-transfer"
+            }
+          ],
+          "title": "Four-qubit processor demonstrates bidirectional state transfer"
         }
       ]
     },
@@ -28738,6 +28779,27 @@
             }
           ],
           "title": "NVision works toward scalable quantum key distribution"
+        }
+      ]
+    },
+    "https://quantumzeitgeist.com/quantum-key-distribution-spatial-attack-resilience": {
+      "captures": [
+        {
+          "excerpts": [
+            "A worst-case secret fraction of 0.233 remains achievable even as an attacker exploits coupling between photon polarisation and position, a vulnerability previously unconsidered in this type of quantum communication...",
+            "While still offering benefits over standard protocols, security diminishes under combined attacks at mean QBERs of 11%",
+            "The work comes from researchers at University of Mohaghegh Ardabili"
+          ],
+          "observations": [
+            {
+              "published_date": "2027-01-02",
+              "report_date": "2027-01-02",
+              "sequence": 0,
+              "source": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/quantum-key-distribution-spatial-attack-resilience"
+            }
+          ],
+          "title": "Spatial attack shows quantum key distribution still beats older methods"
         }
       ]
     },
