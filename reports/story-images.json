@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T23:15:39.619180+00:00",
+  "updated_at": "2027-01-02T00:17:11.687309+00:00",
   "records": {
     "https://quantumzeitgeist.com/falcon-hqc-remain-nist-post-quantum-standardisation": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/falcon-hqc-remain-nists-post-quantum-1200x630.webp",
@@ -237,11 +237,6 @@
       "page_url": "https://arxiv.org/abs/2612.47623",
       "status": "unavailable",
       "fetched_at": "2027-01-01T06:15:25.600292+00:00"
-    },
-    "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition": {
-      "page_url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
-      "status": "unavailable",
-      "fetched_at": "2026-12-31T23:15:47.992814+00:00"
     },
     "https://quantumzeitgeist.com/quantum-security-nist-trump-order": {
       "image_url": "https://quantumzeitgeist.com/wp-content/uploads/us-nist-trumps-2026-order-drives-1200x630.jpeg",
@@ -623,6 +618,11 @@
       "status": "unavailable",
       "fetched_at": "2027-01-01T13:16:23.060813+00:00"
     },
+    "https://quantumcomputingreport.com/podcast-with-sanket-deshpande-aishwarya-das-cofounders-of-dirac-labs": {
+      "page_url": "https://quantumcomputingreport.com/podcast-with-sanket-deshpande-aishwarya-das-cofounders-of-dirac-labs",
+      "status": "unavailable",
+      "fetched_at": "2027-01-01T23:15:39.619180+00:00"
+    },
     "https://quantumcomputingreport.com/uscc-urges-congress-to-mandate-binding-federal-post-quantum-cryptography-migration": {
       "page_url": "https://quantumcomputingreport.com/uscc-urges-congress-to-mandate-binding-federal-post-quantum-cryptography-migration",
       "status": "unavailable",
@@ -894,9 +894,57 @@
       "fetched_at": "2026-12-25T00:13:46.256421+00:00",
       "status": "ok"
     },
-    "https://quantumcomputingreport.com/podcast-with-sanket-deshpande-aishwarya-das-cofounders-of-dirac-labs": {
-      "page_url": "https://quantumcomputingreport.com/podcast-with-sanket-deshpande-aishwarya-das-cofounders-of-dirac-labs",
-      "fetched_at": "2027-01-01T23:15:39.619180+00:00",
+    "https://thequantuminsider.com/2027/01/01/hybrid-quantum-sensor-improves-detection-of-magnetic-field-strength-and-direction": {
+      "image_url": "https://thequantuminsider.com/wp-content/uploads/2026/12/Hybrid-Magnetometry.png",
+      "page_url": "https://thequantuminsider.com/2027/01/01/hybrid-quantum-sensor-improves-detection-of-magnetic-field-strength-and-direction",
+      "publisher": "The Quantum Insider",
+      "provenance": "og:image",
+      "fetched_at": "2027-01-02T00:17:11.687309+00:00",
+      "status": "ok"
+    },
+    "https://quantumzeitgeist.com/quip-account-only-post-quantum-ethereum-wallet-mainnet": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/quip-account-ethereum-use-post-quantum-1200x630.jpg",
+      "page_url": "https://quantumzeitgeist.com/quip-account-only-post-quantum-ethereum-wallet-mainnet",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2027-01-02T00:17:11.687309+00:00",
+      "status": "ok"
+    },
+    "https://quantumzeitgeist.com/quantum-shared-memory-runtime-reduction-distributed-qc": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/maryland-teams-quantum-shared-memory-cuts-program-runtime-by-568-1200x630.jpg",
+      "page_url": "https://quantumzeitgeist.com/quantum-shared-memory-runtime-reduction-distributed-qc",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2027-01-02T00:17:11.687309+00:00",
+      "status": "ok"
+    },
+    "https://quantumzeitgeist.com/finma-notes-swift-launches-post-quantum-network-upgrade": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/finma-notes-swift-plans-post-quantum-1200x630.jpg",
+      "page_url": "https://quantumzeitgeist.com/finma-notes-swift-launches-post-quantum-network-upgrade",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2027-01-02T00:17:11.687309+00:00",
+      "status": "ok"
+    },
+    "https://quantumzeitgeist.com/multi-mode-coupler-aims-fix-qubit-leakage-during-gate": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/multi-mode-coupler-aims-to-fix-qubit-leakage-1200x630.jpg",
+      "page_url": "https://quantumzeitgeist.com/multi-mode-coupler-aims-fix-qubit-leakage-during-gate",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2027-01-02T00:17:11.687309+00:00",
+      "status": "ok"
+    },
+    "https://quantumzeitgeist.com/test-algorithm-method-superconducting-processor-80-qubits": {
+      "image_url": "https://quantumzeitgeist.com/wp-content/uploads/cat-quantum-approximate-optimization-algorithm-adapts-1200x630.png",
+      "page_url": "https://quantumzeitgeist.com/test-algorithm-method-superconducting-processor-80-qubits",
+      "publisher": "Quantum Zeitgeist",
+      "provenance": "og:image",
+      "fetched_at": "2027-01-02T00:17:11.687309+00:00",
+      "status": "ok"
+    },
+    "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition": {
+      "page_url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
+      "fetched_at": "2027-01-02T00:17:11.687309+00:00",
       "status": "unavailable"
     }
   }

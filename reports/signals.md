@@ -4,33 +4,33 @@
 
 [Report Index](README.md) · [Source Health](source-health.md)
 
-_Updated 2027-01-01 00:17 UTC_
+_Updated 2027-01-02 00:16 UTC_
 
 Signals are deduplicated across retained reports and preserved in `signals.json` as the durable evidence ledger.
 
 | Signal | Momentum | Importance | Confidence | Status | First seen | Latest seen | Evidence |
 |---|---|---|---|---|---|---|---:|
-| Quantum Sensing | ↗️ rising (2 vs 1) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2026-12-29 | 65 |
+| Quantum Sensing | ↗️ rising (3 vs 0) | 🔴 critical | high | 🎯 actionable | 2026-06-22 | 2027-01-01 | 66 |
 | Standards / Government | ↗️ rising (8 vs 2) | 🔴 critical | high | 🎯 actionable | 2026-07-21 | 2026-12-31 | 115 |
 | AI Security | ↘️ declining (1 vs 2) | 🔴 critical | high | 👁️ watching | 2026-07-01 | 2026-12-23 | 45 |
-| PQC / Crypto Agility | ➡️ stable (26 vs 27) | 🔴 critical | high | 👁️ watching | 2026-06-21 | 2026-12-31 | 554 |
+| PQC / Crypto Agility | ➡️ stable (26 vs 24) | 🔴 critical | high | 👁️ watching | 2026-06-21 | 2027-01-01 | 556 |
 | QEC / Fault Tolerance | ➡️ stable (4 vs 4) | 🔴 critical | high | 👁️ watching | 2026-06-23 | 2026-12-30 | 174 |
-| Quantum Hardware | ↘️ declining (12 vs 19) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-31 | 531 |
-| Quantum Networking | ↘️ declining (5 vs 22) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-31 | 268 |
+| Quantum Hardware | ➡️ stable (12 vs 16) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2027-01-01 | 533 |
+| Quantum Networking | ↘️ declining (6 vs 20) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2027-01-01 | 269 |
 | Quantum Software / Tooling | ↘️ declining (2 vs 3) | 🔴 critical | high | 👁️ watching | 2026-06-22 | 2026-12-31 | 156 |
 | Patent Intelligence | ↘️ declining (2 vs 8) | 🔴 critical | high | 💤 stale | 2026-12-02 | 2026-12-09 | 10 |
 | Vendor / Industry | ↗️ rising (1 vs 0) | 🟡 medium | low | 💤 stale | 2026-12-10 | 2026-12-10 | 1 |
 
 ## Quantum Sensing
 
-- Organizations/sources: QuantumNews.ai, The Quantum Insider, Quantum Zeitgeist, Quantum Computing Report, Department of War Strategic Technology News
+- Organizations/sources: The Quantum Insider, QuantumNews.ai, Quantum Zeitgeist, Quantum Computing Report, Department of War Strategic Technology News
 - Recommended follow-up: Prioritize quantified sensitivity, field trials, integration milestones, and customer adoption.
 - Recent supporting evidence:
+  - 2027-01-01 — [Hybrid Quantum Sensor Improves Detection of Magnetic Field Strength And Direction](https://thequantuminsider.com/2027/01/01/hybrid-quantum-sensor-improves-detection-of-magnetic-field-strength-and-direction) (The Quantum Insider, score 27)
   - 2026-12-29 — [Modern Technology Supports Historic Horse Cavalry Detachment Mission](https://www.war.gov/News/News-Stories/Article/Article/4686845/modern-technology-supports-historic-horse-cavalry-detachment-mission) (Department of War Strategic Technology News, score 100)
   - 2026-12-28 — [Podcast with Sanket Deshpande & Aishwarya Das, Cofounders of Dirac Labs](https://quantumcomputingreport.com/podcast-with-sanket-deshpande-aishwarya-das-cofounders-of-dirac-labs) (Quantum Computing Report, score 15)
   - 2026-12-16 — [Army Launches First Theater Resupply Autonomous Surface Vessel](https://www.war.gov/News/News-Stories/Article/Article/4679676/army-launches-first-theater-resupply-autonomous-surface-vessel) (Department of War Strategic Technology News, score 100)
   - 2026-12-15 — [NVision Demonstrates Room-Temperature Quantum Sensing with a Single Molecule](https://thequantuminsider.com/2026/12/15/nvision-room-temperature-quantum-sensing-single-molecule) (The Quantum Insider, score 27)
-  - 2026-12-10 — [Phantom Photonics Develops Quantum Sensors for Underwater Detection](https://thequantuminsider.com/2026/12/10/phantom-photonics-quantum-sensors-underwater-detection) (The Quantum Insider, score 29)
 
 ## Standards / Government
 
@@ -59,11 +59,11 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 - Organizations/sources: Quantum Zeitgeist, The Quantum Insider, QuantumNews.ai, Quantum Computing Report, IACR ePrint
 - Recommended follow-up: Validate standards alignment and look for concrete migration, inventory, and deployment evidence.
 - Recent supporting evidence:
+  - 2027-01-01 — [Quip Account and Kohaku pq-account offer post-quantum Ethereum signatures](https://quantumzeitgeist.com/quip-account-only-post-quantum-ethereum-wallet-mainnet) (Quantum Zeitgeist, score 55)
+  - 2027-01-01 — [SwiftNet 8.0 Planned for July 2027 with 15-Month Migration](https://quantumzeitgeist.com/finma-notes-swift-launches-post-quantum-network-upgrade) (Quantum Zeitgeist, score 47)
   - 2026-12-31 — [US NIST is accelerating the transition to post-quantum cryptography](https://quantumzeitgeist.com/post-quantum-cryptography-nist-accelerating-transition) (Quantum Zeitgeist, score 176)
   - 2026-12-31 — [Canton Network and Zcash Activate Post-Quantum Digital Signatures on Mainnet](https://quantumcomputingreport.com/canton-network-and-zcash-activate-post-quantum-digital-signatures-on-mainnet) (Quantum Computing Report, score 144)
   - 2026-12-31 — [U.S. Government Offers Join Follow-Up Statement on Post-Quantum Cryptography](https://thequantuminsider.com/2026/12/31/u-s-government-offers-join-follow-up-statement-on-post-quantum-cryptography) (The Quantum Insider, score 100)
-  - 2026-12-31 — [Cisco Systems proposes post-quantum cryptography taxonomy](https://quantumzeitgeist.com/post-quantum-cryptography-cisco-systems-terms) (Quantum Zeitgeist, score 93)
-  - 2026-12-31 — [NIST’s post-quantum deadlines have moved forward by years](https://pqshield.com/nists-post-quantum-deadlines-have-moved-forward-by-years) (PQShield, score 90)
 
 ## QEC / Fault Tolerance
 
@@ -81,22 +81,22 @@ Signals are deduplicated across retained reports and preserved in `signals.json`
 - Organizations/sources: Quantum Zeitgeist, The Quantum Insider, QuantumNews.ai, Quantum Computing Report, arXiv RSS quant-ph
 - Recommended follow-up: Compare scaling claims with error rates, manufacturability, integration, and delivered systems.
 - Recent supporting evidence:
+  - 2027-01-01 — [Multi-mode coupler aims to fix qubit leakage during gate operations](https://quantumzeitgeist.com/multi-mode-coupler-aims-fix-qubit-leakage-during-gate) (Quantum Zeitgeist, score 44)
+  - 2027-01-01 — [Researchers test new algorithm method on superconducting processor with 80 qubits](https://quantumzeitgeist.com/test-algorithm-method-superconducting-processor-80-qubits) (Quantum Zeitgeist, score 42)
   - 2026-12-31 — [Taiwan’s AhP-Tech Receives NIST SP 800-90B Validation for Photonic Quantum Entropy Source](https://quantumcomputingreport.com/taiwans-ahp-tech-receives-nist-sp-800-90b-validation-for-photonic-quantum-entropy-source) (Quantum Computing Report, score 94)
   - 2026-12-30 — [QTREX to build vertical QPU interface for fault-tolerant quantum computer](https://quantumzeitgeist.com/qtrex-quantum-hardware-firm-technology-computing) (Quantum Zeitgeist, score 78)
   - 2026-12-29 — [72 superconducting qubits tested in a feed-forward experiment](https://quantumzeitgeist.com/queen-mary-superconducting-qubits-tested-feed) (Quantum Zeitgeist, score 39)
-  - 2026-12-29 — [Error-Correction Method Cuts Impact of Atom Loss in Quantum Computing Simulations](https://thequantuminsider.com/2026/12/29/error-correction-method-cuts-impact-of-atom-loss-in-quantum-computing-simulations) (The Quantum Insider, score 35)
-  - 2026-12-29 — [Quantum computer errors are down to five in a million. Will they ever reach zero?](https://thequantuminsider.com/2026/12/29/quantum-computer-errors-are-down-to-five-in-a-million-will-they-ever-reach-zero) (The Quantum Insider, score 17)
 
 ## Quantum Networking
 
 - Organizations/sources: Quantum Zeitgeist, The Quantum Insider, QuantumNews.ai, Quantum Computing Report, arXiv RSS quant-ph
 - Recommended follow-up: Watch for measured entanglement distance, fidelity, repeater progress, and deployed links.
 - Recent supporting evidence:
+  - 2027-01-01 — [Maryland Team’s quantum shared memory cuts program runtime by 56.8%](https://quantumzeitgeist.com/quantum-shared-memory-runtime-reduction-distributed-qc) (Quantum Zeitgeist, score 50)
   - 2026-12-31 — [COLLABORATIVE RESEARCH: NETS: ROSE-QNET: RESOURCE OPTIMIZATION FOR SCALABLE AND EFFICIENT HYBRID QUANTUM NETWORKS -HYBRID GROUND-SATELLITE QUANTUM NETWORKS ENABLE LARGE-SCALE…](https://www.usaspending.gov/award/ASST_NON_2615824_049) (USAspending · Quantum Technologies, score 100)
   - 2026-12-31 — [Hong Kong PolyU Establishes 150-Kilometer Quantum Encryption Network](https://thequantuminsider.com/2026/12/31/hong-kong-polyu-establishes-150-kilometer-quantum-encryption-network) (The Quantum Insider, score 69)
   - 2026-12-30 — [European Commission Awards €25 Million Contract to Test Quantum Key Distribution in Space](https://thequantuminsider.com/2026/12/30/european-commission-awards-e25-million-contract-to-test-quantum-key-distribution-in-space) (The Quantum Insider, score 55)
   - 2026-12-29 — [Israel Launches Regulatory Sandbox for Quantum Technologies in Finance](https://thequantuminsider.com/2026/12/29/israel-launches-regulatory-sandbox-for-quantum-technologies-in-finance) (The Quantum Insider, score 51)
-  - 2026-12-26 — [Optical memories could boost neutral-atom qubits with 67.5% photon recovery](https://quantumzeitgeist.com/optical-memories-boost-neutral-atom-qubit-recovery) (Quantum Zeitgeist, score 80)
 
 ## Quantum Software / Tooling
 

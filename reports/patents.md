@@ -4,7 +4,7 @@
 
 [Report Index](README.md) · [Federal Funding](federal-funding.md) · [Signal Tracker](signals.md)
 
-_Updated 2027-01-01T00:05:49.447148+00:00_
+_Updated 2027-01-02T00:05:43.336832+00:00_
 
 Patent publications are early intelligence indicators, not proof of implementation, validity, deployment, commercial readiness, infringement, or freedom to operate.
 
@@ -15,7 +15,7 @@ Patent publications are early intelligence indicators, not proof of implementati
 - Automated recent discoveries: **248**
 - Published in the last 30 days: **23**
 - Unique named assignees: **144**
-- Patent families: **307**
+- Patent families: **306**
 - Applications / grants: **242 / 8**
 - Known legal status: **229 of 250**
 - Publications with citation evidence: **0**
@@ -33,6 +33,8 @@ Family grouping uses provider family identifiers, parent/priority applications, 
 | [METHOD AND APPARATUS FOR PROTECTING CRYPTOGRAPHIC KEYS IN THE PROCESS OF MIGRATION TO POST-QUANTUM CRYPTOGRAPHY](https://data.uspto.gov/patent-file-wrapper/search/details/19336026/application-data)<br><small>US20260088983A1</small> | ARRIS Enterprises LLC | 2 / 0 | 0 | **76 · HIGH** |
 | [METHOD AND SYSTEM FOR SECURING POST-QUANTUM BLOCKCHAINS](https://data.uspto.gov/patent-file-wrapper/search/details/19404287/application-data)<br><small>12640949</small> | King Fahd University of Petroleum and Minerals | 0 / 1 | 0 | **75 · HIGH** |
 | [QUANTUM-RESISTANT ATTESTED KEY AND MODEL LIFECYCLE MANAGEMENT SYSTEM](https://data.uspto.gov/patent-file-wrapper/search/details/19714456/application-data)<br><small>US20260352451A1</small> | Not listed | 2 / 0 | 0 | **73 · HIGH** |
+| [SYSTEM AND METHOD FOR POST-QUANTUM SECURE COMMUNICATION BASED ON DISTRIBUTED RANDOM ROUTING, MULTI-LAYER ENCRYPTION, AND OTP KEY CHAIN](https://data.uspto.gov/patent-file-wrapper/search/details/19679893/application-data)<br><small>US20260425422A1</small> | Yuwen Wang | 1 / 0 | 0 | **73 · HIGH** |
+| [QUANTUM-RESISTANT SECURE OVERLAY ROUTING FOR EVPN-VXLAN ARCHITECTURES](https://data.uspto.gov/patent-file-wrapper/search/details/19700531/application-data)<br><small>US20260425469A1</small> | Humana Inc. | 1 / 0 | 0 | **73 · HIGH** |
 | [SECURE SERVER DIGITAL SIGNATURE GENERATION FOR POST-QUANTUM CRYPTOGRAPHY KEY ENCAPSULATIONS](https://data.uspto.gov/patent-file-wrapper/search/details/19660652/application-data)<br><small>US20260407774A1</small> | Adeia Emerging Technologies Inc. | 1 / 0 | 0 | **73 · HIGH** |
 | [METHOD FOR DATA COMMUNICATION AND COMPUTER PROGRAM FOR POST-QUANTUM CRYPTOGRAPHIC PROXYING](https://data.uspto.gov/patent-file-wrapper/search/details/19682568/application-data)<br><small>US20260379652A1</small> | SEQURE SpA | 1 / 0 | 0 | **73 · HIGH** |
 | [METHOD AND SYSTEM FOR STRATEGIZING NETWORK MIGRATION IN ADAPTATION TO POST QUANTUM CRYPTOGRAPHY](https://data.uspto.gov/patent-file-wrapper/search/details/19568917/application-data)<br><small>US20260352463A1</small> | Tata Consultancy Services Limited | 1 / 0 | 0 | **73 · HIGH** |
@@ -44,8 +46,6 @@ Family grouping uses provider family identifiers, parent/priority applications, 
 | [QUANTUM-SAFE DOCUMENT, DRIVE AND PROCESS MANAGEMENT FOR CONTRACT OF THINGS AND DOCUMENT OF THINGS](https://data.uspto.gov/patent-file-wrapper/search/details/19688127/application-data)<br><small>US20260289000A1</small> | SHELTERZOOM CORP. | 1 / 0 | 0 | **73 · HIGH** |
 | [Governance of AI-Directed Tiered Post Quantum Protection of Multimodal Data](https://data.uspto.gov/patent-file-wrapper/search/details/19690658/application-data)<br><small>US20260291712A1</small> | University of Central Florida Research Foundation, Inc. | 1 / 0 | 0 | **73 · HIGH** |
 | [METHOD FOR OPTIMIZING AN EXECUTION OF A GENERATION OF A CRYSTALS-DILITHIUM POST-QUANTUM SIGNATURE](https://data.uspto.gov/patent-file-wrapper/search/details/19157393/application-data)<br><small>US20260222228A1</small> | THALES DIS FRANCE SAS | 1 / 0 | 0 | **73 · HIGH** |
-| [METHOD, APPARATUS, AND SYSTEM FOR POST-QUANTUM ELECTRONIC SIGNATURE BASED ON INFINITE HASH FUNCTION](https://data.uspto.gov/patent-file-wrapper/search/details/19539954/application-data)<br><small>US20260189404A1</small> | Industry-Academic Cooperation Foundation, Dankook University | 1 / 0 | 0 | **73 · HIGH** |
-| [ESTIMATION OF EFFORTS IN MIGRATING APPLICATIONS TO POST QUANTUM CRYPTOGRAPHY (PQC) STATE](https://data.uspto.gov/patent-file-wrapper/search/details/19405497/application-data)<br><small>US20260178743A1</small> | Tata Consultancy Services Limited | 1 / 0 | 0 | **73 · HIGH** |
 
 ## Notable Patent Watchlist
 

@@ -7,9 +7,9 @@
       "scope": "Federal missions"
     },
     {
-      "acceptance_rate": 91.2,
+      "acceptance_rate": 90.7,
       "accepted": 500,
-      "quarantined": 48,
+      "quarantined": 51,
       "scope": "Federal funding"
     }
   ],
@@ -2290,17 +2290,17 @@
   "reason_counts": [
     {
       "code": "query_metadata_only",
-      "count": 145,
+      "count": 148,
       "label": "Match appears only in collector query metadata"
     },
     {
       "code": "no_contextual_match",
-      "count": 145,
+      "count": 148,
       "label": "No relevant term in the evidence itself"
     },
     {
       "code": "official_source",
-      "count": 97,
+      "count": 100,
       "label": "Official government source"
     },
     {
@@ -2316,14 +2316,14 @@
   ],
   "scope_note": "Evidence must pass a deterministic admission gate before it can influence mission, funding, claim, relationship, or forecast intelligence.",
   "summary": {
-    "acceptance_rate": 78.7,
+    "acceptance_rate": 78.4,
     "accepted": 547,
-    "decisions": 695,
-    "funding_quarantine": 45,
+    "decisions": 698,
+    "funding_quarantine": 48,
     "mission_quarantine": 100,
-    "quarantined": 148,
+    "quarantined": 151,
     "relationship_quarantine": 3
   },
-  "updated_at": "2027-01-01T00:05:49.447148+00:00",
+  "updated_at": "2027-01-02T00:05:43.336832+00:00",
   "version": 1
 }

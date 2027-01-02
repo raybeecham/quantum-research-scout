@@ -4,13 +4,13 @@
 
 [Report Index](README.md) · [Signal Tracker](signals.md) · [Source Health](source-health.md)
 
-_Updated 2027-01-01 00:17 UTC_
+_Updated 2027-01-02 00:16 UTC_
 
 | Active alerts | New this run | Critical | High | Medium |
 |---:|---:|---:|---:|---:|
-| 50 | 3 | 12 | 9 | 29 |
+| 50 | 4 | 13 | 9 | 28 |
 
-## 🔴 Contract: IBM 🆕
+## 🔴 Contract: IBM
 
 - Severity: **critical**
 - Status: **contract**
@@ -50,7 +50,7 @@ _Updated 2027-01-01 00:17 UTC_
 
 - Severity: **critical**
 - Status: **critical**
-- 🔴 Quantum Hardware has critical strategic importance and declining momentum.
+- 🔴 Quantum Hardware has critical strategic importance and stable momentum.
 - [Open supporting view](signals.md)
 
 ## 🔴 Critical theme: Quantum Networking
@@ -85,14 +85,21 @@ _Updated 2027-01-01 00:17 UTC_
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 66.7% reliability with 23 warning day(s).
+- 🔴 65.6% reliability with 24 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🔴 Source failing: ETSI Quantum Standards News
 
 - Severity: **critical**
 - Status: **failing**
-- 🔴 52.0% reliability with 32 warning day(s).
+- 🔴 51.2% reliability with 31 warning day(s).
+- [Open supporting view](source-health.md)
+
+## 🔴 Source failing: Quantum Journal 🆕
+
+- Severity: **critical**
+- Status: **failing**
+- 🔴 94.8% reliability with 2 warning day(s).
 - [Open supporting view](source-health.md)
 
 ## 🟠 Actionable signal: Quantum Sensing
@@ -153,7 +160,7 @@ _Updated 2027-01-01 00:17 UTC_
 
 - Severity: **high**
 - Status: **rising**
-- ↗️ Recent evidence is 2 versus 1 in the prior period.
+- ↗️ Recent evidence is 3 versus 0 in the prior period.
 - [Open supporting view](signals.md)
 
 ## 🟠 Rising momentum: Standards / Government
@@ -184,7 +191,7 @@ _Updated 2027-01-01 00:17 UTC_
 - The latest dated item is from 2026-09-29; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: DARPA Strategic Technology Missions 🆕
+## 🟡 Source stale: DARPA Strategic Technology Missions
 
 - Severity: **medium**
 - Status: **stale**
@@ -261,6 +268,20 @@ _Updated 2027-01-01 00:17 UTC_
 - The latest dated item is from 2026-12-10; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
+## 🟡 Source stale: Grants.gov · Autonomy and Sensing 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-12-18; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: Grants.gov · Cybersecurity 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-12-18; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
 ## 🟡 Source stale: Grants.gov · Genesis Mission
 
 - Severity: **medium**
@@ -310,7 +331,14 @@ _Updated 2027-01-01 00:17 UTC_
 - The latest dated item is from 2026-06-30; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)
 
-## 🟡 Source stale: IonQ News 🆕
+## 🟡 Source stale: IBM Quantum Blog 🆕
+
+- Severity: **medium**
+- Status: **stale**
+- The latest dated item is from 2026-12-17; collection may be healthy but the content stream is stale.
+- [Open supporting view](source-health.md)
+
+## 🟡 Source stale: IonQ News
 
 - Severity: **medium**
 - Status: **stale**
@@ -336,32 +364,4 @@ _Updated 2027-01-01 00:17 UTC_
 - Severity: **medium**
 - Status: **stale**
 - The latest dated item is from 2026-10-15; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: NIST Cybersecurity Insights
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-12-09; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: NSF Strategic Science and Technology Missions
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-12-14; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: Open Quantum Safe
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-12-09; collection may be healthy but the content stream is stale.
-- [Open supporting view](source-health.md)
-
-## 🟡 Source stale: PsiQuantum News
-
-- Severity: **medium**
-- Status: **stale**
-- The latest dated item is from 2026-12-09; collection may be healthy but the content stream is stale.
 - [Open supporting view](source-health.md)

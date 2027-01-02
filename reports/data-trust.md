@@ -1,25 +1,25 @@
 # Data Trust and Evidence Admission
 
-_Updated 2027-01-01T00:05:49.447148+00:00_
+_Updated 2027-01-02T00:05:43.336832+00:00_
 
 Evidence must pass a deterministic admission gate before it can influence mission, funding, claim, relationship, or forecast intelligence.
 
 - Accepted evidence: **547**
-- Quarantined evidence or relationships: **148**
-- Acceptance rate: **78.7%**
+- Quarantined evidence or relationships: **151**
+- Acceptance rate: **78.4%**
 
 ## Admission Results
 
 | Scope | Accepted | Quarantined | Acceptance rate |
 |---|---:|---:|---:|
 | Federal missions | 47 | 100 | 32.0% |
-| Federal funding | 500 | 48 | 91.2% |
+| Federal funding | 500 | 51 | 90.7% |
 
 ## Quarantine Reasons
 
-- **Match appears only in collector query metadata**: 145
-- **No relevant term in the evidence itself**: 145
-- **Official government source**: 97
+- **Match appears only in collector query metadata**: 148
+- **No relevant term in the evidence itself**: 148
+- **Official government source**: 100
 - **Source is not an official .gov or .mil domain**: 48
 - **Agency and technology inference only**: 3
 
